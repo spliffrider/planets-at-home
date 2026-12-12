@@ -1,0 +1,38 @@
+# Build, package and runtime files
+node_modules/
+.next/
+.vinext/
+.wrangler/
+.openai/
+.sites-runtime/
+.output/
+dist/
+out/
+outputs/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+Thumbs.db
+# Local credentials and records
+.env*
+.dev.vars*
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.db-*
+*.zip
+*.tar*
+*.csv
+!planet-relay/data/gaia.csv
+*receipt*.json
+# All survey batches, held-out observations and pilot results stay local.
+planet-relay/data/*
+!planet-relay/data/gaia.csv
