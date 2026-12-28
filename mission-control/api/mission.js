@@ -1,12 +1,5 @@
-import { dispatch, Invalid } from "../lib/queue.mjs";
-import { supabaseStore } from "../lib/supabase.mjs";
-
-function productionStore(){
-  return supabaseStore(process.env.MISSION_SUPABASE_URL, {
-    publishableKey:process.env.MISSION_SUPABASE_PUBLISHABLE_KEY,
-    token:process.env.MISSION_DB_TOKEN
-  });
-}
+import { survey, Invalid } from "../lib/queue.mjs";
+import { productionStore } from "../lib/supabase.mjs";
 export default async function mission(req,res){
   res.setHeader("Content-Type","application/json; charset=utf-8");
   res.setHeader("X-Content-Type-Options","nosniff");
@@ -18,10 +11,10 @@ export default async function mission(req,res){
       if(!req.body || Number(req.headers["content-length"])>4096 ||
         JSON.stringify(req.body).length>4096)throw new Invalid(400,"Invalid payload");
     }
-    const result=await dispatch(productionStore(),{method:req.method,query:req.query,body:req.body});
-    if(req.method==="GET" && !req.query.receipt && !req.query.export){
+    const result=await survey(productionStore(),{method:req.method,query:req.query,body:req.body});
+    if(req.method==="GET" && !Object.keys(req.query).length){
       res.setHeader("Cache-Control","public, max-age=0, must-revalidate");
-      res.setHeader("Vercel-CDN-Cache-Control","public, s-maxage=10");
+      res.setHeader("Vercel-CDN-Cache-Control","public, s-maxage=30");
     }
     res.status(200).end(JSON.stringify(result));
   }catch(e){

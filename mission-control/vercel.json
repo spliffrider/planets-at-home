@@ -2,7 +2,10 @@
   "framework": null,
   "regions": ["dub1"],
   "outputDirectory": "public",
-  "functions": {"api/mission.js":{"includeFiles":"public/sky.json","maxDuration":30}},
+  "functions": {
+    "api/mission.js":{"includeFiles":"public/sky.json","maxDuration":30},
+    "api/refill.js":{"maxDuration":75}
+  },
   "headers":[{"source":"/(.*)","headers":[
     {"key":"X-Content-Type-Options","value":"nosniff"},
     {"key":"Referrer-Policy","value":"no-referrer"},

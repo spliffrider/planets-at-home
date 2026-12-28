@@ -1,13 +1,44 @@
 # Mission Control for Planets@Home
 
-[Dashboard](https://planets-at-home.vercel.app) · [Join a search](../gaia-benchmark/README.md#join-mission-control) · [Keep searching](../gaia-benchmark/README.md#keep-searching-automatically) · [Public JSON export](https://planets-at-home.vercel.app/api/mission?export=json)
+[Dashboard](https://planets-at-home.vercel.app) · [Join a search](../gaia-benchmark/README.md#join-mission-control) · [Keep searching](../gaia-benchmark/README.md#keep-searching-automatically) · [Public results API](https://planets-at-home.vercel.app/api/mission?export=json)
 
-The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The first pass of `gaia-g-v1` uses each distinct Gaia ID in the [variability index](../research/archive/targets/TESS.md) once. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
+The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The all-sky queue combines the 1,139 distinct Gaia IDs from our [original variability index](../research/archive/targets/TESS.md) with new targets from catalogue queries outside that list. Each source gets one first pass with `gaia-g-v1`. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
+
+## How the sky survey works
+
+The sky map divides the entire celestial sphere into **3,072 equal-area regions** using nested HEALPix order 4. Each covers roughly 13.43 square degrees. [ESA’s source ID documentation](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html) describes the encoded position. We compute the region as `BigInt(source_id) >> 51n`. The ID gives an approximate position. Near a cell edge the catalogue coordinates can lie just across the boundary.
+
+| Map measure | What it counts |
+| --- | --- |
+| Queried | Regions where ESA returned a valid page for this survey, including an empty page. |
+| Targets loaded | Unique sources available for the campaign, including original targets and completed ones. |
+| Stars checked | Distinct sources with at least one submitted report, including insufficient coverage. |
+| Usable searches | Distinct sources with at least one result other than “Insufficient coverage”. Negative results count. |
+| Regions sampled | Regions with at least one usable search, divided by 3,072. Each region counts only once. |
+| Catalogue exhausted | No further matches for the current selection in this region. Volunteers may still have work there. |
+
+A region with one usable search may have thousands of untested stars. The percentage measures the geographic spread of this particular volunteer campaign. It cannot tell us what fraction of all Gaia stars have planets, what fraction have been checked, or how completely any one region has been surveyed. Original targets can have results before the automatic query reaches their region. A fresh query by itself adds no search coverage.
+
+### Selecting and replenishing targets
+
+[Supabase Cron](https://supabase.com/docs/guides/cron/quickstart) checks every ten minutes. [The scheduler](schedule.sql) reserves at most one page and dispatches a short-lived, single-use ticket through [pg_net](https://supabase.com/docs/guides/database/extensions/pg_net). The [importer](api/refill.js) requests IDs and coordinates from [ESA’s archive](https://gea.esac.esa.int/archive/) with a [fixed ADQL query](lib/gaia.mjs). No volunteer computer needs to be running for this step.
+
+The current selection from `gaiadr4.gaia_source` uses mean G magnitude 10–15, at least 600 G observations and no winning variability class (`phot_variable_best_class IS NULL`). These are the field-search cuts. They favour brighter, well-observed targets and omit classified variables, including some real transits. Multiple CCD observations can belong to the same visit. Volunteers still check whether the resulting time series supports a test. Sky coverage can grow across every direction, while the selection remains a subset of Gaia.
+
+The database visits new regions first and spreads successive requests across the sky. Each region stores its own last accepted source ID, successful page count and retry time. The next page starts strictly after that ID. A transaction checks the region and ordering, deduplicates IDs against the entire queue, and advances the cursor together with the import. A successful empty page marks the region exhausted. An error leaves its cursor unchanged. After repeated failures, requests slow down. The selection favours early IDs within each region until later pages arrive, so the first sweep is an uneven sample.
+
+| Sources awaiting a first result | Maximum sources per request |
+| --- | ---: |
+| Fewer than 512 | 256 |
+| 512–2,047 | 64 |
+| 2,048 or more | 8 for a region that has never been queried |
+
+Once all regions have been queried, imports wait until fewer than 2,048 first results remain outstanding. The queue prioritises the first new source from each region and independent rechecks. Catalogue downloads stop at 400 MB of database usage to leave room for receipts. This guard does not limit all hosting costs or reserve space for unlimited growth. Monitor storage, compute and egress as participation grows.
 
 ## How a report gets here
 
 1. The [volunteer client](../gaia-benchmark/mission.py) creates a random installation ID and saves a fresh private claim key before asking for work. One installation can hold one reservation at a time.
-2. The [server](api/mission.js) reads a versioned snapshot from the [Supabase database](supabase.sql). A reservation lasts 30 minutes. If two requests try to change the same version, only one can commit. The other rechecks availability. A lost response can be retried with the same key.
+2. The [server](api/mission.js) makes a reservation for 30 minutes. The [database transaction](survey.sql) serialises competing claims, checks the waiting list and returns only the assigned record. A lost response can be retried with the same key.
 3. The volunteer reads the observations directly from ESA. When the [screen](../gaia-benchmark/screen.py) finishes, the client returns a structured summary. An unsuccessful read can release its reservation. An abandoned reservation expires.
 4. The server checks the claim, source, field list, types and bounds. A completed report is frozen. A repeat submission of the same report returns the original receipt. The client fetches the receipt separately and compares it with its saved report.
 5. A first pass marked **Repeat for review** queues one reproduction by a different installation. The same observations are being reanalysed. This does not provide independent observations or confirm a planet. Volunteers are unauthenticated, so verify promising reports against the archive.
@@ -20,9 +51,10 @@ A [continuous worker](../gaia-benchmark/README.md#keep-searching-automatically) 
 
 | Public GET request | Response |
 | --- | --- |
-| [`/api/mission`](https://planets-at-home.vercel.app/api/mission) | Current counts and search log. A short cache may delay changes. |
+| [`/api/mission`](https://planets-at-home.vercel.app/api/mission) | Current totals, region counts, up to 2,000 map markers and 32 recent events. A short cache may delay changes. |
+| [`/api/mission?log=all&cell=0&offset=0`](https://planets-at-home.vercel.app/api/mission?log=all&cell=0&offset=0) | Eight rows at a time. Optional filters include a region and an ID substring `q`. Choose `all`, `recent`, `active`, `flag`, `open` or `done`. |
 | `/api/mission?receipt=<id>` | One accepted report. Open `/?receipt=<id>` for the readable version. |
-| [`/api/mission?export=json`](https://planets-at-home.vercel.app/api/mission?export=json) | All submitted reports, including negative findings and follow-ups. |
+| [`/api/mission?export=json`](https://planets-at-home.vercel.app/api/mission?export=json) | Up to 500 submitted reports. Pass `&after=<next>` until `next` is null. The dashboard download follows these pages automatically. |
 
 Use the download button in the search log to save a snapshot. Preserve Gaia IDs **as strings**. Reproduce a report locally from the repository root with `uv run gaia-benchmark/hunt.py --source <Gaia-ID>`. Compare the input hash, visit counts and result. The public export excludes private hashes, so it cannot restore pending assignments.
 
@@ -38,11 +70,11 @@ npm test
 npm run dev
 ```
 
-Open [the local dashboard](http://127.0.0.1:5198). It uses a separate file in `.dev-state/` on loopback. The tests simulate volunteers and the database without sending any reports. The regular Python `--join` command always contacts production. Use the offline tests for development.
+Open [the local dashboard](http://127.0.0.1:5198). It uses a separate file in `.dev-state/` on loopback. This preview uses the original list only. The tests use an embedded PostgreSQL database and synthetic volunteers without sending reports or querying ESA. The regular Python `--join` command always contacts production. Use the offline tests for development.
 
 ## Operate the service
 
-Deploy this directory alone on Vercel. Only `public/` holds browser assets. Apply [supabase.sql](supabase.sql) in a dedicated Supabase project as its owner. Keep the private schema out of the exposed schema list. The tables have row level security and no direct anonymous grants. Only two guarded functions accept calls through the Data API.
+Deploy this directory alone on Vercel. Only `public/` holds browser assets. Apply [supabase.sql](supabase.sql) in a dedicated Supabase project as its owner. Keep the private schema out of the exposed schema list. The tables have row level security and no direct anonymous grants. The guarded functions require the extra mission token. Run `node scripts/migrate.mjs` to generate the [survey migration](survey.sql) and [read API](survey_read.sql), then apply its SQL output in the same project. This preserves existing receipts, lease state, pilot targets and import progress.
 
 Set these server-side production variables through the hosting provider’s sensitive variable controls.
 
@@ -52,8 +84,17 @@ Set these server-side production variables through the hosting provider’s sens
 | `MISSION_SUPABASE_PUBLISHABLE_KEY` | Active publishable project key |
 | `MISSION_DB_TOKEN` | One-time output of `select planets_at_home.issue_token();` in a private owner session |
 
-Issuing a new token invalidates the old one immediately. Reapplying the schema preserves the current token and results. Never place credentials in the dashboard, source control, build output or volunteer script. Production fails closed if the database is unavailable. The current version reads a snapshot of this bounded campaign. Monitor database egress and hosting usage before opening larger campaigns.
+Issuing a new token invalidates the old one immediately. Reapplying the schema preserves the current token and results. Never place credentials in the dashboard, source control, build output or volunteer script. Production fails closed if the database is unavailable.
+
+After verifying the public service, apply [schedule.sql](schedule.sql) as the project owner. Forks must replace the production URL with their own deployment first. The scheduled job name is `planets-at-home-gaia-dr4`. Check the most recent attempt using the following read-only query.
+
+```sql
+select cell, last_attempt, last_outcome, last_count, consecutive_failures, cooldown
+from planets_at_home.ingestion;
+```
+
+The scheduler records whether it dispatched work. Confirm the outcome in the ingestion table and the dashboard. To pause imports, run `select cron.unschedule('planets-at-home-gaia-dr4');` as the owner. Reapply the schedule to resume. These operations preserve recorded progress and volunteer receipts.
 
 ## Data and assets
 
-[sky.json](public/sky.json) uses the centre of each order-12 HEALPix cell encoded in the Gaia source ID for an approximate equatorial position. Use catalogue coordinates for astronomy. The Milky Way backdrop is an illustration. The [archived profiles](public/profiles.json) use [20-minute TESS medians and fitted models](../research/measurements/README.md). These examples are separate from live receipts. See [survey credits](../research/README.md#credits-and-reuse) and the bundled license files for Inter, IBM Plex Mono and Lucide.
+For the original sample, [sky.json](public/sky.json) uses the centre of each order-12 HEALPix cell encoded in the Gaia source ID for an approximate equatorial position. New targets use catalogue coordinates from ESA. The Milky Way backdrop is an illustration. The [archived profiles](public/profiles.json) use [20-minute TESS medians and fitted models](../research/measurements/README.md). These examples are separate from live receipts. See [survey credits](../research/README.md#credits-and-reuse) and the bundled license files for Inter, IBM Plex Mono and Lucide.

@@ -1,5 +1,12 @@
 // Server only. The publishable key selects the project. The separate random
-// token grants access only to the two guarded mission functions in supabase.sql.
+// token grants access only to the guarded mission functions.
+export function productionStore(){
+  return supabaseStore(process.env.MISSION_SUPABASE_URL, {
+    publishableKey:process.env.MISSION_SUPABASE_PUBLISHABLE_KEY,
+    token:process.env.MISSION_DB_TOKEN
+  });
+}
+
 export function supabaseStore(url, secret) {
   const { publishableKey, token } = secret ?? {};
   if (typeof url !== "string" ||
@@ -37,6 +44,9 @@ export function supabaseStore(url, secret) {
   }
 
   return {
+    readSurvey: opts => rpc("pah_survey_read_v2", {opts}),
+    writeSurvey: payload => rpc("pah_survey_write_v2", {payload}),
+    ingest: (op,nonce,items=null) => rpc("pah_survey_import_v2", {op,nonce,items}),
     async read() {
       const data = await rpc("pah_mission_read_v1", {});
       if (!versionOK(data?.version) || !rowsOK(data.rows)) {

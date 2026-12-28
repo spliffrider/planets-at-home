@@ -1,6 +1,6 @@
 import http from "node:http";
 import fs from "node:fs";
-import {dispatch} from "./lib/queue.mjs";
+import {localDispatch} from "./lib/local-views.mjs";
 const types={html:"text/html",js:"text/javascript",svg:"image/svg+xml",css:"text/css",json:"application/json",woff2:"font/woff2",webp:"image/webp"};
 const file=".dev-state/ledger.json";
 fs.mkdirSync(".dev-state",{recursive:true,mode:0o700});
@@ -20,7 +20,7 @@ http.createServer(async(req,res)=>{
    res.setHeader("content-type","application/json");
    try{
     let b="";for await(const chunk of req)b+=chunk;
-    const value=await dispatch(store,{method:req.method,query:Object.fromEntries(url.searchParams),body:b?JSON.parse(b):null});
+    const value=await localDispatch(store,{method:req.method,query:Object.fromEntries(url.searchParams),body:b?JSON.parse(b):null});
     res.end(JSON.stringify(value));
    }catch(e){res.writeHead(e.status||400);res.end(JSON.stringify({error:e.message}))}
    return

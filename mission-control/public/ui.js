@@ -1,4 +1,5 @@
-import {skyMap,labels} from "./map.js";
+import {skyMap,labels,regionState} from "./map.js";
+import {point} from "./healpix.js";
 const $=id=>document.getElementById(id);
 const icon=i=>'<svg class="i" aria-hidden="true"><use href="./icons.svg#'+i+'"/></svg>';
 document.querySelectorAll("[data-i]").forEach(el=>el.outerHTML=icon(el.dataset.i));
@@ -15,8 +16,10 @@ const status=r=>r.state==="assigned"?"active":r.state==="submitted"?r.verdict===
 const title=r=>r.verdict||labels[status(r)];
 const link=id=>"./?receipt="+encodeURIComponent(id);
 const rowsPerPage=8;
-let targets=[],cases=[],feed=null,paint=()=>{},page=0,lastSync=0;
+let cases=[],feed=null,paint=()=>{},page=0,lastSync=0,cell=null;
+let queryTimer,tableVersion=0,inspection=0;
 function show(title,html){
+ inspection++;
  modal.innerHTML='<h2 id="modalTitle">'+safe(title)+'</h2>'+html;
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;
@@ -59,7 +62,45 @@ function join(){
  };
 }
 document.querySelectorAll("[data-join]").forEach(b=>b.onclick=join);
-$("mapinfo").onclick=()=>show("Sky coverage","<p>Each marker is one source in our current Gaia DR4 G-band search. The queue draws from the group’s published variability index. This is a selected sample, covering a small part of Gaia.</p><p>Positions use the centre of each source’s order-12 HEALPix cell. North is up and right ascension increases to the left. The Milky Way background is an illustration. Use catalogue positions for pointing.</p><p>Click a marker to inspect a star. Zoom and drag to explore crowded fields. Checked counts sources with a returned report, including insufficient coverage. A flag requests review. No new planet is confirmed.</p>");
+$("mapinfo").onclick=()=>{
+ const c=feed?.coverage;if(!c)return;
+ show("How much sky have we sampled?",
+  '<p>We divide the sky into '+int(c.total)+' equal-area regions using HEALPix order 4. A region counts once when at least one star has a usable Gaia search. Other stars in the same region may still be untested.</p>'+
+  dl([["Regions with reports",int(c.represented)],["Sampled regions",int(c.sampled)],["Only insufficient data",int(c.represented-c.sampled)],["Usable star searches",int(c.screened)],["Stars with reports",int(feed.covered)]])+
+  '<p>Usable searches include negative results and exclude “Insufficient coverage”. Each star counts once, including the original target list. A second check never doubles the count. A flag calls for review.</p>'+
+  '<p>The grid uses the region encoded in each Gaia source ID. Blue regions have an archive query and no returned report. Unshaded regions may still hold targets from the original list.</p>'+
+  '<p>North is up. Right ascension increases to the left. The Milky Way is an illustration. The star view shows up to 2,000 markers, prioritising active, flagged and checked sources. Use the log to find any target.</p>');
+};
+$("archive-feed").onclick=()=>{
+ const c=feed?.coverage;if(!c)return;
+ show("Gaia archive imports",
+  '<p>Mission Control requests new targets from ESA across the sky, one region at a time. Importing a star only puts it in the queue. A volunteer still needs to search its brightness measurements.</p>'+
+  dl([["Original targets",int(c.seedTargets)],["New targets",int(c.archiveTargets)],["Ready for a first search",int(feed.available)],
+  ["Regions queried",int(c.queried)+" / "+int(c.total)],["Regions exhausted",int(c.exhausted)],["Last successful query",c.lastImport?date(c.lastImport):"Pending"]])+
+  '<p>New targets have a mean G magnitude of 10–15, at least 600 G observations and no winning variability class in the Gaia DR4 source table. Several observations may come from the same visit.</p>'+
+  '<p>A region is exhausted when the archive has no more matches for this selection. Search coverage is tracked separately.</p>'+
+  '<a href="'+repo+'/tree/main/mission-control" target="_blank" rel="noopener">Survey details ↗</a>');
+};
+function inspectRegion(id){
+ const tile=feed.coverage.cells.find(row=>row[0]===id);
+ const [,loaded=0,checked=0,screened=0,active=0,flagged=0,queried=false,exhausted=false]=tile||[];
+ const [ra,dec]=point(id);
+ show("Region "+id,
+  '<p>'+regionState(tile)+' · HEALPix order 4</p>'+
+  dl([["Centre RA / Dec",((ra+360)%360).toFixed(2)+"° / "+dec.toFixed(2)+"°"],
+   ["Catalogue",exhausted?"Exhausted":queried?"Queried":"Awaiting query"],["Targets loaded",int(loaded)],
+   ["Stars checked",int(checked)],["Usable searches",int(screened)],["Active claims",int(active)],["Flagged stars",int(flagged)]])+
+  (screened?'<p>At least one star has a usable search here. More stars may remain untested.</p>':
+   checked?'<p>All returned reports so far have insufficient coverage.</p>':
+   '<p>No searches have been returned for this region yet.</p>')+
+  (loaded?'<button id="browse-region">Show targets in the log '+icon("Layers3")+'</button>':""));
+ if(loaded)$("browse-region").onclick=()=>{
+  dialog.close();
+  if(document.querySelector(".skycard.expanded"))$("expand").click();
+  cell=id;page=0;$("query").value="";$("filter").value="all";
+  table();location.hash="#log";$("log").scrollIntoView();
+ };
+}
 function spotlight(){
  const v=cases[Number($("case").value)||0];
  if(!v)return;
@@ -84,20 +125,32 @@ function spotlight(){
 }
 new ResizeObserver(spotlight).observe($("curve"));
 $("case").onchange=spotlight;
-function inspect(id){
- const found=feed?.events.filter(r=>r.source_id===id)||[];
- const source=targets.find(t=>t[0]===id);if(!source)return;
- const info=[["Gaia DR4",id],["Approx. RA",source[1]+"°"],["Approx. Dec",source[2]+"°"]];
- let body=dl(info);
- if(!feed)body+="<p>Live status unavailable.</p>";
- else if(!found.length)body+='<p>Available for a first search. Mission Control assigns the next available task when you join.</p>';
- for(const r of found){
-  body+="<p>"+safe(title(r))+" · "+(r.purpose==="followup"?"Follow-up":"First pass")+"</p>";
-  if(r.submitted)body+='<a href="'+link(r.id)+'">View receipt</a>';
-  else body+="<p>Reserved until "+safe(date(r.expires))+"</p>";
+async function inspect(id){
+ if(!/^[1-9][0-9]{0,18}$/.test(id))return;
+ show("Source details","<p>Retrieving source…</p>");
+ const version=inspection;
+ try{
+  const area=Number(BigInt(id)>>51n);
+  const rows=await request("?log=all&cell="+area+"&q="+id+"&offset=0");
+  if(!dialog.open || version!==inspection)return;
+  const found=rows.events.filter(r=>r.source_id===id);
+  if(!found.length)throw Error();
+  const {ra,dec}=found[0];
+  let body=dl([["Gaia DR4",id],["HEALPix region",area],["Approx. RA",ra.toFixed(3)+"°"],["Approx. Dec",dec.toFixed(3)+"°"]]);
+  for(const r of found){
+   if(r.state==="open"){
+    body+='<p>Available for a first search. Mission Control assigns the next available task when you join.</p>';
+    continue;
+   }
+   body+="<p>"+safe(title(r))+" · "+(r.purpose==="followup"?"Follow-up":"First pass")+"</p>";
+   if(r.submitted)body+='<a href="'+link(r.id)+'">View receipt</a>';
+   else body+="<p>Reserved until "+safe(date(r.expires))+"</p>";
+  }
+  body+='<h3>Independent local check</h3><p>This command does not claim work or submit a report.</p>'+snippet("uv run gaia-benchmark/hunt.py --source "+id);
+  show("Source details",body);
+ }catch{
+  if(dialog.open && version===inspection)show("Source unavailable","<p>Refresh the search log and try again.</p>");
  }
- body+='<h3>Independent local check</h3><p>This command does not claim work or submit a report.</p>'+snippet("uv run gaia-benchmark/hunt.py --source "+id);
- show("Source details",body);
 }
 async function request(path){
  const r=await fetch("./api/mission"+path,{headers:{Accept:"application/json"}});
@@ -120,19 +173,10 @@ async function receipt(id){
   '<a href="./api/mission?receipt='+id+'" target="_blank" rel="noopener">View JSON</a>');
  }catch{if(dialog.open && new URLSearchParams(location.search).get("receipt")===id)show("Receipt unavailable","<p>Check the link or retry in a moment.</p>")}
 }
-function table(){
- if(!feed)return;
- const q=$("query").value.trim(),filter=$("filter").value;
- const prior=new Set(feed.events.map(r=>r.source_id));
- let rows=feed.events.slice();
- if(filter==="open" || filter==="all" || (filter==="recent" && q))rows.push(...targets.filter(([id])=>!prior.has(id)).map(([source_id])=>({source_id})));
- rows=rows.filter(r=>r.source_id.includes(q) && (filter==="all"||filter==="recent"||status(r)===filter));
- const start=page*rowsPerPage;
- if(start>=rows.length && page>0){page=0;return table()}
- let buttons=rows.slice(start,start+rowsPerPage);
+function renderRows(buttons,start,count){
  const heading=["Gaia DR4 source","Pass","Result","Visits","Period","Updated (UTC)"];
  $("table").innerHTML='<div class="row headers">'+heading.map(x=>'<span>'+x+'</span>').join("")+'</div>';
- if(!rows.length)$("table").innerHTML+='<div class="empty">'+(q||filter!=="recent"?"No matching entries.":"No reports yet. Join the hunt to check the first star.")+'</div>';
+ if(!buttons.length)$("table").innerHTML+='<div class="empty">'+(!feed.returned && !feed.active && $("filter").value==="recent" && !$("query").value && cell===null?"No activity yet. Join the hunt to check the first star.":"No matching entries.")+'</div>';
  for(const item of buttons){
   const b=document.createElement("button");b.className="row";
   const when=item.submitted||item.started;
@@ -140,36 +184,92 @@ function table(){
   b.onclick=()=>{if(item.submitted){history.replaceState(null,"",link(item.id));receipt(item.id)}else inspect(item.source_id)};
   $("table").append(b);
  }
- $("range").textContent=rows.length?(start+1)+"–"+Math.min(start+rowsPerPage,rows.length)+" of "+int(rows.length):"0 results";
- $("previous").disabled=!page;$("next").disabled=start+rowsPerPage>=rows.length;
+ $("range").textContent=count?int(start+1)+"–"+int(start+buttons.length)+" of "+int(count):"0 results";
+ $("previous").disabled=!page;$("next").disabled=start+buttons.length>=count;
 }
-for(const id of ["query","filter"])$(id).oninput=()=>{page=0;table()};
+async function table(){
+ if(!feed)return;
+ clearTimeout(queryTimer);
+ const version=++tableVersion;
+ const q=$("query").value.trim(),filter=$("filter").value,start=page*rowsPerPage;
+ const area=$("region-filter");area.hidden=cell===null;
+ if(cell!==null)area.innerHTML="Region "+cell+icon("X");
+ $("table").setAttribute("aria-busy","true");
+ $("next").disabled=$("previous").disabled=true;
+ try{
+  if(!/^[0-9]{0,19}$/.test(q)){
+   $("table").innerHTML='<div class="empty">Enter a numeric Gaia DR4 source ID.</div>';
+   $("range").textContent="";return;
+  }
+  if(filter==="recent" && !q && cell===null && (start<feed.events.length || !start)){
+   return renderRows(feed.events.slice(start,start+rowsPerPage),start,feed.returned+feed.active);
+  }
+  const opts=new URLSearchParams({log:filter==="recent" && q?"all":filter,q,offset:start});
+  if(cell!==null)opts.set("cell",cell);
+  const rows=await request("?"+opts);
+  if(version!==tableVersion)return;
+  if(start>=rows.count && page>0){page=0;return table()}
+  renderRows(rows.events,rows.offset,rows.count);
+ }catch{
+  if(version!==tableVersion)return;
+  $("table").innerHTML='<div class="empty">Search log unavailable. <button id="retry">Retry</button></div>';
+  $("range").textContent="";$("retry").onclick=table;
+ }finally{
+  if(version===tableVersion)$("table").setAttribute("aria-busy","false");
+ }
+}
+$("query").oninput=()=>{
+ clearTimeout(queryTimer);page=0;tableVersion++;queryTimer=setTimeout(table,270);
+};
+$("filter").onchange=()=>{page=0;table()};
+$("region-filter").onclick=()=>{cell=null;page=0;table()};
 $("previous").onclick=()=>{page--;table()};$("next").onclick=()=>{page++;table()};
 $("download").onclick=async()=>{
+ const button=$("download");button.disabled=true;
  try{
-  const blob=new Blob([JSON.stringify(await request("?export=json"),null,2)],{type:"application/json"});
+  const result=await request("?export=json");
+  let next=result.next;
+  while(next){
+   if(!/^[a-f0-9-]{36}$/.test(next))throw Error();
+   button.title="Downloading reports · "+int(result.reports.length);
+   const more=await request("?export=json&after="+next);
+   if(more.next && more.next<=next)throw Error();
+   result.reports.push(...more.reports);next=more.next;
+  }
+  delete result.next;
+  const blob=new Blob([JSON.stringify(result,null,2)],{type:"application/json"});
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="planets-at-home-gaia-g-v1.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
  }catch{show("Download unavailable","<p>Could not reach Mission Control. Try again shortly.</p>")}
+ finally{button.disabled=false;button.title="Download public reports (JSON)"}
 };
 async function sync(){
  if($("refresh").disabled)return;
  $("refresh").disabled=true;
  try{
   const next=await request("");
-  if(next.method!=="gaia-g-v1"||next.total!==targets.length)throw Error();
+  const c=next.coverage;
+  if(next.method!=="gaia-g-v1" || c?.order!==4 || c.total!==3072 || !Array.isArray(c.markers) || !Array.isArray(c.cells))throw Error();
   feed=next;
   for(const k of ["total","active","covered","review"])$(k).textContent=int(feed[k]);
-  $("pct").textContent=(feed.covered/feed.total*100).toFixed(2)+"% of targets";
+  $("available").textContent=int(feed.available)+" available";
+  $("usable").textContent=int(c.screened)+" usable";
   $("installations").textContent=int(feed.agents)+" total installations";
-  const map=new Map();
-  for(const r of [...feed.events].reverse()){
-   if(map.get(r.source_id)!=="flag"||r.state==="assigned")map.set(r.source_id,status(r));
-  }
-  paint(map);table();lastSync=Date.now();
+  $("fraction").textContent=(c.sampled/c.total*100).toFixed(2)+"%";
+  $("sampled").textContent=int(c.sampled)+" of "+int(c.total)+" regions sampled";
+  $("displayed").textContent=int(c.markers.length)+" of "+int(feed.total)+" star markers";
+  $("feed-state").innerHTML='<b>Gaia archive</b> · '+int(c.queried)+' '+(c.queried===1?"region":"regions")+' queried · '+int(c.exhausted)+' exhausted · '+int(c.archiveTargets)+' added';
+  $("archive-feed").title=c.lastImport?"Last successful query "+date(c.lastImport):"No archive queries yet";
+  $("archive-feed").disabled=$("mapinfo").disabled=false;
+  paint(c);table();lastSync=Date.now();
   $("status").textContent="Live";$("status").className="status live";$("notice").hidden=true;
   $("refresh").title="Last update "+date(next.asOf)+". Refresh";
  }catch{
   $("status").textContent="Offline";$("status").className="status";$("notice").hidden=false;
+  if(!lastSync){
+   $("feed-state").textContent="Archive feed unavailable";
+   $("table").innerHTML='<div class="empty">Waiting for the survey log.</div>';
+   $("previous").disabled=$("next").disabled=true;
+  }
   $("notice").textContent=lastSync?"Showing saved status from "+date(lastSync)+". Could not refresh.":"Could not reach the live queue. Please refresh to try again.";
  }finally{$("refresh").disabled=false}
 }
@@ -183,11 +283,14 @@ const go=()=>{
  document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("current",a.hash===section));
 };
 window.addEventListener("hashchange",go);go();
+$("archive-feed").disabled=$("mapinfo").disabled=true;
+const receiptId=new URLSearchParams(location.search).get("receipt");
+if(receiptId)receipt(receiptId);
+paint=skyMap($("atlas"),inspect,inspectRegion);
+sync();
 try{
- [targets,cases]=await Promise.all(["sky","profiles"].map(n=>fetch("./"+n+".json").then(r=>r.json())));
+ const response=await fetch("./profiles.json");
+ cases=await response.json();
  $("case").replaceChildren(...cases.map((v,i)=>new Option("TIC "+v.tic,String(i))));
- spotlight();paint=skyMap($("atlas"),targets,inspect);
- const id=new URLSearchParams(location.search).get("receipt");
- if(id)receipt(id);
- await sync();
-}catch{$("notice").hidden=false;$("notice").textContent="The target index could not be loaded. Please reload this page."}
+ spotlight();
+}catch{$("caption").textContent="The archived profiles could not be loaded."}

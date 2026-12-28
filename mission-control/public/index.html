@@ -24,21 +24,31 @@
 </section>
 <div id="notice" role="alert" hidden></div>
 <section class="metrics" aria-label="Gaia campaign totals">
-<div><span class="label"><i data-i="Orbit"></i>Gaia targets</span><strong id="total">—</strong><small>Current search</small></div>
-<div><span class="label"><i data-i="CircleCheck"></i>Stars checked</span><strong id="covered">—</strong><small id="pct">Awaiting data</small></div>
+<div><span class="label"><i data-i="Orbit"></i>Targets loaded</span><strong id="total">—</strong><small id="available">Awaiting data</small></div>
+<div><span class="label"><i data-i="CircleCheck"></i>Stars checked</span><strong id="covered">—</strong><small id="usable">Awaiting data</small></div>
 <div><span class="label"><i data-i="Radio"></i>Active agents</span><strong id="active">—</strong><small id="installations">Active reservations</small></div>
 <div><span class="label"><i data-i="ScanSearch"></i>Flagged signals</span><strong id="review">—</strong><small>For review</small></div>
 </section>
 <div class="panels">
 <section class="card skycard">
 <div class="head"><h2><i data-i="Crosshair"></i>Sky coverage</h2>
-<div class="ctl"><label class="picker"><select id="layer" aria-label="Filter map"><option value="all">All targets</option><option value="open">Available</option><option value="active">Active</option><option value="done">Checked</option><option value="flag">Flagged</option></select><i data-i="ChevronDown"></i></label><button aria-label="Expand sky map" title="Expand sky map" id="expand"><i data-i="Maximize2"></i></button></div></div>
+<div class="ctl">
+<div class="map-mode" role="group" aria-label="Map view"><button data-map="regions" aria-pressed="true">Regions</button><button data-map="stars" aria-pressed="false">Stars</button></div>
+<button aria-label="Expand sky map" title="Expand sky map" id="expand"><i data-i="Maximize2"></i></button></div></div>
+<div class="coverage">
+<strong id="fraction">—</strong><div><b id="sampled">Regions sampled</b><small>At least one usable search per sampled region</small></div>
+<button aria-label="About sky coverage" id="mapinfo" title="About sky coverage"><i data-i="Info"></i></button>
+</div>
+<div class="star-control"><div><b id="displayed">Star markers</b><small>Search the log for any loaded source</small></div>
+<label class="picker"><select id="layer" aria-label="Filter map"><option value="all">All markers</option><option value="open">Available</option><option value="active">Active</option><option value="done">Checked</option><option value="flag">Flagged</option></select><i data-i="ChevronDown"></i></label></div>
 <div class="sky" id="sky">
-<canvas id="atlas" tabindex="0" aria-label="Interactive equatorial sky map. Drag to pan, use plus or minus to zoom. Select a star to view its record. All sources are searchable in the log."></canvas>
+<canvas id="atlas" tabindex="0" aria-label="HEALPix region map. Use arrow keys to explore and Enter for details. Drag to pan, use plus or minus to zoom."></canvas>
 <div class="tools"><button id="plus" aria-label="Zoom in"><i data-i="Plus"></i></button><button id="minus" aria-label="Zoom out"><i data-i="Minus"></i></button><button id="reset" title="Reset map" aria-label="Reset map"><i data-i="Focus"></i></button></div>
 <div id="tip" hidden></div><div class="coords" id="coords">ICRS · RA / DEC</div>
 </div>
-<div class="legend"><span>Available</span><span>Active</span><span>Checked</span><span>Flagged</span><button aria-label="About sky coverage" id="mapinfo" title="About sky coverage"><i data-i="Info"></i></button></div>
+<div class="legend region-key"><span>Sampled</span><span>Insufficient</span><span>Queried only</span><small>Select a region to explore</small></div>
+<div class="legend star-key"><span>Available</span><span>Active</span><span>Checked</span><span>Flagged</span><small>Select a star for details</small></div>
+<button id="archive-feed" title="Gaia archive import details"><i data-i="Database"></i><span id="feed-state">Connecting to the Gaia archive feed…</span><i data-i="ChevronDown"></i></button>
 </section>
 <section class="card focus" aria-label="Research spotlight">
 <div class="head"><h2><i data-i="Activity"></i>Signal spotlight</h2><span class="tag">Archive</span></div>
@@ -53,11 +63,12 @@
 <section class="card log" id="log">
 <div class="head"><h2><i data-i="Layers3"></i>Search log</h2>
 <div class="ctl">
-<label class="filter"><i data-i="Search"></i><input id="query" type="search" placeholder="Search Gaia ID" aria-label="Search by Gaia DR4 source ID"></label>
+<button id="region-filter" hidden title="Clear region filter"></button>
+<label class="filter"><i data-i="Search"></i><input id="query" type="search" inputmode="numeric" maxlength="19" placeholder="Search Gaia ID" aria-label="Search by Gaia DR4 source ID"></label>
 <label class="picker"><select id="filter" aria-label="Filter search log"><option value="recent">All activity</option><option value="all">All targets</option><option value="open">Available</option><option value="active">Active</option><option value="done">Checked</option><option value="flag">Flagged</option></select><i data-i="ChevronDown"></i></label>
 <button id="download" title="Download public reports (JSON)" aria-label="Download public reports (JSON)"><i data-i="Download"></i></button>
 </div></div>
-<div id="table"></div>
+<div id="table" aria-live="polite"></div>
 <div id="paging"><span id="range"></span><div class="ctl"><button id="previous">Previous</button><button id="next">Next</button></div></div>
 </section>
 <section class="archive" id="research">

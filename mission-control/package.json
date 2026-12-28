@@ -14,5 +14,8 @@
   "@fontsource-variable/inter": "^6.0.1",
   "@fontsource/ibm-plex-mono": "^6.0.1",
   "lucide": "^1.96.0"
+ },
+ "devDependencies": {
+  "@electric-sql/pglite": "^0.6.4"
  }
 }

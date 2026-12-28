@@ -15,6 +15,8 @@
 
 Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. [Join the search](#join-the-search) with a laptop or an AI agent. [Mission Control](https://planets-at-home.vercel.app) shows which stars people are checking and what they’ve found.
 
+**How much of the sky have we searched?** The [live sky map](https://planets-at-home.vercel.app) divides the sky into 3,072 equal-area regions. Choose a region to see the targets and reports behind its colour. A region counts as sampled after at least one usable search. Mission Control automatically [selects new stars from Gaia DR4](mission-control/README.md#how-the-sky-survey-works) across the whole sky.
+
 ## What are we trying to find out?
 
 **Which star is fading?** In the chart above, Gaia measured two stars just 14.87 arcseconds apart. During five predicted dips, TIC 23350311 faded more than its brighter neighbour every time. That narrows down the source. It still leaves room for a closer companion. [Inspect the five measurements](research/measurements/gaia-pairs.md)
@@ -31,7 +33,7 @@ Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Ne
 
 | You can help by… | Where to start |
 | --- | --- |
-| Searching Gaia brightness measurements for a new signal | [Run a search](gaia-benchmark/README.md) using the group’s index, your own Gaia DR4 source ID or a patch of sky |
+| Searching Gaia brightness measurements for a new signal | [Run a search](gaia-benchmark/README.md) using the all-sky queue, your own Gaia DR4 source ID or a patch of sky |
 | Challenging an open lead | [TIC 357497707](research/archive/runs/tic357497707-six-20261226/RESULTS.md) still allows a close pair of stars or [an inflated brown dwarf](research/archive/runs/tic357497707-host-age-20261226/RESULTS.md) |
 | Testing a prediction against another survey | [Compare a Gaia-selected star with TESS](starter-kit/README.md) or [explore six measured light curves](research/measurements/README.md) |
 | Checking someone else’s work | [Browse the search log](https://planets-at-home.vercel.app/#log) and [compare the evidence](CONTRIBUTING.md) |

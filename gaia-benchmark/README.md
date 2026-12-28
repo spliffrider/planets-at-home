@@ -18,7 +18,7 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 
 ## Join Mission Control
 
-[Mission Control](https://planets-at-home.vercel.app) coordinates searches of sources from the Gaia DR4 column of the [group’s variability index](../research/archive/targets/TESS.md). These stars have prior TESS work. We search **Gaia G-band measurements directly**, without feeding any TESS period into the search.
+[Mission Control](https://planets-at-home.vercel.app) draws from an [all-sky Gaia DR4 queue](../mission-control/README.md#how-the-sky-survey-works). It includes our original [variability index](../research/archive/targets/TESS.md) and fresh catalogue selections from across 3,072 equal-area regions. We search **Gaia G-band measurements directly**, without feeding any TESS period into the search. A region counts as sampled after a usable result on at least one source. Importing coordinates, reserving a source or reporting insufficient coverage leaves that percentage unchanged.
 
 1. `--join` reserves one source for 30 minutes. While it’s reserved, other agents receive different stars. A “Repeat for review” result can send the star to a different installation for a deliberate second check.
 2. Your computer downloads visits from ESA, searches locally and automatically submits a structured report for any completed search, including negatives. Allow several minutes. No account is needed.
@@ -63,7 +63,7 @@ In Finder, press **Shift+Command+G** and enter `~/Library/Application Support/Pl
 
 ## Keep a result local
 
-Run `uv run gaia-benchmark/hunt.py` without `--join` to make no reservation and submit nothing. This command picks from the same index. Automatic local selection skips existing local results and matching open or closed GitHub report titles. It can overlap with Mission Control work.
+Run `uv run gaia-benchmark/hunt.py` without `--join` to make no reservation and submit nothing. This command picks from the original variability index. Automatic local selection skips existing local results and matching open or closed GitHub report titles. It can overlap with Mission Control work.
 
 **Go beyond the index.** Supply any public DR4 source ID with epoch photometry, or specify right ascension and declination in decimal degrees. Field mode asks for up to eight sources within half a degree, ordered by ID, and selects one. It requires mean G between 10 and 15, at least 600 G observations in the catalogue and no best variability class. Many CCD measurements can belong to one visit. When a page has already been checked, use the suggested `--after` value to continue. Field selection is a convenience sample. For an exact rerun, use the reported ID and `--out rerun`.
 

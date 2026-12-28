@@ -3,7 +3,8 @@
 node_modules/
 tests/
 dev.mjs
-supabase.sql
+*.sql
+scripts/
 README.md
 .git/
 .DS_Store

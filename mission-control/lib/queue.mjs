@@ -55,6 +55,66 @@ export function validate(report,source){
   }
 }
 
+// The database sees only hashed identifiers. Never forward a raw request body.
+export function writePayload(body){
+  const {key,action,agent,report}=body||{};
+  requireThat(typeof key==="string" && uuid.test(key));
+  const signature=hash("lease",key);
+  if(action==="claim"){
+    requireThat(fields(body,"action agent key") && typeof agent==="string" && uuid.test(agent) && agent!==key);
+    return {action,signature,client:hash("installation",agent)};
+  }
+  if(action==="release"){
+    requireThat(fields(body,"action key"));
+    return {action,signature};
+  }
+  requireThat(action==="submit" && fields(body,"action key report") &&
+    typeof report?.source_id==="string" && /^[1-9][0-9]{0,18}$/.test(report.source_id));
+  validate(report,report.source_id); // The transaction checks the source against the lease as well.
+  return {action,signature,report};
+}
+
+export function readOptions(query){
+  requireThat(Object.values(query).every(v=>typeof v==="string"));
+  if(!Object.keys(query).length)return {};
+  if(query.receipt){
+    requireThat(fields(query,"receipt")&&uuid.test(query.receipt),404,"Receipt not found");
+    return {receipt:query.receipt};
+  }
+  if(query.export==="json"){
+    requireThat(fields(query,"export") || (fields(query,"export after")&&uuid.test(query.after)));
+    return {...query};
+  }
+  requireThat(["recent","all","open","active","done","flag"].includes(query.log) &&
+    Object.keys(query).every(k=>["log","q","cell","offset"].includes(k)) &&
+    /^[0-9]{0,19}$/.test(query.q??"") && /^[0-9]{1,9}$/.test(query.offset??"0"));
+  const out={log:query.log,q:query.q||"",offset:Number(query.offset||0)};
+  if(query.cell!==undefined){
+    requireThat(/^[0-9]{1,4}$/.test(query.cell)&&Number(query.cell)<3072);
+    out.cell=Number(query.cell);
+  }
+  return out;
+}
+
+function checkAnswer(data){
+  const messages={400:"Invalid mission fields",404:"Receipt not found",409:"Claim conflict",
+    410:"Claim has ended",429:"Queue busy. Try again later."};
+  if(data?.error && Object.hasOwn(messages,data.error))throw new Invalid(Number(data.error),messages[data.error]);
+  requireThat(data && typeof data==="object" && !Array.isArray(data) && !data.error,503,"Survey unavailable");
+  return data;
+}
+
+export async function survey(store,{method:verb,query={},body}){
+  if(verb==="GET")return checkAnswer(await store.readSurvey(readOptions(query)));
+  requireThat(verb==="POST",405,"Use GET or POST");
+  const payload=writePayload(body);
+  const a=checkAnswer(await store.writeSurvey(payload));
+  if(a.state==="released" || a.state==="empty")return {state:a.state};
+  if(!uuid.test(a.id) || typeof a.source!=="string")throw new Error("Missing assignment");
+  if(a.submitted)return receipt(a);
+  return {...publicSlot(a),release,method,state:"assigned",expires:iso(a.expires)};
+}
+
 const needsReview = a => a.purpose==="first" && a.report?.result.verdict==="Repeat for review";
 const active = (a,now) => !a.submitted && !a.released && a.expires>now;
 function publicSlot(a){
