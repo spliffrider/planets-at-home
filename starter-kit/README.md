@@ -1,4 +1,8 @@
-# Check a star with Planets@Home
+# TESS follow-up for Planets@Home
+
+[Search Gaia directly](../gaia-benchmark/README.md) · [Research questions](../research/archive/README.md) · [Group contributions](../CONTRIBUTING.md)
+
+This kit checks Gaia-selected targets against TESS. PH1 is one follow-up campaign in the group’s wider search for planets in Gaia data.
 
 Pick a real star, predict when it should dim again and check the prediction against later TESS observations. The first volunteer batch, **PH1**, has [59 targets](planet_hunt/worklist.csv). A check that fails to repeat is worth reporting too.
 

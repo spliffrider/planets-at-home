@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         If an issue already covers this task, offer to help there. No experience with astronomy is needed.
-        Keep results, claims, unpublished targets, data, keys, receipts, logs and personal details out of this form. Use the starter kit preview for PH1 reports.
+        Keep results, claims, unpublished targets, data, keys, receipts, logs and personal details out of this form. Use the generated preview for Gaia or PH1 reports.
   - type: dropdown
     id: area
     attributes:

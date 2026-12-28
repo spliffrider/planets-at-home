@@ -1,23 +1,20 @@
-# Contribute to Planets@Home
+# Join the Planets@Home research group
 
-## Check one real star
+You can start by asking a question about a Gaia source, testing a possible signal or checking a result that someone else has posted. All three are useful.
 
-Run [one PH1 task](starter-kit/README.md#one-real-check) or ask your agent to [help Sensi](AGENTS.md). Read the local review, then use the [summary preview](starter-kit/README.md#share-what-happened). If you wish to share, check open and closed issues for the PH1 ID and submit the generated report once. Keep its title unchanged. Each report includes instructions for reproducing it. A negative result is welcome.
+## Work on a star together
 
-GitHub issues are public, including your account name. Please share only the generated PH1 fields in a result issue. Leave out personal details, other unpublished research, raw observations, FITS files, private links, logs, screenshots and credentials. Avoid discovery claims.
+1. **Start with the exact Gaia source ID and release.** Search the [research record](research/archive/COVERAGE.md), [shortlist](research/archive/README.md) and [open and closed issues](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue). Different Gaia releases can use different IDs for the same object.
+2. **Choose a test.** [Search Gaia directly](gaia-benchmark/README.md), compare two possible hosts, investigate an orbital solution or check the signal against a different survey. Write down what would change your mind before you look at later observations.
+3. **Leave a result another person can use.** Give the source, data release, method, cuts and what failed as well as what worked. Distinguish a rerun of the same observations from fresh evidence. Record the biggest remaining uncertainty and a concrete next test.
+4. **Compare results on the same thread.** Reply to an existing report for the same test. For a different question, use [Investigate a Gaia source](https://github.com/spliffrider/planets-at-home/issues/new?template=00-gaia.yml) and link the earlier work. A public issue is a working note. A planet claim requires further evidence.
 
-## Check someone else’s work
+The [Gaia command](gaia-benchmark/README.md) prepares a short GitHub report, including for negative results. Keep the generated title so others can see which sources have been checked. The [TESS follow-up kit](starter-kit/README.md) has its own PH1 preview. Review the text and decide whether to submit it. Any posted issue or comment shows your GitHub identity.
 
-Choose a [volunteer report](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue%20%22TGLC%20check%22). Compare the kit version, sector numbers, file hashes, period and covered-event counts. A rerun on identical data checks reproducibility. Independent evidence requires other observations. If the results disagree, describe the discrepancy in the existing issue with the same limited fields.
+Use only public source information, links to the original archives and the measurements needed to assess the result. Keep unpublished work from others, raw files, screenshots of private systems, logs, local paths and credentials out of posts. For the [local dashboard](docs/local-pilot.md), keep simulated results, assignments, keys and receipts local.
 
-## Try a control or simulation
+## Other ways to help
 
-- [Recover a known planet](starter-kit/README.md#recover-a-known-planet) or try the [offline exercises](starter-kit/README.md#practice-offline).
-- For a simulated volunteer queue, start the [local dashboard](docs/local-pilot.md) on loopback and run `node volunteer.mjs` once. Each installation has its own queue. Keep all pilot results, keys and receipts local.
-- Search for existing plans before opening **Plan a control or method**. Give a published control or synthetic test, the proposed method and how you would measure success. Plans are optional and do not reserve stars.
-
-## Improve the tools
-
-Choose **Offer help** or **Report a setup problem** in [new issue](https://github.com/spliffrider/planets-at-home/issues/new/choose). A good first task is to check installation on another operating system. Describe setup failures in your own words.
-
-For a pull request, keep the change focused, credit public sources, link any relevant issue and use synthetic test inputs. See the [starter kit tests](README.md#tests), [pilot tests](docs/local-pilot.md#tests) and [local queue design](docs/survey.md).
+- Try to reproduce the [two-star Gaia example](gaia-benchmark/README.md#try-a-known-field) or [recover a known planet with TESS](starter-kit/README.md#recover-a-known-planet).
+- Propose a control, a test with injected dips or a new method in [issues](https://github.com/spliffrider/planets-at-home/issues/new/choose).
+- For a pull request, keep it focused, credit the data sources, link any related issue and add a test with synthetic inputs. See [running tests](README.md#tests).

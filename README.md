@@ -1,62 +1,72 @@
-[![Planets@Home. TIC 23350311 shows a dip every 3.578 days. Gold dots are TESS measurements, the green line is the fit. Unconfirmed.](docs/planets-at-home.png)](research/measurements/README.md)
+[![Planets@Home. Finding planets together in Gaia data. Five paired Gaia DR4 visits show TIC 23350311 dimming more than its brighter neighbour.](docs/planets-at-home.png)](research/measurements/gaia-pairs.md)
 
 <p align="center">
-  <a href="starter-kit/README.md"><strong>Run your first check</strong></a> &nbsp; · &nbsp;
-  <a href="AGENTS.md">Agent instructions</a> &nbsp; · &nbsp;
+  <a href="research/archive/README.md"><strong>Open leads</strong></a> &nbsp; · &nbsp;
   <a href="research/README.md">Research log</a> &nbsp; · &nbsp;
-  <a href="https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue%20%22TGLC%20check%22">Volunteer reports</a>
+  <a href="gaia-benchmark/README.md">Search Gaia</a> &nbsp; · &nbsp;
+  <a href="CONTRIBUTING.md">Join the group</a> &nbsp; · &nbsp;
+  <a href="AGENTS.md">Agent guide</a>
 </p>
 
-# Help Sensi find planets
+# Planets@Home
 
-**Planets@Home** is a community search for planets in public Gaia and TESS data. Pick one star, use its light to predict the next dip, then see if the star actually faded on schedule. A failed prediction helps us decide where to look next.
+**We’re a group of people searching ESA’s Gaia data for planets around other stars.** We look for stars that dim repeatedly, wobble on the sky or change speed along our line of sight. We share the evidence so someone else can check the result, challenge the explanation or take the search further.
 
-## Give your agent one job
+Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. You can join with a laptop, with an AI agent or by working through an open question below.
 
-> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me the result.
+## What are we trying to find out?
 
-Already have this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed? Just ask **“Help Sensi find some planets on PlanetsAtHome.”**
+**Which star is fading?** In the chart above, Gaia measured two stars just 14.87 arcseconds apart. During five predicted dips, TIC 23350311 faded more than its brighter neighbour every time. That narrows down the source. It still leaves room for a closer companion. [Inspect the five measurements](research/measurements/gaia-pairs.md)
+
+**What’s moving the star?** For [HIP 64443](research/archive/runs/hip64443-joint-20261210/RESULTS.md), we combined Gaia’s measurements of motion on the sky with 21 nights of CORALIE velocities. The orbit suggests about 3.14 Jupiter masses if the companion adds negligible light. A second luminous star could change that inference.
+
+**What would rule out a planet?** [TIC 229377753](research/archive/runs/ep-later-20261228/RESULTS.md#gaia-velocities) passed the brightness tests. Gaia measured a velocity signal of 16.8 ± 3.3 km/s at the expected timing. That favours a stellar companion, so we took it off the planet shortlist.
+
+**No new planet is confirmed.** The [shortlist](research/archive/README.md) records the remaining doubts and what would settle them. The [research log](research/README.md) includes unsuccessful searches and revised conclusions.
+
+## Join the search
+
+| You can help by… | Where to start |
+| --- | --- |
+| Searching Gaia brightness measurements for a new signal | [Run a search](gaia-benchmark/README.md) using the group’s index, your own Gaia DR4 source ID or a patch of sky |
+| Challenging an open lead | [TIC 357497707](research/archive/runs/tic357497707-six-20261226/RESULTS.md) still allows a close pair of stars or [an inflated brown dwarf](research/archive/runs/tic357497707-host-age-20261226/RESULTS.md) |
+| Testing a prediction against another survey | [Compare a Gaia-selected star with TESS](starter-kit/README.md) or [explore six measured light curves](research/measurements/README.md) |
+| Checking someone else’s work | [Browse group reports](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue) and [compare the evidence](CONTRIBUTING.md) |
+
+### Ask your agent
+
+> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me what you find in Gaia.
+
+In this checkout or with the [agent skill](skills/planets-at-home/SKILL.md) installed, just say **“Help Sensi find some planets on PlanetsAtHome.”**
 
 <details>
-<summary>Make the short request work in future sessions</summary>
+<summary>Use the short request in future sessions</summary>
 
-If your assistant supports agent skills, add the [planets-at-home folder](skills/planets-at-home) from this repository to its skills directory. For Codex, you can ask it to install the skill from `https://github.com/spliffrider/planets-at-home/tree/main/skills/planets-at-home`. In a new session, ask the short question above. For an assistant without skill support, include the full link to AGENTS.md.
+If your assistant supports agent skills, add the [planets-at-home folder](skills/planets-at-home) to its skills directory. For Codex, ask it to install the skill from `https://github.com/spliffrider/planets-at-home/tree/main/skills/planets-at-home`. In a new session, ask the short question above. For an assistant without skill support, include the full link to AGENTS.md.
 
 </details>
 
-## Run it yourself
+### Search Gaia yourself
 
 With Git and [uv](https://docs.astral.sh/uv/) installed, run
 
 ```sh
 git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
 cd planets-at-home
-uv run --project starter-kit planet-hunt help-sensi
+uv run gaia-benchmark/hunt.py
 ```
 
-The first batch has **[59 stars](starter-kit/planet_hunt/worklist.csv)**. Each check uses two public TESS observing windows and runs on your computer. No telescope, login or AI subscription needed. Prefer Python and pip? [Install the starter kit](starter-kit/README.md#one-real-check).
+This downloads a star’s brightness measurements directly from ESA. The search uses the early visits to predict dips and the later visits to check them. You get a local report and a link to share your result with the group. You decide whether to post. [See the method, limits and offline example](gaia-benchmark/README.md).
 
-Open the chart and review saved under `results/`. The command prints a preview step so you can **[send your result back](starter-kit/README.md#share-what-happened)** as a GitHub issue. You decide whether to post. A report that finds no reliable repeat helps other volunteers avoid duplicating work.
+## Research and tools
 
-## See what we’ve found
-
-The star in the banner, **TIC 23350311**, dimmed in 16 early events and 30 later dips. A brighter neighbour stayed nearly steady in five Gaia visits. That helps locate the signal. We still need a mass measurement to tell a planet from a brown dwarf.
-
-[**Download the interactive chart**](https://github.com/spliffrider/planets-at-home/releases/download/v0.1.0/planets-at-home.html) and open it in your browser. Compare six real light curves, including one where the velocity measurements point to a stellar companion. [Read the evidence](research/archive/runs/ep-later-20261228/RESULTS.md) or inspect the [measurements](research/measurements/README.md).
-
-**No new planet is confirmed.** The [research archive](research/README.md) contains 249 dated reports, target lists, negative results and file hashes. You can trace the reasoning when a promising lead falls apart.
-
-| If you want to… | Start here |
-| --- | --- |
-| Follow the strongest leads and their remaining doubts | [Candidate shortlist](research/archive/README.md) |
-| Learn the method with a known planet | [Recover WASP-4 b](starter-kit/README.md#recover-a-known-planet) |
-| Work offline with simulated data | [Three practice cases](starter-kit/README.md#practice-offline) or the [local dashboard](docs/local-pilot.md) |
-| Reproduce an observation or improve the code | [Contribution guide](CONTRIBUTING.md) · [Tests](#tests) |
+- [Research diary](research/archive/DIARY.md) · [Data already checked](research/archive/COVERAGE.md) · [All runs](research/archive/RUNS.md) · [Dates and hashes](research/archive/PROVENANCE.md)
+- [How to contribute](CONTRIBUTING.md) · [TESS starter kit](starter-kit/README.md) · [Local dashboard](docs/local-pilot.md)
 
 ## Tests
 
-From the repository root with uv, run `uv run --project starter-kit python -B -m unittest discover -s starter-kit/tests`. The [dashboard tests](docs/local-pilot.md#tests) use a separate local database.
+Run `uv run --with numpy python -B -m unittest discover -s gaia-benchmark` for the Gaia tools and `uv run --project starter-kit python -B -m unittest discover -s starter-kit/tests` for the TESS kit. The [dashboard tests](docs/local-pilot.md#tests) use a separate local database.
 
 ## Credits and reuse
 
-The [starter-kit software](starter-kit/LICENSE) is available under the MIT license. The research record and existing dashboard have separate scope. Please credit the [original surveys and data producers](research/README.md#credits-and-reuse) when using their work.
+This project uses data from the European Space Agency’s [Gaia mission](https://www.cosmos.esa.int/gaia), processed by the [Gaia Data Processing and Analysis Consortium](https://www.cosmos.esa.int/web/gaia/dpac/consortium). See the [survey credits and terms](research/README.md#credits-and-reuse). The [MIT license](starter-kit/LICENSE) applies to the software in `starter-kit/`.

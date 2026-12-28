@@ -1,0 +1,42 @@
+name: Investigate a Gaia source
+description: Share a research question, a result or a competing explanation for the group to test.
+title: "[Gaia] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search for the full source ID in existing reports first. If you ran the Gaia command, use its generated preview for a G-band result. Share public references and derived results only.
+  - type: input
+    id: source
+    attributes:
+      label: Gaia release and full source ID
+      description: Include other names and a link to any existing work on this star.
+    validations:
+      required: true
+  - type: dropdown
+    id: question
+    attributes:
+      label: Which part of the search are you investigating?
+      options:
+        - Dips in brightness
+        - Motion on the sky
+        - Radial velocities
+        - Microlensing
+        - Neighbours or competing explanations
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What does the evidence show so far?
+      description: Include public sources, the method and uncertainties. Negative results are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: followup
+    attributes:
+      label: What could another member check?
+      description: Suggest a prediction to test or an alternative explanation to investigate.
+    validations:
+      required: true
