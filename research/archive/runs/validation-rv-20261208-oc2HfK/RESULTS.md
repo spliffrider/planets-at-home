@@ -1,0 +1,35 @@
+# Gaia orbital validation × public radial velocities
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+8 December 2026 (CET). **No new planet verified.** The shortlist recovers PM J12226+6058 A, a lead from the earlier all-sky search with a well-defined ~439-day Gaia orbit in two pipelines but no decisive velocity series. A close co-moving neighbour needs to be considered. Nothing was sent or published.
+
+Later follow-up recovered the primary's archived payload from [an earlier run](../doppler-signal-first-20261208/RESULTS.md) and downloaded the neighbour's scans. The [paired analysis](../pm-j12226-scan-20261208-gia7wO/RESULTS.md) tests the visible-neighbour hypothesis directly.
+
+## Catalogue and archive cross-checks
+
+- The Gaia [single-orbit validation annex](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_performance_verification/ssec_dm_nss_orbital_alternative_validation_criteria_k1_a0.html) gave 291 strict rows (0.1–13 nominal dark Jupiter masses, `p_dark >= 0.5`, no candidate ID in the annex). The two-orbit validation annex contributed ten strict sources with nominal outer mass below 0.015 solar masses. The exact-ID join to the [main candidate catalogue](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_performance_verification/ssec_dm_gaia_exoplanet_candidates.html) left **19 single-orbit and 3 two-orbit sources**. The others already had an entry. Eleven sources overlapped the previous ESPRESSO, HARPS and Keck survey indices; all eleven were already listed in Gaia's main candidate table.
+- New coordinate queries covered the 19 off-list sources brighter than Gaia G=13.3: [NEID](https://neid.ipac.caltech.edu/docs/NEID-DRP/dataformat.html) returned no level-2 rows in the propagated boxes. [ESO HARPS](https://www.eso.org/qi/catalog/show/416) returned Pi³ Ori (already tested) and HD 142415. [Keck Observatory Archive](https://koa.ipac.caltech.edu/) returned three exposure-metadata hits, on two dates and at two different sky positions; this is not an independent time series. The exact DR3 bridge to [APOGEE DR17](https://www.sdss4.org/dr17/irspec/) returned only G 108−10: six unique visits in 28 days, the same previously examined 2012 exposures. The nominal Gaia orbit would vary by only 9.1 m/s on those dates; the median formal velocity error is about 50 m/s. No test of that orbit is possible from those exposures. These searches do not establish that no other spectrograph has data.
+- The [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/overview/HD%20142415) exact-bridge check identified **HD 142415 b**, already discovered by CORALIE (386.30 d). The other sources were not found by these exact identifiers, which does not establish novelty. An off-list host can have a previously known planet and a discrepant Gaia orbital solution.
+
+## HD 142415: do the HARPS velocities support the 410-day Gaia orbit?
+
+The 26 HARPS observations cover 127 d in 2022, one setup and 26 nights. The fixed 410.28-day Gaia dark-companion model predicts K=116.8 m/s. Fitting offsets on the first 17 nights and predicting the last nine, the fixed Gaia model scores **34.6 or 61.6 m/s** weighted RMS, depending on the node. Allowing a phase offset for the published 386-day CORALIE waveform to accommodate the long extrapolation, without changing its period, e, argument of periastron or amplitude, scores **7.2 m/s**. Adding the Gaia waveform with a freely scaled amplitude improves that to **6.5 m/s** with fitted K=+3.5 m/s, nowhere near the nominal scale. The no-orbit benchmark is **14.3 m/s**. All statistics use 5 m/s extra scatter in quadrature. This short arc does not prove which long-term ephemeris is correct or exclude every second orbit. It does not back the nominal Gaia curve as a new planet.
+
+## PM J12226+6058 A and three circumbinary leads
+
+- Gaia DR4 `1581821822164588416` (SIMBAD PM J12226+6058 A): principal and alternative Gaia fits give **439.17 ±5.15 d** and **439.15 ±4.89 d**, respectively, both with **0.148 mas** photocentre semimajor axis. The validations give ΔBIC ≈50 over the best tested no-orbit model and a **3.80-Jupiter-mass** inversion *assuming a dark companion*. The two Gaia reductions share data. The measured 35 Gaia velocities in 28 visits give a signed fixed-template amplitude **−176 ±361 m/s** with a 100 m/s extra floor, versus **156 m/s** expected on the dark solution. They cannot select a node or test the companion at that scale. No independent phase-resolved velocity series was recovered.
+- Gaia resolves a **2.78″** neighbour with closely matched parallax and proper motion, 2.61 mag fainter in G (about **9%** of the primary's flux). Its projected separation is about **114 au** using the primary parallax. It cannot itself be a bound companion on a 439-day orbit at the measured separation and ordinary stellar masses, but scan-angle contamination and other unresolved companions have not been independently ruled out. The exact Gaia epoch astrometry and photometry requests failed (timeouts or resets), not zero observations. The Heidelberg TAP schema returned only the bright-source epoch table and general non-epoch astrometry tables; it did not provide the general epoch astrometry via TAP.
+- The three off-list two-orbit leads all have Gaia spectroscopic inner binaries, with fitted K near 17, 25 and 52 km/s. Exact-ID Gaia spectroscopy fits the longer orbit jointly with an inner Keplerian locally refitted to the spectra. With one-visit weighting and an added 250 m/s floor, **none achieves even two conditional standard deviations** on the outer amplitude:
+
+| System | Outer Gaia period (d) | Nominal dark outer mass (Jupiters) | Expected outer K (m/s) | Fitted signed K (m/s) |
+|---|---:|---:|---:|---:|
+| TYC 3631-1430-1 | 1,211 | 11.1 | 233 | −305 ±302 |
+| TYC 6500-1197-1 | 1,760 | 4.5 | 51 | +182 ±321 |
+| TYC 9487-60-1 | 1,269 | 11.8 | 162 | +621 ±503 |
+
+The periods in this table are the fitted orbital periods, not the validation periodogram peaks. Dark mass and expected velocity assume the outer motion is the barycentric reflex of the whole visible binary. Signed K allows either astrometric node. The Gaia spectra are different measurements but not an external instrument; precision is insufficient to confirm or cleanly rule out the outer companions.
+
+[Exact cross-match](inventory.jsonl#L46) · [velocity fits and forecast scores](inventory.jsonl#L116) · [PM J12226 neighbours](inventory.jsonl#L99). Reproduce with `crossmatch_validation_leads.py`, `extract_gaia_rvs_parquet.py` and `check_validation_velocities.py`. Raw CSVs and query receipts are kept beside the report. Gaia data are from ESA and processed by DPAC.

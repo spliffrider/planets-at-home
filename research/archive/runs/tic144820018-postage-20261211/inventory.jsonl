@@ -1,0 +1,47 @@
+{"file": "RESULTS.md", "bytes": 2536, "sha256": "180c9df673591217d7331896ab8611607a9ee2ec140b1e9150cf5e40a02117f3"}
+{"file": "control-bucket-0002.json", "bytes": 348, "sha256": "912cba7fe16654df54f8f580f837b38773c8a1e65d5ea13f3ea0b8f502dc86d5", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322785+00:00", "http": 200, "outcome": "response"}
+{"file": "control-bucket-0002.xml", "bytes": 280, "sha256": "1f95b02b100d5f580072735b9a9fbfe1786f8fea5ad27f5749993f6d671ef47e"}
+{"file": "control-mast.data", "bytes": 1481, "sha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab"}
+{"file": "control-mast.json", "bytes": 578, "sha256": "ff1a987ac86d834ab937ad31010ec6beca497439d205a8b3cbfee5375e5c53c8", "host": "mast.stsci.edu", "utc": "2026-12-10T23:46:00.804817+00:00", "http": 200, "outcome": "response"}
+{"file": "nearby-spoc.data", "bytes": 8019, "sha256": "f07f8f03028e54818843587331a1714991952a9c7f85ee4b177455b642e7cbe7"}
+{"file": "nearby-spoc.json", "bytes": 631, "sha256": "cf423e72c393d7fc3ca11323555247d3a1a64e0968e88ed33353e0cfaed6b029", "host": "mast.stsci.edu", "utc": "2026-12-10T23:46:27.328023+00:00", "http": 200, "outcome": "response"}
+{"file": "public-bucket-inventory.json", "bytes": 200, "sha256": "0a2edc39876d1bb15a721789193fd67e641715ff67051b13678411290bdbb17c"}
+{"file": "sector61-bucket-021.json", "bytes": 341, "sha256": "9178d657daff0dda719d2104ca606a0657cfd2becd354e60253e5dc5e064d96b", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:49:18.339488+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-bucket-021.xml", "bytes": 2691, "sha256": "5269de29569dcd3e346bacf05d1463db5cb04473dae5f42e78f78a84293fbd63"}
+{"file": "sector61-bucket-024.json", "bytes": 341, "sha256": "928d382eebc9b5ec4ae7863c3de47e31aa0e4f25ee7f6e65559ed696cc1e29b8", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:49:18.771193+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-bucket-024.xml", "bytes": 2691, "sha256": "b6dfb3609a42f586c37df5c831984f9276580470a815976b024be196f2db994e"}
+{"file": "sector61-bucket-029.json", "bytes": 341, "sha256": "cddd53b6c4553c72c10c32d8cdf760f2dc075f75895248c72d0a46898a6a772b", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:49:19.178741+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-bucket-029.xml", "bytes": 2691, "sha256": "4da1816faa792b2ac3380d24672fa637b7ece49b34be06b1c432e61ff63a392c"}
+{"file": "sector61-bucket-034.json", "bytes": 341, "sha256": "924344882307be737c8f7a0934ac676949c9015991b9bc9ae6817958db0646a5", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:49:19.596265+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-bucket-034.xml", "bytes": 2691, "sha256": "823058942f2bc23b131ee1ea5d285fe822d6efdb148f6daac9188f029b7d0f6f"}
+{"file": "sector61-bucket-040.json", "bytes": 341, "sha256": "6a2761dadc693e37ac050070815829e9785531085a25726d17a0029220171e7f", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:49:20.026773+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-bucket-040.xml", "bytes": 2691, "sha256": "5993913deb78ccb0c1f8ff6c49bcade707465a5a39513f81d143bb0817861230"}
+{"file": "sector61-manifest.json", "bytes": 307, "sha256": "5df98644a50e784272d2d571935ca432901f23a5eeae940918b28617538b64eb", "host": "archive.stsci.edu", "utc": "2026-12-10T23:48:36.131089+00:00", "http": 200, "outcome": "response"}
+{"file": "sector61-manifest.txt", "bytes": 29996410, "sha256": "d9460338930ba4a9b0d0b0e2d95da87d499cc92f57adf64e3ae237d6c8653522"}
+{"file": "sector61-science-wcs.json", "bytes": 2549, "sha256": "384a743eacc775152e02fe4d77dd029227a5c12268bb982076d8bc8427c60676"}
+{"file": "sector61-wcs.json", "bytes": 1973, "sha256": "ebf921e4393f2833f2a877393aa530d14ef47d75749f9e7c19b14cf48de57163"}
+{"file": "t16-products.data", "bytes": 2342, "sha256": "7608b8a63d041e6729e3e8bc5aae3c024fd4240950e76e275c11f18f365a6655"}
+{"file": "t16-products.json", "bytes": 426, "sha256": "b8bb5408b841224fb0a44195f486cec7e82c51d88cd5634f2ff98cab437ffc70", "host": "mast.stsci.edu", "utc": "2026-12-10T23:46:27.328449+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0008.json", "bytes": 348, "sha256": "dc08ea3e46d215261bce1750fcd7a00d6bcaa21f723f52fdd76973fd6c2112a6", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.321578+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0008.xml", "bytes": 280, "sha256": "1886aa15142677804ac11b475f05e5a4d3766409e2d695b0f1949ac116b267c1"}
+{"file": "target-bucket-0009.json", "bytes": 348, "sha256": "967bbba0c2819f4f34399c694a86c8951ed0e8b746fbba46efd2cd90d357d786", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322010+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0009.xml", "bytes": 280, "sha256": "261d989eea7fa56b49afb6d9e156f94da8f4a24df5152ee43ad6740b1f10e867"}
+{"file": "target-bucket-0035.json", "bytes": 348, "sha256": "10ffb82bc06bb7070daf4f37c926173e3e044a92f28aaf92f437f5c38cb54382", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322157+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0035.xml", "bytes": 280, "sha256": "49e1b0824dc4a5916f2b37f40aecacfd3b86fa3e1e94e1d86616d4fb97106897"}
+{"file": "target-bucket-0036.json", "bytes": 348, "sha256": "b0fed6c61d7684df465a87bea8ba4a1a03c878dd7e700be03c0e4a4a7fded0e0", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322299+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0036.xml", "bytes": 280, "sha256": "332ad54402c99b8be8172abe348bec6ce141b75271cfc5d4ad21e6edeac48ab2"}
+{"file": "target-bucket-0062.json", "bytes": 348, "sha256": "d9621c99130eb3a09c5b7741b77802e1d934ac6cd1936e2b07abedb57482a109", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322422+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0062.xml", "bytes": 280, "sha256": "e6542c6b0fe63df8a6ab1bd084d2ff444f4a5efc5ae8397bb867e8964f4da41e"}
+{"file": "target-bucket-0063.json", "bytes": 348, "sha256": "eacd48375743a1cf148fb906e3e4b1203fe801f051d07b818484ac4dbf2658b6", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:00.322511+00:00", "http": 200, "outcome": "response"}
+{"file": "target-bucket-0063.xml", "bytes": 280, "sha256": "67907a49ffbbcb942b3d2490370702dcc7dbc4b331ae748dc50e114173d161ae"}
+{"file": "target-coverage.data", "bytes": 439, "sha256": "6a6237d5a3dcd1ceaf7b0da0d9ce13f677ea1291eb1ae4292c0da6f29898da6b"}
+{"file": "target-coverage.json", "bytes": 315, "sha256": "69fdbb53585c7fd9fc95452ac26a8910367f0bcc00e470cafc601e7a1673c1a3", "host": "mast.stsci.edu", "utc": "2026-12-10T23:46:00.852489+00:00", "http": 200, "outcome": "response"}
+{"file": "target-mast.data", "bytes": 13394, "sha256": "f408b0e5b65866c41cdaab24b79579ea7344a7fed135b21b885c3aa0f75f2d7c"}
+{"file": "target-mast.json", "bytes": 579, "sha256": "66cee404ee3e647e143467d17a1df98d543559cc71d9a14a4bd70f4a7beacb54", "host": "mast.stsci.edu", "utc": "2026-12-10T23:46:00.322688+00:00", "http": 200, "outcome": "response"}
+{"file": "tess2023021000200-s0061-3-1-0250-s_ffic.fits.headers", "bytes": 28800, "sha256": "76efca7402172c14ad3895fbdf965ff229882826c813d51bccb2c9f62ac10668"}
+{"file": "tess2023024000200-s0061-3-1-0250-s_ffic.fits.headers", "bytes": 28800, "sha256": "387c3d6ef33fd725dffcf532b7b2996ce1f88c613eec85ccc8ef81104f37fb3d"}
+{"file": "tess2023029000200-s0061-3-1-0250-s_ffic.fits.headers", "bytes": 28800, "sha256": "085696b1150406a91936e8419c268e0d67cfe3e8208a6cf1d43593beaa39ef16"}
+{"file": "tess2023034000159-s0061-3-1-0250-s_ffic.fits.headers", "bytes": 28800, "sha256": "506a587e8a5bf79e0bb0f305397da791c41cee381feaca3ebcbbe10f57ed22a5"}
+{"file": "tess2023040000159-s0061-3-1-0250-s_ffic.fits.headers", "bytes": 28800, "sha256": "43709067e722efd0c7e60b8c332346a82f4d23289b33648b23dcef94790f07e3"}
+{"file": "verified-control-bucket-0002.json", "bytes": 349, "sha256": "b10d0c70f5862503378432ff7569361ca2a298250d6060a8e81c7621f0180c8b", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-10T23:46:27.328604+00:00", "http": 200, "outcome": "response"}
+{"file": "verified-control-bucket-0002.xml", "bytes": 4852, "sha256": "a2579c7e4b2a4eadba9f6e701aa5e39075a53ffeafedc5730d5b608c5d23ae56"}

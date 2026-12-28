@@ -1,0 +1,190 @@
+{"file": "0414-COMPANION-TEST.md", "bytes": 6960, "sha256": "4c4f6dc083a8e27c387c0fee593a25b423892de9834abeb4000f034aab3dbc23"}
+{"file": "0414-TWO-SOURCES.md", "bytes": 2893, "sha256": "cb217eccb3451f69e45af61432e1f7365f069bd900d3a8ee0118247ed5f3eda5"}
+{"file": "0414-annual-two-source-holdout.json", "bytes": 27735, "sha256": "14b452de8c4e0d40029dfd19d4f01a3a848b0735ab90e66724b69d162f4c3934"}
+{"file": "0414-binary-lens.json", "bytes": 47076, "sha256": "02582ac676eb0fedc8aebaf700fb0ff9762161565744870313ce1d4264b1d9ed"}
+{"file": "0414-calibration-stress-55d.json", "bytes": 33419, "sha256": "78c35e23ed50953885cc3ffcd118b8bba6ffcb8974592b22474ed1bd42e25a2b"}
+{"file": "0414-diapl-crosscheck.json", "bytes": 11948, "sha256": "9876deb77539f26a8395d8854c3611c9f8cd9833d1d1da14cf4cbc0d4a6abdcd"}
+{"file": "0414-esa-final.csv", "bytes": 566, "sha256": "80024de1b96660325a417b03d84939f2ecdde6548cd7a38859ced168824a7945"}
+{"file": "0414-esa-final.json", "bytes": 760, "sha256": "f629d309069ba29c7f84edbb15245bce7499297212b1371dc9aee5a4ce67647b", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:05:52.392064+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "0414-lco-covered-peak.json", "bytes": 435, "sha256": "a72a16139e2c14043f5d3159c72423a2d41756e80754b450d6528e3900b33a6d", "host": "archive-api.lco.global", "utc": "2026-12-10T17:06:43.416575+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-covered-peak.payload", "bytes": 75, "sha256": "1a278c6be5a24e0ce063d9f1a0d5df1fff5358fd7aaa952be85ae3ab702a1666"}
+{"file": "0414-lco-exact.json", "bytes": 397, "sha256": "6fbf692024abfab9e4b2a6f07c6357f0dede664c24e532fd3ff52073be5be701", "host": "archive-api.lco.global", "utc": "2026-12-10T17:05:52.392482+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-exact.payload", "bytes": 76, "sha256": "ee6ee51eb43fac2ad809da3f38f5c230b0b18f44b19a180c55d6332206da89b4"}
+{"file": "0414-lco-kmt-alias.json", "bytes": 431, "sha256": "831625fb50931d576f91018a9ad69f7df47567187ac5a09f57facab5b326dc73", "host": "archive-api.lco.global", "utc": "2026-12-10T17:06:43.416981+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-kmt-alias.payload", "bytes": 76, "sha256": "ee6ee51eb43fac2ad809da3f38f5c230b0b18f44b19a180c55d6332206da89b4"}
+{"file": "0414-lco-ob-alias.json", "bytes": 422, "sha256": "41892b25daf10e21f6d2105e7db06c45e2eeb08e737f9e6763d20f301c8c8235", "host": "archive-api.lco.global", "utc": "2026-12-10T17:06:43.417107+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-ob-alias.payload", "bytes": 76, "sha256": "ee6ee51eb43fac2ad809da3f38f5c230b0b18f44b19a180c55d6332206da89b4"}
+{"file": "0414-lco-position.json", "bytes": 403, "sha256": "c781876fa0a92a6340169b58a7c1cf3f6171cf2ae4e35df29dec606d6a85b5f7", "host": "archive-api.lco.global", "utc": "2026-12-10T17:05:52.392634+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-position.payload", "bytes": 217476, "sha256": "2de3e5cad30c98a2bdfc8de5ad09bca205d4da049182ffc88e0e0730fa0cfcbb"}
+{"file": "0414-lco-positive-control.json", "bytes": 401, "sha256": "265248c1ba23729a9cd2ec9c896b94f829e9b69a83db61dfbd50fb75d4ac3e8c", "host": "archive-api.lco.global", "utc": "2026-12-10T17:05:52.392755+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-lco-positive-control.payload", "bytes": 116149, "sha256": "d42a08524e73881a61739aa341d0df068d8ab9bfa976655fc7c66bba82886166"}
+{"file": "0414-procedure-positive-control-mapped.json", "bytes": 2911, "sha256": "a2a190ae3e472969b955aa14434b7856d6284d18437256366b49cdf8bce6bf5e"}
+{"file": "0414-procedure-positive-control.json", "bytes": 2893, "sha256": "a994a298113afaf73cdbd26fb496415905b3362de719ab04460b77366d6757f8"}
+{"file": "0414-ukirt-control-ukirt-epochs.csv", "bytes": 47, "sha256": "878faf8d0a0425f35ec9a290a0a1905416cc051a4775bf7956a3bb3ccc84545c"}
+{"file": "0414-ukirt-control-ukirt-epochs.json", "bytes": 556, "sha256": "7344165f1719e45d58cb5e49b8bb566cda5f6b878e581b881b6d5fc4b917c6e0", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T17:07:52.721679+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "0414-ukirt-epochs.csv", "bytes": 47, "sha256": "878faf8d0a0425f35ec9a290a0a1905416cc051a4775bf7956a3bb3ccc84545c"}
+{"file": "0414-ukirt-epochs.json", "bytes": 571, "sha256": "83a27f697bbcb479d19c4809e0b60a8e5f23c86ffd4c4ed895c0821c495ba538", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T17:07:52.721618+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "0414-ukirt-march-control.csv", "bytes": 47, "sha256": "878faf8d0a0425f35ec9a290a0a1905416cc051a4775bf7956a3bb3ccc84545c"}
+{"file": "0414-ukirt-march-control.json", "bytes": 511, "sha256": "cde133a42b3f4904f9ba42ab3fbf3fe4f0c68d6de2bab0f0d3a8cc66ca3c698f", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T17:09:34.880202+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "0414-ukirt-year-control.csv", "bytes": 2537, "sha256": "354e9aca71fbc18dd5c3643a78c808ba9e5259e6c050a78fda73f12b4749b4c5"}
+{"file": "0414-ukirt-year-control.json", "bytes": 477, "sha256": "b3d12891b3b94c763520b4b65ed8af8a840145d547360c99dde60ecec778e32a", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T17:09:34.879646+00:00", "http": 200, "rows": 30, "outcome": "rows"}
+{"file": "0414-ztf-control-ztf-epochs.data", "bytes": 678, "sha256": "edf6119fa49eb0b309761733cd6a8f7ca02bc9c3d44af38048b07708afc01f87"}
+{"file": "0414-ztf-control-ztf-epochs.json", "bytes": 365, "sha256": "424be32579d95bc1cbb43cc247f05a86b69da720614d41b454cb400e0fa42de1", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:07:52.721524+00:00", "http": 200, "outcome": "response"}
+{"file": "0414-ztf-epochs.data", "bytes": 162, "sha256": "d35b7925f47f608072ad81c389b36e208216ae1a595ed8ba811c945cf77d7a34"}
+{"file": "0414-ztf-epochs.json", "bytes": 365, "sha256": "080d515d88249fe5ae00a43cebda2c21a26b6f140c31e82dd073fde68544bad1", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:07:52.721296+00:00", "http": 200, "outcome": "response"}
+{"file": "ANNUAL-PARALLAX.md", "bytes": 3001, "sha256": "d1c40984c09c2464c9b17188553960710b1e59f693258a0c208cf31143e20697"}
+{"file": "GaiaDR4-ULENS-0078-manifest.json", "bytes": 302, "sha256": "9fce14b9006ad5960f2676045c26149fe1a018cd3933caee509bb326646a0019", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.376627+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0078-manifest.jsonbody", "bytes": 5977, "sha256": "3b943893d8337454b5587e4a011f6fc40e3d94fdf29ae9be94726da4baadf374"}
+{"file": "GaiaDR4-ULENS-0078-phot.data", "bytes": 37362, "sha256": "e16b2bfc3b2a0186b49db1d38e7b46aa45feeddc4106ce95e5f60e567bfa5b4a"}
+{"file": "GaiaDR4-ULENS-0078-phot.json", "bytes": 311, "sha256": "215d8baecac76579431b07a0ac2946a389b036f53bc6ac674370e9636b3d8c56", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.376417+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0102-manifest.json", "bytes": 302, "sha256": "ecee8d296aafe5c5452da8d82ae43fc5aaec9d0ab6abdac18e33f606b1ef90f6", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.376781+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0102-manifest.jsonbody", "bytes": 5976, "sha256": "d026f22530025b80888da2933bd28cfb750462c12ea7dd315b10dba54ebf7710"}
+{"file": "GaiaDR4-ULENS-0102-phot.data", "bytes": 33044, "sha256": "d8968b54dd47a94257ee7972b822b206429fe271f1dc7a43cf33002107c2ca82"}
+{"file": "GaiaDR4-ULENS-0102-phot.json", "bytes": 311, "sha256": "ad6162445d60c1909c15e60cb0349f853c569f847f09dd924d1a3f2cb3984841", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.376696+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0280-manifest.json", "bytes": 302, "sha256": "ccf27b1e4e8b93cbd94a3353fe4c9b0428e3b54dc7555ddd35e53e25170a54b2", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.556435+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0280-manifest.jsonbody", "bytes": 5976, "sha256": "23f9693ec5d30b8285e3c2afc1c4951a6e91cf161e9a1801c158c23bece07905"}
+{"file": "GaiaDR4-ULENS-0280-phot.data", "bytes": 37559, "sha256": "a3d14ec6aecf79633d9a4b255c074934b1344e501ee41da26d646cd971e751ef"}
+{"file": "GaiaDR4-ULENS-0280-phot.json", "bytes": 311, "sha256": "1f057e2345e912d8202e8184d5c5d32cd973b5bacea7d27fc21eee21a3630cd8", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.376849+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0285-manifest.json", "bytes": 302, "sha256": "6655086b8ab46e8b11a0bc2ace47665e84ad10880d8b8da7e71db442b3d40224", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.570011+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0285-manifest.jsonbody", "bytes": 5973, "sha256": "35cdc6c6d61923bdeaf7506801205e2551685ccebfe77b6a62d17db4bde36a8c"}
+{"file": "GaiaDR4-ULENS-0285-phot.data", "bytes": 35227, "sha256": "603179037fec2c9fdd778377a85f5702ed33ea6bf4372a8110345d5999bc99a0"}
+{"file": "GaiaDR4-ULENS-0285-phot.json", "bytes": 311, "sha256": "5dd1352daed3b3ce73109eea069adc9ee16313649682eab92bad1b0752037e39", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.557097+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0368-manifest.json", "bytes": 302, "sha256": "5fb5ded6faedd5f20eb1d1fb3ff1678d6cb94263887f0e4c7d84815ce0e4b0f5", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.598944+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0368-manifest.jsonbody", "bytes": 5979, "sha256": "c9dc3e32729c5d754b66eb2c9e9e63843a28bbbd2b2d8e6759e1e30e283fdf8c"}
+{"file": "GaiaDR4-ULENS-0368-phot.data", "bytes": 39591, "sha256": "83b8452463dede3e839f995b80bb5155b53fefaabab3cb2cbb942ec71633d0bf"}
+{"file": "GaiaDR4-ULENS-0368-phot.json", "bytes": 311, "sha256": "febae1d506726df5d9ddb1fbd6618a4f199e236f80fa42dc1912ec94d485239d", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.598316+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0403-manifest.json", "bytes": 302, "sha256": "c5e962a3218a302e316ea7bcdc957f9dc606e80b18db517c4736a300ba3aeee4", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.708245+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0403-manifest.jsonbody", "bytes": 5975, "sha256": "baf28a6deab7cbc59d2596b57a2eb05bd7cde2ceed44270fa1876316babc7899"}
+{"file": "GaiaDR4-ULENS-0403-phot.data", "bytes": 33941, "sha256": "e7e458a224819c90c20bc8697c8f757eaf08475e9f3a826bb334f8a03c5e8b17"}
+{"file": "GaiaDR4-ULENS-0403-phot.json", "bytes": 311, "sha256": "2cd0110510b8f5b03f61f54600847bd58aa76015cdac58da3ba310aabcc32951", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.702432+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0414-manifest.json", "bytes": 302, "sha256": "5bf15c02772dcea9892ccb52f87718be338c5a22fdbb30d13b2ff6eb97ef92f8", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.741169+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0414-manifest.jsonbody", "bytes": 5976, "sha256": "faae0de91d070c9a3ddbeb70a8d34870a47214d45ff278af2f1df39484a2f4f3"}
+{"file": "GaiaDR4-ULENS-0414-phot.data", "bytes": 34765, "sha256": "5f81527789d4a0f97008a2256ef0629bcc14e9172fcb0b01bbec755657fc44c8"}
+{"file": "GaiaDR4-ULENS-0414-phot.json", "bytes": 311, "sha256": "7a6718f3ae63c510619734678254ce9bba12fafb7c66c22362d620d9e31ae531", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.734509+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0653-manifest.json", "bytes": 302, "sha256": "76fcb1ae421e1389533b2b1b9785a5dc8ade5fc568dad7bdee242354ddbb2d21", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.832708+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0653-manifest.jsonbody", "bytes": 5974, "sha256": "9b665fcacac11f9930b8476a93057720b28dec0ef1d2837371f49dcdc4e3f1c4"}
+{"file": "GaiaDR4-ULENS-0653-phot.data", "bytes": 33920, "sha256": "e97a661a50a526cf79d028cb9672d0658534225f0c4caf42741f3af4aee35ca7"}
+{"file": "GaiaDR4-ULENS-0653-phot.json", "bytes": 311, "sha256": "e9bee56e2d589a8a106b66fe0b798e7cc6eb8a1619245aea7c19eeb55f4496b1", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.773737+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0690-manifest.json", "bytes": 302, "sha256": "4a30054ae356471f1c51e79a2eb583befd8cd2c5499af80dcc741b80945c9c9a", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.872602+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0690-manifest.jsonbody", "bytes": 5974, "sha256": "0d0ef11f92ff1dc7756079c8577c63df420b9a65f0c87267e7e7837e7613ca89"}
+{"file": "GaiaDR4-ULENS-0690-phot.data", "bytes": 31007, "sha256": "0bb20c0004889fd49ad3a210176482ec5d8d86aecd67ca4c2917887cd1368389"}
+{"file": "GaiaDR4-ULENS-0690-phot.json", "bytes": 311, "sha256": "de03d28de3ab904a637cbf72f1550c87062322c3bc8a690b2d96daf711db90bb", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.871808+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0953-manifest.json", "bytes": 302, "sha256": "d2687fd3bf5fc99b2f283af5008d3fa7fda9fde2a10e8cae8377db2e4196cd50", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.964950+00:00", "http": 200, "outcome": "response"}
+{"file": "GaiaDR4-ULENS-0953-manifest.jsonbody", "bytes": 5970, "sha256": "f830dcffe290f358ff5a5459a8676c42f1e4e5adc0fdc263e12132a4bd9303a7"}
+{"file": "GaiaDR4-ULENS-0953-phot.data", "bytes": 35298, "sha256": "bc22179a9fe8965d594da93daaf0b142544c802194c7b9ca47238db065ef97be"}
+{"file": "GaiaDR4-ULENS-0953-phot.json", "bytes": 311, "sha256": "4d6a3a287bc9735956bb2488a8f90fd16bcb9e47a4a01d9fea862887cfd77b59", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:55:47.915602+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0722-KMTA04_I.data", "bytes": 43987, "sha256": "78252b60ca640b4bbdf58a8f295fb2591949140cb4ef7bbd19e681073801694b"}
+{"file": "KMT-2016-BLG-0722-KMTA04_I.json", "bytes": 300, "sha256": "5056b1d8ef666da98f8e2e44be0ee8295264065502f610e008b18df5faf26f08", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:08.566128+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0722-KMTC04_I.data", "bytes": 64431, "sha256": "d9a02e863f33d133d45db83ab5fbac2a3561e26b58f03fbb80ab9176863d416d"}
+{"file": "KMT-2016-BLG-0722-KMTC04_I.json", "bytes": 300, "sha256": "5561816e18138c38638da552ef359d31fdbc548dda0df7f54413b4a5a3ec1b2e", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:08.566188+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0722-KMTS04_I.data", "bytes": 57971, "sha256": "dfa66f7daf941d9cc562290dc4d04a83e8413ffc50f2312bf41b48fc58e23058"}
+{"file": "KMT-2016-BLG-0722-KMTS04_I.json", "bytes": 300, "sha256": "5f8bbd29a7cca425feeabb4b82d99b62b71b4ba978df7cda36293ae10427f99b", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:09.940635+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0722-OGLE-2016-1516.data", "bytes": 58924, "sha256": "240eb09b77ed365c6dd8ce71ca45f9f134435f12918f5dc6d45c0cae9e9a8442"}
+{"file": "KMT-2016-BLG-0722-OGLE-2016-1516.json", "bytes": 264, "sha256": "46e05853121d9b4ccbc858c76c7a79e8a81ef41a257f93a95a92abbae3a221ea", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:10.006798+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0722.html", "bytes": 4397, "sha256": "2185c74f786c0cc31c44abbdb0f2c130fb262797b9729344c40ca67e6a37c195"}
+{"file": "KMT-2016-BLG-0722.json", "bytes": 308, "sha256": "e208c42f94a33e38bdef73cf9ffd777b9c83095855775896cafcc6960ebd8283", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:47.376464+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-1569-KMTA35_I.data", "bytes": 20733, "sha256": "fb210f869324e74753d42ab15d5972e096ebeb9893149c7d32faa0a86d8c6a39"}
+{"file": "KMT-2016-BLG-1569-KMTA35_I.json", "bytes": 300, "sha256": "d673ff2a3b9a0c4f35e966482d1520d5a1c56435f373637c9bd1fa6501cf3bda", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:15.080286+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-1569-KMTC35_I.data", "bytes": 30307, "sha256": "fc1c7b3e7eca7675473c68c2c773b542f0e46a7d048c77104af475d6ec2857a4"}
+{"file": "KMT-2016-BLG-1569-KMTC35_I.json", "bytes": 300, "sha256": "1f92f7c294800c1e470749f816f91f22e6d01701b3bd48f733feef1dfe53b103", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:15.651843+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-1569-KMTS35_I.data", "bytes": 27191, "sha256": "c8c2a0cdf04c9d1062fdaa2df69bd8059a499f1b40e49cc39f8535b969ea322e"}
+{"file": "KMT-2016-BLG-1569-KMTS35_I.json", "bytes": 300, "sha256": "045331834ed2d05298586fb537312f65cc0666f4d41537638f0c1bcf794ce694", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:15.711116+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-1569-OGLE-2016-0985.data", "bytes": 23159, "sha256": "71838089ee07684d9e73db960fb92f32bb262900fe8da13c5ef4a5edc96f396a"}
+{"file": "KMT-2016-BLG-1569-OGLE-2016-0985.json", "bytes": 264, "sha256": "9504485a5e0f6c68a4ae00e6d9d72103ba95c5be957f9e22bd1c80fa0e9de685", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:15.742574+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-1569.html", "bytes": 4389, "sha256": "397d43e92ac0551815eaa1d7bc74c93ed97100e8d8716b673033b283eb3f927f"}
+{"file": "KMT-2016-BLG-1569.json", "bytes": 308, "sha256": "7f3bf922b541a78503cc58fb16a0521ef3cc8970decb651e45e2edf2e89949a4", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:47.376788+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-2069-KMTA18_I.data", "bytes": 51587, "sha256": "7e049bf60561484dd759291e5b3993a346131ecea2bf7a55e5418b46089f77fb"}
+{"file": "KMT-2016-BLG-2069-KMTA18_I.json", "bytes": 300, "sha256": "a5d597ec7c3a3c2bda3c5a5a5dad9e87c27d7118e858f4fcb1b8c4eb81dc88d3", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:18.480299+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-2069-KMTC18_I.data", "bytes": 74160, "sha256": "d598df1d2ffa13e44856d44d167dced99bf3cf9b57933e4fccbb67968c20c566"}
+{"file": "KMT-2016-BLG-2069-KMTC18_I.json", "bytes": 300, "sha256": "d52111122c0cb186755538f5ebe534d949af7dd0b56f70ea5fba4773a1036792", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:18.493265+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-2069-KMTS18_I.data", "bytes": 66714, "sha256": "a21579e1e9b6a78d9e77311d69bca07ff8f8169c6ec7079d6d960e316ec2a334"}
+{"file": "KMT-2016-BLG-2069-KMTS18_I.json", "bytes": 300, "sha256": "bf58ac62e4dcb674a01c2cc981186694547e9164775084210547ccdadf7b92a4", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:18.576051+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-2069.html", "bytes": 4384, "sha256": "79ae3aa742c545259f60fae2efe3dc8a2f5fce3012a68ea8b69410b99472763e"}
+{"file": "KMT-2016-BLG-2069.json", "bytes": 308, "sha256": "a67bc81386cbd361f62b5bc6b58678a242dc00b073b58047e7dee41a3d11e645", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:48.631929+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0429-KMTA03_I.data", "bytes": 167721, "sha256": "2403ad71e0f357990abcb6a500c9ce1c39627f2ae1308dc66f604b9a9c83edc6"}
+{"file": "KMT-2017-BLG-0429-KMTA03_I.json", "bytes": 301, "sha256": "c4fd9effe279ecc122f74497f2ca479270527ef1763f5fb94b2067b5b31c0fc6", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:13.101155+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0429-KMTC03_I.data", "bytes": 146593, "sha256": "e49b362d1e000f5be498d5d51ef3f340de2a25c4d8987bb6d66370597975645e"}
+{"file": "KMT-2017-BLG-0429-KMTC03_I.json", "bytes": 301, "sha256": "10bc996f69b554ed6cee4ee8032d4d6caaa8ad7b75683be06da7e10e06ed9382", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:13.295845+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0429-KMTS03_I.data", "bytes": 204124, "sha256": "49fa325e35d386d2983243e4cfdaae9c0e1e71005f141a4a2109421eb9d1cc17"}
+{"file": "KMT-2017-BLG-0429-KMTS03_I.json", "bytes": 301, "sha256": "a059b2220edd053ba94c63846f50fcdf2954e6b34e53598dee3b25d3a2f2899d", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:13.537373+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0429-OGLE-2017-0709.data", "bytes": 171920, "sha256": "0450d9a7ed274309a885908dd00faa038fe1d95b1484c39d0c7e070a7b3f048f"}
+{"file": "KMT-2017-BLG-0429-OGLE-2017-0709.json", "bytes": 265, "sha256": "6d7ad4d88804d84fb4e7a3ddc7f72b8e6a65acbb6d7b79ec331aabfb9fb42a1d", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:14.833582+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0429.html", "bytes": 4397, "sha256": "2e20314f6acc77dfea11f54908db13922d64a4f048fabef68a43afff50df40a9"}
+{"file": "KMT-2017-BLG-0429.json", "bytes": 308, "sha256": "17364027890c844e303bf76042d3f49b2e4230f1064a9f7abe923d28c79d0d40", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:47.376680+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0999-KMTA19_I.data", "bytes": 64127, "sha256": "9b1a2b31721c16aa965adc45412a4d5de2e2892a3674b912f8b782a089a27d0d"}
+{"file": "KMT-2017-BLG-0999-KMTA19_I.json", "bytes": 300, "sha256": "b009aa93683cc6deb40b7720ca8624741fe4188b4431491aebf326b5c5a2e51b", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:15.921575+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0999-KMTC19_I.data", "bytes": 83279, "sha256": "bade0d4fbf43ef955dc8686b1abcd5414a2568c2e0071a848125c604faf3687e"}
+{"file": "KMT-2017-BLG-0999-KMTC19_I.json", "bytes": 300, "sha256": "83b7789b1a2dbcf521193e97ef319f289cd77a377164453fc2e869e81e99ef10", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:16.399966+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0999-KMTS19_I.data", "bytes": 74692, "sha256": "718c8dca0afcecf225793f27d2d663bc909e0fff399588e4788350dad8674e20"}
+{"file": "KMT-2017-BLG-0999-KMTS19_I.json", "bytes": 300, "sha256": "b1e28f5afbb3d750581e0a0c38d4661bae8b32fd53081dfb31734552df066b31", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:16.621928+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0999-OGLE-2017-1216.data", "bytes": 10884, "sha256": "0badf07cc147794def9a52623b66da9984d9b544b715a977873413d8300b9b02"}
+{"file": "KMT-2017-BLG-0999-OGLE-2017-1216.json", "bytes": 264, "sha256": "eb62534ca9b2ff8ec7d12c1cb7ec7da3b358cfcf8c96b8b4220810b507ddd25b", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:17.036055+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-0999.html", "bytes": 4389, "sha256": "b140cd5e0c0a81917c4700aedc0f0e92f4c41b56688f7dd3d43418b732a324fa"}
+{"file": "KMT-2017-BLG-0999.json", "bytes": 308, "sha256": "5e5338657d01849588e23d3446041eb60014d0b998924950e860cb89640e69f0", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:48.604751+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-1080-KMTA20_I.data", "bytes": 24607, "sha256": "2362ff4ab898f3046b3f3ea0f839f6552e6582caab7f6013fccc5f5eba9e24ca"}
+{"file": "KMT-2017-BLG-1080-KMTA20_I.json", "bytes": 300, "sha256": "503d7fc49e46915e065f24fde48f2cffbd12127b978b8cb7cf177ef468ab1016", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:18.745339+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-1080-KMTC20_I.data", "bytes": 26660, "sha256": "4902e2b229cffdf5bee48d330dc088bb970a74a2a117a9cf68ea1035884345d7"}
+{"file": "KMT-2017-BLG-1080-KMTC20_I.json", "bytes": 300, "sha256": "ffa10cef51c2fac3f3ea65fdb7f7846afed0e20291a791bea17cba12e60db0cf", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:19.068436+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-1080-KMTS20_I.data", "bytes": 30003, "sha256": "ce8ab606a89d4a2eb30403880445226dafa78b1bc44426bdb0fe25c004a70162"}
+{"file": "KMT-2017-BLG-1080-KMTS20_I.json", "bytes": 300, "sha256": "268a10fad34c0c8d0d76d6e97bbd7cc4dc820c7c8390f4e0ba014bc5ac7df1d9", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:20.146789+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2017-BLG-1080.html", "bytes": 4319, "sha256": "fbbb940b3940a66a3cec87a8b874d07510f2d49c3389763f6f16d31024dd9ebe"}
+{"file": "KMT-2017-BLG-1080.json", "bytes": 308, "sha256": "d46772a569243e68bc8fc6513cef56d6880ccd750354fe0aed10a87fe5d5442a", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:48.644707+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTA16-diapl.data", "bytes": 32760, "sha256": "16af2f503c8bf89bd5b9dfb4b93125c6bbeca750addd0199b26e0288bb1265ff"}
+{"file": "KMT-2018-BLG-1428-KMTA16-diapl.json", "bytes": 300, "sha256": "5651452d351c752627f649c61374f37b7c825fe1c78ab9d2ee12908bff15bef2", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T17:03:58.241021+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTA16_I.data", "bytes": 33347, "sha256": "ea7d2b06716b98380fde521506c57bd146df4634c1f9b7ed9e087e8aa5112e2d"}
+{"file": "KMT-2018-BLG-1428-KMTA16_I.json", "bytes": 300, "sha256": "c92c1a903382649ce23f04a16f9e8fa0df6739b5d6846cb0ca0f12bf5b12644a", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:17.051182+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTC16-diapl.data", "bytes": 42900, "sha256": "c86b33dba57deada31cd5043280ddb5b92decd083711a2568e6761f01e5da09b"}
+{"file": "KMT-2018-BLG-1428-KMTC16-diapl.json", "bytes": 300, "sha256": "90a5a637f6da5942512da427bb8689f3b784a57403d434c78144e68ee01a5a97", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T17:03:58.241637+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTC16_I.data", "bytes": 43151, "sha256": "1f4d498f26dd39eba61116b0fb342dbb87b927a83d3993d93f9d2605a9daec29"}
+{"file": "KMT-2018-BLG-1428-KMTC16_I.json", "bytes": 300, "sha256": "39b76ac657e14701f8a9a75380bafe22fbbf6ffe805515be474df579f2bb3860", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:17.172483+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTC16_V.data", "bytes": 2630, "sha256": "e84b1b2b2b531694e48b96d70d10a65501afb078f8a849b129bdb2aa9d97de4b"}
+{"file": "KMT-2018-BLG-1428-KMTC16_V.json", "bytes": 299, "sha256": "ec56197bb49fd719697ab98842b4561a9bf216798c9c7f35eb83bea97c03b80b", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T17:03:58.241823+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTS16-diapl.data", "bytes": 27378, "sha256": "992c494a0e17dc3c990129e4a704a22d6692cd82ffcd3a39deef3e8f285164b3"}
+{"file": "KMT-2018-BLG-1428-KMTS16-diapl.json", "bytes": 300, "sha256": "a51b0ad3748c2f70134fcf65428577d8151f8c7664da6dc60b73791885d2387d", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T17:03:58.241735+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-KMTS16_I.data", "bytes": 27727, "sha256": "9c409f452e77a6d404f4d81f05b42b8ff2418c3fe2e25d0c887e2e8bbfec0f35"}
+{"file": "KMT-2018-BLG-1428-KMTS16_I.json", "bytes": 300, "sha256": "e2921087480609fa369633c0e180dc17793c7b8f150fea5cf7ffac633ecb48bb", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:17.759281+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428-OGLE-2018-0369.data", "bytes": 10839, "sha256": "6b88fdd6f6497b011945b4a49a87e9532d601a2645033300c6e5319da4362dbc"}
+{"file": "KMT-2018-BLG-1428-OGLE-2018-0369.json", "bytes": 264, "sha256": "866d43207f3dbfaa08ba6391e0df8589bdb9486317f86c480e764cb65caecb2b", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:18.444032+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2018-BLG-1428.html", "bytes": 4595, "sha256": "45135024ef390edd23f156e7c05c19add22fce2ca26f036b24f12b6405b6aad5"}
+{"file": "KMT-2018-BLG-1428.json", "bytes": 308, "sha256": "6d1142313554820bd6e7e1830f3608e782a1a1c1fd75ee7a3970bcfc71a20795", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:48.616407+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-0609-KMTA33_I.data", "bytes": 34184, "sha256": "a1026daccdebce58808167700bf3d6a66bf11c2400961d3f861fc0077cf0fe66"}
+{"file": "KMT-2019-BLG-0609-KMTA33_I.json", "bytes": 300, "sha256": "cd1bddd963c17f54ebdd76f128d25e9b0aea3cd8a64d78bb69490f8b68d0f35e", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:20.160692+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-0609-KMTC33_I.data", "bytes": 42163, "sha256": "02e13544f1c57b6bc8f4a52bc990fa39f15f300d50402fa5b466c914270cc82f"}
+{"file": "KMT-2019-BLG-0609-KMTC33_I.json", "bytes": 300, "sha256": "7cad64927a056ef3bf19a27e25a14e54ee790b315fe78e6b39f8eb7677ae8dd9", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:20.370809+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-0609-KMTS33_I.data", "bytes": 31371, "sha256": "2a169d6df5b9f0b5a755b170e2be74aefe01d9dd3d31ef131d74c530c35dce52"}
+{"file": "KMT-2019-BLG-0609-KMTS33_I.json", "bytes": 300, "sha256": "df43b12ad1794b79ca3b5ed82d0004cf40ac93fa30f6489925068cf4456fcebf", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:20.408778+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-0609-OGLE-2019-0622.data", "bytes": 12741, "sha256": "77b21d3c3df8cba5b18f6cad6623fbe9ecac9099126a5d10613d9995f7b7578b"}
+{"file": "KMT-2019-BLG-0609-OGLE-2019-0622.json", "bytes": 264, "sha256": "ddf688def2d850d3aa3878115bb18af1c6d5b3b6d7a29022ef6537efa02ad90c", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:20.580646+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-0609.html", "bytes": 4846, "sha256": "e46f2e3868e1f37f522f850d0a7fde5695b006d8f63400381787fd8a0678f4a2"}
+{"file": "KMT-2019-BLG-0609.json", "bytes": 308, "sha256": "c8820dba6f2a8014ffe5191219fbf5efc8e683db6c1136e3c8e1c6e6d53bc69f", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:48.667218+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTA02_I.data", "bytes": 183680, "sha256": "8337b7449aaceff7e4248c08d4aaa67c7e0b6a3244168f433e8bb88c9fffa656"}
+{"file": "KMT-2019-BLG-1670-KMTA02_I.json", "bytes": 301, "sha256": "1e21b65831653063ba7a2281813114066359c67a5d4d5d337539059c51fb7fdb", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:10.166038+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTA42_I.data", "bytes": 182839, "sha256": "ad6a9bf4da08402cc1673b0554e7fec929010716815d643459be4d831b3cd9ad"}
+{"file": "KMT-2019-BLG-1670-KMTA42_I.json", "bytes": 301, "sha256": "444f6842d8c00460fb123b1c5830e4458e7bdfdb6bda1d3746fe814907ceba43", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:10.166617+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTC02_I.data", "bytes": 196672, "sha256": "a5eb4405c731d18faf11d3ad188d474d321466d941ab0759666d49ef1eec0611"}
+{"file": "KMT-2019-BLG-1670-KMTC02_I.json", "bytes": 301, "sha256": "c86c765f26f18630e1b2f828c5a70d750a9178bcd3a4ce84e591ae60e52a3665", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:10.219397+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTC42_I.data", "bytes": 187400, "sha256": "0fc6c6c844b727a5f5252103ffe622c24076b5eddb430832a6042df9cd3c96ec"}
+{"file": "KMT-2019-BLG-1670-KMTC42_I.json", "bytes": 301, "sha256": "64acc7e33e3617a77738c8c872c0f38974bb37a6cdbc92d210b5dd3ec3d6e083", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:10.430299+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTS02_I.data", "bytes": 187407, "sha256": "369d8c10dd6ece277dfbb44466fa15ed7879dee913537718c7efbc7419147a9e"}
+{"file": "KMT-2019-BLG-1670-KMTS02_I.json", "bytes": 301, "sha256": "6267a6fcaaa70c49473f42ec1d73bc2d905b55c3a0e9f5d679d8f84540bcd70a", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:11.772824+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-KMTS42_I.data", "bytes": 186336, "sha256": "b1d4808c0cee38548fae7095675466fe06f341f3368f6884f1fb0d4bbd94b4ca"}
+{"file": "KMT-2019-BLG-1670-KMTS42_I.json", "bytes": 301, "sha256": "27308ca04d47f9f74f4831e14c72c1b03f10ae6f49916c3e3c7085ca9aee0e31", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:12.874614+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670-OGLE-2019-1116.data", "bytes": 126979, "sha256": "cf1bf3b2f731dd326103048a4a413b57cf416a1b6b81586c7e5ef8bbf3d62e78"}
+{"file": "KMT-2019-BLG-1670-OGLE-2019-1116.json", "bytes": 265, "sha256": "1ba6105cb126ba134b424fb83e6c5e89b45604185cca0f9797f5baec545cbc4e", "host": "www.astrouw.edu.pl", "utc": "2026-12-10T16:56:13.048080+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-1670.html", "bytes": 5401, "sha256": "ae083bfb6706fa8afedba2e4b861a16a9647eedc5663ddb0244508272510289f"}
+{"file": "KMT-2019-BLG-1670.json", "bytes": 308, "sha256": "9c0bce573dc8068819d3532d29db5bb9868a1cfd0626485fd2663bb0f5bc532b", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:47.376541+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-2863-KMTA35_I.data", "bytes": 27902, "sha256": "c63eee464136e47c1caf8571d52e36628e9c3b51ab2aa9beefc5b4b7c73a26fe"}
+{"file": "KMT-2019-BLG-2863-KMTA35_I.json", "bytes": 300, "sha256": "0a2bde9d91915d9e0220fbfde97bc6a42025c93c5a6f7aefee4c8a1c679d2dc8", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:08.565861+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-2863-KMTC35_I.data", "bytes": 41136, "sha256": "2b5feeaf6994ade73ed854d1d556c18aa78fd38e3f1dc0c5606565df6edf2969"}
+{"file": "KMT-2019-BLG-2863-KMTC35_I.json", "bytes": 300, "sha256": "4cae8a16e36d8e569eac1eea2a7fcfbbae140df03fefa565e4366628341d9f30", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:08.565957+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-2863-KMTS35_I.data", "bytes": 28693, "sha256": "7f172c9cbaabd15d60e10255b0a3f36c2d47de116ea8d42e235442959adccbf2"}
+{"file": "KMT-2019-BLG-2863-KMTS35_I.json", "bytes": 300, "sha256": "38a0f7875986d5fc00440025ec824be810f219fc909633d082511ca39c73e05a", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:56:08.566052+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2019-BLG-2863.html", "bytes": 4707, "sha256": "4cc621d17ed1fbd8c5f6eb878a8a4f144f60323b05fbe05bf103fbd56210e5ee"}
+{"file": "KMT-2019-BLG-2863.json", "bytes": 308, "sha256": "ba5571592236f7a5dbccf0f102e21235d62d7d39686ba9cbabebd14c626f97b0", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T16:55:47.376349+00:00", "http": 200, "outcome": "response"}
+{"file": "OGLE-GEOMETRY.md", "bytes": 2496, "sha256": "4d18c9b2e4bcc7fe4c65b301175ca98bffc40c0183341d8b381423d51a038fe6"}
+{"file": "RESULTS.md", "bytes": 5542, "sha256": "cd3669e725418d7b62b7eac93a669c77e866eeed7ed2615f7d5ed79e36593b19"}
+{"file": "candidates.json", "bytes": 18360, "sha256": "fd7180a4969e7177b936009830390dd29aa30cf7aeb5866e2ff0d56d49c81502"}
+{"file": "mass-batch-screen.json", "bytes": 44662, "sha256": "ccd35010f66d9fb836226ceb20866a7895b6d5b711756d5b451e072b72b12702"}
+{"file": "mass-leaders-annual-parallax.json", "bytes": 11422, "sha256": "90f02210cad80cbeca899b89f5a4ee1faf3b3627c8090f3b6b5bb00f62423035"}
+{"file": "mass-leaders-ogle-geometry.json", "bytes": 23944, "sha256": "7966f3acbac2588f899d1811e25b330036ddf042cedebf8b2498bedcee9e98eb"}
+{"file": "mass-leaders-replay.json", "bytes": 11660, "sha256": "b088bea396c46ad0af000de6a3abb367161afafeec808ccfa476bd5259105ac9"}

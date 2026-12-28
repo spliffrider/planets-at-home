@@ -1,0 +1,16 @@
+{"file": "RESULTS.md", "bytes": 5989, "sha256": "783fffc24b0bdc0a93bd3dd3c17c05d1e6f6c7b6844b0d532937b70a564d7ddb"}
+{"file": "analysis.json", "bytes": 259661, "sha256": "5e8c7c8ca4851ea6a10d48b8406b7dc39c3f2c895ce58be99e2108827a52c824"}
+{"file": "controls.json", "bytes": 2677, "sha256": "1b428a1846e7fc85dadafe0e8326907720e5557da764a161914a894272bf2c6f"}
+{"file": "identity.data", "bytes": 548, "sha256": "1c9ff5cda927e78b53cc5c955acc3360042a179a68738b1f4b2a66ffb4d09078"}
+{"file": "identity.json", "bytes": 297, "sha256": "1a9929d6069a5a08cb73d2ee2796387e9f66951742119804bdeb74b1dc478895", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-12T01:08:21.987729+00:00", "http": 200, "outcome": "response"}
+{"file": "plan.json", "bytes": 1092, "sha256": "07c3f5aaabc2ac7a5f28cccef9fa1b6516f36c3e05d776ad1e44326e5642a6ad"}
+{"file": "primary-default.data", "bytes": 1587426, "sha256": "3e34dd2e4042c2f259e4edf05d063e9b49ce0be3ef937005ecb0bf7e44384d05"}
+{"file": "primary-default.json", "bytes": 438, "sha256": "f70c6da2a89a63e70544c2073b808806a5b0a267fb472fcbe3aed4faa598e367", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-12T01:08:23.055899+00:00", "http": 200, "outcome": "response"}
+{"file": "subref.data", "bytes": 1094222, "sha256": "cd0ecc6b772db12043e0f7c606bb1065771d9734c5bec4aebd5fae70a93661f5"}
+{"file": "subref.json", "bytes": 447, "sha256": "ba938bde420ae94136a03c63589347e586547297c3f8c073fd087d79f1d89401", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-12T01:08:54.943063+00:00", "http": 200, "outcome": "response"}
+{"file": "target-allwise-epochs-gator.json", "bytes": 457, "sha256": "da1d9e516e19367368889a152d377768a87c329a8aae50c5f988af56bc4018d2", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:23.573119+00:00", "http": 200, "outcome": "response"}
+{"file": "target-allwise-epochs-gator.tbl", "bytes": 33575, "sha256": "2832d4c2f93cee0851fe3aee9d62061418c92ed5833f083ab92350adffc5788f"}
+{"file": "target-neowise-gator.json", "bytes": 459, "sha256": "2ed057ffdba90330265bc5a70cf9c517cdcb658bcc6c1265adb1b76e5c92b6d5", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:21.988116+00:00", "http": 200, "outcome": "response"}
+{"file": "target-neowise-gator.tbl", "bytes": 234675, "sha256": "9fdaf111766ce3b14acd112420ad52b0b9cf8b1301ccbab9d931ac4e1be4c3ec"}
+{"file": "wasp.csv", "bytes": 76, "sha256": "54433ba1f809bb964a09ea2e7c8aa4c9df5492dd8da1041d12c08c5123092890"}
+{"file": "wasp.json", "bytes": 537, "sha256": "a9623aad663e23f054a70928b3e4ded960cbf5eb4423b995d68f28d2117cbc51", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-12T01:08:21.988052+00:00", "http": 200, "rows": 0, "outcome": "empty"}

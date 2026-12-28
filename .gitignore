@@ -31,8 +31,24 @@ Thumbs.db
 *.zip
 *.tar*
 *.csv
+!starter-kit/planet_hunt/worklist.csv
+!research/archive/provenance.csv
+!research/measurements/*.csv
 !planet-relay/data/gaia.csv
 *receipt*.json
+# Starter kit output when the CLI is called at the repository root
+/data/
+/results/
+/work/
+*.fits
+*.fits.*
+*.fit
+*.fit.*
+*.ipynb
+*.parquet
+*plan.json
+*report.json
+*comparison.png
 # All survey batches, held-out observations and pilot results stay local.
 planet-relay/data/*
 !planet-relay/data/gaia.csv

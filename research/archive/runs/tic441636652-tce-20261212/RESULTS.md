@@ -1,0 +1,21 @@
+# TIC 441636652: no public TESS event or validation report found in these checks
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+12 December 2026 CET. **No earlier alert identified; very limited pipeline coverage.** This does not establish novelty or show that a pipeline searched for and rejected the ~3.97196-day signal. No new observations, bulk downloads or outreach.
+
+## What is new
+
+Checked the project coverage and run log, target lists, reports and inventories and newer live runs. The [Gaia EP screen](../gaia-ep-subthreshold-20261212/RESULTS.md) already used TGLC sectors 20, 26, 40 and 47 and TESSCut sectors 53, 60, 73 and 74. Reused the [sector list](../gaia-ep-subthreshold-20261212/inventory.jsonl#L420), [Gaia field](../gaia-ep-subthreshold-20261212/inventory.jsonl#L409), [TIC association](../tic441636652-star-20261212/inventory.jsonl#L34) and earlier NASA TOI/confirmed checks. The new question is whether a public threshold-crossing event (TCE), data-validation product (DV) or community alert was recorded, even without a NASA TOI. Any other reduction of these sectors would share the underlying observations.
+
+Code (`query_441636652_tce.py`) · [verified metadata summary](inventory.jsonl#L2). Exact TIC 441636652 = Gaia DR4 and DR3 1137605346288223104 = 2MASS J08162455+7712290. The [ExoFOP target](https://exofop.ipac.caltech.edu/tess/target.php?id=441636652) agrees on the DR3 and 2MASS identifiers, reports TESS magnitude 14.4351 and shows zero TOIs, community TOIs, planet parameters and uploaded files. [Saved metadata](inventory.jsonl#L3). The [live Villanova TESS EB entry](https://tessebs.villanova.edu/0441636652) explicitly says this TIC is absent ([response](inventory.jsonl#L65)). Exact-ID web searches under the TIC, Gaia, 2MASS, UCAC4 and WISE names did not identify an earlier alert; web indexing is incomplete.
+
+## Pipeline and full-frame checks
+
+- [Exo.MAST exact TCE query](https://exo.mast.stsci.edu/api/v0.1/dvdata/tess/441636652/tces/) returned HTTP 200 and [an empty TCE list](inventory.jsonl#L5) at **any** period. The [documented interface](https://exo.mast.stsci.edu/docs/getting_started.html) returned [38 entries for TIC 388104525](../tic144820018-archives-ir-20261210/inventory.jsonl#L267) in a previous run. Those entries count sector combinations, not separate planets.
+- [Exact MAST observation inventory](inventory.jsonl#L26) completed for TESS and HLSP using decimal, TIC-prefixed and 16-digit names. Only TASOC sector 26, obsid 103205630. [Product metadata](inventory.jsonl#L28) list two light-curve files (CBV and ensemble), neither a DV report. A [72″ position query](inventory.jsonl#L23) for SPOC, TESS-SPOC and QLP time-series observations returned zero. Both the product and position lookups succeeded on retry after timeouts. No TASOC flux files were retrieved.
+- Across all eight sectors the public file listings gave zero keys in each of 24 exact-TIC directories: SPOC target, TESS-SPOC FFI target and QLP. Verified the returned prefixes, key counts and absence of truncation. [Listing summary](inventory.jsonl#L2) · earlier positive [SPOC](../tic144820018-postage-20261211/inventory.jsonl#L47), [TESS-SPOC](../hd153950-transit-20261212/inventory.jsonl#L4) and [QLP](../hd153950-transit-20261212/inventory.jsonl#L5) path examples. The [TASOC prefix](inventory.jsonl#L64) was also empty despite the positive MAST inventory, illustrating why absence in a public mirror alone is not conclusive.
+
+[TESS-SPOC FFI validation products](https://archive.stsci.edu/hlsp/tess-spoc) started at sector 36, with multi-sector FFI searches from sector 56. This target is fainter than the nominal [QLP limit of T = 13.5](https://archive.stsci.edu/hlsp/qlp). These checks do **not** cover private QLP vetting, all historical or withdrawn alerts, every multi-sector directory or events attributed to another TIC. No sector-wide TCE tables or DV files were downloaded. Treat this as a check of prior public records, not an independent transit test.

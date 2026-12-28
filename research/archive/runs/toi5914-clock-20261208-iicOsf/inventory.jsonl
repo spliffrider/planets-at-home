@@ -1,0 +1,55 @@
+{"file": "RESULTS.md", "bytes": 5849, "sha256": "d8a41cd6b20746b60603a7d5e0ed7425dba55be37a51a2111bccf08d54e626fd"}
+{"file": "binary-photometric-check.json", "bytes": 5457, "sha256": "5af43cb445fe9c3a9cb71c8f08659d8adcee9ef9733e6ce84cc4ec9d257f8eab"}
+{"file": "brier.json", "bytes": 294, "sha256": "22396b59cd1b4246f1cb0af97de479d89d5ff8cdf63ac37241d95c5cec78d558", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:34:52.888713+00:00", "http": 200, "outcome": "response"}
+{"file": "brier.tbl", "bytes": 905065, "sha256": "29cdc9b4455f4e6bd8f7dec943efb3bc9e5195b7c14d2743cc9c83485e297c5b"}
+{"file": "ccf-and-ztf.json", "bytes": 41196, "sha256": "bf502fcc886eec5c3bf596aa52f8392001ff2338d3f604ba4674a63d690d06f6"}
+{"file": "cut-s0092.json", "bytes": 352, "sha256": "ea8d80e0cbbf3dc9b0ea64c1809276d87031c3f7cd875f34fe65ef3242b55b88", "host": "mast.stsci.edu", "utc": "2026-12-08T19:35:37.558134+00:00", "http": 200, "outcome": "response"}
+{"file": "cut-s0092.zip", "bytes": 11814016, "sha256": "7a96475bfc75e8151048deb11af026d72617ab90083cbbc0519428495e1bbd2f"}
+{"file": "elsauce-b.json", "bytes": 295, "sha256": "c30f0afb996e34764c122984b572923b276846217f3a71a5d1778e38e8d0bf90", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:34:52.889668+00:00", "http": 200, "outcome": "response"}
+{"file": "elsauce-b.tbl", "bytes": 1329489, "sha256": "1b7aa10d527bf8a6da93ad03e0588154297caef6dcaaec320d79f6b03bbd928d"}
+{"file": "elsauce-r.json", "bytes": 295, "sha256": "61427b5b082f38a0a2d24fb8cfec14daa0bb147923f06d86226f269fd28db20d", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:34:52.889736+00:00", "http": 200, "outcome": "response"}
+{"file": "elsauce-r.tbl", "bytes": 1629429, "sha256": "96e0ce448aae38e4a7be0d72ff341974469dea322f1c6400f9d8add8d0eae344"}
+{"file": "harps-0.json", "bytes": 337, "sha256": "3a8e4327a4cc5f126ac7722d599b835fb6cbd24cf339df4467f6522bbb960521", "host": "archive.eso.org", "utc": "2026-12-08T19:37:30.916062+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-0.xml", "bytes": 5597, "sha256": "b37fe6617951f205a619decc1214ddbf5fb1eb087ab030e69fa6541b8a481607"}
+{"file": "harps-1.json", "bytes": 337, "sha256": "82722dee550ba51530041a7a2c0ba964d321c323cc492c27fe7317177b7f1d34", "host": "archive.eso.org", "utc": "2026-12-08T19:37:30.916276+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-1.xml", "bytes": 5587, "sha256": "154efab5f6e1d836db152fd33dfe9afe00ff56ac1cb93a060c29ddb9fa6b1b00"}
+{"file": "harps-2.json", "bytes": 337, "sha256": "2c1e9f73c7436ad99829c2966de8f98106b80eb69382cbb27be7e011f176100b", "host": "archive.eso.org", "utc": "2026-12-08T19:37:30.916383+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-2.xml", "bytes": 5597, "sha256": "9c53e86e3fcbf29d62a03a18f1bba2b4156218fd7307b4c667dc3cd0452a7487"}
+{"file": "harps-3.json", "bytes": 337, "sha256": "52dfd2aa2b3417dd18561df8d10dc17b3375f23a0c7959e598128cf43ddcf59c", "host": "archive.eso.org", "utc": "2026-12-08T19:37:30.916454+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-3.xml", "bytes": 5587, "sha256": "98c31dea3b6b2a5cf9a327363c84370f90f7c5010ad19cfabddcbc7113d76a87"}
+{"file": "harps-4.json", "bytes": 337, "sha256": "65871eeb4bc5bc4ba36779d9fab18cdb0a087b6d40af2ae7fc02f73c28bafff7", "host": "archive.eso.org", "utc": "2026-12-08T19:37:31.373778+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-4.xml", "bytes": 5598, "sha256": "3160d3e07a49ba8f39e2b4c8d69970d81bb88a5c689b927d1eeae1ef44770bf1"}
+{"file": "harps-5.json", "bytes": 337, "sha256": "0bce0b36768c005160c326037fa0fdb9fcc696460c587e64d8ed8b931d7021ec", "host": "archive.eso.org", "utc": "2026-12-08T19:37:31.374958+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-5.xml", "bytes": 5598, "sha256": "660ffc8bd1ddb3d2d7f7935f936560ad3bf38811e2fc53d21a55c94521747c46"}
+{"file": "harps-ccf-0.json", "bytes": 294, "sha256": "e420b1bcc12ffe9ffc9ee2a235c40fbc9f0f0bcda38bab41fbb43b330379e93f", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:06.190753+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-0.tar", "bytes": 6973440, "sha256": "3f1ef9a8a0e282b83b7e1441140df7f2d46a2cf931def166c624c288a8073979"}
+{"file": "harps-ccf-1.json", "bytes": 294, "sha256": "62beb9ad1810e0c8de3d4c756921a099c2770305b4e8669bc90ad87584e8798d", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:06.192223+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-1.tar", "bytes": 6973440, "sha256": "b9eefa6e3a330e72e4867fea0d10aa69308d3b77b0a4123f8344f442795574a8"}
+{"file": "harps-ccf-2.json", "bytes": 294, "sha256": "d95c8b15ccd4c662ed4127bf4c5e4fb86d99f500628223e3c254da59c58db247", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:06.193334+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-2.tar", "bytes": 6973440, "sha256": "03bb9a5266b157a17570f762578b11df2f2e21bdb96406392685f702f43fc553"}
+{"file": "harps-ccf-3.json", "bytes": 294, "sha256": "933349bc364bfd7b006e08c378dd168a28dfe35d87093c787d7d22a38b90d96e", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:06.194402+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-3.tar", "bytes": 6973440, "sha256": "d6e3821ff0aeb267289657a54b87aa957c7c1901d31201d693912b191f155d02"}
+{"file": "harps-ccf-4.json", "bytes": 294, "sha256": "5ee984581986dbc76455246adea59eaceb19d6af72489c25be2c36b79d138c06", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:07.494039+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-4.tar", "bytes": 6973440, "sha256": "d23790b645279fd1d041d45fbe321f0ccc43b29c2370b90b93f5a2a1ee8a3d2a"}
+{"file": "harps-ccf-5.json", "bytes": 294, "sha256": "2871af35c0261ca7e2dc9b75841b049c3cc66dd1d691a30b78731fc4a15130d0", "host": "dataportal.eso.org", "utc": "2026-12-08T19:38:07.516774+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-ccf-5.tar", "bytes": 6963200, "sha256": "0315569f0df9aa9af0223639f74e3c84584de6a14cd51751d3bfa02db2d69bf0"}
+{"file": "hwd.json", "bytes": 294, "sha256": "0b9f30068759bbbb0e339eeafdf8f8a6f4ebd8030d6530608440be5f1085eb63", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:34:52.889788+00:00", "http": 200, "outcome": "response"}
+{"file": "hwd.tbl", "bytes": 698115, "sha256": "89ed9c058c5b0f8c09be8da32377267cc23912c17ba0a5eb851ae2a3c64b8238"}
+{"file": "joint-photometry-clock.json", "bytes": 228760, "sha256": "3456e91f1c1c57c1724326dd923c29ccc97da32c709ebcad32c417e140e2d8d9"}
+{"file": "qlp-s0055-v01.fits", "bytes": 221760, "sha256": "52f22824915c6b042f9a0e14b9ba41e78bf45724901b99afa5610db8d3938676"}
+{"file": "qlp-s0055-v01.json", "bytes": 329, "sha256": "fa7029953d7d108d41683d4c9293327617f19e7044acac33cff3faf3a52350d7", "host": "archive.stsci.edu", "utc": "2026-12-08T19:35:07.942288+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-s0055-v02.json", "bytes": 543, "sha256": "035cb97744905e29b79c2476ce6f529fedb0928edbc916ec2150923f5d57209e", "host": "archive.stsci.edu", "utc": "2026-12-08T19:35:07.942502+00:00", "http": 404, "outcome": "error"}
+{"file": "qlp-s0092-v01.json", "bytes": 543, "sha256": "9dce48820fe9c1366a8d471ad68f78b25267f056e13b3815ecda0fd4a808bdea", "host": "archive.stsci.edu", "utc": "2026-12-08T19:35:08.448931+00:00", "http": 404, "outcome": "error"}
+{"file": "qlp-s0092-v02.json", "bytes": 543, "sha256": "9b950a0c054c535966576ab9dcb3ce44a4a29dfaae320b643041042aa75eef77", "host": "archive.stsci.edu", "utc": "2026-12-08T19:35:08.449275+00:00", "http": 404, "outcome": "error"}
+{"file": "spoc-s0055-index.xml", "bytes": 280, "sha256": "f8c07e3bc9a692a824295528659a133eed993be369575f845fe17a46ccda003f"}
+{"file": "spoc-s0092-index.xml", "bytes": 280, "sha256": "5382677078ffab6fa5ec969d372ebb06d9098271cb405b560f2a08b79fc10515"}
+{"file": "tess-pointings.json", "bytes": 304, "sha256": "d6bc066fbee1d497c26d7d5b93a832614dd1bf144bfddfbd0d72fbc4f89ebd4e", "host": "mast.stsci.edu", "utc": "2026-12-08T19:34:52.889841+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-pointings.txt", "bytes": 155, "sha256": "4d8795087069fc024409b09818685f06c7126aa79a5de9b21e977d930747ccc9"}
+{"file": "tres-class-1003652.json", "bytes": 295, "sha256": "52c40fa5e9c04e184e65184c3631e0be3c0b4a08c5184e138713c57b89d0a9c1", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:35:52.023987+00:00", "http": 200, "outcome": "response"}
+{"file": "tres-class-1003652.ps", "bytes": 310974, "sha256": "766c6260a8372e8b006ea64e294800fdcd827fe417346d0742392400bc3b2cc4"}
+{"file": "tres-class-1008878.json", "bytes": 295, "sha256": "1bb8e24485239d9411c51c0ef211d7cc2feaf12f11c76932e28acfb163c4dacd", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:35:52.023777+00:00", "http": 200, "outcome": "response"}
+{"file": "tres-class-1008878.ps", "bytes": 309247, "sha256": "a9badc235ab92e88f3d1e7fc29f1dd5eba3890c9bfdef5eafa77c87e4f9a63c1"}
+{"file": "tres-class-898818.json", "bytes": 294, "sha256": "65110eccdbccb016fe2b400849140bf8af11b849fcad18bced6af416c68c1932", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T19:35:52.024069+00:00", "http": 200, "outcome": "response"}
+{"file": "tres-class-898818.ps", "bytes": 309449, "sha256": "11a74e7ac696382d0f67f0e9304d797630d75aa3eb21beb7f130237579ae3933"}
+{"file": "ztf-target.json", "bytes": 338, "sha256": "7e130059bf2d4288b1b98577b9afaf7010dc004c6f11539333a29b36aedf2b36", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-08T19:38:42.524733+00:00", "http": 200, "outcome": "response"}
+{"file": "ztf-target.ztf.csv", "bytes": 198753, "sha256": "7155d63304a0fbc9ef7eb156d5afd4be81e1360e4bf0fb22b694dbbc64fe72a3"}

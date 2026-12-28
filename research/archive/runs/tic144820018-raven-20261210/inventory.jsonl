@@ -1,0 +1,10 @@
+{"file": "nsfp09_table.json", "bytes": 295, "sha256": "5cf5834173166374b6fb55c7bd3a19ecb51a2d382b1004ccde917ce7cda4c20e", "host": "zenodo.org", "utc": "2026-12-10T21:49:08.719611+00:00", "http": 200, "outcome": "response"}
+{"file": "nsfp09_table.table", "bytes": 3848618, "sha256": "7b4fb0b02a8597cad8ecc4ca1687be1e75ab5b04fb74e7232ad834944641df3a"}
+{"file": "release.json", "bytes": 252, "sha256": "54ccd195b1720fb3947de048719a0db98c3d18e8218c84c09df07fbb7927b80b", "host": "zenodo.org", "utc": "2026-12-10T21:49:08.719384+00:00", "http": 200, "outcome": "response"}
+{"file": "release.record", "bytes": 7003, "sha256": "8d86866b847809adf0e0ddd55d0584a6ce182bec82773dfcdd8b85bc49653d7c"}
+{"file": "val_rp8_table.json", "bytes": 295, "sha256": "abf9f2b485216ca256a1d51f62ed6d6af7bab43f7943f2757a8a6f39073cd311", "host": "zenodo.org", "utc": "2026-12-10T21:49:09.372400+00:00", "http": 200, "outcome": "response"}
+{"file": "val_rp8_table.table", "bytes": 306484, "sha256": "94f035680944937d5873ecefcfeeb69ddd5982b537edff841cdee3027b73c356"}
+{"file": "val_table.json", "bytes": 291, "sha256": "3f024ced34acbefc9240597ec3d63359a8e2f37442abc6ade5753ee59df36e92", "host": "zenodo.org", "utc": "2026-12-10T21:49:08.998594+00:00", "http": 200, "outcome": "response"}
+{"file": "val_table.table", "bytes": 218985, "sha256": "dbef90f19a5714bb0ed93e8e637a04b50fb506f9ddaf29829951032b751358f8"}
+{"file": "vet_table.json", "bytes": 292, "sha256": "4d4a5c1588bfe333ffc07f031ff18ca717818c3ba3e545699b12b196ec09778c", "host": "zenodo.org", "utc": "2026-12-10T21:49:08.719702+00:00", "http": 200, "outcome": "response"}
+{"file": "vet_table.table", "bytes": 3227311, "sha256": "59760bd0bd749f74bb2f25e5567ef92b34209821b7a8e436038a84124bdd1df8"}

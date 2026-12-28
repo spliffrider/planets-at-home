@@ -1,0 +1,7 @@
+{"file": "RESULTS.md", "bytes": 7998, "sha256": "cd44ad302109ca7abf18bf8ba3975fe3a45683c6bccd54735c80a4abe1fc3834"}
+{"file": "eccentric.json", "bytes": 120740, "sha256": "78870b1203961b1d2f0ec8f4a1952a031610c2bc86567f672ec4b445c3a89c04"}
+{"file": "examples.json", "bytes": 84348, "sha256": "95674abfbc2059cc99820a23573c8c31b81f7fdf18f46fd4d2dfcffde077a859"}
+{"file": "moments.npz", "bytes": 13319376, "sha256": "d5b75025c5267ae2b849a14b43ea3e78e1a2a064a697d72068eacfa56cbc4624"}
+{"file": "profile.json", "bytes": 66783, "sha256": "13ff7c501e7ffdf2504c1d1c3778c74692ce7c93a8e91c742fcaf2bb6e9646a4"}
+{"file": "secondary.json", "bytes": 34896, "sha256": "be43e77795833783d916565814a5f1cd309c9053cd5a44b3cab9abc9b34378a0"}
+{"file": "simulation.json", "bytes": 16162, "sha256": "cb67493199ae42799fc41b7cfcf47b969d3718bae3e0e1d0bc9a33eeb90a20a9"}

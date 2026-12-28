@@ -1,0 +1,13 @@
+{"file": "RESULTS.md", "bytes": 6761, "sha256": "589a96b2517e36c64be9d5c81ac9d478fe30d53f5735313f213bea2935efb94f"}
+{"file": "controls.json", "bytes": 23634, "sha256": "843b1874dbf1e076603edd6ecf5dbaaf492848b6277484f82c6567839fde71c6"}
+{"file": "controls.py", "bytes": 3896, "sha256": "008556df984daa84a0c25f119533884cedb9c0172c05c42065926d270464abe5"}
+{"file": "ground.py", "bytes": 5375, "sha256": "3bfee4ad26c3a4707f23f7aef14e9fa5df6db532f56ddc06c778449b39fbaf2e"}
+{"file": "robust.json", "bytes": 7244, "sha256": "08855cb8d9e6e05594ec1341461d2fc3ccf3d0672677a80a4f0105db08594e29"}
+{"file": "robust.py", "bytes": 2569, "sha256": "18f8c6267d66326ef38e4086f4c633adecb338a649ac7d321e64ad3c837ab0a6"}
+{"file": "rotation.py", "bytes": 8292, "sha256": "e40d696f5b98de41e7fde8246dca0271e19020f43422681e2f9a5da438d0ef5d"}
+{"file": "sectors.json", "bytes": 18365, "sha256": "1e84e957021a93f103a7a767b528b4a562e5b133a94219936196ac33a1aa5c96"}
+{"file": "sectors.py", "bytes": 2260, "sha256": "bad0a9c746e2cf35581dd74063a91503f066b830850708129f994e16c1c4816d"}
+{"file": "slow.json", "bytes": 4014, "sha256": "f968aed62b3518fda5264f0e83cc54042751e1cc96f13d08be2fea3560e3e725"}
+{"file": "slow.py", "bytes": 2374, "sha256": "6e4ec1a465e80936d3016faa6b11016cbcdf40b44c97457ad82c82096b320cf9"}
+{"file": "tess.json", "bytes": 224239, "sha256": "4d39fcb8d7731c35246bdb22e5f5562bc6e3354bde0e5e4d2935a17a6a0bc402"}
+{"file": "ztf.json", "bytes": 84263, "sha256": "341b1365162705658dc513e1b85e4ea34006664cd2be4fa1e050f8eeee912641"}

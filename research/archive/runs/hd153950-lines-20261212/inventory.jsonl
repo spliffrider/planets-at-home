@@ -1,0 +1,268 @@
+{"file": "RESULTS.md", "bytes": 7930, "sha256": "3c69e2102bb43f9e435c95c831178f1479e91f4359877ba38865b79f0545385a"}
+{"file": "a-injected.json", "bytes": 30693, "sha256": "883ab137c19de8dbd9088ec9cf914ecaebb77a89a6641c6dee744468e01f2e5b"}
+{"file": "a-lines.json", "bytes": 7859615, "sha256": "50adad54c554ee33b59d3d341b9f5289c1de79a6c37aff5d8590a09bc007351c"}
+{"file": "a00.fits", "bytes": 5261760, "sha256": "54274c87dd849890e73cb4efd85bedcebdcd84122027cf741f94f69554b1d911"}
+{"file": "a00.json", "bytes": 294, "sha256": "8f68d61582067106284b1ed25e568b53f092eb02ac6497d07819e798147d0684", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:23.409973+00:00", "http": 200, "outcome": "response"}
+{"file": "a01.fits", "bytes": 5261760, "sha256": "a6487bc794c28a3da1ef377dc3c3eec8cdbdf4af2150292317f30dc056736d98"}
+{"file": "a01.json", "bytes": 294, "sha256": "f9b03a27f3d974deed0b58b9a2077e9c02b6c01b7bc2501ad69f26b490f8ed4c", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:24.415650+00:00", "http": 200, "outcome": "response"}
+{"file": "a02.fits", "bytes": 5261760, "sha256": "54e7bf5b9d575fd9a209c88b5356366dc96bb0a09f8564dabb4eed460d6e7264"}
+{"file": "a02.json", "bytes": 294, "sha256": "88d20e31f605dec8eecba84095431203564e68c097852d6b01ef123e14331ef9", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:25.476025+00:00", "http": 200, "outcome": "response"}
+{"file": "a03.fits", "bytes": 5261760, "sha256": "4455eb54268f79e8f3bfb7bdf2c4e57d10d4cef6a760a051767cc64c977c2403"}
+{"file": "a03.json", "bytes": 294, "sha256": "7323acbcfcb156ad5e6e48bfabf848a52d0b2f551ca83664e4c832fc59513707", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:27.566014+00:00", "http": 200, "outcome": "response"}
+{"file": "a04.fits", "bytes": 5261760, "sha256": "98a80e457374edd3f01e923030b1bd2f1e8fb2d5b4f2edf69afc416a17439844"}
+{"file": "a04.json", "bytes": 294, "sha256": "305bf01906b778e8940f286fd1afa0d258baf5923c37c40bce94e62df94ab10c", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:28.848081+00:00", "http": 200, "outcome": "response"}
+{"file": "a05.fits", "bytes": 5261760, "sha256": "be10130083bc450fd5bc89712ba8883140b4970b34115b21794893115e917f62"}
+{"file": "a05.json", "bytes": 294, "sha256": "a3d5895807dbcbc4da527a3666797808fbf8079a21bca5f8c383af826e1b8a86", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:29.759264+00:00", "http": 200, "outcome": "response"}
+{"file": "a06.fits", "bytes": 5261760, "sha256": "ec4e400e18d157973610fd6cba8bcc075f482cf6126cd5df50a3476cf998869e"}
+{"file": "a06.json", "bytes": 294, "sha256": "34fb86943eaaa072fd84428fb2cc0fd2ce37642afaeded2f7079c763597150a9", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:29.851102+00:00", "http": 200, "outcome": "response"}
+{"file": "a07.fits", "bytes": 5261760, "sha256": "32c1fcbb191bd11fcc0cd3c377e2bc2fc5bbadc09913dd996fe90cbca671b55a"}
+{"file": "a07.json", "bytes": 294, "sha256": "bfbfcfd67a929ff6a6b7b43e4796e10b3085cf771c3a017d46f05119da6d886f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:30.815289+00:00", "http": 200, "outcome": "response"}
+{"file": "a08.fits", "bytes": 5261760, "sha256": "28cd0e75a97cf42015c938a74551e3fbc5e51fa50c8c3f4c545763633f090032"}
+{"file": "a08.json", "bytes": 294, "sha256": "feae877854eac388fbedf31186f1f7221581706971876d1c7844a46733a7a736", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:30.891251+00:00", "http": 200, "outcome": "response"}
+{"file": "a09.fits", "bytes": 5261760, "sha256": "56cc3db719c264537069f0d4b155cfc65d3b652494a293dfbbec6b7a9d1090da"}
+{"file": "a09.json", "bytes": 294, "sha256": "e5d7b92fd3b0b6d0252ba73028bf7d22d980170b4138a437daf352ef312d8249", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:31.890267+00:00", "http": 200, "outcome": "response"}
+{"file": "a10.fits", "bytes": 5261760, "sha256": "c0053935070966f405fce70f9df9679b642161d20958daf56a58302985252309"}
+{"file": "a10.json", "bytes": 294, "sha256": "12b65c538b865713646ffe0f5c4f4361b0acb64b0c7ce63961e30604f4551b8d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:31.890666+00:00", "http": 200, "outcome": "response"}
+{"file": "a11.fits", "bytes": 5261760, "sha256": "e75c2b3a6cccdb2d1d8f3916af86164544397c5846ba9666cb47d8598336661f"}
+{"file": "a11.json", "bytes": 294, "sha256": "07919aea1f8a3f88e38da83519bbe00672f020fab295ab57b227764534af7dc1", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:32.927362+00:00", "http": 200, "outcome": "response"}
+{"file": "a12.fits", "bytes": 5261760, "sha256": "5fd2be9839dbd903c0beb5e70c3a7eb5aa1659483f6ca995bd4aeb1900111188"}
+{"file": "a12.json", "bytes": 294, "sha256": "64e69b5b766af05b46d35ee27ad80531ed45ccf07879b3aed0f3e33466c95175", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:34.070298+00:00", "http": 200, "outcome": "response"}
+{"file": "a13.fits", "bytes": 5261760, "sha256": "51e181f7c6e9fac49a59845c0b38bde167667709e463a6ff9fdcaa3a1846e737"}
+{"file": "a13.json", "bytes": 294, "sha256": "d0fcf075976153b76e0b3f3e010bb0d87bee791aecca7fc45e56f1cb889a1ce6", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:35.086312+00:00", "http": 200, "outcome": "response"}
+{"file": "a14.fits", "bytes": 5261760, "sha256": "daaf095614949918359155bf4cacb7bfed11cdeb84e1ab33af3def8d73415aa2"}
+{"file": "a14.json", "bytes": 294, "sha256": "e8542389df07ea8b0181ceb8d078482b3b458c9aeab5d550a6a3889b205a627b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:36.222731+00:00", "http": 200, "outcome": "response"}
+{"file": "a15.fits", "bytes": 5261760, "sha256": "bbe7df00b25bd5a1505f23e56321a7a9f92b22577f7663f2f23f4f9d66b53d3a"}
+{"file": "a15.json", "bytes": 294, "sha256": "1b20d16cb560ae5b0c44c7b6e1e1bc121f3b23b04f92281f4945248c480fee1d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:37.460572+00:00", "http": 200, "outcome": "response"}
+{"file": "a16.fits", "bytes": 5261760, "sha256": "cd81825a97da38596f2f6f989ebf39885adf2e6f8cc55a919d24633a07ae1ad1"}
+{"file": "a16.json", "bytes": 294, "sha256": "81cc933500818eba11dd2d2cba337000635356d38846b6fab78681ae24c4dfce", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:38.511169+00:00", "http": 200, "outcome": "response"}
+{"file": "a17.fits", "bytes": 5261760, "sha256": "bb621305d150075ee06b21ad34ca66bd3db5d64de63ee91071ce654df08da39d"}
+{"file": "a17.json", "bytes": 294, "sha256": "212486337a489828e82685cc4b7161230ab38a0570c759d7d232708226f1bfbd", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:39.277887+00:00", "http": 200, "outcome": "response"}
+{"file": "a18.fits", "bytes": 5261760, "sha256": "49734abbc132bf98524c52975b9b85f15ea17bcc6ed6d7e1acaf4b03e342cddf"}
+{"file": "a18.json", "bytes": 294, "sha256": "302a378d9af277ff03e6f7f30e65f747cf2384050d1a33f496ef20dd051118c4", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:39.488357+00:00", "http": 200, "outcome": "response"}
+{"file": "a19.fits", "bytes": 5261760, "sha256": "6cfb1b18eb9181c15a21b7d8f98e444e91e3996442db51f5418602f262c80070"}
+{"file": "a19.json", "bytes": 294, "sha256": "8f5d2dfae928b807a451ab36bb31a3e0940ca15997a017e7d31bbe80901532d1", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:41.437976+00:00", "http": 200, "outcome": "response"}
+{"file": "a20.fits", "bytes": 5261760, "sha256": "d900fef272edde99fe569f96bc113da1df2b63fb4482aec8984a9c88c7acc438"}
+{"file": "a20.json", "bytes": 294, "sha256": "19435bd201853ff94af4b8703a907b97c94d3843fb1cff9e9f5292b0469a9e6e", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:41.540263+00:00", "http": 200, "outcome": "response"}
+{"file": "a21.fits", "bytes": 5261760, "sha256": "65dab9936d1d5d5081492ae90cd72f80b198e859d96868c7bc83446ff8037537"}
+{"file": "a21.json", "bytes": 294, "sha256": "fdc585783dc7f42e09b927586d2cb880bb5812c884778bb7a10caa25e29de2ba", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:42.717980+00:00", "http": 200, "outcome": "response"}
+{"file": "a22.fits", "bytes": 5261760, "sha256": "e515521d7439ecfdc68d37e6d0b338721f30efb7c19475aa60415834f6cab5be"}
+{"file": "a22.json", "bytes": 294, "sha256": "a219a856afce7de16bd88658323c062033ece9e8f5cb5f62c6bc85efaf3d898d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:42.997431+00:00", "http": 200, "outcome": "response"}
+{"file": "a23.fits", "bytes": 5261760, "sha256": "d64f5392d102d796bd3d9c545527582d4172dd6e73329d2a8d0eca0e6bf96088"}
+{"file": "a23.json", "bytes": 294, "sha256": "db08678b5843789bfad4ab0dea2208b55e8903ab1de6fa3bd92b3f95e643246a", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:43.803499+00:00", "http": 200, "outcome": "response"}
+{"file": "a24.fits", "bytes": 5261760, "sha256": "717e2feb3d82ce20ddac8168a0949781bd47f3002242fc25f0164d2699efbf17"}
+{"file": "a24.json", "bytes": 294, "sha256": "8f55ee94eefeb79a2eda22b87d682e71b1fe43b2639620a806cdb32af7889b2b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:44.162860+00:00", "http": 200, "outcome": "response"}
+{"file": "a25.fits", "bytes": 5261760, "sha256": "521909328459b9ede224f0f832efcc41833000848f0240c80107f18296a5a98f"}
+{"file": "a25.json", "bytes": 294, "sha256": "7d0e739d8dc3528ac751ee424c8d1360b688f7dc795d96a421a204d6f04104c6", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:45.247230+00:00", "http": 200, "outcome": "response"}
+{"file": "a26.fits", "bytes": 5261760, "sha256": "6f0523ee78450737c6e1fb2fc879c6eda176ca3faba2859a8c50d6ab328c0307"}
+{"file": "a26.json", "bytes": 294, "sha256": "4c12bcdcafffbd9262b1e292e10c6a7a2130642712601b6c026949c247633add", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:45.446870+00:00", "http": 200, "outcome": "response"}
+{"file": "a27.fits", "bytes": 5261760, "sha256": "202f31b9688acc13b787848f91b0a8db85bd2a5373f1b6571c3145b1c257a4d9"}
+{"file": "a27.json", "bytes": 294, "sha256": "06cbf0a8fe5fae42ae3004d43c751f2f8b6cfe87cb450f5972c8af6b2d8ec37a", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:45.703908+00:00", "http": 200, "outcome": "response"}
+{"file": "a28.fits", "bytes": 5261760, "sha256": "fb49afbed25713c969c4a8f545e6da42979aef9475703c9af764a4af45a09b20"}
+{"file": "a28.json", "bytes": 294, "sha256": "bb631aa3a95a42efeddb90d6730848a3607fb77e5ca7e221ae42665d9affa0d0", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:46.275957+00:00", "http": 200, "outcome": "response"}
+{"file": "a29.fits", "bytes": 5261760, "sha256": "ce8af917a9ab73056d1196e57c81e75550b59f4b5ede86d18b746fcc0b14fe1a"}
+{"file": "a29.json", "bytes": 294, "sha256": "137e9f2cf90aedda47038e48c8ccc1c5a1d7719dec31710fd26f9ac707e80711", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:46.726720+00:00", "http": 200, "outcome": "response"}
+{"file": "a30.fits", "bytes": 5261760, "sha256": "c8c6f73337eec8f11b75cdb42616aeaf49e2473193a92537fd69b1a3a364d586"}
+{"file": "a30.json", "bytes": 294, "sha256": "17ec02c2b36a9b0168aa2cd25f768decf2c2521eab6f3586ca08397485930e85", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:47.542710+00:00", "http": 200, "outcome": "response"}
+{"file": "a31.fits", "bytes": 5261760, "sha256": "d59098bbb1090ecb1e0995c273453556a6097ac07c6b32a2a08e904aa709b7f9"}
+{"file": "a31.json", "bytes": 294, "sha256": "d8db00d7fdea403e93f24935803faae9d38330d88ec8d7c8474d44824dae841f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:47.575772+00:00", "http": 200, "outcome": "response"}
+{"file": "a32.fits", "bytes": 5261760, "sha256": "f4fae17b3aeb8f927525be636a52e24925627123daf2d72bd51e9281b679c12e"}
+{"file": "a32.json", "bytes": 294, "sha256": "38246ecfe985082b3eee463611c6f27f395b8092e604c52a501891bf24e54ff9", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:47.870934+00:00", "http": 200, "outcome": "response"}
+{"file": "a33.fits", "bytes": 5261760, "sha256": "e900adc9be2457b86c7fadb023ac23bfbaabe84e6949a266b5042245d38d819b"}
+{"file": "a33.json", "bytes": 294, "sha256": "181f688c022302325089acc3f49c93cc90a608ccc1ca047642293ca7da77b1c1", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:48.619511+00:00", "http": 200, "outcome": "response"}
+{"file": "a34.fits", "bytes": 5261760, "sha256": "7b5c94cab3634718d425a0da96475f887b80b384e2d5062d6db3e68cc8e1266c"}
+{"file": "a34.json", "bytes": 294, "sha256": "92aec1ef4787b7f45cbfed922473b0e8b28440ad82dc0ae47c21b29507013fe0", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:48.915039+00:00", "http": 200, "outcome": "response"}
+{"file": "a35.fits", "bytes": 5261760, "sha256": "72365de28906281d1d21bbf9374682e76068c6904459607e971390a5b70a4df3"}
+{"file": "a35.json", "bytes": 294, "sha256": "6be53287f61b784e5aa97c86af8ae08b54ca0782c64a5b9353afccb028ac5f98", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:49.710032+00:00", "http": 200, "outcome": "response"}
+{"file": "a36.fits", "bytes": 5261760, "sha256": "c369309ad6f33e040c0b604078b73b44c32ee8790d5896784e8a453917dd2abe"}
+{"file": "a36.json", "bytes": 294, "sha256": "12a8bbc30f3259ad65ed00b03c769ddc9108fa7433f04163071b40f26dc37b8d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:49.785062+00:00", "http": 200, "outcome": "response"}
+{"file": "a37.fits", "bytes": 5261760, "sha256": "9ac203f7b268053c8c404e2626d426514afb50da37a2110c3ac11a03acb8c947"}
+{"file": "a37.json", "bytes": 294, "sha256": "dee5e73c932427fcaeb08cff30f072809a0ae1e9d515b065b8f88b826686ce2a", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:50.382920+00:00", "http": 200, "outcome": "response"}
+{"file": "a38.fits", "bytes": 5261760, "sha256": "cf7a912f9cbe9daf777362d303b5776d14e84badcb834eb6c1adb8b6fa2e847e"}
+{"file": "a38.json", "bytes": 294, "sha256": "ed367f770b55164a915a4c2b659f21b0d781a43574da79fbc29243251be5915d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:50.899970+00:00", "http": 200, "outcome": "response"}
+{"file": "a39.fits", "bytes": 5261760, "sha256": "10ca7c93aef249cb63637397fd40867b93ea2a924bfdbc3117e875829495fcd4"}
+{"file": "a39.json", "bytes": 294, "sha256": "f27d5ee8b5ad48a4d8a0f12d8493210417c1f307591f7d487b8e03ff423fff57", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:51.233046+00:00", "http": 200, "outcome": "response"}
+{"file": "a40.fits", "bytes": 5261760, "sha256": "e0e703dce3572d3aa206e8771f29db30faebe75f3bbfb5accac14b2f4974ef74"}
+{"file": "a40.json", "bytes": 294, "sha256": "c24b5765f70fd7fd9ce8450f4a3075414396278162ceceb9436a6c7ca4273712", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:51.379221+00:00", "http": 200, "outcome": "response"}
+{"file": "a41.fits", "bytes": 5261760, "sha256": "5802f70edefbf299dd9a3b988049812bfb707d29da951ca32734fd9f65386f4d"}
+{"file": "a41.json", "bytes": 294, "sha256": "64a7ca1cca819485d8d00ca9310dd4fda7518e64ceb35ad918b4b910eeda7ef8", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:52.155873+00:00", "http": 200, "outcome": "response"}
+{"file": "a42.fits", "bytes": 5261760, "sha256": "f9172f95424e78ac106ceee1a9d1940cd4a1915323145ec42078116aa6ad07ff"}
+{"file": "a42.json", "bytes": 294, "sha256": "d1ae4709d321712bfc3714827b104a29e90f74dbdd99e36ed0a36f7ac417dca9", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:52.694272+00:00", "http": 200, "outcome": "response"}
+{"file": "a43.fits", "bytes": 5261760, "sha256": "58e48dfbeb6c17ec81b7d40f151c5a86d399695cc68a9ae8731885458669d814"}
+{"file": "a43.json", "bytes": 294, "sha256": "0d94834b00e6ca7a0beeff53599669b9fae3fe2b3584e6c427161ab4db78f702", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:53.341770+00:00", "http": 200, "outcome": "response"}
+{"file": "a44.fits", "bytes": 5261760, "sha256": "08373ebaece8242e8b954f814cbb98d95008c15d9900da8eb9828011fe603bb2"}
+{"file": "a44.json", "bytes": 294, "sha256": "3c3d9a50a36ec4e23abbfb9753506aa90d470669ceed940d7400ce485a2a84ea", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:53.427150+00:00", "http": 200, "outcome": "response"}
+{"file": "a45.fits", "bytes": 5261760, "sha256": "1423665ce87ff60c7573f7c71eb5d277d3b8e77a3e2c07112095e9a6482f80a2"}
+{"file": "a45.json", "bytes": 294, "sha256": "506b0abf697523d399b53015ad1fd5ca21550c60ea768f20428b2454ccd3d858", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:53.893220+00:00", "http": 200, "outcome": "response"}
+{"file": "a46.fits", "bytes": 5261760, "sha256": "dd4588939d3d7b3f075cc1e9d8edc6bc8fe7190ce576138bd24edf95a001ebf7"}
+{"file": "a46.json", "bytes": 294, "sha256": "e664f4c506835944b71cea2d252a9ea9a55ef41d0b5833e8dc822cafeee72284", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:54.346182+00:00", "http": 200, "outcome": "response"}
+{"file": "a47.fits", "bytes": 5261760, "sha256": "d7f63c6103ba026ec00fda1998b2f9ea33c6128759672e1c6f7dc86bada8e33b"}
+{"file": "a47.json", "bytes": 294, "sha256": "6c9910297a1305d910319ae55f7c2fc68cdc7f4c355f92ce1fdd8ba680b4af87", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:54.690676+00:00", "http": 200, "outcome": "response"}
+{"file": "a48.fits", "bytes": 5261760, "sha256": "6a112f9c57ac72626c4f5a297764846aaa07c5e9b8e898aeecf8cdd0af2b6376"}
+{"file": "a48.json", "bytes": 294, "sha256": "73cf1d9098814a4181d373de26462bc67ce9912939e3e460a82dc67b30be9077", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:54.914464+00:00", "http": 200, "outcome": "response"}
+{"file": "a49.fits", "bytes": 5261760, "sha256": "3c26736b14b58f255f245785d2f3eda5fc15f431f23f5f11e9313674c6b9885d"}
+{"file": "a49.json", "bytes": 294, "sha256": "12ab446c12d3d62c6703d8e1762ea3da7106df3825842d1e7433fa45859ca67b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:55.551852+00:00", "http": 200, "outcome": "response"}
+{"file": "a50.fits", "bytes": 5261760, "sha256": "7288bd0f2346efb2e2647436452f10457b8fd272958da399d13372c829d27a97"}
+{"file": "a50.json", "bytes": 294, "sha256": "a05e28c4e451359d0f2562ca1b95e7c89bdb9ba14f364ae4a939775b41a9da13", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.342400+00:00", "http": 200, "outcome": "response"}
+{"file": "a51.fits", "bytes": 5261760, "sha256": "3f9b6b710c16f442b90870b2a94c95f029fab46fadb7c4b4035e37df8d9cb338"}
+{"file": "a51.json", "bytes": 294, "sha256": "9ad9d1ebf0303545554db2e046b286afae2412630974f26438f5f7fa19542865", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.507805+00:00", "http": 200, "outcome": "response"}
+{"file": "a52.fits", "bytes": 5261760, "sha256": "7174b2eca067285cad01de2de2a35ac899467a78af69d950d17993faf32b173b"}
+{"file": "a52.json", "bytes": 294, "sha256": "0ac2a54e1ffa415bee8add3c9ef54452dd529934599277addd7d89e3c353b7c8", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.610543+00:00", "http": 200, "outcome": "response"}
+{"file": "a53.fits", "bytes": 5261760, "sha256": "95a00f74a94c7fff984a1b43d43576194746bd7aa4f12efb4965ec5c1a6ae8d6"}
+{"file": "a53.json", "bytes": 294, "sha256": "bdf3de0dde342c98605bd05f267a0d9682e354e3952efbb532741d904824ad6e", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:57.590408+00:00", "http": 200, "outcome": "response"}
+{"file": "a54.fits", "bytes": 5261760, "sha256": "4cc269a5ec9f0b8080d1bf40c667a5b20855f95888720c59e2ac99c527b5345e"}
+{"file": "a54.json", "bytes": 294, "sha256": "b83aa47ffd0ffef0c334aa56c575f2f0f75120aac68f9da49726b2d5d5b13068", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:58.800994+00:00", "http": 200, "outcome": "response"}
+{"file": "a55.fits", "bytes": 5261760, "sha256": "5c054d48259690a193105921c9f7bd64dea4b3ee557bc25a5a03e31a7602cc9b"}
+{"file": "a55.json", "bytes": 294, "sha256": "8eccbc14fa71a67e3d9eb674205fe4e6d5b3fc8dd7c8fa45e983359bc8dcb71d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:00.499437+00:00", "http": 200, "outcome": "response"}
+{"file": "a56.fits", "bytes": 5261760, "sha256": "392975ff3bf1fff80c6ef9d362958d85f7cf79d4524a3d5728007f0fba7a7d19"}
+{"file": "a56.json", "bytes": 294, "sha256": "09210339c777eb40ab29db9beb61b79bdb019e8fe53cc5012d3eea5dceadc10f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:00.893443+00:00", "http": 200, "outcome": "response"}
+{"file": "a57.fits", "bytes": 5261760, "sha256": "96cd31173671b7687fd8834fc728eecbf2c2a3423d3f33858ecc3f2cd0c9bfee"}
+{"file": "a57.json", "bytes": 294, "sha256": "9a7e48045087edd6cd82d27ab0c4d8a33d8677482f68249e9bedd942f26d529b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:01.714394+00:00", "http": 200, "outcome": "response"}
+{"file": "a58.fits", "bytes": 5261760, "sha256": "e39c2dc535c8c22402fc352ca4d1d619c5c42ff19cc9f11387c5f542d304ce09"}
+{"file": "a58.json", "bytes": 294, "sha256": "6ebbec6be51768ad0f735ddd96f9b6216cda8a28075b115a9ce106a05c7e3da3", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:02.248408+00:00", "http": 200, "outcome": "response"}
+{"file": "a59.fits", "bytes": 5264640, "sha256": "db469a307bc2067065ef2542178bf9c9d65fd450158256db5afc3f09a09eca5c"}
+{"file": "a59.json", "bytes": 294, "sha256": "3a304d98af746bf2a879e74d98c9ea19326e4bf8542dc6068f6a62bc1c95bfde", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:02.408160+00:00", "http": 200, "outcome": "response"}
+{"file": "a60.fits", "bytes": 5264640, "sha256": "c1ecaaf57c15c82e2a0a8275fd198cdb2fdf308a84c892e34d3797c452bca23e"}
+{"file": "a60.json", "bytes": 294, "sha256": "a2a72c3ee5e38df21f026bae9552122633c7cf386baa0b9e9112983c5b9502ea", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:02.727431+00:00", "http": 200, "outcome": "response"}
+{"file": "a61.fits", "bytes": 5264640, "sha256": "384b46856b290f7cc22dd37177917f14a1c1c4aa5c12058d19cde3ffac740c80"}
+{"file": "a61.json", "bytes": 294, "sha256": "4cb2117928568198c5a71c495fc36dfe64b214dc4dcc8aa996b61e38232d9d74", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:03.225886+00:00", "http": 200, "outcome": "response"}
+{"file": "a62.fits", "bytes": 5264640, "sha256": "361883587c5c063dc1ed107261ceb722b74e571ec76fe7e5e1077e8de95913a4"}
+{"file": "a62.json", "bytes": 294, "sha256": "34ff1a245d97c20f4346bf2873ac0087b9aef03e3bc3d46b295892a8be14917d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:03.631641+00:00", "http": 200, "outcome": "response"}
+{"file": "e-index.json", "bytes": 14640, "sha256": "9dbf070948ee55ddd300b8f95aa201056e9eced94b2a67e878522402d09b6147"}
+{"file": "e-injected.json", "bytes": 13807, "sha256": "4f8a472a9583721a3ca5fad8ea1399cf76dd68cffeb13233871cb274b9f13c9e"}
+{"file": "e-lines.json", "bytes": 3555907, "sha256": "95bca7323fca7e3767cba51959d388750da87cbaefa3c0bfc77f1d23a924ca56"}
+{"file": "e00.json", "bytes": 338, "sha256": "fbac6569f96d606eca0178e62a4c0d91e55636627216799d9bd31f154c46fac1", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:03.512254+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e01.json", "bytes": 338, "sha256": "23424e6dce725596ba790c9037d1b95a2a262320564a16ab99596124b61f9e45", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:03.512555+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e02.json", "bytes": 338, "sha256": "85b1f0cecf5f064f4423727b8d4b86df0c17d3bb88e48a9c73c0527089a77d44", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:03.513080+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e03.json", "bytes": 338, "sha256": "7952b5a95f6d054304d2747be994fbf938aaa38a840cb22451d717cddb8ff102", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:05.989887+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e04.json", "bytes": 338, "sha256": "b433c2596dc8e4e9dd1e5e3bf404c53e7c3ce524c7cbd565306e3d9f4c02f7db", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:07.888831+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e05.json", "bytes": 338, "sha256": "0465d45ab9cf7873f0a91e051c99ff7e7068ac4acafee90f5fa05b1aee466c26", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:08.792858+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e06.json", "bytes": 338, "sha256": "5c36b33fca381266b4c28ac17799ba28e3ed1e08f5003e7cdfb39a2216f0968f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:09.331263+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e07.json", "bytes": 338, "sha256": "f6dc0c89122445c0b7b4dcea4f9238c8849d489c9353b54898f9590f11155b2d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:10.081967+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e08.json", "bytes": 338, "sha256": "f1d165b37dd745a32c8a0806ef5d5222d9d2279101a63e49ab46a4a4fffd5c77", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:10.681001+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e09.json", "bytes": 338, "sha256": "574a991b6e64e08c6864b4c8d6c03f5d6184436e19af829a82ff6ec69f8cb814", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:12.088207+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e10.json", "bytes": 338, "sha256": "5edd2b9a1d765b003af0f73f67e08a6f76f3bd60d405dfe63f524dcb9c901df0", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:13.086496+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e11.json", "bytes": 338, "sha256": "8df50cc454bd1d602e72c813fa080e96919f1f07ceb30e576566ee828e795e70", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:13.881481+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e12.json", "bytes": 338, "sha256": "e5de2c79d973edc8b1079c0c1a9641a6dfd33d1a583eb96f84046d380e3e0bc8", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:15.213868+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e13.json", "bytes": 338, "sha256": "84fe91b621a550649c79ccd0fc36eed50c4ef607ea7b9f0f06e4b28ee4767c9c", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:17.260487+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e14.json", "bytes": 338, "sha256": "87d93fdb4ab0a22cc1028c41210a540931f5c648da0b25b0fd2ecf97e445cf0d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:20.745629+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e15.json", "bytes": 338, "sha256": "fbd16f1161c36a873f1da58dd964642c631ab5e462c3b1132e731a9a0a722f24", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:22.035464+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e16.json", "bytes": 338, "sha256": "8fe10f8e2bae84d6a3621d10425617fa330bd4747192cd5501287931ba803737", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:24.707433+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e17.json", "bytes": 338, "sha256": "83b2f2f54432bf9d843ee4e0fad96d54fb7ea37265b72a21ff08a71b2a8ec8c6", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:24.940824+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e18.json", "bytes": 338, "sha256": "9cccd17501ee771651050859a4201dfec5cacf8462fe9c8985b3494f85d9919c", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:26.379166+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e19.json", "bytes": 338, "sha256": "1fc6b0337db0057839d567435a1aaa046f71b95aef35383b95547a5b1aaabd7b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:26.714651+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e20.json", "bytes": 338, "sha256": "84f61aded2570c40a3df940d3d79e5d7075cbb0410c23937a8145dd88030d616", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:29.199023+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e21.json", "bytes": 338, "sha256": "c27950489f6850001a80f6f3c05cae2e61f097c51dce3bc7537bf5d67586ab6e", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:29.300394+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e22.json", "bytes": 338, "sha256": "3edfaaff42bda224349eb6d6cf88b436a8e8c5415437fd29e24607081dce7cf2", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:30.962806+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e23.json", "bytes": 338, "sha256": "a03f5d88aef7ee5fc34adf810013e8ac45484c70c5da838749675d4d69935b9a", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:31.158350+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e24.json", "bytes": 338, "sha256": "eaa1756983a6ff85fcaa69098bcc75df4bd981810169b44f89eec2edac6afe24", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:32.440186+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "e25.json", "bytes": 338, "sha256": "dccd31a352c88a30369cb0f9ddd72e2957f169838b17036edd87688ef1c7e4b8", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:34.843322+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "eh-index.json", "bytes": 6129, "sha256": "f639b88e575f4ae47f77b68283f161a5395c43312867cc95489e5bdf78dd2d6f"}
+{"file": "eha-index.json", "bytes": 36419, "sha256": "b47894a9b490a5c895ba81368503760c000faad39ccbe68dbcede76bb195eaaa"}
+{"file": "extended-e19.fits", "bytes": 58668480, "sha256": "973e43bb97ab952385ebfcd0347e57046e9ba9d3c1677d8850db0622abdab071"}
+{"file": "extended-e19.json", "bytes": 295, "sha256": "d2655c891ed4a0f6a6f235df7678ee3cf7d535f74d40fc76355186fa19eeba95", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.397006+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e20.fits", "bytes": 58668480, "sha256": "10a919ebbf9d895ecfda3fe4605404f0e4fe0ec0ee0da792b62cc90f39482536"}
+{"file": "extended-e20.json", "bytes": 295, "sha256": "59bbd219bd86fc17e4f8f57fd06aa83446a044ff3f55b56879f8bbb43248ab90", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.397077+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e21.fits", "bytes": 58668480, "sha256": "48ae9a8daf597a9403ac5f23e7a98bbe8b70e750648fa7f428e5c82c05fc89f5"}
+{"file": "extended-e21.json", "bytes": 295, "sha256": "cc3f0a161c8027a013f2f8115f340d77523941e65bb262b78b39b62bf4083613", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:56.424926+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e22.fits", "bytes": 58668480, "sha256": "7cc579c264a9f7cc8042767052173084daf9f66ab12647a42987c976b24a157b"}
+{"file": "extended-e22.json", "bytes": 295, "sha256": "6ed66fc8d81ef41916db11dd1879ee802bac2b9f47c25d98e17b5142f19c782d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:00.077567+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e23.fits", "bytes": 58668480, "sha256": "5a6cab2f65c072c8197f7a26d242e47e8c310d42a06d9fd3392995b5a2fb2fc0"}
+{"file": "extended-e23.json", "bytes": 295, "sha256": "5da6a63035be3f30474919538a36e9772155d6e2808bc819c7d95e08ebbc9416", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:00.375702+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e24.fits", "bytes": 58668480, "sha256": "927c80f731b915b34c5d47b7004020279fcbc5e5bb15ab8ec907c8168751bd65"}
+{"file": "extended-e24.json", "bytes": 295, "sha256": "f508fa40ae7151d658a6b184f47be7103cc857b841d47075432d56f4c72a7c8f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:02.122925+00:00", "http": 200, "outcome": "response"}
+{"file": "extended-e25.fits", "bytes": 58668480, "sha256": "4a4e7b96b6902fea15bfd6fb8f8078fe510f150cf06e0e9745276e587942a25f"}
+{"file": "extended-e25.json", "bytes": 295, "sha256": "987ee8648ab449748ebb016011002d11af67211e1fefca2250658f3043a5b231", "host": "dataportal.eso.org", "utc": "2026-12-11T23:27:04.902811+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e00.fits", "bytes": 37382400, "sha256": "dba74d199499b19e936dfdfcfaa72baad636d2778ba452ebaa3f556e2b197f30"}
+{"file": "full-e00.json", "bytes": 295, "sha256": "0fe950ae364565d56aefb0aec99c26b6d0d18b16908b75711abdba8967e981be", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:55.463835+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e01.fits", "bytes": 37382400, "sha256": "f50719b404d41c2ca928cc981b2f99980c65f8730c96f9ef0a71fbcbf58a1b39"}
+{"file": "full-e01.json", "bytes": 295, "sha256": "5164cba748e09b5cc4a6b191f74406d4754f1c5090f8ac1a4a78f4cee2f7f16d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:55.464049+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e02.fits", "bytes": 37382400, "sha256": "4e9544b8fbdb7c1811776de2fd258e02e83c6bf6d1ef86364fc3f55c9254d00c"}
+{"file": "full-e02.json", "bytes": 295, "sha256": "c87c68da9098d5ef88ff64333506b2cd2ba525c10b4c6ce3811dd7253bb5839a", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:55.464168+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e03.fits", "bytes": 37382400, "sha256": "2fe8ffc5010f94b53e3adcfb18695e826f8122355978e9e434f7b4869a115e21"}
+{"file": "full-e03.json", "bytes": 295, "sha256": "f3916d4ef9db59c42bef194fc3b799e988405b9986be01e0d9253f2196421440", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:57.303917+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e04.fits", "bytes": 37382400, "sha256": "7bd3058eecf8bcf7aacd041bdcfc7c4c27e46e23c134e5748c13f9e001cc40b9"}
+{"file": "full-e04.json", "bytes": 295, "sha256": "bf24e3060aa3e70b2dff4918a66435885b0700322081837b49e34e1654aa4c61", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:57.936320+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e05.fits", "bytes": 37382400, "sha256": "f94de948ab6ecd303725b3f846f7551c269d4b56fe6eabdf3a711aa0316bcdb9"}
+{"file": "full-e05.json", "bytes": 295, "sha256": "1e5223a577ccfb85c2a1f0b2992625c88a4bc3e296451ea767870229fd6591dc", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:00.218590+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e06.fits", "bytes": 37382400, "sha256": "f350bfb744d2f2c83552baaae85bf699b5dca8c6aee267b2a1e0a04cbffd7ca8"}
+{"file": "full-e06.json", "bytes": 295, "sha256": "0abed092b0d0688afdfb30837f8f809abbdf5aa7a29a1330926f92ede83c5db6", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:01.557187+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e07.fits", "bytes": 37382400, "sha256": "97434179f82d9daf4067a31c9b9a78ed87182bf85d452b6e8ea245a4162a2b60"}
+{"file": "full-e07.json", "bytes": 295, "sha256": "80ee827ddb200999168999febee9161650642cc4e876ab2cec8476041ab75bde", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:01.598064+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e08.fits", "bytes": 37382400, "sha256": "ba16886fae6ed0343c294bf322bf5163062fbc11b17b14390413edd4d1d45c67"}
+{"file": "full-e08.json", "bytes": 295, "sha256": "419743f7ad2a9a5dea9a02ee6eb19a2f3a91962837196bed6b2e9f2abae3fbfa", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:03.132146+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e09.fits", "bytes": 37382400, "sha256": "c562671b44a2f29be42741c02376de6efd205960418fa932abb158fa995dc483"}
+{"file": "full-e09.json", "bytes": 295, "sha256": "f0f4e8c7db2d4450bb0b127b3e4062eff9692cc84a17f0e63e19bd8ada42a309", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:04.216890+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e10.fits", "bytes": 37382400, "sha256": "8064420d46fac1c801dde0bce15537a5d316d73d7c0d4c98427f923627ee8a2c"}
+{"file": "full-e10.json", "bytes": 295, "sha256": "c20626a891910fc04c019c5060b83a714395f4a9dc6348e65d51b86751124856", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:04.399690+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e11.fits", "bytes": 37382400, "sha256": "da6a4e3d09a496b9185675f957efef5403e483eeedf55e5ee3031288f3f732db"}
+{"file": "full-e11.json", "bytes": 295, "sha256": "218bedf5e8d3ff412f31e2bb6e8caed8d2f2c5f98129682cf2aa840391de9f56", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:04.544728+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e12.fits", "bytes": 37382400, "sha256": "f30bfab4644aaf48abfa1c0f8e2fe3d803cf7a448ac2b70b3367fa26a819ec3e"}
+{"file": "full-e12.json", "bytes": 295, "sha256": "6c44b8b8f84978605c16cd6513ed48f869d63191ee40dcabcea7d1344cfd5170", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:06.160822+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e13.fits", "bytes": 37382400, "sha256": "71eb1b39781c231ec73485e2e34461d1d4e0818bc4461983b0b95915c269de99"}
+{"file": "full-e13.json", "bytes": 295, "sha256": "988f847c18b1c9b73bda50f09c590b96fdf6000186db99bc61c1f8f3c0d8a57f", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:06.328430+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e14.fits", "bytes": 37382400, "sha256": "43b34ee55a71399af5edf37d0f7c3033c8270b12ebaf83220f19186923ba3e5f"}
+{"file": "full-e14.json", "bytes": 295, "sha256": "a35e5f0a5db825dcecd32eee8c09364c8755a7f5fb62153d34cb633c351fba65", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:07.886911+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e15.fits", "bytes": 37385280, "sha256": "77ed61d9ee57d1d9c83abdc9eb1df1bb523110903337fb1b080a3eb43c8c34c0"}
+{"file": "full-e15.json", "bytes": 295, "sha256": "8585c1703aa134f498f61591760020295d09be0e513c92989af3cede000bf804", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:09.238437+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e16.fits", "bytes": 37385280, "sha256": "d7fb07d5f91a52629332782c6a88cc19e2427660e3a3fb62968f676fc3973dfa"}
+{"file": "full-e16.json", "bytes": 295, "sha256": "a6323e841b567b5b10c7c10827660beac351e2e4dff5189b6b152c275e7bf0e9", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:09.330342+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e17.fits", "bytes": 37385280, "sha256": "063e5b848cbe5e6a1ffbd6af39e4d19f198f08394cd7d6f4208a1414424fe3b6"}
+{"file": "full-e17.json", "bytes": 295, "sha256": "abbfecc6ad0edf2d79843e8791e9c804fbbd308721d91476366d17e3b67e754e", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:10.765434+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e18.fits", "bytes": 37385280, "sha256": "00359b4355809ba8473ae34bd03bc3aa9c46f67c406cefcfe8557ee71a5b7e59"}
+{"file": "full-e18.json", "bytes": 295, "sha256": "e71927a9fad84872a1957a51fab285271450bcc7330b771ee7257dd5ebea9593", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:12.343696+00:00", "http": 200, "outcome": "response"}
+{"file": "full-e19.json", "bytes": 338, "sha256": "b783425f7637ae7cadaed5da12eab019f33db4eb1a767ed69d8422b953672b02", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:12.861975+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e20.json", "bytes": 338, "sha256": "5f06a986f54f4103106c50d82456542ae39cf245d0230c6bdc3ef24136813dc4", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:15.221165+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e21.json", "bytes": 338, "sha256": "3924dea1b2c423453306cca7a689722e75f59d127595f800aea13d5ac149f273", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:15.470499+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e22.json", "bytes": 338, "sha256": "0b9e2c9eb2c47ecad6e3380acc831a265ae839069c4ab5ea4c63ce493cdc38cd", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:17.525739+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e23.json", "bytes": 338, "sha256": "7d2c6f4e2369a5464e87c0ebd1e9258da2823bbeba0b024b2ed1c222cf8b1a61", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:17.741880+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e24.json", "bytes": 338, "sha256": "c0c8c8b55756c6bd83e177d411d210fb4b2593cd0dc298307166157d54a0b801", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:19.094872+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "full-e25.json", "bytes": 338, "sha256": "6df0936747074036396b538e76fdb42c9ed363543147b533125f21e7bbfcd3e1", "host": "dataportal.eso.org", "utc": "2026-12-11T23:26:21.070041+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "groups.json", "bytes": 178455, "sha256": "3cd73ba0ba1f58413fb6b0cd7a9fbc4431dd96b64cdafce83fe8eecfda9e5e0a"}
+{"file": "h-injected.json", "bytes": 11440, "sha256": "845a42643d00cb0ad5e6ec633a1c5d41afd6bd1c3f459507316fd6aa32dca06b"}
+{"file": "h-lines.json", "bytes": 2774005, "sha256": "1adea53f0ee09c8c835d1bcb7172ce94966ad41d06c8b123ea28fe84ddf47a3d"}
+{"file": "h00.fits", "bytes": 5261760, "sha256": "59ff5395b6c74fcaf5bff0c9f4323264bbb373e9402658b7bcd831e8343cceec"}
+{"file": "h00.json", "bytes": 294, "sha256": "9314642f582feea04d5d60c274254b8626668941850f01e5a5ae14fdd2a5dd1d", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:36.706072+00:00", "http": 200, "outcome": "response"}
+{"file": "h01.fits", "bytes": 5261760, "sha256": "56b5c45e04d447d3fee4fc89accf88009833c07ae6d85ce021f524fee1ad5cbb"}
+{"file": "h01.json", "bytes": 294, "sha256": "320f0ff8bcc6d433d74c790cb4a02c548088803ccb58080787cb5a3f694d5d98", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:38.258639+00:00", "http": 200, "outcome": "response"}
+{"file": "h02.fits", "bytes": 5261760, "sha256": "8056cb9c22b2053226cefebab101bffb993be6c281e91e908bbe421db7781c08"}
+{"file": "h02.json", "bytes": 294, "sha256": "9ce615826905bfc6f97a7289163e5bed50a16f6c6f8c8f2890e95dc914e9ba29", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:39.085389+00:00", "http": 200, "outcome": "response"}
+{"file": "h03.fits", "bytes": 5261760, "sha256": "3581886cc92a5d207b693f2db2194329a231028d237a21b32b28b213c4ebce4a"}
+{"file": "h03.json", "bytes": 294, "sha256": "af1639d5909101752131aad924cb98de4bb4141ecbf88d00b1ea4080b71f8040", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:39.509565+00:00", "http": 200, "outcome": "response"}
+{"file": "h04.fits", "bytes": 5261760, "sha256": "578d093c0439f9c440cb3dac7c87d9604f1e62f145e0cd66fdbe9d2a1f223b6d"}
+{"file": "h04.json", "bytes": 294, "sha256": "f072c51d3afb0457987734ab2bcccd4d217c507e5dc19967e09cc7a323fd82f4", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:40.445077+00:00", "http": 200, "outcome": "response"}
+{"file": "h05.fits", "bytes": 5261760, "sha256": "50a9cde0ca75fbca49333d6f9807b42883f9fe35b9b26b1b012b17700df31a61"}
+{"file": "h05.json", "bytes": 294, "sha256": "2364b2ab6abb58f5de668f1000757e254a5607f93cb7ad20afd90ea452668b01", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:41.606965+00:00", "http": 200, "outcome": "response"}
+{"file": "h06.fits", "bytes": 5261760, "sha256": "6d71a3b50cef828094543d64fd08170097ca292e89672309430ae848286fa1ee"}
+{"file": "h06.json", "bytes": 294, "sha256": "fde22e50aa4bb02af2ff4283ecb9c736c7270d81ac713493b78b2131adffc37b", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:42.301250+00:00", "http": 200, "outcome": "response"}
+{"file": "h07.fits", "bytes": 5261760, "sha256": "a33638c8b5b6f62846943cc7e931a688b998753ba96e409ef31b4fec38cb45ce"}
+{"file": "h07.json", "bytes": 294, "sha256": "5248ab789511f14ed73f451dec837fb6508ad14af8b412ae49a45a72777f0b52", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:43.232274+00:00", "http": 200, "outcome": "response"}
+{"file": "h08.fits", "bytes": 5261760, "sha256": "85cfeea445bc2963d0dd61a251c2c65e11ef02c1ea82d5b9621fd77ac7d45ef4"}
+{"file": "h08.json", "bytes": 294, "sha256": "e25efee26f1da4e6089058ebb0dde1d3687c41334d4b41b4933ca440986b4672", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:43.241402+00:00", "http": 200, "outcome": "response"}
+{"file": "h09.fits", "bytes": 5261760, "sha256": "f78b17af2562c67413b140462abcc18846a21d4c8dca945ebe278a02da8bbc00"}
+{"file": "h09.json", "bytes": 294, "sha256": "b163a8bb9c94c5b6b5100707a2bfb99b0f22776e3233e789e35039e9d4312427", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:43.704780+00:00", "http": 200, "outcome": "response"}
+{"file": "h10.fits", "bytes": 5261760, "sha256": "7de945bae79993de740c25a28506adad1632fececad5d84e473fb1ba1c9e8187"}
+{"file": "h10.json", "bytes": 294, "sha256": "b532c5352778cf7872e9b12c8ce549b494536407ad64767d1f3497462735ee67", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:44.035593+00:00", "http": 200, "outcome": "response"}
+{"file": "h11.fits", "bytes": 5261760, "sha256": "7b1ddce9fbdcb8917d6f55898d428ee8461b916a226746beb5de3e2cd21860c2"}
+{"file": "h11.json", "bytes": 294, "sha256": "59555cba2327ccd03d6ced1b160fc2a6eed9dff79b583ec0fd79fb6059d22d90", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:44.060919+00:00", "http": 200, "outcome": "response"}
+{"file": "h12.fits", "bytes": 5261760, "sha256": "cf2fb50ac95f7e996f416c43177a7c49db34d8e914749653668ff5d9609cecf4"}
+{"file": "h12.json", "bytes": 294, "sha256": "ce3c0a1accb5987c640f62888cb873fa2e448195b38494f995b13771d9af6f52", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:44.426072+00:00", "http": 200, "outcome": "response"}
+{"file": "h13.fits", "bytes": 5261760, "sha256": "9f96e0e27c9e54b1afb964421450cf11468786aaedac043dc79cd434d6fe295c"}
+{"file": "h13.json", "bytes": 294, "sha256": "7fcd62ddcd4b484672ae70a91817d48d085edb7a88711277683fa1809a74ddab", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:44.799355+00:00", "http": 200, "outcome": "response"}
+{"file": "h14.fits", "bytes": 5261760, "sha256": "3b781013ce64a77f6059659675e1abec7ce418a776ea487dcbcca939d95aae11"}
+{"file": "h14.json", "bytes": 294, "sha256": "930750634b1655388239c486e9ff98a12ab609826193bbed7b7aeb461aca9619", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:44.896220+00:00", "http": 200, "outcome": "response"}
+{"file": "h15.fits", "bytes": 5261760, "sha256": "1ff29d4d62d64ac3920fe4e0f1a38bfd283ceae1cb32abc94672697e279365c7"}
+{"file": "h15.json", "bytes": 294, "sha256": "dab1bdf85585da5234bcf8cc3324d19e8d70492d8fbd8ade2c6324f08aaaafd4", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:45.212938+00:00", "http": 200, "outcome": "response"}
+{"file": "h16.fits", "bytes": 5261760, "sha256": "e85714f3ff198906132376958704d162222cce6bb229b8e11aa4364f58428551"}
+{"file": "h16.json", "bytes": 294, "sha256": "02dd98d05ffb0820fa0776913ac68b418d3f366f33ee135965736df3097a5f13", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:45.611251+00:00", "http": 200, "outcome": "response"}
+{"file": "h17.fits", "bytes": 5261760, "sha256": "51db8d5a8bdf606a476031e8aaa1ccff4a500d613996c7b0dbbc471f82ac02aa"}
+{"file": "h17.json", "bytes": 294, "sha256": "c5482901d543a6234c63dd53554daf73a6d1f0c5905008f88bed774c0f29547c", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:45.641720+00:00", "http": 200, "outcome": "response"}
+{"file": "h18.fits", "bytes": 5261760, "sha256": "00551a0e145d52794608eee51c04f475e84cfc4a27e2945012267cdb832aece8"}
+{"file": "h18.json", "bytes": 294, "sha256": "5704b6e63d477a6d27c1d2c6e1fd3f514fb07b4687e7fed1a32706574d10c661", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:46.093007+00:00", "http": 200, "outcome": "response"}
+{"file": "h19.fits", "bytes": 5261760, "sha256": "02b85d538378185dc8ce173b0695357c631dd60001cb79343e3782568c3b02a9"}
+{"file": "h19.json", "bytes": 294, "sha256": "4ce815b6196ae724aef61cfd66510d0d8a268c520ac904fa3cd5c11346937440", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:46.334018+00:00", "http": 200, "outcome": "response"}
+{"file": "h20.fits", "bytes": 5261760, "sha256": "ea5c1f4383aabb9bee1426214bf8e48ae6e8303170245fbe61c8192e45ee8415"}
+{"file": "h20.json", "bytes": 294, "sha256": "b152c3695226dd7ada6dd06c73a0ee4ff0e9813a1646e52368e0d026597114df", "host": "dataportal.eso.org", "utc": "2026-12-11T23:25:46.640919+00:00", "http": 200, "outcome": "response"}
+{"file": "index-tests.json", "bytes": 96828, "sha256": "32dee1040febf8c00c3a61d9f191f17c83bb4b56ca96caa43fddcb5e4a1af47e"}
+{"file": "indices.json", "bytes": 58098, "sha256": "b82ba27b4e58fbc83eb03939782486ff0e0ea12ad685a92fc543a8bffe491db2"}
+{"file": "sensitivity.json", "bytes": 78731, "sha256": "a3befdb82f7111b54ad1face6617e4f2c20430d169f3730641dde22e705e6e0b"}
+{"file": "sodium.json", "bytes": 32633, "sha256": "6b5b4fe1fc70ed7b9a596e42cb0e402798570b2b8169a3638dcddbfd17bf13b0"}

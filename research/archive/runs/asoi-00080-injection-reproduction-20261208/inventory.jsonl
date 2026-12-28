@@ -1,0 +1,16 @@
+{"file": "2017-01-01.json", "bytes": 102231, "sha256": "9e65db04f5ea9c981bc03e0370c3fefaba0dde9eb445bfe3867a1626d1b6623b"}
+{"file": "2017-07-01.json", "bytes": 102154, "sha256": "a63c5585dff4e2e52c3c34dd802b4ac543a4eb49268c9610b3739fe1cdbf2477"}
+{"file": "2018-01-01.json", "bytes": 102705, "sha256": "8c247aa3c9962725830e04e565fa9f943a8db9ea90842b61f97a564909101eb6"}
+{"file": "2018-07-01.json", "bytes": 103426, "sha256": "647e4a78e9ac9604fe22f7fbb519c2a5f7723cb565ea8f6caff0aa21c755e5ba"}
+{"file": "2019-01-01.json", "bytes": 103636, "sha256": "22614e4df128de4a86d062a3805b949e437471a95552adb85da162d4327dda12"}
+{"file": "2019-07-01.json", "bytes": 103685, "sha256": "114f98fb553cb44393629a08801dbf2bc0bf4f35c5b7db1b6299770b7017db30"}
+{"file": "empirical-2017-01-01.json", "bytes": 52470, "sha256": "65ec6e9bc8c0bb72991b5e71a610fe350eeaf2d8a8ca0ce30110fb90499d7c31"}
+{"file": "empirical-2017-07-01.json", "bytes": 52346, "sha256": "ba9960312cb4ac887ad016467569529cdff0b1aae62f275d534be638938538e9"}
+{"file": "empirical-2018-01-01.json", "bytes": 52791, "sha256": "96f4aba3254340356a6a092b2473bb26416417d2cd5f9a63ab05a41e6c96c8e0"}
+{"file": "empirical-2018-07-01.json", "bytes": 53091, "sha256": "63d77769bd97fb484865ac4f6dc3b937ed06b357e69583b503ad296249bcb4fc"}
+{"file": "empirical-2019-01-01.json", "bytes": 53196, "sha256": "98e7908a9e6df736355c0a6f865c4f69324ddc032822c6d617474dece7c2b9de"}
+{"file": "empirical-2019-07-01.json", "bytes": 53148, "sha256": "4fdcc14d308072b90efe9ad508224beb6fd5551ccd939597a6926c52e1bdd4db"}
+{"file": "empirical-full-fit.json", "bytes": 53148, "sha256": "9c2ddc0d5aba7a2069bdf44a5daa98a7cb262c29b87eb320b633c5f6d278377f"}
+{"file": "full-fit.json", "bytes": 103507, "sha256": "babe9a6bb296643b75730d413d8421dae0c7846da3fc8dd99db29dc49837336e"}
+{"file": "summary-with-empirical.json", "bytes": 55626, "sha256": "af6970b62ca5d552024fbd7cd67682e68c4a1e26532a7d8cf936968a71ca5453"}
+{"file": "summary.json", "bytes": 40191, "sha256": "6e00c9cf7595542738c696c6f2c7cde33ab5629c7468265949f12f2cf0c519f8"}

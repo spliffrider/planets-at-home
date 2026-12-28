@@ -1,0 +1,7 @@
+{"file": "RESULTS.md", "bytes": 5785, "sha256": "e902c290f6ad8b8762aac3b60a92b359f9d771a75ba66edaa52bc924c0967db7"}
+{"file": "control-images.csv", "bytes": 59351, "sha256": "ade1fded9cbcc833d7535a0a7951942121912891fb91858f58d76f8f19774f2a"}
+{"file": "control-images.json", "bytes": 444, "sha256": "018ee35c77904b82eca9f807c69be4c5c12628052f4044af577537eff3e7d194", "host": "api.skymapper.nci.org.au", "utc": "2026-12-10T22:51:33.876188+00:00", "http": 200, "rows": 62, "outcome": "rows"}
+{"file": "control-masters.json", "bytes": 898, "sha256": "f91b3edb007bb6bf9197477f5675eb16c853fd51b2cb3705fcdcde48a68fdbe7", "host": "api.skymapper.nci.org.au", "utc": "2026-12-10T22:51:33.876247+00:00", "http": 200, "outcome": "error"}
+{"file": "lead-images.csv", "bytes": 55383, "sha256": "4859041757ff5560f1f18d312872ac565ac272dbbb03f3498bc80094bf9095aa"}
+{"file": "lead-images.json", "bytes": 456, "sha256": "11c26031e1058409c80202065b3d3a7199fad3544a19b1436ee02921dd6219e4", "host": "api.skymapper.nci.org.au", "utc": "2026-12-10T22:51:33.875737+00:00", "http": 200, "rows": 55, "outcome": "rows"}
+{"file": "lead-masters.json", "bytes": 907, "sha256": "e5caeee0eff336fd20ad0c67f1dc8abce27d0e5e26454fca6d7d677fa0277374", "host": "api.skymapper.nci.org.au", "utc": "2026-12-10T22:51:33.876117+00:00", "http": 200, "outcome": "error"}

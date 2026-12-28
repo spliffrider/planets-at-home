@@ -1,0 +1,31 @@
+{"file": "confirmed-000.adql", "bytes": 113, "sha256": "d8e76fc73f742ad6352a6efe4c1ddfdd00c5f98d28fe01f9f2726d2cda75a6ae", "tables": ["ps"]}
+{"file": "confirmed-000.csv", "bytes": 98, "sha256": "494cffd6390b377e23dfb64ff4c97ff9bc966d4c35dc7c6068a447c1025be562"}
+{"file": "confirmed-000.json", "bytes": 486, "sha256": "153dd6b0ed2fa3a973edc246ceb81ca012231e1b7583c3baedd74d77e25e5ab8", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:01.592497+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "matches.json", "bytes": 1488460, "sha256": "91365472b9dfb70a0010cb3dec98db1ddb89ef14ad8f7161807b01f37b784a0f"}
+{"file": "ra000.json", "bytes": 948, "sha256": "758db88dfd9f6e3af66de729bf276bceee5e28d8e8af8a7dcba75b3b82532721", "host": "archive.eso.org", "utc": "2026-12-08T22:15:42.698133+00:00", "http": 200, "rows": 773, "outcome": "rows"}
+{"file": "ra000.vot", "bytes": 197491, "sha256": "e5c641617e6994e3c7ea33f1f7cbeee193ca337603e2fa83327bca71696e0579"}
+{"file": "ra030.json", "bytes": 950, "sha256": "03126a08e0a97914216d3f642e5c201b7b0c40d9ea8a26eccee84773c69bff78", "host": "archive.eso.org", "utc": "2026-12-08T22:15:42.698319+00:00", "http": 200, "rows": 574, "outcome": "rows"}
+{"file": "ra030.vot", "bytes": 148109, "sha256": "00fd1716c42165043dead4c27f04ba094526d0bfed2675215535d34c96f540e4"}
+{"file": "ra060.json", "bytes": 951, "sha256": "6dd60b2902bb76039c2abdba3fdb8614ec255f95f164a1e328cadcd70e305154", "host": "archive.eso.org", "utc": "2026-12-08T22:15:42.698391+00:00", "http": 200, "rows": 1031, "outcome": "rows"}
+{"file": "ra060.vot", "bytes": 264292, "sha256": "d1b2745bbbe5a2d0924b2f85d9fe020fa12e8d6b67ca8c4287274f1fa51aeb4d"}
+{"file": "ra090.json", "bytes": 953, "sha256": "2fab9bc1149415c81de04a4fcbe41a1d067ce35b6c9d6ff2c94b53ac2258bd72", "host": "archive.eso.org", "utc": "2026-12-08T22:15:42.698444+00:00", "http": 200, "rows": 1379, "outcome": "rows"}
+{"file": "ra090.vot", "bytes": 356696, "sha256": "d44fda74da7acc75e9c4aa318964641dab24c8a6fd1419fb1d7272813b826646"}
+{"file": "ra120.json", "bytes": 954, "sha256": "1e5a9d1e2b06b20b239ef23f91bfd9c9df5154f6f0528f25394266ca643a588d", "host": "archive.eso.org", "utc": "2026-12-08T22:15:47.906877+00:00", "http": 200, "rows": 871, "outcome": "rows"}
+{"file": "ra120.vot", "bytes": 227153, "sha256": "f4285d1fe93e425146bb5eb506fd99c6e3d65777293ed665cf685844c148971f"}
+{"file": "ra150.json", "bytes": 955, "sha256": "65f3b91cde0f152c19212ab2a5686af8beb119da08bc8e6b1bb9863cece94d81", "host": "archive.eso.org", "utc": "2026-12-08T22:15:50.063863+00:00", "http": 200, "rows": 1115, "outcome": "rows"}
+{"file": "ra150.vot", "bytes": 288503, "sha256": "84e20ea4ecdf7d44d780a287f6565c81551c3e3793c7a070fd23f412c0e6d310"}
+{"file": "ra180.json", "bytes": 954, "sha256": "3f9ce1f1e1160d0cfb30255d4124f9a7a3e8ead7b59bbd709446185a750dee94", "host": "archive.eso.org", "utc": "2026-12-08T22:15:50.073479+00:00", "http": 200, "rows": 984, "outcome": "rows"}
+{"file": "ra180.vot", "bytes": 255762, "sha256": "530fb084ed674f0032d12d076cc10f5725d5b60e3c4980199a3b28c82f08eda4"}
+{"file": "ra210.json", "bytes": 954, "sha256": "e2b343c7a28ba5237338bc8ba28c7e34c49682c26300ca48dc38d5bffcc69957", "host": "archive.eso.org", "utc": "2026-12-08T22:15:51.060193+00:00", "http": 200, "rows": 768, "outcome": "rows"}
+{"file": "ra210.vot", "bytes": 199186, "sha256": "2fc979903b3b402b95dacae98eee10f99697222aa56c4ee03192b78499b1c348"}
+{"file": "ra240.json", "bytes": 955, "sha256": "c46f53a1d452327a28208daefedce7b15cb361df8fcc25f129bc6f4c946dd522", "host": "archive.eso.org", "utc": "2026-12-08T22:15:51.257473+00:00", "http": 200, "rows": 1072, "outcome": "rows"}
+{"file": "ra240.vot", "bytes": 277909, "sha256": "9ef06ba51f4a15aeab83c605088ce76d43cceb9582df18e525ae0fa5ec7654dc"}
+{"file": "ra270.json", "bytes": 954, "sha256": "91c207e74f976b2cc1cb5df7bdca575be3254d7b6f51dda1992af4f65fde65fc", "host": "archive.eso.org", "utc": "2026-12-08T22:15:55.474273+00:00", "http": 200, "rows": 980, "outcome": "rows"}
+{"file": "ra270.vot", "bytes": 254634, "sha256": "f68e6a99c475e242c4ca777357e7f3f7ef0aa9ffd1c2941a20da12c5610bef78"}
+{"file": "ra300.json", "bytes": 954, "sha256": "dfbe4b23ccc0c729278487d6bb82c7c20ac10f0ba815405b0431d01c5dfaba07", "host": "archive.eso.org", "utc": "2026-12-08T22:15:55.859036+00:00", "http": 200, "rows": 661, "outcome": "rows"}
+{"file": "ra300.vot", "bytes": 172286, "sha256": "022fac2b00f8b6b710f571f9b51947bf3dd3d9dfa585f37a0d7fde5664b3c3fb"}
+{"file": "ra330.json", "bytes": 954, "sha256": "a888b6e5f3d9f789ceb687d55de6d9392d360ff290480a2004176c3093fc2083", "host": "archive.eso.org", "utc": "2026-12-08T22:15:55.965569+00:00", "http": 200, "rows": 575, "outcome": "rows"}
+{"file": "ra330.vot", "bytes": 149843, "sha256": "d9a608a1803b728c103329673e25754687e9bf34fea66620595854a21ee5d17e"}
+{"file": "toi-000.adql", "bytes": 90, "sha256": "aeac6fa71c84a992e9ff3bf00abf34081beedcec65b94cf207c08daa83acc986", "tables": ["toi"]}
+{"file": "toi-000.csv", "bytes": 99, "sha256": "9ceef4963a4f0f5934f8e10922f9a0e04174b913026b825781984c566cf40f15"}
+{"file": "toi-000.json", "bytes": 463, "sha256": "0cadf3c46aafa06a39876f41f4c1cca7209bb2c9646960c7ec563e26c77ecb0c", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:01.592382+00:00", "http": 200, "rows": 2, "outcome": "rows"}

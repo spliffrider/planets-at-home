@@ -1,0 +1,52 @@
+{"file": "2073304103913420544-mean-spectrum-error.json", "bytes": 20779, "sha256": "f0708f7f0480e60a60b71c640bde979b90457816200a98e0ed44dfd6bc227777"}
+{"file": "2073304103913420544-mean-spectrum-flux.json", "bytes": 19176, "sha256": "ff0d2491ffce3803336de17a4b6b00d46fa2115342739d152fe4a966c1a580bf"}
+{"file": "2073304103913420544-mean-spectrum.json", "bytes": 275, "sha256": "3f6030973e4b20deace5258f60641d95dbcf3ea2a9e126933c6e38d98dd33638"}
+{"file": "2073304103913420544-phot.csv", "bytes": 18989, "sha256": "016e6ce900c18e98c874dce83544e52f3e14fd3ded1974e3ad35b967f15c3d7e"}
+{"file": "2175799066014902912-mean-spectrum-error.json", "bytes": 20990, "sha256": "aa7628e3a47865f26e5530bd1b15352f5d43801cb4ede470c55108d03992c608"}
+{"file": "2175799066014902912-mean-spectrum-flux.json", "bytes": 19195, "sha256": "4d9db76e9bb1012dc54dead69633478c722cac24d3354045e7793e42b8666eb4"}
+{"file": "2175799066014902912-mean-spectrum.json", "bytes": 274, "sha256": "dbaecba96d79d9fa5eb8eb1f5b33d2a740b11059fcb4c99c4fbe874d2c158308"}
+{"file": "2175799066014902912-phot.csv", "bytes": 17971, "sha256": "202e05c158fbb61baac331bce2b97ed4a479b4c4e90ad2dd4a8cd5146fe426b1"}
+{"file": "2175799066014904576-phot.csv", "bytes": 19083, "sha256": "8fdc08cf310f6366b92b19bcfd79c04dbaae288c848ac36442324aa50b638db5"}
+{"file": "239732949773406976-mean-spectrum-error.json", "bytes": 20988, "sha256": "ad0dcf893fd5049d3dcac462fe52f747f01f5b3c68ec99fafdbd46117d4d5948"}
+{"file": "239732949773406976-mean-spectrum-flux.json", "bytes": 19217, "sha256": "a257758171a1c0a16227d8a92a95bafeda402e4ee5de7215128316c63e19dee6"}
+{"file": "239732949773406976-mean-spectrum.json", "bytes": 272, "sha256": "a463ed27d84fa48ae53fb6452b70f94f10f228985724486b1a46e918da01cc8f"}
+{"file": "239732949773406976-phot.csv", "bytes": 11555, "sha256": "af6d887117d6dd25561910dda0ad8ae302f9e6e85a374c912e21c35df5a9dc0c"}
+{"file": "4519907966107589248-double.csv", "bytes": 7744, "sha256": "fea651aab7c422396339497db2e43bfa5b922e6fa01920ba6ee2bf10b0986f42"}
+{"file": "RESULTS.md", "bytes": 6995, "sha256": "5254b5c12bf79be39e2cd374fcf5722165ff16a276be6a58545500bde726423c"}
+{"file": "apogee-match.json", "bytes": 490, "sha256": "09bb61e6da12865ef3aec934578e698747a53a54ede1668a00b012722eccba1c", "host": "skyserver.sdss.org", "utc": "2026-12-08T00:47:24.616541+00:00", "http": 200, "outcome": "response"}
+{"file": "apogee-match.txt", "bytes": 53, "sha256": "d7c6d2871a904673beb91de1124dbda5a8a274a68eb64d6527dd55ff0d52236f"}
+{"file": "double-partition-receipt.json", "bytes": 3842, "sha256": "7b70274ff237b5968ecb0de1920d33120b9e199b7e45e6a1c8fba838e5b14779"}
+{"file": "double-rvs-index.json", "bytes": 321, "sha256": "727aaa01fced85efe0c96339cfdc4ace87b5fa04f5832afcbed7cd731efc5d78", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:51:54.504135+00:00", "http": 200, "outcome": "response"}
+{"file": "double-rvs-index.txt", "bytes": 142686, "sha256": "4a0941b05e792fb9633dcb1e6283058a56b247eec88df40482bd6d3d8e745917"}
+{"file": "epoch-phot-index.json", "bytes": 311, "sha256": "23a11e7036372916cf4f01eea1c2ab4779018e830bf988990a9ced1a5f2a23b8", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:51:54.503795+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-phot-index.txt", "bytes": 2661706, "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"}
+{"file": "gaia-photocentre-analysis-v2.json", "bytes": 20470, "sha256": "a154e933d829d8b109e2baecfdccf356da768cfa41adf974c9cefe507c1660a1"}
+{"file": "gaia-photocentre-analysis.json", "bytes": 20455, "sha256": "f6921d9a0ab65d0ba845f2e2d0fdc45a7c91d69fac843080fcd1b14ae53100c1"}
+{"file": "kepler-analysis.json", "bytes": 193114, "sha256": "1c2abbe091c49b8fb6ef088d9112992d4782495e8a76386c9482c9499eca13e5"}
+{"file": "kepler-list.xml", "bytes": 1384, "sha256": "3c60466d7e2d43df37467a22ef744d130529909aebf6af8455559baae0e6d388"}
+{"file": "kepler-receipt.json", "bytes": 1412, "sha256": "465ecc22b64fb94707661aeed7649412d8e0821fc80b76e1cc7bc86cde77e892"}
+{"file": "kic-gaia-double.download", "bytes": 22, "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"}
+{"file": "kic-gaia-double.json", "bytes": 488, "sha256": "c234ea06b72fa14e4b5821e84ad0fff403d19d9e9c68961754cc0e9d7c2ce6e3", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:47:27.605732+00:00", "http": 200, "outcome": "response"}
+{"file": "kic-gaia-phot.json", "bytes": 451, "sha256": "4cb46e2d0528c2ad9ac435222a2516031a879f2777a031197482c1f260355557", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:50:17.373018+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "kic-gaia-spectrum.json", "bytes": 453, "sha256": "9d04579ea958df745871b73c05e762c4c8e45aa5862d6119f3dc8a9c7e9a8d86", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:51:02.450224+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "kic-lamost-catalogue.json", "bytes": 499, "sha256": "79473788377b1c013b4f1340331ca88f62fc65ebbd1e94f290b57ea728a9e7b2", "host": "www.lamost.org", "utc": "2026-12-08T00:50:17.373521+00:00", "http": 200, "outcome": "response"}
+{"file": "kic-lamost-catalogue.xml", "bytes": 2321, "sha256": "317daf9fd4b1593aedeb8de3d66af00a86e03e07bfc660f1ff66bfe34adc179d"}
+{"file": "kic-lamost-med_catalogue.json", "bytes": 450, "sha256": "98155346be1c3ef83f1d09bb260f0dcd70a4a7b64b9a9e8bf60143aea0692f18", "host": "www.lamost.org", "utc": "2026-12-08T00:50:28.563601+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "kplr004581084-2010355172524_llc.fits", "bytes": 466560, "sha256": "ef29114b76841734573252d1f89f5337cc4e951ce8f4e8925a2fae7b863b0e14"}
+{"file": "kplr004581084-2011073133259_llc.fits", "bytes": 357120, "sha256": "2634d1d19a56f92cc2e57dd0e5a6c8f0cb4b6706ff9079dace6201f8c612349d"}
+{"file": "kplr004581084-2011177032512_llc.fits", "bytes": 506880, "sha256": "b6adf1dcc77bbf416e48f1602e90d36c151fdabcc071ae0ec5e36805b41d1063"}
+{"file": "mean-rvs-index.json", "bytes": 312, "sha256": "3bbcc1dfb56c48765264fa0be4c53d6dd1fe3bdef6a9139f42e0d96128d80894", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:51:54.504210+00:00", "http": 200, "outcome": "response"}
+{"file": "mean-rvs-index.txt", "bytes": 515410, "sha256": "2415fba84f28cd670b877f86396b929cc9630b355012011566cbe9c39a665f8d"}
+{"file": "mean-spectrum-error-partition-receipt.json", "bytes": 7155, "sha256": "e18e98d7cda8ad44199b0795343f1059a0377303bbe4fe7bfbf928ddee61d500"}
+{"file": "mean-spectrum-flux-partition-receipt.json", "bytes": 8081, "sha256": "6b4e2cccab7c682c8b67a4d6efdb5353d691c9c8d4d8bd6ff1db39e813fb8773"}
+{"file": "mean-spectrum-partition-receipt.json", "bytes": 11216, "sha256": "07153b1fef794e844535225948d4fa272858d5c0862cbb83dc9d82b3e7863e75"}
+{"file": "phot-partition-receipt.json", "bytes": 32600, "sha256": "5827751c500c38b1f020c7ad81b0c825960d45648d647cf53d37f3842585bd5a"}
+{"file": "ross-gaia-double.download", "bytes": 22, "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"}
+{"file": "ross-gaia-double.json", "bytes": 488, "sha256": "e1bea6e6c9b8720bf7a9acf56a87d49e2b0bb46a3e9eda5054891a483635ae3e", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:47:43.293843+00:00", "http": 200, "outcome": "response"}
+{"file": "ross-gaia-phot.json", "bytes": 451, "sha256": "2b2c28e2c053eddede4c15409b7aa14b3bc742ac61d592594bf80f5d16b7e353", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:50:17.373249+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "ross-gaia-spectrum.json", "bytes": 453, "sha256": "902308b5b9692da5b69d7f81b03c73a4be85f606863b56438676823bf56b55d8", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:51:02.450434+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "ross-neighbour-gaia-phot.json", "bytes": 451, "sha256": "b4a422481120c414cd8c333401c0ea47c6fbcaf2120b4ed7a319320c78c90f59", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:50:17.373357+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "transit-desc-index.json", "bytes": 318, "sha256": "33f06ccd06edf0bc78013a113593edc94942fbd7e41af58937d4fad0e1c9043e", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:51:54.504014+00:00", "http": 200, "outcome": "response"}
+{"file": "transit-desc-index.txt", "bytes": 158226, "sha256": "28bce5ae3be0e09b043a80c8a148c1259c5436f288ca8d73245827a189396106"}
+{"file": "wolf-gaia-phot.json", "bytes": 450, "sha256": "5eec57b55215c04544a26dfa09841684dad891f6b4044a0ca3d63e7984d532cb", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:50:17.373440+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "wolf-gaia-spectrum.json", "bytes": 452, "sha256": "5d1f3d1391155a7c69f3aea31dc3cb828ee71b528fb0576dd441c9d95d6ab344", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:51:02.450538+00:00", "reason": "timeout", "outcome": "error"}

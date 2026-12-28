@@ -1,0 +1,20 @@
+{"file": "eumemic-candidates.json", "bytes": 309, "sha256": "04c235604bfea1322a9923b603a7cdbb52b90e669525cd8c22b8b4ed8e52da8a", "host": "raw.githubusercontent.com", "utc": "2026-12-10T22:59:03.844954+00:00", "http": 200, "outcome": "response"}
+{"file": "eumemic-candidates.table", "bytes": 3694, "sha256": "466b9449f811c1f551193def0ff1af8ee05a0777de66f09deeebd2bdee3e2b66"}
+{"file": "eumemic-candidates_allsky.json", "bytes": 318, "sha256": "8e25d5df208291f1892fd8f1c199adab3d3b9b34bf1d3a8e495f7a8d826f44d0", "host": "raw.githubusercontent.com", "utc": "2026-12-10T22:59:03.845291+00:00", "http": 200, "outcome": "response"}
+{"file": "eumemic-candidates_allsky.table", "bytes": 866044, "sha256": "1d303eb3b6eef16b48a67b7d49fc06814c5bb93e63c38eee56b67f7c73b79e12"}
+{"file": "eumemic-overrides.json", "bytes": 308, "sha256": "2c1b64a653199cb6924a066b070708bede351b7bc2faddc63b43990125a93459", "host": "raw.githubusercontent.com", "utc": "2026-12-10T22:59:03.845396+00:00", "http": 200, "outcome": "response"}
+{"file": "eumemic-overrides.table", "bytes": 4434, "sha256": "2c8e3e323e7d74aac84b4ce10e89e1bf58b4ce9d792576c5768147b788e1caab"}
+{"file": "orbitlight-discoveries.json", "bytes": 306, "sha256": "91bf901b042108f8a272dcade50b6cc14881387655cd19f0b0581b369eb8e730", "host": "huggingface.co", "utc": "2026-12-10T22:59:03.845481+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-discoveries.table", "bytes": 17539, "sha256": "bd1dd495fc28826686eb1d574da01d3d5b7a5194a3cc8508cd9625ee4407ebf9"}
+{"file": "orbitlight-planets-companions.json", "bytes": 313, "sha256": "8f1189b5261f18055754680c36f3800913e37ad2ee3e29c54e847963a749b8b9", "host": "huggingface.co", "utc": "2026-12-10T22:59:04.224711+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets-companions.table", "bytes": 11673, "sha256": "ec71fe63297a1cd8f0978de60800562a3bcde8bc7ecd7f8e96bddb2c90cf9b6f"}
+{"file": "orbitlight-planets-dr4_predictions.json", "bytes": 317, "sha256": "e566fd5daf7e09dc1fdc26c576a5cb516efea622d13776939bde6f53c7e116c3", "host": "huggingface.co", "utc": "2026-12-10T22:59:04.279315+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets-dr4_predictions.table", "bytes": 5145, "sha256": "ecf61b072ea5abb147c781f9517334cdbf53997f929f4a5704ad150aa930fe47"}
+{"file": "orbitlight-planets-likely_planets.json", "bytes": 318, "sha256": "046bb54493eab49a3f337456e3710eb4e675c5345d619888c921b03c36df1e6f", "host": "huggingface.co", "utc": "2026-12-10T22:59:04.148783+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets-likely_planets.table", "bytes": 100606, "sha256": "48cebd27978838046a264527f4388dedb6e180cadd20525f63cb44e6b8112f1a"}
+{"file": "orbitlight-planets-signals.json", "bytes": 312, "sha256": "20408bde74c16906642ed2011c5c0530e0e5c0d030ce08062850f476e9dcad45", "host": "huggingface.co", "utc": "2026-12-10T22:59:04.206110+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets-signals.table", "bytes": 7746080, "sha256": "0360132f182f53939fa71c2279b26b071ba468b0ac8b6bb53e1af5ceab4f6ea8"}
+{"file": "orbitlight-planets-stars.json", "bytes": 309, "sha256": "21cddc7a9ca10266d44ee145725e4767a45bc5d9a7952d6584cdddcca4b48bed", "host": "huggingface.co", "utc": "2026-12-10T22:59:04.309512+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets-stars.table", "bytes": 965103, "sha256": "920433644d237d8b9624963f18fb7ab45cda863b7802604ddb050cebd9f91aaf"}
+{"file": "orbitlight-planets.json", "bytes": 303, "sha256": "dcb72bb773794347abf686d736394053fddb550657b8b5f23899e08f5d777a85", "host": "huggingface.co", "utc": "2026-12-10T22:59:03.845440+00:00", "http": 200, "outcome": "response"}
+{"file": "orbitlight-planets.table", "bytes": 298985, "sha256": "148d1064e612ecd4b370fdfa73279e17e90c11c18eb1398fc17ccdf68c36325f"}

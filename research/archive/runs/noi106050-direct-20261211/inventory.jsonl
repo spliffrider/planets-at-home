@@ -1,0 +1,25 @@
+{"file": "RESULTS.md", "bytes": 5354, "sha256": "86f77551a6fe2b405ae10b0880a672f4637b397c03355bfb223f48c77d29a69d"}
+{"file": "control-exofop.html", "bytes": 90082, "sha256": "8d005364f5e30f37d57638304d3b49a8abf1634240358c7bb4343634b56347a1"}
+{"file": "control-exofop.json", "bytes": 292, "sha256": "d30748b37471bb4c39c837290942e61ff1f13b1617c43c0dc50f59e3276ffc2f", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-11T22:32:54.536173+00:00", "http": 200, "outcome": "response"}
+{"file": "crossfit.json", "bytes": 42724, "sha256": "e9232b4a6a764f90a0765f759274b71c858deacf295cdffbdfc8f27416d15f60"}
+{"file": "direct.json", "bytes": 46941, "sha256": "2bd9382fdc41258ae212c62f765931b9b7438dfac3ffa97af4425b7e2030bae4"}
+{"file": "nasa-ps.adql", "bytes": 192, "sha256": "6fe04b7e35081221fa6bdc76f8de8080f19a1bd54eaf6171919b4abe6f75a363", "tables": ["ps"]}
+{"file": "nasa-ps.csv", "bytes": 1119, "sha256": "ebdcd89390d1ae347a822b953a24fc08b85d39ff8b2e7dbfbb8c352f761eff12"}
+{"file": "nasa-ps.json", "bytes": 567, "sha256": "66e28b2b972b11e665ab9a9cbaa2b3b78f894d345845def5e40822c5929de125", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T22:32:52.841558+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "ngts-footprint.adql", "bytes": 196, "sha256": "a939943a163418f0de47c74afe7d6862c6fcf98375656e9e686eedeeac837554", "tables": ["ivoa.ObsCore"]}
+{"file": "ngts-footprint.csv", "bytes": 64, "sha256": "8cdefcd139aea60c27bdbe33d3147b31df0e443e85f19aa239a62ee9469e3794"}
+{"file": "ngts-footprint.json", "bytes": 553, "sha256": "565651145657845b2a62a1a028796b91ba0e464af45022335ab9a5d696ab3aa6", "host": "archive.eso.org", "utc": "2026-12-11T22:32:52.841514+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ngts.adql", "bytes": 200, "sha256": "7309c64bdbd257c8016208e8b31f38137f76aba2789ab51a8b5f09cd25d6734e", "tables": ["safcat.NGTS_SOURCE_CAT_V2"]}
+{"file": "ngts.csv", "bytes": 72, "sha256": "061b05ad2b6b0064322ce41d9c15993f99a35048fb9e4a81a4b9a35203aea000"}
+{"file": "ngts.json", "bytes": 557, "sha256": "58eeb173f73e95cf6843485ecbf18042d3ddd310b17c8b80d76cb08eb6ecb584", "host": "archive.eso.org", "utc": "2026-12-11T22:32:52.841398+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "noi-exofop.html", "bytes": 86714, "sha256": "1fd18f2782af4d0fc8145155c1a382d606b73d094765afdbe298c42f072a58f5"}
+{"file": "noi-exofop.json", "bytes": 292, "sha256": "556182af80d4ded0be2333d247760b89f391831aa9e9a5c151641cfe9a91db34", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-11T22:32:54.531739+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-4400.fits", "bytes": 6287040, "sha256": "a3d9fcaba92a78b192fe2b982a8b9cd357cac8339b09c364ef8da4e2dfb20b44"}
+{"file": "phoenix-4400.json", "bytes": 335, "sha256": "553f5505c68cd14671f2b47cd0671a9d905a6a890aaf14c8fb37d14270a4485a", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:30:19.141798+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-4600.fits", "bytes": 6287040, "sha256": "4f2e2651ebc0c6d5dbe6e53ba9a980404a287bf8d47ae8ba1197c95adcfd469b"}
+{"file": "phoenix-4600.json", "bytes": 335, "sha256": "04045938da183fc03e81d7a11f89df452ca791f99187ed838a1903eba2d393a1", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:30:18.399178+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-4800.fits", "bytes": 6287040, "sha256": "80aee981114f924ee79bb739376d46cd898241d99cc00a6bab0cffe8dd939c0a"}
+{"file": "phoenix-4800.json", "bytes": 335, "sha256": "e504b7d9cd14653c4bc018ad2c1cf2cfc3aeb92a209b4a930a84760735adf249", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:30:19.822726+00:00", "http": 200, "outcome": "response"}
+{"file": "products.adql", "bytes": 218, "sha256": "bfbe4b917a1c6af9100f28aa2c52c83e57dde8ed4b1b5b7e706f586d1b126dee", "tables": ["ivoa.ObsCore"]}
+{"file": "products.csv", "bytes": 1321, "sha256": "1c89aa517aee04ce6396ef6d60096c9882d72b2f8d02f2fe6f5ea498869fd473"}
+{"file": "products.json", "bytes": 578, "sha256": "fa25a460a2a21b3ce9c193e90a5833680d2ebc34d2d1a71a66491299939e11e5", "host": "archive.eso.org", "utc": "2026-12-11T22:32:52.841223+00:00", "http": 200, "rows": 13, "outcome": "rows"}

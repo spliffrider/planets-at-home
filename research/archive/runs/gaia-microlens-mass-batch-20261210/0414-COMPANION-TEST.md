@@ -1,0 +1,36 @@
+# GaiaDR4-ULENS-0414: a real brightening without a reliable companion solution
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+**Keep it as an unexplained microlensing event, not as evidence for a new planet.** The excess survives alternative reductions of the same KMT images and is present independently in OGLE. The binary-lens model does not consistently improve the predicted brightness at telescopes excluded from the fit, and its inferred mass ratio does not transfer across sites. The search did not rule out every possible lens geometry.
+
+## Can a lens companion predict another site's data?
+
+Compare one lens and one source, one lens and two sources, and two lenses and one finite source. All use the same physical projection of Earth's annual motion. For the companion models, sample close, near-resonant and wide lens separations, and fit both low and high mass-ratio branches. The optimizer explored 172 seeds per branch and fold, refined eight on a reduced training set (keeping the peak sampling intact), then fully refit up to five distinct solutions. The paper's conventions are not assumed for external models; with zero parallax the implementation reproduces the native [VBMicrolensing](https://github.com/valboz/VBMicrolensing/blob/main/docs/python/LightCurves.md) result at numerical tolerance.
+
+Leave out Australia, Chile (both telescopes together) or South Africa before choosing geometry. Calibrate only the held-out telescope's nonnegative baseline blend and source scale using its data **outside ±10 days** of HJD−2450000 8199.7115, then predict the flux inside ±3.2 days. All models use a 0.6% per-point error floor in addition to the reported errors. There is no selection on the withheld scores. The windows are retrospective. Lower within-row loss is better, not a significance or posterior probability.
+
+| Site withheld | Peak measurements | One lens, one source | One lens, two sources | Binary lens, q ≤ 0.03 | Binary lens, q ≥ 0.03 |
+|---|---:|---:|---:|---:|---:|
+| Australia | 6 | **18.8** | 266.0 | 287.6 | 323.1 |
+| Chile | 22 | 2,554.7 | **1,702.0** | 1,818.3 | 1,808.9 |
+| South Africa | 8 | **101.6** | 717.6 | 692.0 | 709.8 |
+
+With the full available wings, the best lower-ratio branches give q = 0.030, 0.0142 and 0.030 respectively, with two effectively at the imposed upper limit. The high-ratio branches give q = 0.061, 0.089 and 0.055. The all-site fit (not a holdout) prefers the higher-ratio branch found, q ≈ 0.048 versus q ≈ 0.030, but leaves about **11–14%** median absolute-flux underprediction at the two Chilean telescopes. The cutoff at 0.03 just separates search families; mass ratio alone does not distinguish a planet from a heavier companion.
+
+In the sensitivity run, restrict **training and held-out flux calibration** to the inner ±55 days and refit from the training modes. At ±10-day calibration exclusions, one source still has the lowest held-out loss in Australia; two background sources win South Africa; both source/companion explanations are almost tied in Chile and both underpredict the Chilean flux by ~26–27%. The best high-ratio Chilean fit moves from (q=0.089) to (0.372) with essentially unchanged held-out peak prediction relative to the low-ratio branch. The results are not a mass-ratio measurement. The ~10% residual contrasts previously reported were *local peak vs flank* measurements, not errors in absolute flux. Using the latter for model selection exposes dependence on the longer light curve and flux calibration.
+
+**Positive check:** For known [KMT-2018-BLG-2602](https://arxiv.org/html/2206.11409), the same off-window scale fit and withheld peak-loss metric recover a clear improvement at all three sites when replaying the published geometry with its major-image caustic at the paper's anomaly time: single lens to published inner branch **37.2→2.9**, **102.5→9.7**, **71.3→30.9**. This uses published parameters (not a blind recovery); directly copying the paper's angular convention without mapping the trajectory does not reproduce the anomaly and is retained as a failed diagnostic.
+
+## Which evidence survives?
+
+- **Independent event evidence:** the [OGLE archive](https://ogle.astrouw.edu.pl/ogle4/ews/2018/blg-0369.html) has three peak points 7.4–13.2% above its ordinary published model, and [KMTNet](https://kmtnet.kasi.re.kr/ulens/event/2018/view.php?event=KMT-2018-BLG-1428) supplies independent images from three telescopes. A single-lens annual-parallax fit to the off-peak data does not reproduce the bump.
+- **Processing check:** exact timestamps identify 1,007 paired KMT exposures; 880 pass the shared quality filters. When the same images are reduced by DIApl rather than pySIS, in the annual/seeing/sky comparison the peak-to-flank contrasts are **12.0%, 13.7%, 12.1%** versus **9.8%, 14.4%, 7.7%** for Australia/Chile/South Africa respectively. Each reduction has its own off-peak calibration; the reductions do not add independent exposures. The contrast is still present in all three.
+- **What Gaia constrains:** the final [ESA microlensing table](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_ml/ssec_cu7var_ml_processing.html) returns exact source `4068274700282526080`. It gives an Einstein radius **0.648 ± 0.279 mas** and a one-lens parallax fit with reported component errors of zero or numerical zero. These outputs and the Warsaw companion catalogue's conditional single-lens mass do not supply a binary-companion mass. The closest usable broad-G epoch in the companion release is ~5.45 days from the bump centre, outside the ±3.2-day window.
+- **No independent peak colour constraint in the checked data:** KMT Chile has 47 V exposures, none within the measured window. Las Cumbres returns zero actual records for the exact OGLE/KMT/OB aliases or its image-footprint query of 15–30 March 2018; the previous known LCO event returned 54 records. The initial LCO query with plain RA/Dec parameters was over-broad and is not evidence; the recorded `covers=POINT(...)` footprint query is the one used. The ZTF light-curve query has no 2018 March/April points in its 5.4″ cone, with later points returned on a check. The UKIRT 2018 catalogue returns no source in the positional box (the 2018 catalogue check returns 30 rows elsewhere). These are archive/query limits, not proof no measurements exist.
+
+**Next useful evidence:** obtain independent measurements nearer the March 2018 peak, or expand the screening to other Gaia events with better covered peaks. Comparing alternate models on the same limited peak sampling cannot establish novelty or a companion mass. No outreach.
+
+[Binary-lens fits](inventory.jsonl#L4) · [Shorter calibration test](inventory.jsonl#L5) · [Paired-reduction check](inventory.jsonl#L6) · [Positive model control](inventory.jsonl#L21) · [Final ESA rows](inventory.jsonl#L7) · Binary-lens script (`fit_ulens0414_companion.py`).

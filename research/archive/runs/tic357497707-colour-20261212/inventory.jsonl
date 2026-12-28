@@ -1,0 +1,9 @@
+{"file": "RESULTS.md", "bytes": 4850, "sha256": "86965e08a0c49c68ce547b3bd6ffce41139b9106f4450628ee2fbfca97a272b9"}
+{"file": "blends.json", "bytes": 11667, "sha256": "a5445f9889f2d44fb25d70938cd835ec9ad506434be2dbab83265f256308ef3d"}
+{"file": "colour-retry.download", "bytes": 11301, "sha256": "b08836bb2727762da236a3d37bba227b1e9692810c7e2c029d162fec8d3f350e"}
+{"file": "colour-retry.json", "bytes": 480, "sha256": "b1ca5c56ddc833a94b6c215feef6373f383944334f9966f333ca530202a4023e", "host": "gea.esac.esa.int", "utc": "2026-12-12T02:09:49.519449+00:00", "http": 200, "outcome": "response"}
+{"file": "colour.json", "bytes": 493, "sha256": "8c9eb5096bb174fb2852137501c499d79bd5d436f5eb6e6be82f9e88166e7898", "host": "gea.esac.esa.int", "utc": "2026-12-12T02:09:42.206786+00:00", "outcome": "error"}
+{"file": "results.json", "bytes": 96962, "sha256": "4cdb00f816ed5225f7b052babfd68fe8f073d4e99f88356927e3fe0231df3c16"}
+{"file": "xp-retry.download", "bytes": 160250, "sha256": "4c02d90e53444bd06a51f752a607c105792508e7c99d0f9279901ec32747ffa4"}
+{"file": "xp-retry.json", "bytes": 482, "sha256": "4bbaf30bf784cba7552cbaebec0416d23fd28e8d0ef1b9a6c5c9d1437c2756df", "host": "gea.esac.esa.int", "utc": "2026-12-12T02:09:49.519740+00:00", "http": 200, "outcome": "response"}
+{"file": "xp.json", "bytes": 494, "sha256": "20592983d50d79e77a7a4fbb191388db23be1812c59f2db0fec1e802db1b9ef8", "host": "gea.esac.esa.int", "utc": "2026-12-12T02:09:42.206948+00:00", "outcome": "error"}

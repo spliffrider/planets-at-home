@@ -1,0 +1,76 @@
+{"file": "RESULTS.md", "bytes": 5521, "sha256": "c2e61ba09781d63621f4ec660a8a2fe8f9cc4060d5c0ed7e19b1310e95303bee"}
+{"file": "cadc-control-hd189733.adql", "bytes": 284, "sha256": "23c8a4c15760b100fccf4d67b4b0bd327a0f51848ead5a8f22ad6b82e83cb683", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cadc-control-hd189733.csv", "bytes": 466, "sha256": "f66d5e6529e2e83cd8ba5ac233263a374dfd287e2c15c24a67807ef88e8b62a0"}
+{"file": "cadc-control-hd189733.json", "bytes": 676, "sha256": "dcb6b4df86dd6431b38b3f07755d34e880899dd0ea740ebd6bebd124ca43f352", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-08T19:47:38.035219+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "cadc-control.adql", "bytes": 267, "sha256": "b2579233acb2a7fe5d688e35567ccfdcee5cb2760d5dc15f8dfebb2fedb97e7f", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cadc-control.csv", "bytes": 63, "sha256": "07037c99de8bda74ad9b2e7a504d8f968f405a0a9d8764b350cca9360170b752"}
+{"file": "cadc-control.json", "bytes": 658, "sha256": "4cf3d14dbf243fc823a35f576cdff6f224dc2ab1248244474eb6c65725b8102c", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-08T19:43:11.674922+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "cadc-gaia4.adql", "bytes": 233, "sha256": "79749bdecd24987d8b7193c74bcc32370c01d8b8052e2b32c6a695ba9b67b0e5", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cadc-gaia4.csv", "bytes": 3751, "sha256": "f72fc0293225eadb360087530acaa1a9fd92fde41e03875640656ae76c546f7b"}
+{"file": "cadc-gaia4.json", "bytes": 627, "sha256": "0db016c3f1bb6c65caceb9ba13984d8af656e9198e25fb9e1098bb801c53a088", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-08T19:44:05.415086+00:00", "http": 200, "rows": 40, "outcome": "rows"}
+{"file": "cadc-position.adql", "bytes": 346, "sha256": "d5f2938a96186204f391c950901768a630e19e72c86d12d8a5c6bc19c569e57b", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cadc-position.csv", "bytes": 133, "sha256": "5d79f3537faf56dbcf5f8c923253492cfcf19c735fdb34d28e10506e9d8c10a7"}
+{"file": "cadc-position.json", "bytes": 738, "sha256": "065be470a016eb1aab1c6b8bcf84ec3763d7cfac9f454ec061cc9a0897f71b09", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-08T19:43:11.674597+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "cadc-unrestricted.adql", "bytes": 311, "sha256": "0c45ca7e9177d4e1fae9334cde0b1477e9e37ff97ea3f4ce9272ade2d3c9d4ce", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cadc-unrestricted.csv", "bytes": 91, "sha256": "04b503cd1d367c774a099fb09e7674a1ca3d869a9e7922b335af89a5a0cd7435"}
+{"file": "cadc-unrestricted.json", "bytes": 702, "sha256": "52d60dc1a6befdbf2b05e839c8fbfaa553917533d0cd14d6cbc5ed88e979a43f", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-08T19:44:05.415038+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "desi-columns.adql", "bytes": 85, "sha256": "d7ec8c3ed098cbbf16d9d30a8aa20b55ae38a3ee08b736eb5a281f7e3defc82b", "tables": ["TAP_SCHEMA.columns"]}
+{"file": "desi-columns.csv", "bytes": 2477, "sha256": "db8cea6d27b8d64b61e82aeb36d9f1fcc532239db7567983dbe25595035035bf"}
+{"file": "desi-columns.json", "bytes": 462, "sha256": "975209a714240c2071b33a04565b6dbf001a137cdddcc147cec6c6ac6e9cb931", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:44:05.414969+00:00", "http": 200, "rows": 107, "outcome": "rows"}
+{"file": "desi-dr1.adql", "bytes": 230, "sha256": "769c4884d1dee0be58ef3ea28a1c4250c8cc18721ee987f135d5db1b6bc677f9", "tables": ["desi_dr1.zpix"]}
+{"file": "desi-dr1.json", "bytes": 952, "sha256": "faf874180b258a5c65225dca31d239d131411ff5d9fb0390e103ac976b008dcc", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:43:11.674864+00:00", "http": 200, "outcome": "error"}
+{"file": "desi-dr3-id.adql", "bytes": 100, "sha256": "cd54b4c6910de3b7fcf84e9b7326534a4abd21697e5f171850baf5a6eeb04f6d", "tables": ["desi_dr1.x1p5__zpix__gaia_dr3__gaia_source"]}
+{"file": "desi-dr3-id.json", "bytes": 822, "sha256": "42dc7c2b70dfed3378aa83504f922bdf59d1252e57757c5911c8566923a0f911", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:44:05.414787+00:00", "http": 200, "outcome": "error"}
+{"file": "desi-files-main-backup.json", "bytes": 270, "sha256": "6e117814983b5e690a371574e68d4fc0c5547238d25edfba993cca427d2e8ba2", "host": "data.desi.lbl.gov", "utc": "2026-12-08T19:48:44.133971+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-files-main-bright.json", "bytes": 471, "sha256": "fc84f016d20ef3048a202f712600479bd8e35c5b1b05b381aeaf8a2f701f969b", "host": "data.desi.lbl.gov", "utc": "2026-12-08T19:48:44.133670+00:00", "http": 404, "outcome": "error"}
+{"file": "desi-files-main-dark.json", "bytes": 469, "sha256": "6287e385b49d9084601251b20ef4e679c754bb21641481e98a4025481496bf69", "host": "data.desi.lbl.gov", "utc": "2026-12-08T19:48:44.133883+00:00", "http": 404, "outcome": "error"}
+{"file": "desi-files-special-backup.json", "bytes": 273, "sha256": "ef4bd5a8049c0b1901e54c7c6dce07a3320ad9296638e34334c2614a143db80a", "host": "data.desi.lbl.gov", "utc": "2026-12-08T19:48:44.134032+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-healpix-direct.adql", "bytes": 216, "sha256": "9299ff7c22c7e90ee4b100fcf351007079c0f4faf76987d26f4b7b0e785263f9", "tables": ["desi_dr1.zpix"]}
+{"file": "desi-healpix-direct.json", "bytes": 938, "sha256": "93d135048cc18a7cbec74675f79efec96ce1b762248fdcd63bfcc04d5cf67a22", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:48:44.134094+00:00", "http": 200, "outcome": "error"}
+{"file": "desi-healpix-layout.json", "bytes": 248, "sha256": "11a8ed51aa4c454143feabd55c8cc4d18933fbd32aafbff24aa7eb52c9a5abd8", "host": "data.desi.lbl.gov", "utc": "2026-12-08T19:48:22.240208+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-mws-columns.adql", "bytes": 168, "sha256": "2a2aa46fc34f10603b2b6b3021b2e48795155d66e12856d7db6fb392036903bb", "tables": ["TAP_SCHEMA.columns"]}
+{"file": "desi-mws-columns.json", "bytes": 493, "sha256": "4740cdc06c37b2b9e89f4390bd8268fd18ee6725a1a8e011c5fbb00465a40847", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:47:38.035458+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-pos-spatial.adql", "bytes": 189, "sha256": "2ce8be00e7e245c49423fabe591f4340f544cc58ce92dc4d2526aababb371a37", "tables": ["desi_dr1.zpix"]}
+{"file": "desi-pos-spatial.json", "bytes": 514, "sha256": "37738a75e2d6958d6fdf5e7ad712fc172f36eddf03880c11a1348c2ed20833e6", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:45:29.111814+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-pos2.adql", "bytes": 198, "sha256": "5e13e83f4b069192f6e7b2b9496b0b6c9c6730b3034faa69d355f0f9ec5fe4ec", "tables": ["desi_dr1.zpix"]}
+{"file": "desi-pos2.json", "bytes": 523, "sha256": "8af980320b2108e89cb516c80b557cdbff1b24668447a18e80d0ca95330a5111", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:44:44.651666+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-tap-mws-top.adql", "bytes": 33, "sha256": "ec5407f8c6b14b5db36c9dd1b5070c8c4ec29162725942b75774c0d3753808ee", "tables": ["desi_dr1.mws"]}
+{"file": "desi-tap-mws-top.json", "bytes": 358, "sha256": "6957a323efa12b0ded04a0d9a097c590b7c7eb5498a7ba55144fdcd9210387b6", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:48:22.240557+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-xmatch-1.adql", "bytes": 63, "sha256": "43bf3a2a11dd173476aa4abfc160d1dc86501604c331ac17fd196a1ea09c13e4", "tables": ["desi_dr1.x1p5__zpix__gaia_dr3__gaia_source"]}
+{"file": "desi-xmatch-1.json", "bytes": 388, "sha256": "84d8c5d25158055848715ebaee27f2e082fa128a3857a54e69437999b20adeed", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:48:22.240504+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "desi-xmatch-columns.adql", "bytes": 105, "sha256": "5289df959522b96afd5429def80c47437a086d7c7dd7e8d96909071a9dd08701", "tables": ["TAP_SCHEMA.columns"]}
+{"file": "desi-xmatch-columns.json", "bytes": 430, "sha256": "62bdea0ccba7f056ae5ee2ebdc19fdd4fe4601d03e7aacf77864d6022797fa28", "host": "datalab.noirlab.edu", "utc": "2026-12-08T19:47:38.035408+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epoch-cdn-index.json", "bytes": 290, "sha256": "b087e5720df10c21afb683b8a0b7bd1c856b594da06a8f4077cf348e4628f9df", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T19:44:28.157135+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-cdn-index.txt", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "epoch-cdn-sizes.json", "bytes": 304, "sha256": "c2e4c57f155f2bd751e24c52cb62f3c98f1079aa54ad9587d794e06f30e48589", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T19:44:28.157325+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-cdn-sizes.txt", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "epoch-cdn-sizes2.json", "bytes": 303, "sha256": "57c2e8a884589d832ba1037d45f10403c68bd886715b97a171643d14eb601df3", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T19:44:28.157384+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-cdn-sizes2.txt", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "epoch-rvs-index.json", "bytes": 310, "sha256": "1f718836ad074b1e75b47427bac085acb4b36f2f1030cbbbbfc3887f43beb76b", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T19:44:44.651166+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-rvs-index.txt", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "epoch-spectra-table-list.json", "bytes": 332, "sha256": "52f06b2e3479bce70c15388a9077f10092e7ac3299fd77a80df79b2a85084ebe", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T19:45:11.768368+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-spectra-table-list.xml", "bytes": 296, "sha256": "0e6138a647ae7e5b455134c3eddd20991a8cb48b5302c340afd6a8ab49db2466"}
+{"file": "epoch-spectrum-files.json", "bytes": 333, "sha256": "9ab8dea0979a2bdf11c1d7a165c17a927dfd5b32141be3f42e64dcf727137e96", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T19:45:11.768268+00:00", "http": 200, "outcome": "response"}
+{"file": "epoch-spectrum-files.xml", "bytes": 297, "sha256": "c8b33dc442acc9d7dee86e11d5d3cb1d786719fed19b2c5fe4f781526a454560"}
+{"file": "gaia-double.download", "bytes": 22, "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"}
+{"file": "gaia-double.json", "bytes": 526, "sha256": "1c6cb9eecc5554a90659087cace35ca31677945cd2772b50a4948ee6b0d7bb48", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:48.854725+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-epoch-ecsv.json", "bytes": 487, "sha256": "0459e8c70129018bafdc05b31143712dad49f05ff18b205a86afcb9cdf1f5225", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:45:29.111429+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia-epoch-spectra.json", "bytes": 491, "sha256": "172e9b344897bf4fb8cbc0c03e60ea464f4a71f0651cd20fcb4577e196d4def3", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:48.854325+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia-flags.adql", "bytes": 75, "sha256": "8cd36a811f207f744dc5102974b7c55d59bb26a51d69a50a60b3663d84258736", "tables": ["gaiadr4.all_source_flags"]}
+{"file": "gaia-flags.csv", "bytes": 773, "sha256": "5fb19fddb4fd195ada93e850de8c63b87e6d16809dbb5c93f9e40a8313aa7f9a"}
+{"file": "gaia-flags.json", "bytes": 441, "sha256": "98387a1ecb612814561c2527026652a44e7915aaf8197bb5e50a1f2b721fd5ae", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:11.674803+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "gaia-mean-spectra.json", "bytes": 490, "sha256": "4c6a20e944891e5dfd09fee395a8a4ba9739f3f82817669de6452bc29e624288", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:48.854580+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia-variability.adql", "bytes": 71, "sha256": "b2751e44c27004ea8c3719763d0f4ae29683ca16dc72822acdc658958efaf5b7", "tables": ["gaiadr4.vari_summary"]}
+{"file": "gaia-variability.json", "bytes": 404, "sha256": "bce3506778b4780cd9361cbcd82b1da472cdc1a46216fdfb590d9a9e893df0b8", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:11.674965+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia-velocities.json", "bytes": 500, "sha256": "6c134582a61c6c48fc5378b7d7f9887bea2beacd9b295806c1fa8a52977c8be8", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:48.854666+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gemini-public.json", "bytes": 1141, "sha256": "72f18c708a272dcb2f8625a20525c5b1e0732ccfd45c48ffed1e2f986d8a865e", "host": "archive.gemini.edu", "utc": "2026-12-08T19:43:14.088303+00:00", "http": 403, "outcome": "error"}
+{"file": "mean-profile-models.json", "bytes": 85387, "sha256": "de653847bac70c53e7f362f23b2d356f8ad70b29428c21d31f59eb70c2b93705"}
+{"file": "mean-profile-replay.json", "bytes": 44226, "sha256": "35df73a245c1d23d092c91ac74ad97e5465f63a5945162d87da266c01b851b4a"}
+{"file": "mean-rvs-index.json", "bytes": 312, "sha256": "54bb1287d381bbc63e3ec501f66fe61331415d885a1d92911ac9802261dbea45", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T19:44:44.651364+00:00", "http": 200, "outcome": "response"}
+{"file": "mean-rvs-index.txt", "bytes": 515410, "sha256": "2415fba84f28cd670b877f86396b929cc9630b355012011566cbe9c39a665f8d"}
+{"file": "mean-spectrum-error.json", "bytes": 44110, "sha256": "5424a80cc1acf020141a6ea95410ae43113606cdd8815e6afcd1d7e4261a7316"}
+{"file": "mean-spectrum-flux.json", "bytes": 41671, "sha256": "00df0a7a7d1ebd43f01ceb440bc83af28fe04c782a54030f8d8b12e0c77e3ba9"}
+{"file": "rv-gaia4-control.json", "bytes": 491, "sha256": "1db43ec36ed4ee2ba80407cc7350b8c1a70dd2b6a554b6d84a9f022d0a183e37", "host": "gea.esac.esa.int", "utc": "2026-12-08T19:43:48.854781+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "spectro-cdn-list.json", "bytes": 316, "sha256": "1ed3d44b886be903a1b59ed198f0157512045de042d47d0000fbabf7c5f89a14", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T19:45:11.768035+00:00", "http": 200, "outcome": "response"}
+{"file": "spectro-cdn-list.xml", "bytes": 930, "sha256": "a07963361e27cba490b776f19ab3bafed950b71307d2b5c2ad6336d9a2bd1018"}
+{"file": "updated-velocity-profiles.json", "bytes": 11732, "sha256": "c8d65357c2b7d5ca6f4714e8b09973837e501e42c6e7de19577648cf523d3c42"}

@@ -1,0 +1,6 @@
+{"file": "lead-gemini.json", "bytes": 1158, "sha256": "78ce31cc7c2c6e59f46d18b4fe5f79c310ed303af4d53035eea51c94e06af8d6", "host": "archive.gemini.edu", "utc": "2026-12-10T22:52:28.167440+00:00", "http": 403, "outcome": "error"}
+{"file": "lead-lco.json", "bytes": 421, "sha256": "7e0a2d84178c1531be676aca5cb076bda3db273cfd63e6103d2c05ebf86e7cff", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:28.167243+00:00", "http": 400, "outcome": "error"}
+{"file": "m42-gemini.json", "bytes": 1142, "sha256": "516713fededf7e150ac57b577c04cd28836971609c2677a0c8b57ecce39a33b6", "host": "archive.gemini.edu", "utc": "2026-12-10T22:52:28.765597+00:00", "http": 403, "outcome": "error"}
+{"file": "m42-lco.json", "bytes": 405, "sha256": "f5fc33905d0b709739073f4e69b32da51d33a8fd4f71e86a647b7907e32fc42a", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:28.167677+00:00", "http": 400, "outcome": "error"}
+{"file": "ngc3372-gemini.json", "bytes": 1143, "sha256": "35bfb95802a4d0eee09badc60a80bdefc042f1b8734fcae96c987035a580eb0c", "host": "archive.gemini.edu", "utc": "2026-12-10T22:52:28.167612+00:00", "http": 403, "outcome": "error"}
+{"file": "ngc3372-lco.json", "bytes": 406, "sha256": "f1384dd7518d5a16512c5101c0442096a952509b2125b64ec621e609e332e519", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:28.167544+00:00", "http": 400, "outcome": "error"}

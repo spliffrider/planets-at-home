@@ -1,0 +1,24 @@
+{"file": "ra000.json", "bytes": 748, "sha256": "ae2a2400f1af56d958ca61df28dba69bc88aa0276badf3d12785869b3d5b070b", "host": "archive.eso.org", "utc": "2026-12-08T22:15:13.503356+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "ra000.vot", "bytes": 1358, "sha256": "1a188858c351c0a084982c8e61fe2d2723ac5a5d347b657e3e8c09ad0193bfc4"}
+{"file": "ra030.json", "bytes": 750, "sha256": "60e613c51745fca981723c9de5b546740acc0a6a3aab6ec325d08b95cdd33cea", "host": "archive.eso.org", "utc": "2026-12-08T22:15:13.503789+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra030.vot", "bytes": 1224, "sha256": "94dbe21c5be31c3f131f3056826ba2282756032ec21c08ba6899c093331704de"}
+{"file": "ra060.json", "bytes": 750, "sha256": "09f05b475af42635c6ac7c222e682ec5771370690f478979d92f53eea5ee7c17", "host": "archive.eso.org", "utc": "2026-12-08T22:15:13.503866+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra060.vot", "bytes": 1224, "sha256": "a8b1fe23fdf7e53c83794ebdd988e2c318da16c4a6ef8cc554f58cd1961c99f6"}
+{"file": "ra090.json", "bytes": 752, "sha256": "dd028a0c88ecb8343980ca2643e87715896a77ad9994bb2cf5c48c4f542f54f4", "host": "archive.eso.org", "utc": "2026-12-08T22:15:13.503920+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "ra090.vot", "bytes": 1371, "sha256": "610e18f4250a96197ffdd77d01239a8e696add6c6a954c472b0027a106f33946"}
+{"file": "ra120.json", "bytes": 754, "sha256": "5cbd55235fc75592071c50855f0d6e4964aeb29902e94ae92b4a1acf6f2365e4", "host": "archive.eso.org", "utc": "2026-12-08T22:15:14.557385+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra120.vot", "bytes": 1226, "sha256": "dba171020bb948106f0fe537900a920ca4c4f3c6f3152788e84dc0f3653a0ade"}
+{"file": "ra150.json", "bytes": 754, "sha256": "f63959ff2bd46bef446dd253a2ac342d75fec8fdae331ec6c1d02e64df5a2deb", "host": "archive.eso.org", "utc": "2026-12-08T22:15:14.971825+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra150.vot", "bytes": 1226, "sha256": "82db991f7dde1eb60cf0a03cebab42b4aaa18266ac777705d68fa8b8b7ba51c6"}
+{"file": "ra180.json", "bytes": 754, "sha256": "eec487132574e7be7a5f3c2eb6236f1e2fdf72f5747a8dde43af031595a73783", "host": "archive.eso.org", "utc": "2026-12-08T22:15:15.168049+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra180.vot", "bytes": 1226, "sha256": "8a02d305e8c4c79f91fe8d2a20ca2ae583ad38f50f94e14dc70f55ee3c487b9a"}
+{"file": "ra210.json", "bytes": 754, "sha256": "e80655653712348125580401bca97bd4b49e5b2a7a2600804905a267d2b82c2c", "host": "archive.eso.org", "utc": "2026-12-08T22:15:15.663965+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra210.vot", "bytes": 1226, "sha256": "03efd25f0e34d3064876922be52e6a474dcba19e5043ca8ed24e4999b0ca3ec8"}
+{"file": "ra240.json", "bytes": 754, "sha256": "6782b510aab9f40538a4ace5def378a3bf4d46868e1030cdc27a7226e47089c0", "host": "archive.eso.org", "utc": "2026-12-08T22:15:15.994812+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra240.vot", "bytes": 1226, "sha256": "72d512e1f89353c9d4f4b9798eda9660a93e36ec407f957895b24a1ba45c8615"}
+{"file": "ra270.json", "bytes": 754, "sha256": "26fa331616d7d14072dd1d6fcb596c49e9b0320ce72ed1b5cfaeaab70286e150", "host": "archive.eso.org", "utc": "2026-12-08T22:15:16.248678+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra270.vot", "bytes": 1226, "sha256": "0dfc1522baf645db894dc2527e8e53a7607a5fc260dbb2b960d5f295db677f87"}
+{"file": "ra300.json", "bytes": 754, "sha256": "49d022bcd8c94f64721073d71f5e8b9f9f10f8461b235fa2f684cd8df29d1b02", "host": "archive.eso.org", "utc": "2026-12-08T22:15:16.974660+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ra300.vot", "bytes": 1226, "sha256": "949afaa8b44d42704c1a9622a45a37afb8df86a3f16eb46a712c0de3758cd8cc"}
+{"file": "ra330.json", "bytes": 754, "sha256": "3029dc613b45b777d0c705c3cd076e358a7e901e4c1e228f3033385f1189ce21", "host": "archive.eso.org", "utc": "2026-12-08T22:15:17.266266+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "ra330.vot", "bytes": 1381, "sha256": "3e6ad2d272086fee8ab4565b58d5f48dfdfedfe4f1401d131603359470b2f7f3"}

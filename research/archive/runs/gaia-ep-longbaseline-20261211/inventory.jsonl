@@ -1,0 +1,5 @@
+{"file": "RESULTS.md", "bytes": 2335, "sha256": "2a199f120d99ae28672621f90cf6caf8bc357549044d12ca9346e26e7fa4d7ad"}
+{"file": "retest.json", "bytes": 1485705, "sha256": "716f392fef34f8e5d2f98d0b6fa06671350ae410023a900b93de33d16513be69"}
+{"file": "toi-exact-441797803.adql", "bytes": 96, "sha256": "8f2fac6c3fb2a7ddb45a81544eb6083e1525b4e35932cfa09a3b965ba401d45d", "tables": ["toi"]}
+{"file": "toi-exact-441797803.csv", "bytes": 153, "sha256": "ffc3a767e8f9ff0b377be3ab52dcab742b2a9329448177ea538cb3717fc04a32"}
+{"file": "toi-exact-441797803.json", "bytes": 470, "sha256": "f857f1d26cbc77ee07b83afa80e8378a9e10766dd270038d38db856321e18b0e", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:18:57.763653+00:00", "http": 200, "rows": 1, "outcome": "rows"}

@@ -1,0 +1,20 @@
+# HD 127334: independent timing and annual-alias checks
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+12 December 2026 CET. Gaia DR4 1491593733326694912 = HD 127334 = HIP 70873 = GJ 3852. No outreach. Do not equate catalogue absence to novelty.
+
+Earlier [joint study](../gaia-neid-cls-transfer-20261212/RESULTS.md), [coefficients and epochs](../gaia-neid-cls-transfer-20261212/inventory.jsonl#L4), [comparison of annual frequencies](../gaia-neid-cls-transfer-20261212/inventory.jsonl#L7). Freeze the original NEID-only 52.0975690871 d, K 0.41966 m/s, and secondary 1597.99996 d clocks. The same 276 NEID and 293 CLS bins from the earlier study are not fresh evidence. New questions: does Gaia photometry follow the periods? Does the [updated Keck release](../northern-doppler-20261208-ObX1MY/RESULTS.md) add distinct dates, and do new dates or independent instruments predict the same waveform? Separate reductions count as shared data.
+
+## Newly checked archives
+
+Retrieval (`fetch_127334_follow.py`) · analysis (`check_127334_follow.py`) · [full results](inventory.jsonl#L4) · colour sensitivity code (`check_127334_colour.py`) · [sensitivity results](inventory.jsonl#L11). Reuse the exact-match table from northern-doppler-20261208-ObX1MY and the original spectra list in gaia-neid-cls-transfer-20261212. The previous TNG timeout (northern-candidate-archives-20261210) recurred. This is missing data, not a null result. [HARPS-N](https://academic.oup.com/mnras/article/525/2/1687/7237487) remains of interest.
+
+- DACE: 843 rows for HD 127334; HIRES-POST04 (296 on 124 dates), HIRES (226 on 91), APF (239 on 139), HAMILTON (82 on 30). **Zero extra nights** per instrument compared to CLS. No independent votes.
+- Updated Keck HIRES, J/A+A/702/A68/tablea1: 285 rows, 116 integer BJD bins, 108 shared Keck bins. Despite the TSV unit label use m/s per [Table A.1](https://arxiv.org/pdf/2509.06072#page=10); sample scatter 3.63 agrees with the catalogue summary. Keep only the 8 additional dates for the prediction check. All 18 exposures there postdate the earlier Keck series; 8 on 4 nights have explicit RVflag=0 and archive IDs, 10 on 4 do not. 3 dates are within half a day of NEID. Fit one offset to the new nights with inverse-variance bins and a 3 m/s nightly floor like CLS. At fixed phase the signed 52 d amplitude is +4.28 ± 2.89 m/s on the stricter four, +1.45 ± 1.77 on all eight. Expected signal/noise for the nominated waveform is just 0.15 and 0.24, respectively. Neither confirms nor excludes it. The 1,598 d signal also has expected S/N <0.6.
+- Gaia DR4: 142 epoch photometry records; require S/N >100 and ≥5 G observations in G, then clip beyond six scaled MAD per band for modulation, **not an eclipse search**. Collapse nearly simultaneous records (0.0001 d bins), then group by gaps >1 d. Times TCB→TDB; fit offset, trend and free-phase sinusoid. Compare to 8,192 visit sign flips (diagnostic under independent symmetric errors, no red-noise correction). At 52.09757 d: G 0.313 mmag over 60 visits, tail 0.529. BP, RP, BP−RP tails 0.557, 0.277, 0.405. A 0.5 mmag G injection in randomized residuals clears the 1% threshold only 19% of the time. No meaningful exclusion of weak activity. For the circular RV hypothesis projected primary reflex size a₁ sin i is only 0.086 μas at the adopted 42.73 mas parallax. Gaia photometry is not an astrometric confirmation.
+- Exploratory 1,598 d modulation in RP (tail 0.0059) and BP−RP (0.0049) is **not independent** because both use RP. With RP S/N >500 instead, amplitudes fall from 3.24 to 1.13 and from 5.24 to 2.51 mmag, tails 0.276 and 0.321. Only ~1.2 cycles, multiple tests, and reduced samples. Do not assign a physical origin.
+
+**Decision:** leave HD 127334 on the weak list; no confirmation. No outreach.

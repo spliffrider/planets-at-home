@@ -1,0 +1,15 @@
+{"file": "RESULTS.md", "bytes": 3075, "sha256": "1d843961e513ac5b413396cab787d6e13759eb3abb59fd5fbf5852b05bd959b9"}
+{"file": "feros.json", "bytes": 130, "sha256": "4414cc0ae70e8fdebc657a024de6cd5c747ffbd58bc494f88068b87140b29e60"}
+{"file": "fields.json", "bytes": 396, "sha256": "6fc3df7e45811661f9bf43b3839c7aa62a3a512e051a5ee9363a00db3fe53557"}
+{"file": "raw-control.adql", "bytes": 339, "sha256": "106f8cfd72857c8d16c70239dc1f60569866095502de8dccd8fdce76dce0f34e", "tables": ["dbo.raw"]}
+{"file": "raw-control.csv", "bytes": 3159, "sha256": "a663a02128590c25c64eeb91a65d72b13e5ab86a2ecabeec091af9e32483d5db"}
+{"file": "raw-control.json", "bytes": 699, "sha256": "e530cc13c3a3598b84c8d1d66909f33a947d484196a2c87f82285b54e63945e9", "host": "archive.eso.org", "utc": "2026-12-12T00:37:11.275985+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "raw-counts.adql", "bytes": 179, "sha256": "17e395c8862a89f3cd00fe60584811836893dbb674b81ed29440936fe51f2337", "tables": ["dbo.raw"]}
+{"file": "raw-counts.csv", "bytes": 42, "sha256": "5bcaaa2a40737a445421d0aed8c78acb39195ba1cba64c80e7eb59ffa8c1ceec"}
+{"file": "raw-counts.json", "bytes": 536, "sha256": "1b34b8ecb4ed1454d650e22071ec445a1bdc01bdc925a28df52693f65171cea3", "host": "archive.eso.org", "utc": "2026-12-12T00:37:11.275728+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "raw-feros.adql", "bytes": 257, "sha256": "e3969b7e1cb33020de423997cdde96656ede789a03a24d1acfe537ee10a590c7", "tables": ["dbo.raw"]}
+{"file": "raw-feros.csv", "bytes": 252, "sha256": "7d149d6f7ffbb7aa36ad313c960a66a3a7515273d271eca90b42d5903adfd3b4"}
+{"file": "raw-feros.json", "bytes": 615, "sha256": "4a989f6285bbbe9da6fae644134d93e8f4092ee730ac332f5ae8a322acd63b43", "host": "archive.eso.org", "utc": "2026-12-12T00:37:50.351798+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "raw-target.adql", "bytes": 340, "sha256": "c56a05077bd9c7483db9f308426e91a3a5fdb2c0a58387838d3591cb24e9ef2a", "tables": ["dbo.raw"]}
+{"file": "raw-target.csv", "bytes": 93, "sha256": "3e3e3dcd25b86d07466be08f474467b2c72e3929ab6c7453944abccfd4f99ecf"}
+{"file": "raw-target.json", "bytes": 697, "sha256": "7ab27510b7f0e2dc47fe157270ff21fc3f57327b60de29ed26e75ac11511e0d2", "host": "archive.eso.org", "utc": "2026-12-12T00:37:11.275926+00:00", "http": 200, "rows": 0, "outcome": "empty"}

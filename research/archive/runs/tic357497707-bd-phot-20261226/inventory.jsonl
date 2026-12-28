@@ -1,0 +1,12 @@
+{"file": "RESULTS.md", "bytes": 9133, "sha256": "9419562a42d10d83af3cb428488bcac3a7f409efb3b3239eafa834ebbbdfeb99"}
+{"file": "depth.json", "bytes": 50495, "sha256": "78580d38d28ac19e13f045048af4587c16354179b45d70dda2bb4a7a19d3b1c2"}
+{"file": "depth.py", "bytes": 3194, "sha256": "b147b22227fb38d87902c216d19dbae7ff23cf6e31f031721300c918c372ae07"}
+{"file": "phase.json", "bytes": 135781, "sha256": "e3ca4939eca2b13ef72e99b0a5baac1a4567ea1dbd2611aaaf86e3dedfa41447"}
+{"file": "phase.py", "bytes": 7977, "sha256": "2d9f494aedb88d99488dd7364ddd3dc314b0abd63034d2955cafdae10f7c5886"}
+{"file": "query_sonora.py", "bytes": 729, "sha256": "113e7fc1faaaec46b1c57e0e86a7bf856acbbef9b367353f2d412429fd28700b"}
+{"file": "radius.json", "bytes": 273606, "sha256": "c3d3a44b9559012d1741488af8a0034e6bcb25de10232ec7031cfd3c2ed37d14"}
+{"file": "radius.py", "bytes": 5821, "sha256": "9c4d574719fd04028eb4153734c9eebfac1e2f5069ff657fd7d8ff970829577c"}
+{"file": "sonora.json", "bytes": 317, "sha256": "089e63ed9113eef8d557cec3f0a4a40a3b68ec64a11e8708538d29eb697b2c37", "host": "zenodo.org", "utc": "2026-12-26T03:22:38.418892+00:00", "http": 200, "outcome": "response"}
+{"file": "sonora.py", "bytes": 3516, "sha256": "8ec443999ac5482f500b44499112a57115df72e434a65d45390b63e471b745c3"}
+{"file": "sonora.tar.gz", "bytes": 950605, "sha256": "2198426d1ca0e410fda7b63c3b7f45f3890a8d9f2fcf0a3a1e36e14185283ca5"}
+{"file": "sonora_fits.json", "bytes": 72097, "sha256": "2919c49f68c3544a6a4410f02ee2bc7788e75beacdbee50086c44780b2e4e174"}

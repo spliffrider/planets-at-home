@@ -1,0 +1,11 @@
+{"file": "RESULTS.md", "bytes": 2807, "sha256": "97fc0236da8f1b53798d91f55ae5e0461e4fe753ea884832f5e27ea19e516939"}
+{"file": "eso-tables.adql", "bytes": 118, "sha256": "a9e7d5c969363dc9cf8152baf9bace6e994011edc1eaed325e5ee4562be2123a", "tables": ["TAP_SCHEMA.tables"]}
+{"file": "eso-tables.csv", "bytes": 1449, "sha256": "c8ae38d1dd7b6b62073f71ecceca505da368454df935a1451ce764e27218b2d7"}
+{"file": "eso-tables.json", "bytes": 477, "sha256": "dd1fee3c2ca5b18f2a2859ec56963dd5ab040f734e520e531ab463cfc285021a", "host": "archive.eso.org", "utc": "2026-12-08T03:33:54.410802+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "galah-tables.adql", "bytes": 120, "sha256": "50b3315a00f0e620d2ef22c0e3297ac9930c40306c560419e85b592f27abf0eb", "tables": ["TAP_SCHEMA.tables"]}
+{"file": "galah-tables.csv", "bytes": 23, "sha256": "dae5636c0e75d03dff10d4ab7ed3cc127d58fc5257c51c54a1fc2a66b6bb5a84"}
+{"file": "galah-tables.json", "bytes": 493, "sha256": "d2271f7ce7aa5e3c5e6b25ab024c0a208995ece4aa3e0de5cbe1c306c5999a2f", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:33:54.410854+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "joint-circular-mass.json", "bytes": 1717, "sha256": "8c7c1b1dc4d3967522eacd5383462554e386bea15b7020286170b3b8935edaba"}
+{"file": "phase-mass-tests.json", "bytes": 234628, "sha256": "0281a957f9fe2593e1f1e426454aa2e6d5eb5c5a0fff58ed142b3317e0f97631"}
+{"file": "rave-meta.adql", "bytes": 89, "sha256": "1ea49c465f75431a8b8df8cebb762f3057f980bc62e5ffa004aa64c80abfe014", "tables": ["TAP_SCHEMA.columns"]}
+{"file": "rave-meta.json", "bytes": 472, "sha256": "26d894d7e18f408f7cd8698508ce82a4053caf980a06b8b1bae954a9184b0596", "host": "tapvizier.cfa.harvard.edu", "utc": "2026-12-08T03:33:54.410623+00:00", "outcome": "error"}

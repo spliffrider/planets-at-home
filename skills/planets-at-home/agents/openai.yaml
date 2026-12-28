@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planets@Home"
+  short_description: "Check one real TESS target for Sensi"
+  default_prompt: "Use $planets-at-home to help Sensi find some planets on PlanetsAtHome."

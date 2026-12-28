@@ -1,0 +1,42 @@
+{"file": "RESULTS.md", "bytes": 9965, "sha256": "88c6555ab2b5018a4560c528fa86010fafe23c7364dc708b5ce1a4d1852e5d28"}
+{"file": "calibrate.py", "bytes": 6068, "sha256": "89711b7608fb8eb0da963d924247c7714e063430f9f21c7f57805007f7ae98fd"}
+{"file": "calibration-dr3-6.json", "bytes": 35044, "sha256": "6a169c961ab94c20adc413f0a7c560d0eab614bd7750f2c457bc694af3e2f2a8"}
+{"file": "calibration-dr4-3.json", "bytes": 38497, "sha256": "b1947b3c01bb790605af7adc945d001972940d8e2a14997e88ef1f35538c3e79"}
+{"file": "calibration-dr4-6.json", "bytes": 42598, "sha256": "5c6a3fc5b00b3450da00842d86cb4d1f474741007e392f6213e21a592fd358a0"}
+{"file": "calibration.json", "bytes": 23847, "sha256": "d233db449eddb94f550cf4a3b42b46314952b2ca9d5e6cbf827ab9490caa266e"}
+{"file": "comparison.png", "bytes": 151370, "sha256": "07853ff351b319379268cc4f41b22fb7b5cf3c38b38f3723d4d7119a01b27cd6"}
+{"file": "controls.json", "bytes": 14362, "sha256": "a214eb8d3ed585f8847b0274cd784b9408eda1179e8177fda497f50b6d22f878"}
+{"file": "controls.py", "bytes": 1900, "sha256": "1da736f76a5ff60205988ca6f49839f47cc16438a291abf40bef13bd1714333c"}
+{"file": "dr3-low-000.csv", "bytes": 9052, "sha256": "14609c6be3e0c621f2bcda420d9d8901f734343186d7e3f2c4c008b307ad3b01"}
+{"file": "dr3-low-000.json", "bytes": 2353, "sha256": "65dfeaf0dcd4917f53f8e553a1709f9cbfe97ad0da672cbaff2b82208bec9674", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:57:22.640439+00:00", "http": 200, "rows": 90, "outcome": "rows"}
+{"file": "dr3-low-090.csv", "bytes": 913, "sha256": "91ac1e4b6a7a6e4f6a836934b4c050701b5cc915d1235766a9f9937f3b624afe"}
+{"file": "dr3-low-090.json", "bytes": 711, "sha256": "ba112a4be011fcad2340677ed816c0e8e3b926306c558db02d823ce0ddbd0cbc", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:57:25.799859+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "dr3-med-000.csv", "bytes": 10522, "sha256": "619fed0d742c0555b2d9019116dcff817f743580b75fb134f932a3f2ad0558b7"}
+{"file": "dr3-med-000.json", "bytes": 2354, "sha256": "71dcf94b3d9efce6a87a71c40c6c6351ed358609d372aa40326660ca1bc8e4f8", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:57:27.089379+00:00", "http": 200, "rows": 90, "outcome": "rows"}
+{"file": "dr3-med-090.csv", "bytes": 8518, "sha256": "9102784dd5d699363dd15ef6a7b4cadb1a1885ab09b890374715fd23bc4a3cdb"}
+{"file": "dr3-med-090.json", "bytes": 1993, "sha256": "e200cd7269c29aca3c98f83d817eab3df6aed42957a1d6ace5d2c0c18947145f", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:57:27.929076+00:00", "http": 200, "rows": 72, "outcome": "rows"}
+{"file": "dr4-low-000.csv", "bytes": 14654, "sha256": "4eb4e4d845adaf61855062dcebf03c72ddce055ae01d43f7333efebca4d92b3d"}
+{"file": "dr4-low-000.json", "bytes": 2535, "sha256": "a0659c3af544d6c80a7b8853e426f57dc91a7d7cb36013c6f6abc3a4f9056c79", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:58:44.654195+00:00", "http": 200, "rows": 90, "outcome": "rows"}
+{"file": "dr4-low-090.csv", "bytes": 1469, "sha256": "161757d8e8884ec11c5cdc407ab62f53423880a8ca8eee555a5a540e7e4fd352"}
+{"file": "dr4-low-090.json", "bytes": 893, "sha256": "7f3d66af6803346028bb828a33754b620c1ae17ae0eaf1fb52d75e13077f2b3e", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:58:46.566381+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "dr4-med-000.csv", "bytes": 14946, "sha256": "9d145fcab1ab9e5eaaf7b4a065f43a81cbf267e03ead94f2bd800731dfdcce76"}
+{"file": "dr4-med-000.json", "bytes": 2535, "sha256": "c6b1961b12a720e3327e6a3d6be96854b32026ccdd7ed8b4eba850fce9c1870f", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:58:48.291287+00:00", "http": 200, "rows": 90, "outcome": "rows"}
+{"file": "dr4-med-090.csv", "bytes": 11942, "sha256": "21a62ced08b24f8c351d60916d63681ac815631a115822265927bd7d7e82b630"}
+{"file": "dr4-med-090.json", "bytes": 2175, "sha256": "aac1a70f0d6ab177fec3506baa6e2d8db62a2b8754731f0f2d7a768135f2fe67", "host": "gea.esac.esa.int", "utc": "2026-12-26T02:59:06.409090+00:00", "http": 200, "rows": 72, "outcome": "rows"}
+{"file": "dr4.py", "bytes": 701, "sha256": "14a8ed8e553b4400396863e665e6e77bcd45d044c1fb3dd51d1605d1c113686b"}
+{"file": "figure.py", "bytes": 4329, "sha256": "3aea2e978a0b360050d4bb068391f1ecdc93a7cb02ace3fc7b97f4fd9692eef9"}
+{"file": "low-retry1.json", "bytes": 633, "sha256": "9c3b3f82919eaebf8c45c24ef2849d941b4146060a89b1bb841d527350583fd3", "host": "www.lamost.org", "utc": "2026-12-26T02:56:37.867865+00:00", "http": 200, "outcome": "response"}
+{"file": "low-retry1.xml", "bytes": 620, "sha256": "8d0f51ce6b41972e0a68d2b4fdb4acded22c7c700ddce528814dbba2d9f43d0c"}
+{"file": "low-retry2.json", "bytes": 655, "sha256": "4ffa4904ee80f8488b0212b66bec4f5be025b811c2001e151bafba2cf83a8467", "host": "www.lamost.org", "utc": "2026-12-26T02:56:58.904886+00:00", "http": 200, "outcome": "response"}
+{"file": "low-retry2.xml", "bytes": 27356, "sha256": "0f47b79d845a2b2ff33154a2baa29f8fe1ece1b5bf10c3b2b72fd35b499cb4a2"}
+{"file": "low.json", "bytes": 623, "sha256": "ee6d6a024a697ad6ea9928334a397a3115661562a01827ee15e733655c5e9df5", "host": "www.lamost.org", "utc": "2026-12-26T02:56:31.152221+00:00", "outcome": "error"}
+{"file": "med-retry1.json", "bytes": 713, "sha256": "2e78e233d900da85220cd99b96299a217078badcf467b307a91351bb41731bc4", "host": "www.lamost.org", "utc": "2026-12-26T02:56:39.142291+00:00", "http": 200, "outcome": "response"}
+{"file": "med-retry1.xml", "bytes": 620, "sha256": "921f602b9afc49b051e24a6a9d4bc13697439aed41cbf98c7998ffe0aa9c7250"}
+{"file": "med-retry2.json", "bytes": 735, "sha256": "02ada6f5ed8dbac859a51bfe0148cb749a0d84f54de371f4b3f4ff6de3cd4488", "host": "www.lamost.org", "utc": "2026-12-26T02:57:00.926065+00:00", "http": 200, "outcome": "response"}
+{"file": "med-retry2.xml", "bytes": 46794, "sha256": "0d39f136fe8dc49f884801a87974fc41c1117b74202f0f488297488e07676036"}
+{"file": "med.json", "bytes": 703, "sha256": "e376ce9cdea7f3b98e5324d8ea29ecf2d3a0e0b97d3257adddd5ae406b009baf", "host": "www.lamost.org", "utc": "2026-12-26T02:56:31.170652+00:00", "outcome": "error"}
+{"file": "orbits.json", "bytes": 261888, "sha256": "eb4e84c843616e3f11a05a2adb30219dcee326d51b639eb3bd5fef96924ae11b"}
+{"file": "orbits.py", "bytes": 4773, "sha256": "1b60a1fb0a70490ded7c827100380b8b51973b377004abbc90008393180022e2"}
+{"file": "query.py", "bytes": 3299, "sha256": "ede9e061e0a3f606e209b23dca2cbda0937aeac1835875bbb6b4b0fb9a1fa3b9"}
+{"file": "tides.json", "bytes": 267619, "sha256": "ceb4e837c762ac101c8cc5aa3df78105414456a794cd5db43ff3ba9e3fa9ebf8"}
+{"file": "tides.py", "bytes": 4650, "sha256": "0c1cbfec3ef6665d11342de5394db1b94f286761766cbbb762b35f11a1c42d46"}

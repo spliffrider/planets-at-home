@@ -1,0 +1,27 @@
+name: Offer help
+description: Volunteer for a small change to code, tests or documentation.
+title: "[Help] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If an issue already covers this task, offer to help there. No experience with astronomy is needed.
+        Keep results, claims, unpublished targets, data, keys, receipts, logs and personal details out of this form. Use the starter kit preview for PH1 reports.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where would you like to help?
+      options:
+        - Documentation and setup
+        - Tests with synthetic inputs
+        - Code or an independent method
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What small task would you like to take on?
+      description: Name a public file, feature or guide and describe your proposed change. Tell us where you could use guidance.
+    validations:
+      required: true

@@ -1,0 +1,7 @@
+{"file": "RESULTS.md", "bytes": 4420, "sha256": "d7ec827769f6aa6ff8f3b72be955a2059bd0bb61417e54cf76fd41c2341de91c"}
+{"file": "coverage.json", "bytes": 234806, "sha256": "edec3fe8fc4dd92ef45f0c4b68935c16b43e0c144a40b2ec6471aa915e1137e7"}
+{"file": "dr1.json", "bytes": 377, "sha256": "de2c51fdfeda6e1628ae55009ef7f79baeb65e69be17e1ce692b658124ad8589", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:01:25.239411+00:00", "http": 200, "outcome": "response"}
+{"file": "dr1.xml", "bytes": 583558, "sha256": "1657cd2ddbd2f05d1d6de98a3320e607795236b6da887ddf86b8483b50c46097"}
+{"file": "inputs.json", "bytes": 1115, "sha256": "b0342392e81154bb3efd52c9f98e748f3ef3bc15c77977bac1e0c3f34acdcda3"}
+{"file": "qr3.json", "bytes": 377, "sha256": "c8935c09e8603ffd18c28aa9e77d975817daabd27c8dae6e1c2fa3b08e20c2af", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:01:25.239646+00:00", "http": 200, "outcome": "response"}
+{"file": "qr3.xml", "bytes": 335603, "sha256": "c978376921b7f8936d8caf23304aa70e9c2b3c4d97457495f435e4b34b63e54b"}

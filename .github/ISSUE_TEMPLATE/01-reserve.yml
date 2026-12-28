@@ -1,0 +1,34 @@
+name: Plan a control or method
+description: Coordinate an optional exercise with a published control or a synthetic test.
+title: "[Plan] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search open and closed issues for the method or published planet name first. Join an existing plan if it matches.
+        This public note reserves no work. Each pilot has its own local queue.
+        Keep results, claims, unpublished targets, data, keys, receipts, logs and personal details out of this form. Use the starter kit preview for PH1 reports.
+  - type: dropdown
+    id: challenge
+    attributes:
+      label: What would you like to try?
+      options:
+        - A confirmed planet as a control
+        - A synthetic challenge
+        - An independent method
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: Public control or method
+      description: For a known planet, give its published name, NASA Exoplanet Archive reference and proposed public TESS sectors. Otherwise give just the method or synthetic exercise.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: What is your plan?
+      description: Describe one small exercise. For example, search one sector and keep a second for a separate check. Mention any help you would welcome.
+    validations:
+      required: true

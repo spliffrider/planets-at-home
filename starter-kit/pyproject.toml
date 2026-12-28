@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planets-at-home-starter"
+version = "0.1.0"
+description = "Find a repeating dip in TESS photometry and test its timing on another sector"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+  "astropy>=6.1,<9",
+  "numpy>=1.26,<3",
+  "scipy>=1.12,<2",
+  "matplotlib>=3.8,<4",
+]
+
+[project.scripts]
+planet-hunt = "planet_hunt.cli:main"
+
+[project.urls]
+Repository = "https://github.com/spliffrider/planets-at-home"
+Issues = "https://github.com/spliffrider/planets-at-home/issues"
+
+[tool.setuptools]
+packages = ["planet_hunt"]
+
+[tool.setuptools.package-data]
+planet_hunt = ["worklist.csv"]

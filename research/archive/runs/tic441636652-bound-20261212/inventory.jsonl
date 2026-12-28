@@ -1,0 +1,6 @@
+{"file": "RESULTS.md", "bytes": 12240, "sha256": "dd0c164f43ed288d2cdafc870568f5430d5567ba20b8a98f0f1877bb32e537b8"}
+{"file": "checks.json", "bytes": 15837, "sha256": "7f3079718ff9ed346e05397f288667f4ba10c17a8a523d34b90ff636a822da74"}
+{"file": "coeval.json", "bytes": 29631, "sha256": "b6f3c64c7a6f642b23feb02c85ac70c206d7481af4c31334b3853967045afc69"}
+{"file": "models.json", "bytes": 74004, "sha256": "3f7eb84245cfbc01ef0e3c529a52d35851790777ca65051801d6f2b62f9c5181"}
+{"file": "multiband.json", "bytes": 122457, "sha256": "59845776f287ca2ba048a688c69a4bb15c7516c7ba1d8dafccafda34afcff962"}
+{"file": "optical.json", "bytes": 15359, "sha256": "210225bc4c954dd8247f61578cb01daef73f97c13f6ceeb26e9e068d9a707328"}

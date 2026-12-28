@@ -1,0 +1,92 @@
+{"file": "CHIRON-positive-test-chiron.json", "bytes": 40785, "sha256": "d4f0b4c42309d1ff5357673d6a7204a7da7aaed97d76873c279a7641b00ef843", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:55.662427+00:00", "http": 200, "rows": 81, "outcome": "rows"}
+{"file": "CHIRON-positive-test-chiron.response", "bytes": 66917, "sha256": "971aaf0d3776bda7db6e5f0176ddaf3ff6fd3ac17b50dd155046c73565a9d69a"}
+{"file": "RESULTS.md", "bytes": 3814, "sha256": "e82695c9f93c0b4dbbf250c6fced848b5dc6d13ac078f1f70cc3318b715b1857"}
+{"file": "cfa-control-12boo-feros.json", "bytes": 361, "sha256": "8b512b2da369cab74f3027fbb7060045d3e9ca27f110bde76301988c78c75b10", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:55.015478+00:00", "http": 200, "outcome": "response"}
+{"file": "cfa-control-12boo-feros.xml", "bytes": 18524, "sha256": "5b08f793a1737bbda6fba4de21f910e6c34d904642fe198ba1d5544c3ccaa6ef"}
+{"file": "cfa-control-12boo-reticon.json", "bytes": 394, "sha256": "9daf2653204a4e37d2333cd47d64ac658f32069b6912addd6dd1f8d03834411e", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:54.961547+00:00", "http": 200, "outcome": "response"}
+{"file": "cfa-control-12boo-reticon.xml", "bytes": 70096, "sha256": "893990893c5b79e97a2631e94412cedb56a3d5343846e239fff43eb5ffc1a635"}
+{"file": "feros-control-hd49434-feros.json", "bytes": 364, "sha256": "f658354fa9123c3ac732835eeed456d141c9f142b09fc1f86a5648d29133c1c2", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:55.108310+00:00", "http": 200, "outcome": "response"}
+{"file": "feros-control-hd49434-feros.xml", "bytes": 18529, "sha256": "34a6d3918a55b341274e761a3ab4992bb62f8c9bfed6987355c7d1ecfc30d29c"}
+{"file": "feros-example-r81.json", "bytes": 337, "sha256": "bdf73101b291d317c9bbb840d953a8a65dff0611ced3aa582413eb1bd55100f8", "host": "dc.g-vo.org", "utc": "2026-12-10T19:38:22.080753+00:00", "http": 200, "outcome": "response"}
+{"file": "feros-example-r81.xml", "bytes": 18476, "sha256": "4227dee1e547d43d46075115705a558cd6b9762c2884706e429019bcf0b06ad4"}
+{"file": "feros-hd114692-datalink.json", "bytes": 322, "sha256": "dd4f41e067b90c4715aad6d4ec1759516f263db390ab5a5810e76caa7396fc6d", "host": "archive.eso.org", "utc": "2026-12-10T19:41:27.530111+00:00", "http": 200, "outcome": "response"}
+{"file": "feros-hd114692-datalink.xml", "bytes": 1860, "sha256": "020b0ae2db0b402a6da9d254a25ab4795221cad9b63cd528fdd18e18f2c3308d"}
+{"file": "feros-hd114692-file.fits", "bytes": 7062581, "sha256": "0e4bb28a569bd0fda0c8e16fbc4fdc7dc44d3bbf267dc2eb5ffbf0a873ebf45d"}
+{"file": "feros-hd114692-file.json", "bytes": 296, "sha256": "eec87760e3067ae84ab12a999bed5da0d9b18f07d3d99e26dac979ed78e87ba9", "host": "dataportal.eso.org", "utc": "2026-12-10T19:41:27.530466+00:00", "http": 200, "outcome": "response"}
+{"file": "feros-hd114692-raw.json", "bytes": 530, "sha256": "c7ae1da2023f9eb85762cc5f7927646cbca372159990bd1501e47153aa4c8b0c", "host": "archive.eso.org", "utc": "2026-12-10T19:41:14.380342+00:00", "http": 404, "outcome": "error"}
+{"file": "feros-night-sequence.adql", "bytes": 114, "sha256": "e0374834f48a2b31ab294473fb1a065fbb479ffb3af6e03fa8b423fa5de59c37", "tables": ["dbo.raw"]}
+{"file": "feros-night-sequence.csv", "bytes": 28490, "sha256": "71e4e8c904ce3ee5a4d4391342c38eaf1d79a33e49463d9a8caa40724ed64393"}
+{"file": "feros-night-sequence.json", "bytes": 475, "sha256": "21d20f716c95551beb9ff56f02386335aee4e3260bc4720cfa72d768e667db3d", "host": "archive.eso.org", "utc": "2026-12-10T19:45:05.797189+00:00", "http": 200, "rows": 51, "outcome": "rows"}
+{"file": "feros-wide-field.adql", "bytes": 218, "sha256": "4b49a67a8c8df7fefad278024bfd3f8e958f75962cf0467d7172f0fb4f88e866", "tables": ["dbo.raw"]}
+{"file": "feros-wide-field.csv", "bytes": 159, "sha256": "6dfb42d827d4fd038d127b1741bf2a73d795f6f107b6fa3a245a64e18fc17ee9"}
+{"file": "feros-wide-field.json", "bytes": 576, "sha256": "c38a1004be7ca1b2df9b78e3a1f5240f84752ccef28a01ea6801ce4120c26bd5", "host": "archive.eso.org", "utc": "2026-12-10T19:45:05.797541+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hd176441-chiron.json", "bytes": 815, "sha256": "63bd77a7428815a742da9078e1d8cfbe17f71050a9aba03b8f6f8faa3a584bbb", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:45.382889+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd176441-chiron.response", "bytes": 1035, "sha256": "bd0b01ec2958c5d8a038a5ceb28e7a348b5d6ad267d1a3c5a876d5f0d0024248"}
+{"file": "hd176441-echelle.json", "bytes": 816, "sha256": "6f3217e4a8b572a60a0572cd1b5a80929022d9fc72d51deedb1a794f856b9a98", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:45.587053+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd176441-echelle.response", "bytes": 1036, "sha256": "94c751dc3446ae5d6a0ada86d1edcac22841bb767163fdaa4120444e6d9d9998"}
+{"file": "hd176441-eso-alias.adql", "bytes": 312, "sha256": "a3df2b58eadc7ba83d9bf7f64d305f72ad21c0dd3540f128d889cfef0a36627f", "tables": ["dbo.raw"]}
+{"file": "hd176441-eso-alias.json", "bytes": 1711, "sha256": "8b9e952350ae277eba09921a0e86f885de443b28e9d7ea8edce469af80f98655", "host": "archive.eso.org", "utc": "2026-12-10T19:36:45.175303+00:00", "http": 400, "outcome": "error"}
+{"file": "hd176441-eso-exact.adql", "bytes": 298, "sha256": "9c249d659a1c6a3f64cbfb4a3b1c51c0ee5c9c2ee1931d912d09a260753e9066", "tables": ["dbo.raw"]}
+{"file": "hd176441-eso-exact.csv", "bytes": 54, "sha256": "efda5ed80e0694b1866bd35560bd860dbb7abe4759d3a7d028f32b1a1dae6835"}
+{"file": "hd176441-eso-exact.json", "bytes": 655, "sha256": "a4017b51f16e70b9de3dcf887cb4be65a9ec6b0939c667ef57e5a6016e32284b", "host": "archive.eso.org", "utc": "2026-12-10T19:38:21.809818+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd176441-feros.json", "bytes": 367, "sha256": "4abc8575e64a2f9be7c5f90df7a411a21dd1de5af0fcba2e98d336f2eb74ece3", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:45.146256+00:00", "http": 200, "outcome": "response"}
+{"file": "hd176441-feros.xml", "bytes": 18531, "sha256": "59a9cea66d5f58d1825b67814572241af7e817ec72b44e8685f90037d85a85ac"}
+{"file": "hd176441-reticon-spectrum.fits", "bytes": 25920, "sha256": "4259bbb78d9001279e9c63ff90d2821957e1d07502928d66cc93c597710f885d"}
+{"file": "hd176441-reticon-spectrum.json", "bytes": 310, "sha256": "68c2c2217e8c7d8d343b14177c0ea943ba422002d81d3bf919eaa9e8e04cc4a9", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:38:21.809158+00:00", "http": 200, "outcome": "response"}
+{"file": "hd176441-reticon.json", "bytes": 400, "sha256": "6445e6f5fcd48abe89f1845c9fd1f4b37726b92a52c7e3547919e7b3fb699838", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:44.972767+00:00", "http": 200, "outcome": "response"}
+{"file": "hd176441-reticon.xml", "bytes": 18807, "sha256": "8fd883582d9f8085786ffdfab07d409541bd70c7b736ab410af2bc9d6c20a83f"}
+{"file": "hd62857-eso-alias.adql", "bytes": 308, "sha256": "5ceea2c1bbeb255e2d5d4f3d7c2eb36a865958445afb0e39e81a51d5cfc6dce8", "tables": ["dbo.raw"]}
+{"file": "hd62857-eso-alias.json", "bytes": 1707, "sha256": "9ee9a40f643f0eaf5214c3c789ee2f57dfd78ce0b9aea8ed98a1316746ff8205", "host": "archive.eso.org", "utc": "2026-12-10T19:36:52.830100+00:00", "http": 400, "outcome": "error"}
+{"file": "hd62857-eso-exact.adql", "bytes": 294, "sha256": "3f5572577af609fd2646d1480c91805b21803a0be215ad3b7e3a2b0fe124f2b6", "tables": ["dbo.raw"]}
+{"file": "hd62857-eso-exact.csv", "bytes": 54, "sha256": "efda5ed80e0694b1866bd35560bd860dbb7abe4759d3a7d028f32b1a1dae6835"}
+{"file": "hd62857-eso-exact.json", "bytes": 651, "sha256": "ed8e4ba9b0c5fdee8c81101c5066a5a0261b2eb389ce99bb38682e005e7f7adf", "host": "archive.eso.org", "utc": "2026-12-10T19:38:22.073469+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd62857-feros.json", "bytes": 365, "sha256": "e785448a44cc9aa07036d28cc52307ac2abc2138b4e680c0936e48400bb526f2", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:46.849073+00:00", "http": 200, "outcome": "response"}
+{"file": "hd62857-feros.xml", "bytes": 18527, "sha256": "712ae215e61e4e17dd1b00e3104154137392c4656466d1dfe64651e2e86ecf5f"}
+{"file": "hd62857-reticon-spectrum.fits", "bytes": 25920, "sha256": "ebd622da53160cff1913ecf9ed2485066556cae84b5ca8cc2b120dd879f82f0c"}
+{"file": "hd62857-reticon-spectrum.json", "bytes": 310, "sha256": "022ea68d4a5c8535fb2b7657f1c44feff35e3189287664279e6f80e97fdf9a8a", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:38:21.809377+00:00", "http": 200, "outcome": "response"}
+{"file": "hd62857-reticon.json", "bytes": 398, "sha256": "bb61e6e432ae7b8ff19aab7385620479a080635bd1f200a08cd749f6ce24ec8b", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:46.319545+00:00", "http": 200, "outcome": "response"}
+{"file": "hd62857-reticon.xml", "bytes": 18804, "sha256": "b270636faaa7a9c608632e60562818634ea4660964a84b4b41c2584e4ceb8fa1"}
+{"file": "hip64443-chiron.json", "bytes": 816, "sha256": "6c287b466da1717cfb6addff1b3dc1a00c543c1cded16905063481b59a804cf1", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:44.276826+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip64443-chiron.response", "bytes": 1036, "sha256": "008396ec757a468696ce71d1353a77243fc7aeddd2b99d3460c775f71606592b"}
+{"file": "hip64443-echelle.json", "bytes": 817, "sha256": "754875d35412f7d7cd5b38c34b209c21d96c222621670bef2282edac5c0ee102", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:44.277012+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip64443-echelle.response", "bytes": 1037, "sha256": "201905cac1be81f9f2bca7f2d2f50d42ada9482c5ec1fa70a8d4936da28a2a31"}
+{"file": "hip64443-eso-alias.adql", "bytes": 414, "sha256": "71706badd25a827f1197c911357d0093cab21019ed4fea74a6f377727b66f3f6", "tables": ["dbo.raw"]}
+{"file": "hip64443-eso-alias.json", "bytes": 1813, "sha256": "2d99813a44f40b99e67b226e3dbee094fef117ba4f789c6cac8cb520699a8a62", "host": "archive.eso.org", "utc": "2026-12-10T19:36:44.277232+00:00", "http": 400, "outcome": "error"}
+{"file": "hip64443-eso-exact.adql", "bytes": 400, "sha256": "205927ba38314098e7b72728810b7f18d7e1d02868074699f38665cdc64bbb3d", "tables": ["dbo.raw"]}
+{"file": "hip64443-eso-exact.csv", "bytes": 54, "sha256": "efda5ed80e0694b1866bd35560bd860dbb7abe4759d3a7d028f32b1a1dae6835"}
+{"file": "hip64443-eso-exact.json", "bytes": 757, "sha256": "1143728f0261ba2fc50acc7ef44caaf391aa6482580eb5f8514dac77c0c9aac4", "host": "archive.eso.org", "utc": "2026-12-10T19:38:21.809731+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip64443-feros.json", "bytes": 368, "sha256": "5f6a896578b93aeb5ba31aeb37e14abb3a1394ddb5e9f08bee945f5a5b3cae9d", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:44.276517+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64443-feros.xml", "bytes": 18531, "sha256": "9c7da891ab8af34899b36a40d3ba75be734148ee5971e4252044d8a15058e12b"}
+{"file": "hip64443-reticon.json", "bytes": 401, "sha256": "8f396a06ba1d7d9edb2c5bb5d99f819dbffbbed75244230de81384a2d14dafe8", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:44.276311+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64443-reticon.xml", "bytes": 19831, "sha256": "32fb785fc56ced9cc4a4e7b1e037f87bb8527dad38980557b0684fe2e9c22a8f"}
+{"file": "hip64444-eso-alias.adql", "bytes": 312, "sha256": "d3b97d62aa229320a2266aee1e8c9f42267005e74564dc6624848f347ceeed47", "tables": ["dbo.raw"]}
+{"file": "hip64444-eso-alias.json", "bytes": 1711, "sha256": "903a1577e5d3901377abc10709669d5bd420f6553d54b1ef1e780008a4df401f", "host": "archive.eso.org", "utc": "2026-12-10T19:36:44.973152+00:00", "http": 400, "outcome": "error"}
+{"file": "hip64444-eso-exact.adql", "bytes": 298, "sha256": "6e1139ac628e7d2a8d0c0a8acae2b02811415603034ab2ccc2b96862ff0dd363", "tables": ["dbo.raw"]}
+{"file": "hip64444-eso-exact.csv", "bytes": 145, "sha256": "7229092a4795554e7ff0ba6a48efc2fd5e6ec4ce0b90dd4e0a379f8ae65aea24"}
+{"file": "hip64444-eso-exact.json", "bytes": 656, "sha256": "e2710dbc807352ee1cbd239f5f0f7973d84a2b5c2fbc2e08fe1dff0cbc34ff7a", "host": "archive.eso.org", "utc": "2026-12-10T19:38:21.809778+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hip64444-feros.json", "bytes": 364, "sha256": "025a10a15f6c934aea399d4e76d423b9ce8e51fb77e44925124a4f8ec92e4f54", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:44.553224+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64444-feros.xml", "bytes": 18528, "sha256": "a513ff0464445cfe655f44ce559e29efa67e3f0a511cfbd46c39842b5bc0e4b4"}
+{"file": "hip64444-reticon.json", "bytes": 397, "sha256": "b424d8734ffaaed81be031e3eac969f5ee8c84135ddf76fedfcf4e3c2f783f4e", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:44.277109+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64444-reticon.xml", "bytes": 19832, "sha256": "4a2176164ac5b8b4d8313a9798eb0c97d2e9b9f84cdde74a1ea40d60d2e05ace"}
+{"file": "pi-men-chiron.json", "bytes": 4948, "sha256": "d9812cc5317daf69e5f13a0cc49dd0a52186accf6aad3672bf3bca4e45670540", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:54.204765+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "pi-men-chiron.response", "bytes": 7504, "sha256": "d0a63866657fdd2329e6a76ee60c31fd5dcc86e9f9a609d521d2491c1c4f2123"}
+{"file": "pi-men-echelle.json", "bytes": 813, "sha256": "808c3195868a0c50799b26ec1b0647c8413611b8329974b17718f58137c9d0e6", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:54.254286+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "pi-men-echelle.response", "bytes": 1035, "sha256": "1517bfe81a9a39c5f7610ab66607aede4094a69ca242eb8ff94e41ed5f96b35a"}
+{"file": "pi-men-feros.json", "bytes": 363, "sha256": "5c3c8a0369f7383d74f1d17bd12566ac0be114aecf17468877e9d62e8e868e52", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:54.104356+00:00", "http": 200, "outcome": "response"}
+{"file": "pi-men-feros.xml", "bytes": 18527, "sha256": "2a79975e2cb3a61037c35ca28d86ac8a2fd338804618973c6721d0bca6c2bba5"}
+{"file": "pi-men-reticon.json", "bytes": 396, "sha256": "0179ebbcabe2add3ef07c7fdeb012802387144c5b11d06fe5281e8b7bbb2dea1", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:53.765618+00:00", "http": 200, "outcome": "response"}
+{"file": "pi-men-reticon.xml", "bytes": 17767, "sha256": "2fc52797fca2adf32b456b921c1a8d59b413664f53649e49f2e60028c6d7a46b"}
+{"file": "reticon-gaia-edr3.adql", "bytes": 121, "sha256": "e74393cd6c18431afec56123e9bbbb363c387ee9f14a1895102cf27ad63050af", "tables": ["gaiaedr3.gaia_source"]}
+{"file": "reticon-gaia-edr3.csv", "bytes": 28, "sha256": "236f25c2b4fe3f1cb1837a861a58b9251095b2dc13ad79dd3ae58e14ad228f03"}
+{"file": "reticon-gaia-edr3.json", "bytes": 486, "sha256": "61aa23f74f905a03383f2ca9b0315e17b91b37f55d924cf22e10e6b2c7d8c663", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:39:34.048128+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "reticon-gaia-identity-bridge.adql", "bytes": 158, "sha256": "355aa396fa623267f9842198ea073e2c720efeb750771fea95281a12db6dacfc", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "reticon-gaia-identity-bridge.csv", "bytes": 56, "sha256": "b9865d578c390590d1508eecc6b49eef4c45ed6f993c3f95018d7e1832d33daa"}
+{"file": "reticon-gaia-identity-bridge.json", "bytes": 523, "sha256": "8f2c5277a1a8f499ce0e75ecec36168aa23ec5b6d41a2abbd99bf2335312b166", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:39:32.600388+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "tic144820018-chiron.json", "bytes": 823, "sha256": "60ed8b914d906f935e37ab0e0e07616735ea8128550720c8748c5b78d5b3a613", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:53.323541+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "tic144820018-chiron.response", "bytes": 1039, "sha256": "417e5ab45dd144af962017839c720c95c100a06fe4685ff34284f2da4391656a"}
+{"file": "tic144820018-echelle.json", "bytes": 824, "sha256": "d85fcd791e292eeab0e4d073a8601b37f5527000a10bca5ab8e895f3e0fa32dc", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T19:36:53.428367+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "tic144820018-echelle.response", "bytes": 1040, "sha256": "6390446ae8d2442a49efb20286497faae94e38c9b573ac5f75e09ae0b5d688d4"}
+{"file": "tic144820018-feros.json", "bytes": 368, "sha256": "c575b83974b8585a806417c236d4d2e26ca18ec1f69e20bf62c64ff1dd615d51", "host": "dc.g-vo.org", "utc": "2026-12-10T19:36:53.037107+00:00", "http": 200, "outcome": "response"}
+{"file": "tic144820018-feros.xml", "bytes": 18532, "sha256": "14f5fcec876bd737bffb428ca34494610fcd5098aed060ed2398d054a3c1a29c"}
+{"file": "tic144820018-reticon.json", "bytes": 401, "sha256": "959d522aaaff4184c09a17a35761b4f29a54cbb15d4d5b1e161f979cdb2aca7c", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T19:36:52.829656+00:00", "http": 200, "outcome": "response"}
+{"file": "tic144820018-reticon.xml", "bytes": 17767, "sha256": "bfd0f12093d95eb08135631360703d037d789c520280661d3248e7c374b398b0"}

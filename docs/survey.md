@@ -1,5 +1,7 @@
 # How to organize a search
 
+This document covers the [local dashboard](local-pilot.md). The [public PH1 batch](../starter-kit/README.md) uses GitHub issue titles for coordination and has no central task reservations.
+
 A star can be searched many times for good reasons. A short-period brightness search and an orbital-motion search answer different questions. Keep scope, activity and scientific conclusions separate.
 
 ## A review from start to finish
@@ -22,7 +24,7 @@ python gaia-benchmark/seed_queue.py 120 -20
 
 The arguments are sky coordinates in degrees. Each invocation requests up to eight sources within half a degree under the selection rules in [seed_queue.py](../gaia-benchmark/seed_queue.py). Repeating the command continues after the last source ID, including sources skipped for quality or duplication. The catalog records the query, requested and accepted IDs, skips and the archive digest. A completed selection means the filtered query ran out of rows. Search progress is tracked separately.
 
-Once at least one source is accepted, follow the README setup without `npm run demo`. Data remain in the local checkout. The test suite expects at least three eligible packets. Availability of the archive and its schema are external dependencies. The automated tests use mock archive responses.
+Once at least one source is accepted, follow the [local pilot setup](local-pilot.md) without `npm run demo`. Data remain in the local checkout. The test suite expects at least three eligible packets. Availability of the archive and its schema are external dependencies. The automated tests use mock archive responses.
 
 ## Before opening a shared queue
 

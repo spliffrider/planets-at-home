@@ -1,0 +1,34 @@
+{"file": "RESULTS.md", "bytes": 13536, "sha256": "c3888467548a5bbd99c7fa4dc5f546c47b650c14695867f1e4bce94f0c467d46"}
+{"file": "ap.json", "bytes": 14575, "sha256": "61e8365d39952fc785f622f761df1cbae999bcb04d3259e6b3bc0b98b8eb0e7e"}
+{"file": "both.json", "bytes": 14653, "sha256": "8d7079a349da027afdf08c5f13bf739ff0e182b77aa36e3dc0357ae7513d06f7"}
+{"file": "calibrated.json", "bytes": 182525, "sha256": "79f9b9bcde56e47ffae92c2fef902a03c08fe169d9d01ae6ce27001ad9ce36dd"}
+{"file": "dr3-joint.json", "bytes": 25325, "sha256": "374af641a539be1737f3224fd8edb44669ae2a591d038653b910807d45b3662e"}
+{"file": "dr3-retry.download", "bytes": 15401, "sha256": "c9ca5c02d3fd5c0f315f97fc2a3da31c17ca4e849cdc90c65cfc6e728542c961"}
+{"file": "dr3-retry.json", "bytes": 477, "sha256": "9126e18d16922d1dc9601a05bb493751f0641b8b95a07a1b2886384d3f6bc07c", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:36:10.509325+00:00", "http": 200, "outcome": "response"}
+{"file": "dr3.json", "bytes": 490, "sha256": "83407829f863172071db05bc0dbb88e0fc01207e75059bdb7e0120d429dda572", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:36:02.721306+00:00", "outcome": "error"}
+{"file": "dr4-joint.json", "bytes": 25388, "sha256": "6fe17c04f35cf73d78af54c968e8f087da56d8b59e8730f347c29494fccc9d6c"}
+{"file": "dr4-retry.download", "bytes": 14534, "sha256": "41b48c1f4cc0628567135c60947f36534442dc35e7c7f5d2249e4246f9b93501"}
+{"file": "dr4-retry.json", "bytes": 480, "sha256": "9d2e3d017ff62bd0553d2d88e61b3028b5e780e1ed29a567fb47885e18536beb", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:36:10.509644+00:00", "http": 200, "outcome": "response"}
+{"file": "dr4.json", "bytes": 493, "sha256": "6a0f6c21084bf8e6a3df5405fd30fef489fd8677de551044d6047ce418fc1e98", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:36:02.721441+00:00", "outcome": "error"}
+{"file": "dust03.json", "bytes": 14655, "sha256": "16a7134bf595993602c31fe9eca0bd10166add1c092e2391770eec7e81141058"}
+{"file": "dust05.json", "bytes": 14673, "sha256": "ab1411e1efe3165e829825676dd5a23ad8cd0d1ace19f067d0dffc89499c0120"}
+{"file": "dwarf.json", "bytes": 14579, "sha256": "ad842fbed6038ba809d27728c8478bb4ad17ebfc88491f71d4f3561c6d565fb8"}
+{"file": "floor1.json", "bytes": 14673, "sha256": "692188af40c06e04a41ef40ae0f8c1a8e1fb154c5127e25bcbc2ff7ac5e9ceee"}
+{"file": "floor3.json", "bytes": 14611, "sha256": "4cdf65300391f96f841a0cfbb0599941b76dcfce6c686b3f2974306e039090a4"}
+{"file": "ground.json", "bytes": 93437, "sha256": "f7add3f4b08e692488c98b90ec1e91f17030618639127de43755306d1887239d"}
+{"file": "mixture-replay.json", "bytes": 3651, "sha256": "4a688105e9bb3d52c3da476e96650777ba9503d78666fd64add2be307ff5bcc6"}
+{"file": "mixture-temperatures.json", "bytes": 3653, "sha256": "7da116f18d4c6096ce7d109d1c82d66a5aa026674e426259b9b675696b1cba4b"}
+{"file": "noIR.json", "bytes": 14606, "sha256": "ea811c4aefd00a78cb6ffd09dc458b2e26fd43b02c98a9db47ef225a14e22746"}
+{"file": "older.json", "bytes": 14606, "sha256": "768223909304de0a17cb6af24ebd0fbdaee8f6a4efbdf3a3e2e00efd8ba37c94"}
+{"file": "plx.json", "bytes": 14627, "sha256": "d500815618cc01c4c37bc4fbe25e43b181389316089488b968eb2dba1c5fa7f0"}
+{"file": "profile-034.json", "bytes": 30429, "sha256": "86c152fba43c5cd60e6df598c2f44935a520a0cf4fadbff7c7f684f4a4fce2a7"}
+{"file": "profile-040.json", "bytes": 30443, "sha256": "46ad3051c40edcb3628877542e498f6b348c308c1d35e155d18224f7bd249557"}
+{"file": "profile-045.json", "bytes": 30473, "sha256": "7ccf6bcd5be47415ef53bcdcfaac507d0a2e587a913777faafd3b93ba357bfed"}
+{"file": "profile-048.json", "bytes": 30469, "sha256": "68f12fae1f69521723bb3a872ccffb6c0970904121be13bab8c0876b931a378e"}
+{"file": "profile-free.json", "bytes": 30647, "sha256": "9217cac48eb4ff2cf0e4c102208a0afa6ed2ef5c5551f3217c865c9581d1e6f5"}
+{"file": "profile-old045.json", "bytes": 30462, "sha256": "2e0dda9186417992954f44a0ebb0b4e6324358fbd67315f8560bcb0cfc71944d"}
+{"file": "recheck.json", "bytes": 10735, "sha256": "65dc4ad853084d1eeb335ff6b7ab03666a44f159c3999317ff5e0c111ccbafe0"}
+{"file": "red.json", "bytes": 14568, "sha256": "35d9c3152208e11443b86959aa8042a45b7dad43bb64185f6c8665f433ebf7cf"}
+{"file": "sed.json", "bytes": 22454, "sha256": "8683bae1cbaa16a35f7a5945569cc3ceaf72309447776812d6a0d78387783b3a"}
+{"file": "smooth.json", "bytes": 14645, "sha256": "391dbf6ff3de5cdcfaa309e5497f161a9c36da0ed81a8f0ce9cce7a44e486ebb"}
+{"file": "wide.json", "bytes": 502142, "sha256": "57f0796ef5ff1af3ebc7ce14401f4eb133a74198a5b584ba18c3a133b1080aa5"}

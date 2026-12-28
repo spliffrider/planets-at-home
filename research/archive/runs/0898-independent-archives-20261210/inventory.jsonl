@@ -1,0 +1,141 @@
+{"file": "0898-kb71-difference-centroid.json", "bytes": 5629, "sha256": "4fd2369edd92df4a27fe37764aeef3523f2ebbe3fbf65d7cee614abaf742540f"}
+{"file": "0898-kb71-ensemble.json", "bytes": 28525, "sha256": "03f6893e72b4a3e83af922dab3a4fa34cfa1e7c56cafe35ae2db5296db5bac31"}
+{"file": "0898-kb71-shoulder-tests.json", "bytes": 18479, "sha256": "477e33ee335da327bf4cd16aeaca04f565010cc44f3310a02ef331748cde8b19"}
+{"file": "1782813-image.json", "bytes": 1034, "sha256": "79594c7b8740bae5b8563857fd913391b841f4cced78d0a453e69116dd96c97d", "host": "archive-api.lco.global", "utc": "2026-12-10T16:58:03.774546+00:00", "outcome": "response"}
+{"file": "1782813.fits.fz", "bytes": 4898880, "sha256": "4d07d39adda0afcec5c5a35bba15e349e39aec9179e11ca19ae081e6dc5c6e0b"}
+{"file": "1789873-image.json", "bytes": 1037, "sha256": "9d07d97312ce79b7e360a922fbd385315e10dbbdca8bbec42818af9b8501fbc9", "host": "archive-api.lco.global", "utc": "2026-12-10T16:58:01.919523+00:00", "outcome": "response"}
+{"file": "1789873.fits.fz", "bytes": 4754880, "sha256": "4feca6527d9e1e4b84091d15ed0d4b08bef048196a56a3b2135821e5d060602a"}
+{"file": "1793751-image.json", "bytes": 1035, "sha256": "5c62a8a6a0856948152c38de2f98362c921ad6f33da62a3799d2484746fa58d2", "host": "archive-api.lco.global", "utc": "2026-12-10T16:58:01.813577+00:00", "outcome": "response"}
+{"file": "1793751.fits.fz", "bytes": 4772160, "sha256": "1cf61fcdaba5bced01324eeb15df4bf13d71793dd7f387be30e356a005cab95b"}
+{"file": "1797958-image.json", "bytes": 1035, "sha256": "7bd368443c2d583bdaebd12942256f6b1c1597ce58bd8095e776981c16abeb32", "host": "archive-api.lco.global", "utc": "2026-12-10T16:58:04.258140+00:00", "outcome": "response"}
+{"file": "1797958.fits.fz", "bytes": 4878720, "sha256": "32bfdaf66a7e9b7311dae75687b2b2d821f2d91535f40e397f799309177454c4"}
+{"file": "1801316-image.json", "bytes": 1034, "sha256": "ed87b3c9a83acb7d63a80ac4a88fb4f7d8821fed90406ae16a7efa87d0af2e32", "host": "archive-api.lco.global", "utc": "2026-12-10T16:58:02.101214+00:00", "outcome": "response"}
+{"file": "1801316.fits.fz", "bytes": 4772160, "sha256": "2db9150946bd6a49bd96138dd91929237af16a4d236fa6f385a90b46f67b1d34"}
+{"file": "1804187-image.json", "bytes": 1033, "sha256": "5e4f0ca664caca27282d63ecf6d83fb23dcd4754a402407413485853dfa4b640", "host": "archive-api.lco.global", "utc": "2026-12-10T16:57:32.636542+00:00", "outcome": "response"}
+{"file": "1804187.fits.fz", "bytes": 4841280, "sha256": "277c1ab21c9320f2965c33904dcd54c7213c16a97ae91dfe69b573220db62a32"}
+{"file": "1804188-image.json", "bytes": 1035, "sha256": "97964eb3112bfcc7767983d8b5f0d02409350c3f73228b8b91453761589a068e", "host": "archive-api.lco.global", "utc": "2026-12-10T16:57:32.668452+00:00", "outcome": "response"}
+{"file": "1804188.fits.fz", "bytes": 4841280, "sha256": "1b31dc2a31593baa2a129ded90c57795c9d23bab9263e294f7be1065260c834b"}
+{"file": "1804663-image.json", "bytes": 1036, "sha256": "64aa1cc4a9bd2d13873781feced4d5d63e394eff116eab18d201e793d2cafc90", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:04.135810+00:00", "outcome": "response"}
+{"file": "1804663.fits.fz", "bytes": 4826880, "sha256": "04ffad4026ff295f4243cafa81df66a277975b8256a1353a8ba1db6aa1e6df98"}
+{"file": "1805027-image.json", "bytes": 1034, "sha256": "e1f84b418abf34717a4f205a749199d5fff3df78c4303ff2accca4096280a9d0", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:53.985620+00:00", "outcome": "response"}
+{"file": "1805027.fits.fz", "bytes": 4832640, "sha256": "b7335d7fcebecf6d36e5ab9af4a079113be924a15da023515d6ee5f2837b8216"}
+{"file": "1806116-image.json", "bytes": 1040, "sha256": "0da29c45f7cca22ed4b9d7532fcfbb930059e7492108391dba5e5157bab53b15", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:09.357913+00:00", "outcome": "response"}
+{"file": "1806116.fits.fz", "bytes": 4743360, "sha256": "e85223a9de75f40b68df34a1941db27bbcc440175e87644b7589dfa4ee416138"}
+{"file": "1806128-image.json", "bytes": 1034, "sha256": "b94f6a8fa2c7afda05ad7bbcb6e732c9416ebd31ef7d82be69c50ab22718b46f", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:09.512815+00:00", "outcome": "response"}
+{"file": "1806128.fits.fz", "bytes": 4855680, "sha256": "2af645b5ec0dc0d301dd5583138f64d74639c7db587ef64b7cb597cae1d16798"}
+{"file": "1808851-image.json", "bytes": 1033, "sha256": "a3bdd03867dff0026d741d3fe9130d6f87ad8caf0745c814be4313ebde616799", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:10.550817+00:00", "outcome": "response"}
+{"file": "1808851.fits.fz", "bytes": 4763520, "sha256": "832e29c87c12d853a2378cb41bebd8af6a326d01a69867c69d47784e52fd1e90"}
+{"file": "1809499-image.json", "bytes": 1030, "sha256": "163859eea514582b8036b1bc9b4fd96da442e96f1211769c7ccff9d1d4e1c2f0", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:54.133117+00:00", "outcome": "response"}
+{"file": "1809499.fits.fz", "bytes": 4783680, "sha256": "22440b24cb97b9f7c5929154d998daf63f0b842da0928bec20768d8a45ae594b"}
+{"file": "1812466-image.json", "bytes": 1034, "sha256": "103c66fe4207b3c4d4569a1662900cd2994bd1d2cf783e814dd0e4f8d4e3e626", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:10.410784+00:00", "outcome": "response"}
+{"file": "1812466.fits.fz", "bytes": 4792320, "sha256": "50ff36a3ce0d0a8f698cced581391ce33f6670b3646d22589fb53149346ee75b"}
+{"file": "3759958-image.json", "bytes": 1148, "sha256": "047a3df50c3715ed556c2cfb32a1e79af179828aac4c305c6558f59ef8f5f0c5", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:48.607849+00:00", "outcome": "response"}
+{"file": "3759958.fits.fz", "bytes": 4910400, "sha256": "98d79c2a0ebe576662af3d65688c127f4e3e906cf4667a7e03e7e457ce7da332"}
+{"file": "3759974-image.json", "bytes": 1149, "sha256": "0169616f818e55bd482d1c4ff563408f14b69515caaa52ce9d0888e99964a3b0", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:48.662214+00:00", "outcome": "response"}
+{"file": "3759974.fits.fz", "bytes": 4913280, "sha256": "a9c9d2d25adc2197736ba3b3f52abb8e5a630152bb1abf97c29601ff39dea541"}
+{"file": "3759980-image.json", "bytes": 1147, "sha256": "b78edec20cd1d2c232193fede5da2f037d64c6ab8a2fa09da84e70249bb4e5c6", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:48.517044+00:00", "outcome": "response"}
+{"file": "3759980.fits.fz", "bytes": 4913280, "sha256": "2396469c87140effd6a9a9970d6f99d1532568b82e7f0305c52578b59ccd11bd"}
+{"file": "3764925-image.json", "bytes": 1149, "sha256": "6c367c9e9098af8cdcec4a2dcf4bf7d0331c7f5b41a5617f13338b5081a364b4", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:07.453878+00:00", "outcome": "response"}
+{"file": "3764925.fits.fz", "bytes": 4959360, "sha256": "1140c11f98f6327f84c304bc186e549ec273a298dedf5b6703318e406f8efdc7"}
+{"file": "3765092-image.json", "bytes": 1144, "sha256": "4b629f918e3a16ef91af114aa18977a4869708dc64e38d64f48e91c0a45b5b5f", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:06.598397+00:00", "outcome": "response"}
+{"file": "3765092.fits.fz", "bytes": 4763520, "sha256": "75194e25fa5dbf7b9b288a52989f4663ac09d069b1b20d719dd11006d211f4cb"}
+{"file": "3765110-image.json", "bytes": 1149, "sha256": "ed5228acde98fb2823f515bb171ff24578d496e66d7a5b5b88a586d829615580", "host": "archive-api.lco.global", "utc": "2026-12-10T17:00:06.739710+00:00", "outcome": "response"}
+{"file": "3765110.fits.fz", "bytes": 5088960, "sha256": "049e775f599d032cfb962af26bbadd23ecc7618da4278f7547c341339292af72"}
+{"file": "3787495-image.json", "bytes": 1144, "sha256": "6e3a8ee90830ab3f4de9999f281473189eaa6069689f3133332725b693140c6a", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:51.184811+00:00", "outcome": "response"}
+{"file": "3787495.fits.fz", "bytes": 4953600, "sha256": "4276542cc3704fbaa7547144e60c7f33d729d19a63aaaa54bcf993f116681652"}
+{"file": "3787909-image.json", "bytes": 1145, "sha256": "d94961eafc5a7b1842ed6b0105ac4bd4fbd2418900fcf24fe4581f1be3c72cf2", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:48.886026+00:00", "outcome": "response"}
+{"file": "3787909.fits.fz", "bytes": 4864320, "sha256": "0283ac0877dfeb49f294ae4c8d462db9b0a8300f4e656c1cc8f416445f6ec35e"}
+{"file": "3787914-image.json", "bytes": 1144, "sha256": "b97921ef784ef3b93bf19ed4f850e77402dc994e982872a2631d627da25a1e66", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:48.607215+00:00", "outcome": "response"}
+{"file": "3787914.fits.fz", "bytes": 4924800, "sha256": "a91a29a027d39d0a859c333246307154b738644655e4ec71e719a8c3966b71f6"}
+{"file": "3807602-image.json", "bytes": 1146, "sha256": "8e0b7fbcc3b13ba330bda92359c9c528b24ac30e543b5de2f83c22ea30cd0042", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:53.581409+00:00", "outcome": "response"}
+{"file": "3807602.fits.fz", "bytes": 4806720, "sha256": "1b66d24bebadab44926a5aae70776072fa68182828098f48971c47f957faf2a1"}
+{"file": "3807603-image.json", "bytes": 1146, "sha256": "ee71fb2dad8d58c34aadc0d996624de0294b7bf3437467d3f0ba7a4f9333003c", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:53.471817+00:00", "outcome": "response"}
+{"file": "3807603.fits.fz", "bytes": 4815360, "sha256": "eca1fc4e31ddd2fbb05878bed38cbe43657fadbfcb172fd9536fa532de7799d8"}
+{"file": "3818131-image.json", "bytes": 1146, "sha256": "02fb7098e268d0c3a031f5b721e361cb806b80c68ada5a4c17a43d00338e8b5a", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:51.313175+00:00", "outcome": "response"}
+{"file": "3818131.fits.fz", "bytes": 4809600, "sha256": "b4cbac454859c70167b94b126b12f85eea14f4d0c69abe9fbdc3748bf12d35c2"}
+{"file": "3818133-image.json", "bytes": 1148, "sha256": "be554b803377132d174a13fc1ff1aa9b72e20df04e502132c4a7acbd2fd64fee", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:53.533437+00:00", "outcome": "response"}
+{"file": "3818133.fits.fz", "bytes": 4809600, "sha256": "1b5d1ee1177a7179e7dde84f27e8eedf1b76220ad2698e3d63cecd443df58f29"}
+{"file": "3818913-image.json", "bytes": 1146, "sha256": "80360712d92abcf6be878262ba3a762c5336a4911c7afb8ae4283918527b375b", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:51.346580+00:00", "outcome": "response"}
+{"file": "3818913.fits.fz", "bytes": 4858560, "sha256": "09ec3ff01578f12f1ab3a7434e8c8d261735a0e819d1f04ca77f05beff1b0cee"}
+{"file": "3818914-image.json", "bytes": 1145, "sha256": "afdb2954a204cfc4e53ac56fbbe47086beb77212a5c605d68780c84291a2bbc6", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:51.022454+00:00", "outcome": "response"}
+{"file": "3818914.fits.fz", "bytes": 4858560, "sha256": "9efbe3459dd2ea373c51c15c86582b345226c053400d49d806c5c68dac6a3f30"}
+{"file": "3828777-image.json", "bytes": 1146, "sha256": "b4da3334d9afd5d3c0ae6abc5c80ba7b5c7e69d1d720d83e1a98dcdbcb48bc9e", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:50.755726+00:00", "outcome": "response"}
+{"file": "3828777.fits.fz", "bytes": 4993920, "sha256": "c9e2812035801f8a422ca50ab88010af503e0681263d736eb716b9bc6152938a"}
+{"file": "3828778-image.json", "bytes": 1149, "sha256": "2444eb957628b36f17af236cf4a6cac47bc9877535ca6ec89956adf3468725b0", "host": "archive-api.lco.global", "utc": "2026-12-10T16:59:50.888237+00:00", "outcome": "response"}
+{"file": "3828778.fits.fz", "bytes": 5037120, "sha256": "c818326dfe5071819d4e750807fb673cc734e20684afd645169b6ab7f68156b8"}
+{"file": "3832319-image.json", "bytes": 1147, "sha256": "fe256ad46736aedf83d842a031929048426fd6c022333e30819bac3e980d8874", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:51.327003+00:00", "outcome": "response"}
+{"file": "3832319.fits.fz", "bytes": 5065920, "sha256": "a01835b9e98061bcf99ff7ad8e91a791bdca7c33aa2b76462626ef43774cf8f4"}
+{"file": "3832343-image.json", "bytes": 1140, "sha256": "c3088095aafa2e51c55f474e56e4d21f08b45d92d2a902219e7ad27d76c0a861", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:51.297540+00:00", "outcome": "response"}
+{"file": "3832343.fits.fz", "bytes": 4913280, "sha256": "78aa36cff351c13c0584836e1d3fccf4f8ed04c99f07d8bbaefec73be601d6dc"}
+{"file": "3832396-image.json", "bytes": 1147, "sha256": "2be7d7bf50e8b91c348496db22ea12fa84ca4de032d3aa66be31bbaf0a9d6fb6", "host": "archive-api.lco.global", "utc": "2026-12-10T16:56:22.490164+00:00", "outcome": "response"}
+{"file": "3832396.fits.fz", "bytes": 4901760, "sha256": "191eb60c6c6f86967f8279303ef5ec14ae3a6eb3431b0f5aab3b554b41927e7a"}
+{"file": "LCO-PHOTOMETRY.md", "bytes": 5508, "sha256": "5afc4e6fd393288045406ea205cdc379790831e21dfa3ee5217e391cb955ac54"}
+{"file": "RESULTS.md", "bytes": 5987, "sha256": "634c592dac0144b879b81d9928d99cbf139d1f30d9d907965d20a2a99db2eb2c"}
+{"file": "caf-91.json", "bytes": 308, "sha256": "26e5eee6ba625bfa08e460b68225098011ff1dc5046382865daa23c7bc971f16", "host": "keplergo.github.io", "utc": "2026-12-10T16:55:08.133735+00:00", "http": 200, "outcome": "response"}
+{"file": "caf-91.raw", "bytes": 70664, "sha256": "33c3e4f10525942cbdb97e56e3ba5262f402a02ad8dc414e5f8ec28434590012"}
+{"file": "caf-92.json", "bytes": 308, "sha256": "d4a14c5c0001d2b25221dc1a40393385af94434a722f3dd4085e9e97e2e4d49b", "host": "keplergo.github.io", "utc": "2026-12-10T16:55:08.133847+00:00", "http": 200, "outcome": "response"}
+{"file": "caf-92.raw", "bytes": 74474, "sha256": "4e4efec9970c96e048999f8a416bd5990363d3a4a79e654bd79e008740130b93"}
+{"file": "cfht-control.adql", "bytes": 369, "sha256": "7736a24ab513725ff2e91a0526aa2899d5f4941fb52afa2217fd65c957d9a201", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-control.json", "bytes": 787, "sha256": "a7a55dff3cfe5800e147a8f7061c11b33b48bed73a0e033883689e0d393373eb", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-10T16:55:08.430264+00:00", "http": 503, "outcome": "error"}
+{"file": "cfht-mirror-measured-control0795.adql", "bytes": 372, "sha256": "cdc0fcde126764b765ecaa32166737429d025720a983ddab302f4fad0f7ac9a8", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-mirror-measured-control0795.csv", "bytes": 111, "sha256": "e2808694bc60a211ad5759609125878be71f4db7cac6b6173a12da9ec671415b"}
+{"file": "cfht-mirror-measured-control0795.json", "bytes": 744, "sha256": "056959fa44482c1ac924b420dbbf481a897c52946210d7b35c84cc1ccc4731de", "host": "sc2.canfar.net", "utc": "2026-12-10T16:59:34.962593+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "cfht-mirror-measured-target.adql", "bytes": 382, "sha256": "5462ac17be7d9fef02f5b3c1766fe464e182a1f3a560a9f21ded10124f1b493a", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-mirror-measured-target.csv", "bytes": 111, "sha256": "e2808694bc60a211ad5759609125878be71f4db7cac6b6173a12da9ec671415b"}
+{"file": "cfht-mirror-measured-target.json", "bytes": 754, "sha256": "c6ed601f4ddcadcf7ead27c07604186bbbf0bcdc4da5a03947e8644ac1aba922", "host": "sc2.canfar.net", "utc": "2026-12-10T16:59:34.962546+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "cfht-target.adql", "bytes": 382, "sha256": "5462ac17be7d9fef02f5b3c1766fe464e182a1f3a560a9f21ded10124f1b493a", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-target.json", "bytes": 800, "sha256": "6afeaf3109e407f4a7bf7b94f79983bbb7e0b02665ad2cee811ed634843f6cb1", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-10T16:55:08.258286+00:00", "http": 503, "outcome": "error"}
+{"file": "check.py", "bytes": 5957, "sha256": "17f0110fe31e3b58e3426ff8e6acf13ed1c4afb90779292d209ed2d734803cd7"}
+{"file": "eso-control.adql", "bytes": 222, "sha256": "a84103b56f8f2df8071136ac0f57e64ad55aef554369843d3061d6d70831aeb6", "tables": ["ivoa.ObsCore"]}
+{"file": "eso-control.csv", "bytes": 60, "sha256": "da070b096128ec24d7c42b7ad7d1680b54e348d663228bec6010a62d130d8291"}
+{"file": "eso-control.json", "bytes": 579, "sha256": "09eb251768e5a6f632903865d1bc3259f337d03145454c7155a9611d39f5153d", "host": "archive.eso.org", "utc": "2026-12-10T16:55:08.594051+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-target.adql", "bytes": 235, "sha256": "c1c548693167280a77bf371b351b0b4fa5521a6ddf89e109550e467b6f1cf9da", "tables": ["ivoa.ObsCore"]}
+{"file": "eso-target.csv", "bytes": 60, "sha256": "da070b096128ec24d7c42b7ad7d1680b54e348d663228bec6010a62d130d8291"}
+{"file": "eso-target.json", "bytes": 592, "sha256": "0799ba3c5a3c27105d842885dbbdd615874d42348f8ed9f55fc82c9e73d77ab3", "host": "archive.eso.org", "utc": "2026-12-10T16:55:08.272324+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "k2-targets-91.json", "bytes": 311, "sha256": "a3aba3f87cec0ac37e15b7c20db3f433915eb35189cd148b2cd5fc9bdf392b42", "host": "keplergo.github.io", "utc": "2026-12-10T16:55:08.133794+00:00", "http": 200, "outcome": "response"}
+{"file": "k2-targets-91.raw", "bytes": 115785, "sha256": "62be19f4b9517f5f684760d45ebbd2ecb72673ff4e1a71e1cfbe7ecc3d692724"}
+{"file": "k2-targets-92.json", "bytes": 311, "sha256": "ca5454eff45559a3b404d4563a2e0189e8697f1f65f69e06d7fcb13da1382b54", "host": "keplergo.github.io", "utc": "2026-12-10T16:55:08.133901+00:00", "http": 200, "outcome": "response"}
+{"file": "k2-targets-92.raw", "bytes": 119402, "sha256": "c17780bd24eda81d2cbfc275f1b17db772500f9be500926e1582afd64f34c758"}
+{"file": "kb71-e90-ip-2015-01-01.json", "bytes": 6556, "sha256": "bfbdfedc3cb43719e94e7899c333624162be4f2fc96959294c3c0c34d79d7c5c"}
+{"file": "kb71-e90-ip-2016-01-01.json", "bytes": 798, "sha256": "1accd335ebcfff0607abb750979bb219c84e4e56a2db3f8b9d957343c831ba25"}
+{"file": "kb71-e90-ip-2016-05-01.json", "bytes": 798, "sha256": "a49c7c25f462dd2bec23662654b9b44ed107709a98151498faf04e6391bbdaca"}
+{"file": "kb71-e90-ip-2016-07-01.json", "bytes": 798, "sha256": "8b061acc78852294082af7e2645f1f129c886a89c2423e546a5d9781a8428b40"}
+{"file": "kb71-ip-2015-01-01.json", "bytes": 798, "sha256": "ab683df4ca15fc53f6cf54cf4a391a2c656f73eafd08e495d2b79089382fbf81"}
+{"file": "kb71-ip-2016-01-01.json", "bytes": 798, "sha256": "b5fa50f17edf70cdc5ea8753f0e908bb47cd9ddde1c682ae4fbc93873b36a6af"}
+{"file": "kb71-ip-2016-05-01.json", "bytes": 798, "sha256": "04181a7bd7127b9b990058381765059dee70a0cf89a2f0053879714bdb496ca1"}
+{"file": "kb71-ip-2016-07-01.json", "bytes": 798, "sha256": "bec9759f454de4d5e9133009da523a60c2a09ea333ee299113f7706c70bb01db"}
+{"file": "kb71-ip-2017-01-01.json", "bytes": 798, "sha256": "f9d679eac2d06ad9f500f3168bf9415bb58c207d3d6cb27bb771161040f911ac"}
+{"file": "kb71-ip-2018-01-01.json", "bytes": 798, "sha256": "700701265486c27b04b852458c5b3e1e4cebdbc94364d56a1f9a977b83ccf468"}
+{"file": "lco-calibration-stars-cds.json", "bytes": 563, "sha256": "6a6bb033a2fb2ac1727eb866e0a32faa8e845633634e082d51cea515239e0102", "host": "tapvizier.cds.unistra.fr", "utc": "2026-12-10T16:56:54.089276+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "lco-calibration-stars-esa.csv", "bytes": 69108, "sha256": "2964c96a50fbdc19a4a1a28ad26c6a34f4c6286c69e28fc67cf69fb219e7eba7"}
+{"file": "lco-calibration-stars-esa.json", "bytes": 617, "sha256": "1c229c07d3d46bb521ec31ed3a3aaedfd87216cbaf501077c7d9034a6444d162", "host": "gea.esac.esa.int", "utc": "2026-12-10T16:56:54.088979+00:00", "http": 200, "rows": 650, "outcome": "rows"}
+{"file": "lco-control.json", "bytes": 435, "sha256": "bebdb93c101b8b0463a486ba9286df86553b588766950a19dbf740ed17ac2ea0", "host": "archive-api.lco.global", "utc": "2026-12-10T16:55:08.275063+00:00", "http": 200, "outcome": "response"}
+{"file": "lco-control.payload", "bytes": 43545, "sha256": "1f79d2453f0fd2cc72afa2033f84243dac537834cf864043eabe4ba7db9ce10f"}
+{"file": "lco-gaia-dr4-close-neighbours.csv", "bytes": 4715, "sha256": "cafa8d7fe1945135f2bc1bc8187ef9c8a17835e6e3e850fe5754b67761af8ff8"}
+{"file": "lco-gaia-dr4-close-neighbours.json", "bytes": 568, "sha256": "0282b86f030cb4f23b93ff0d575a5a112c7c7d51d221f635538c6488cf971c27", "host": "gea.esac.esa.int", "utc": "2026-12-10T16:57:17.246997+00:00", "http": 200, "rows": 69, "outcome": "rows"}
+{"file": "lco-object-all-paged.json", "bytes": 94979, "sha256": "e6924fed7267b8592bb9232253866837ddccf9be91e17205af3cc0a03ebca0fa"}
+{"file": "lco-object-all.json", "bytes": 271, "sha256": "982885b8ce2fc400c1b1128620519f9a4832fa9e35c14c374174929cd6dcd245"}
+{"file": "lco-position-all-e10-paged.json", "bytes": 642, "sha256": "b677d7fd8f3c41016b9e5ada1316fe3c3aa50aefe58e031c7213f0aba02708ae"}
+{"file": "lco-position-all-e10.json", "bytes": 309, "sha256": "c310b66e1eed62b7e41b85b4ed1d11facb29c55ec2d7c6f146c1bdc6ece97749"}
+{"file": "lco-position-all-legacy-paged.json", "bytes": 41245, "sha256": "c61b98140b595df3fb9aaf142f5476acc430ef50aa0d607291b8f4b388707667"}
+{"file": "lco-position-all-legacy.json", "bytes": 309, "sha256": "10e0e50f06f4e206011f1bfded6c8412a2dcf8d55bf4a205e8d693b416cbae46"}
+{"file": "lco-position-all-reduced-paged.json", "bytes": 41042, "sha256": "c537ddf69b9fa7ca6a232e42cfd20937b1b173029a184510c6a78e157b7ea02e"}
+{"file": "lco-position-all-reduced.json", "bytes": 309, "sha256": "a34199ea386dbe613cb2a27b60982e24cd25a6f693a9a11a65bd9322ca112413"}
+{"file": "lco-position-season-paged.json", "bytes": 41633, "sha256": "387b85e73f771f0e57872339dd83f0ad9b9a16448a6d07db7c3d2d28298197aa"}
+{"file": "lco-position-season.json", "bytes": 322, "sha256": "a6eb75de9411dc0364d88403d8907b5b5f2be1c67725c9c5faa2845853b0e4ca"}
+{"file": "lco-target.json", "bytes": 449, "sha256": "7b3b7f43df0ca1c9905098144729f3393f5d474f1c2a8a69d91f0513b3badff3", "host": "archive-api.lco.global", "utc": "2026-12-10T16:55:08.133978+00:00", "http": 200, "outcome": "response"}
+{"file": "lco-target.payload", "bytes": 116147, "sha256": "f48d59b481106947eafc873379ecf1adc83420e6da63b05455dd2ec6f9a0ee6a"}
+{"file": "lco_frames.py", "bytes": 3934, "sha256": "202b5b71a5711208280bcf2719bcc10d64b4f412499894f87279df3a989f968b"}
+{"file": "mast-fov.json", "bytes": 276, "sha256": "f3b58a9a32b8e4273e876466bee6e284e246af1355d8219a6176680e6a401a5f", "host": "archive.stsci.edu", "utc": "2026-12-10T16:55:08.133674+00:00", "http": 200, "outcome": "response"}
+{"file": "mast-fov.raw", "bytes": 283824, "sha256": "dc456a7ed7db6ecada4bcdcb2c8eb0df0ed7bfd5961798f1a1de03d7d571030a"}
+{"file": "microfun.html", "bytes": 2110, "sha256": "3b12e1c711addaa5906088937d63cd33f1c6a95c9e006a984f4174570ba8d1cd"}
+{"file": "microfun.json", "bytes": 265, "sha256": "b3fe7c5b6c684df07d317e636fab18ebd787accd8cc41936e19318a4a0fb703f", "host": "cgi.astronomy.osu.edu", "utc": "2026-12-10T16:55:08.133595+00:00", "http": 200, "outcome": "response"}
+{"file": "moa-notices.html", "bytes": 3627411, "sha256": "c329245fceda5b8d432b686cb94045db58d10f8469974e5a5f5e249fe3c00fad"}
+{"file": "moa-notices.json", "bytes": 265, "sha256": "5070523f847113f7b5c9e5f0f69f76e1a291c1618d3f6aeb7a72707df1a8b9fe", "host": "gcn.gsfc.nasa.gov", "utc": "2026-12-10T16:55:08.133356+00:00", "http": 200, "outcome": "response"}
+{"file": "ogle-0795.html", "bytes": 3884, "sha256": "d5b0d6d31569591901ec2e6b28d3857797539d0a2938bdfbdd76f58da6922095"}
+{"file": "ogle-0795.json", "bytes": 262, "sha256": "8cefece27009eceb1327aecd273dc03f00807e3c1b992665051d20bb6f79c7e6", "host": "ogle.astrouw.edu.pl", "utc": "2026-12-10T16:59:34.962409+00:00", "http": 200, "outcome": "response"}
+{"file": "positional-checks.json", "bytes": 2146, "sha256": "c7db1c798ae9a2d1e4b8666b9f2a9c70c84c8946c5b28c18322aad7e00d6afac"}
+{"file": "rtmodel2016.html", "bytes": 23232, "sha256": "4ebb0d5f559313d9a115cdf178af28060286f12e73b314fbb9d7d3bb448cfe13"}
+{"file": "rtmodel2016.json", "bytes": 286, "sha256": "b0696932e0e0c2dac2dcd98a5b1df0e512a653989b3704e15d89349689183999", "host": "projects.phys.unisa.it", "utc": "2026-12-10T16:59:34.962197+00:00", "http": 200, "outcome": "response"}
+{"file": "validate.py", "bytes": 3975, "sha256": "32740b72cc5c7b9bc71f8ecf5ed8759a6d7f5c440515dfa4c9859f87264d31bd"}
+{"file": "verified-archive-checks.json", "bytes": 20359, "sha256": "fed02e1dbba51ab5bf1e5b2e1cf66d5cd9fce146e3a92afbed8b708f00c0dc98"}

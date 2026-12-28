@@ -1,0 +1,330 @@
+{"file": "RESULTS.md", "bytes": 9858, "sha256": "c742a914e37b4c918e612730ab97f5f9c5aca5f341d988bfd1ef65f7e4bbfc14"}
+{"file": "followup/aliases.csv", "bytes": 968, "sha256": "d4124dcde3a88cac480daed254fda8ee7a3fc5fe3e7e2fddc5381c7457910854"}
+{"file": "followup/aliases.json", "bytes": 717, "sha256": "543826b8adb54551913860e761108c4cf632f6f58282f19cc5976976b4d1d2c1", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-10T19:08:33.442697+00:00", "http": 200, "rows": 6, "outcome": "rows"}
+{"file": "followup/bridge.csv", "bytes": 334, "sha256": "d024e6da2398dda09f1d0e3cf30288ee67306a768f5a8abe2af9a1bc25a49f1e"}
+{"file": "followup/bridge.json", "bytes": 579, "sha256": "816d0af90499928280f0144dd8825cfcc27b2d7897f5c78fac965b7f814f5e6b", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:09.821098+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "followup/candidate.csv", "bytes": 276, "sha256": "371ac32555f8e9845986bb4979b20ad643f93b3f9069b47732adf257e6d8e298"}
+{"file": "followup/candidate.json", "bytes": 599, "sha256": "2fc1dbd432bc2cab2946dd8834a452efb068be71cf5c99ec568a13c3a13f95e2", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:04.854226+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "followup/cone-1328866562170960384.csv", "bytes": 324, "sha256": "b33dcca0b8a0c2e89218d951ac8e9889b607ae508e943ad089c7ab50b8392ea6"}
+{"file": "followup/cone-1328866562170960384.json", "bytes": 580, "sha256": "31f4d72f6136b9d8bca5c200997c251cdd1462655036beb34c9f6b7ed32651d0", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:14.573130+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "followup/cone-1676282377934772608.csv", "bytes": 195, "sha256": "47d93ddcdf4fd2fe12f8a97ed4e6561dc308a04d756996bf458461a2d41c8590"}
+{"file": "followup/cone-1676282377934772608.json", "bytes": 580, "sha256": "1c3edc85dbca2550a4c3bd7496829dc203ebe2735f6f1b0a1093a6ae2bd0cfd7", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:29.466883+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "followup/cone-2129181967718126208.csv", "bytes": 1109, "sha256": "5f46e0182d3b153a57b11416e51bbd1d61bd2d605c969b12dc97c0cabecf5639"}
+{"file": "followup/cone-2129181967718126208.json", "bytes": 580, "sha256": "d5764b5f6816c08f224e2d78a079f364527af904bf415cc4e77e07bfed1b55fd", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:25.858012+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "followup/cone-4595471799628917888.csv", "bytes": 452, "sha256": "74821ee9459e9cb448cfc6df6c8c47894de26e2cca859f585695aac9711d502d"}
+{"file": "followup/cone-4595471799628917888.json", "bytes": 580, "sha256": "db04d57ad0098756417e9a47454acbd0493664ed45533f334a45c76e2a5fcd61", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:17.984696+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "followup/cone-887822001246832384.csv", "bytes": 191, "sha256": "51e55ebeb2aefed70a0d5e226e65949933a92d949e8efea7435355fc9181c509"}
+{"file": "followup/cone-887822001246832384.json", "bytes": 579, "sha256": "f5dfb5e8d72642f3269d77deabf70d72673ca916848ad786d20b50d00621e2ef", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:27.709324+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "followup/hip064443-soubiran-rvstdcat.json", "bytes": 400, "sha256": "ccc7630375547e59a7669cc935152faa9d3fd3e17882f225258d0cb60cc5738c", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T19:13:51.950032+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/hip064443-soubiran-rvstdcat.tsv", "bytes": 4477, "sha256": "8947d00caad2ec08e0b78d7ce738c111733dd1314e655fe5a554cf54c6c66d26"}
+{"file": "followup/hip064443-soubiran-rvstdmes.json", "bytes": 400, "sha256": "9df81345d9bc8d696db3b8b2697fc71b7a23866b6f48cd04ad9580ab0ec3cf2e", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T19:13:51.950086+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/hip064443-soubiran-rvstdmes.tsv", "bytes": 2317, "sha256": "65c702cb6ba5e2ad3b18a1eeca69a5ca328410d709f3d5b3379d8fb381d73fb8"}
+{"file": "followup/hip095274-soubiran-rvstdcat.json", "bytes": 400, "sha256": "e72b8cc1d22927c33e63fd2933585a0376f6acb096840f96af0337129a02198b", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T19:13:51.949712+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/hip095274-soubiran-rvstdcat.tsv", "bytes": 5353, "sha256": "9eb37c09d29f09d8703e5ac16b37bb8ff8d64485adaef3a1a9936c7a3d6cb0f8"}
+{"file": "followup/hip095274-soubiran-rvstdmes.json", "bytes": 400, "sha256": "45b5f700fd541b1f834e935f866b7c805ee57ee7661975ccbbd3a5313a69fe9d", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T19:13:51.949953+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/hip095274-soubiran-rvstdmes.tsv", "bytes": 4422, "sha256": "09dc4378dad8ff34df67d0b7c44edc1ed45d0a77a1f3c0a9b7e580328ee8600a"}
+{"file": "followup/hip95274-activity.json", "bytes": 34280, "sha256": "d59fa2d6344cfd3698d922c0c9fdffed2ae524d2567d2714b51fe0714c0586e0"}
+{"file": "followup/hip95274-astrometry-golden-receipts.json", "bytes": 6827, "sha256": "a7780bec555194208ec43c082c6ac02f332d90a9961247b1dc88c716d2c8fd12"}
+{"file": "followup/hip95274-astrometry-golden.json", "bytes": 136753, "sha256": "8eda750486f8135939e65a9a48130c4d1e62a4da30f7bf8afc853ab653d61bee"}
+{"file": "followup/hip95274-astrometry-retry.json", "bytes": 458, "sha256": "8b21cfc164e1edf88e8e0422f2603caa0e95465ce6f617bab21521f5e7113613", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:12:20.052369+00:00", "outcome": "error"}
+{"file": "followup/hip95274-astrometry.json", "bytes": 451, "sha256": "da10066107f5e0873efadddab29de07215bb9e06cb829f270432f758227877d2", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:11:12.609084+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "followup/hip95274-eso-raw.json", "bytes": 559, "sha256": "7369b0bcd6ec7d6f48a37f33b75fb82177206affe062d4dee689cace20dd8b25", "host": "archive.eso.org", "utc": "2026-12-10T19:11:08.535659+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "followup/hip95274-gaia-photometry.json", "bytes": 458, "sha256": "32a7ea0f1162b92dde3f758d445f3564f0829f214b5cbf90a1e58f68b59b3816", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:11:13.456948+00:00", "outcome": "error"}
+{"file": "followup/hip95274-gaia-rv.json", "bytes": 469, "sha256": "cd38f50f345c3e20fac3adaedf24a26a9bf2f38cb3b4d17a0f57b0fda2ac9364", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:11:16.415400+00:00", "outcome": "error"}
+{"file": "followup/hip95274-gaia-solution.csv", "bytes": 4414, "sha256": "0fba9abd3d5464a9a01cfc5ff2a1a0ac7abd8ed188f908a2c585caf6a3f28944"}
+{"file": "followup/hip95274-gaia-solution.json", "bytes": 443, "sha256": "9c633eb1e7ed862435b75253c971a8c7b1cfa2c126b0b5efc3c4c5bad0a024d1", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:11:08.975185+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "followup/hip95274-held.json", "bytes": 71511, "sha256": "6c1cd42511436058be3130b051ab729939d61b8b09be6eb40aedfe77677f5e73"}
+{"file": "followup/hip95274-kepler-receipts.json", "bytes": 7768, "sha256": "a500a7fc105c79a0fea529116e3f8e3c433b94052608549da30c18bd9172f98c"}
+{"file": "followup/hip95274-koa.csv", "bytes": 29, "sha256": "8002858c20884bf9012ca2ac38b773e3e8ab88708ea0773bb2e1d9aeedd4768a"}
+{"file": "followup/hip95274-koa.json", "bytes": 547, "sha256": "cf9a100e9e4cc9fadb6dff1ce1b55349c525618384f02c6ab47837d3366c3a3c", "host": "koa.ipac.caltech.edu", "utc": "2026-12-10T19:11:08.535314+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "followup/hip95274-nasa-exact.csv", "bytes": 36, "sha256": "d32c64c2842dbef6197012efed9deb98cfce19fea4cb78c3f67249ea45f9b824"}
+{"file": "followup/hip95274-nasa-exact.json", "bytes": 484, "sha256": "8c8d14979cd1542a30438bf66c5a5febbc267ab43ecdbe6543946377f6711c84", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T19:17:36.753836+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "followup/hip95274-neid.csv", "bytes": 26, "sha256": "18214d0a91dfaa1a2468d179f02f4c90ccaa5433770d12f621dbd07e58798e52"}
+{"file": "followup/hip95274-neid.json", "bytes": 546, "sha256": "050142ba5e0b395dae1480f1fb1f21a16924a61d6e7184d6983c912445784683", "host": "neid.ipac.caltech.edu", "utc": "2026-12-10T19:11:08.535561+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "followup/hip95274-phot-g-minimal-receipts.json", "bytes": 9960, "sha256": "dcabab5c42e4044ba3557a251fd398a5e7040291c360290c9700f6249000173c"}
+{"file": "followup/hip95274-phot-g-minimal.json", "bytes": 12715, "sha256": "e896685dc17d1360cf670e18397073956de3bfdf171d28fa298a68f5601657b0"}
+{"file": "followup/hip95274-simbad-rv.csv", "bytes": 392, "sha256": "eca64fd45730e45861f42773f7998bbeccb7e33db97bad40e48d2d9d32a30420"}
+{"file": "followup/hip95274-simbad-rv.json", "bytes": 477, "sha256": "c1e51ae77a457e15d9fec2c89b03a54996243cd26527b8fc55973b678c92d706", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-10T19:11:08.535724+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "followup/hip95274-sophie-public-test.json", "bytes": 3491, "sha256": "f9159b460320fcfb9c9c1348afcb6374d87473dd0d8c7d1170cdd3c8348d4443", "host": "atlas.obs-hp.fr", "utc": "2026-12-10T19:17:36.754250+00:00", "http": 403, "outcome": "error"}
+{"file": "followup/kic-10532461-objects.xml", "bytes": 6897, "sha256": "b7c026419f63a4924222ea4c435dfcfe350b26055083cfab32f9e238b01b15b6"}
+{"file": "followup/kplr010532461-2009131105131_llc.fits", "bytes": 77760, "sha256": "c397dd185a824ca4845cecc330e1b80a6730bfbe2d3a468080b8a308a2cf6548"}
+{"file": "followup/kplr010532461-2009166043257_llc.fits", "bytes": 192960, "sha256": "4116ed9ef42827b3092f7726a958ba98b15f46d9fe7be0a7668a75c5137ae234"}
+{"file": "followup/kplr010532461-2009259160929_llc.fits", "bytes": 466560, "sha256": "b37b01fc899ba00e85d676d34a5c4358b9568133df46896a467ed9119c4bab35"}
+{"file": "followup/kplr010532461-2009350155506_llc.fits", "bytes": 466560, "sha256": "363b97d3e180fa9dbc2350f2f3c55cf56b32613477f01142a0d7f3e494152617"}
+{"file": "followup/kplr010532461-2010078095331_llc.fits", "bytes": 469440, "sha256": "252ebff74038918c34606229ae4d32a7fce5b4a38259f2824b17d1c9d9c48f05"}
+{"file": "followup/kplr010532461-2010174085026_llc.fits", "bytes": 492480, "sha256": "1aca4c2f2a4d532b8c8ae804127d3876854e4b116980dcbb0806ae636784a8e9"}
+{"file": "followup/kplr010532461-2010265121752_llc.fits", "bytes": 469440, "sha256": "e2a5d3cb175b9438bad4fef829146954f6e48ba13582bf185c2fed0e03d22796"}
+{"file": "followup/kplr010532461-2010355172524_llc.fits", "bytes": 466560, "sha256": "95cae6ae21091ffd14f3e7e61e1e5c3b0fa6085cd3704d8e1a6173e86875f1ba"}
+{"file": "followup/kplr010532461-2011073133259_llc.fits", "bytes": 357120, "sha256": "9e7055027d66cccc833dc74ce9070f87b80a1dffe4859064552c389f6d7f78f8"}
+{"file": "followup/kplr010532461-2011177032512_llc.fits", "bytes": 506880, "sha256": "7e34afa582e3cd06f5740649031ae74026ac3b9b61c4044407574a5249c4d541"}
+{"file": "followup/kplr010532461-2011271113734_llc.fits", "bytes": 486720, "sha256": "91185d7d608931930fa5ca4cf84901e77d762de66c8d6c2d8c6610516d3deb83"}
+{"file": "followup/kplr010532461-2012004120508_llc.fits", "bytes": 506880, "sha256": "5a77e8caa3da779a4bc829569a28c5d7bcd223466de6724040bc7e867f7e6007"}
+{"file": "followup/kplr010532461-2012088054726_llc.fits", "bytes": 434880, "sha256": "32da39cac0263121601ecc5f76e37b8509d555641fd68c735fc49c9fe1c7d2ca"}
+{"file": "followup/kplr010532461-2012179063303_llc.fits", "bytes": 472320, "sha256": "19b6a4a6ad02c0bfdc1a8fcb9c6e5b1cd28ffca54a5d6dad759c6e677c1eeb02"}
+{"file": "followup/kplr010532461-2012277125453_llc.fits", "bytes": 506880, "sha256": "b5a64db6488bbdf6c54cddd11c06808bd27ce5985ebdf426823a2648dfb7f1a9"}
+{"file": "followup/kplr010532461-2013011073258_llc.fits", "bytes": 506880, "sha256": "99949937b0ec564d6cf3d0bb98d2c44cae1e018db08f5adbfc8dfb30c57398b0"}
+{"file": "followup/kplr010532461-2013098041711_llc.fits", "bytes": 449280, "sha256": "aaca5af5fd8a19950523f4a155bee20dfdc24abca702f48f75b2797697a0b756"}
+{"file": "followup/kplr010532461-2013131215648_llc.fits", "bytes": 187200, "sha256": "9d15cd99a2e462e244a5c764b3ebb78ecaa8f24f2e219d5c43195839e0ad1258"}
+{"file": "followup/main.csv", "bytes": 1118, "sha256": "c51e74c68a7e16a727054d2a3f55e4748a73e432fef41f10b992a41b44c06bd8"}
+{"file": "followup/main.json", "bytes": 727, "sha256": "d2a5ddc737d9c4b69345d90d93cb3b6f94497077d802750461466d7560a051fd", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:04.549274+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "followup/masses-supp.csv", "bytes": 63, "sha256": "fb21097c86d61b576c330f4ef63f1ef1313f73fa47b21a71765a5823826a3fcb"}
+{"file": "followup/masses-supp.json", "bytes": 583, "sha256": "a8ec1f3b31d055c03989d202a34400ac056a750b16233a567ca82a6ff5483901", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:04.549481+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "followup/masses.csv", "bytes": 434, "sha256": "80b5b96ce397e520398bd09acc90b91276bb03fed4f3e57d0f6bfbcabcd2cd63"}
+{"file": "followup/masses.json", "bytes": 579, "sha256": "7472c84400ef7e054894ca2c001e6181373822888780209ada2ea948fe60bbab", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:04.549405+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "followup/phase-replay.json", "bytes": 290448, "sha256": "19a54b4238c26195b30e50a56366f8f70561f9770b8ec63672e800f7589bdcf1"}
+{"file": "followup/selected-spectra.json", "bytes": 46145, "sha256": "f3090ac7fdfa79c0db55448d378496ff9c50efdaef5f20272f3e2260112ec31a"}
+{"file": "followup/spectra.csv", "bytes": 41512, "sha256": "492e92e4edb81928ff511d4a3af422bc8e4251f46353375b3b39f52a560d2300"}
+{"file": "followup/spectra.json", "bytes": 761, "sha256": "1cc4dd6575a03121c37bc1b31d8bdacdd9e973f4ac33c13f0b57b9999a58b7db", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:04.549031+00:00", "http": 200, "rows": 102, "outcome": "rows"}
+{"file": "followup/spectrum-1000274.json", "bytes": 362, "sha256": "9441549d47e8eb553abb298f17b94915c55a2c1e7d5eb0fe41136dc40675caa8", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:43.717369+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1000274.xml", "bytes": 3599597, "sha256": "b251966ac7a8f4d6ea6cf08fe72c040acab681749e117f9dcef9ad99a2f73f71"}
+{"file": "followup/spectrum-1000748.json", "bytes": 362, "sha256": "483c4559c4e130fa98c542f5208a9156f85d790edcc5cc32f37a6807a08bfb5e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:43.717463+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1000748.xml", "bytes": 3599588, "sha256": "3f02ec78cd312de5c98b68b490d84cc9d595fafb30ed4ce1269f91072efed8e3"}
+{"file": "followup/spectrum-1001035.json", "bytes": 362, "sha256": "154fb01767f699e534cc45522fafb9440e969844f99482e77e4a8c3432481d68", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:43.717661+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1001035.xml", "bytes": 3599644, "sha256": "2ce053fc68eb8b2f66528098216792ce17b9d88699793036a207cba9aea204fb"}
+{"file": "followup/spectrum-1001562.json", "bytes": 362, "sha256": "f04e7d65044bc5dc5094c38ca54e179b03eed94735ceaf80364c8b58c0eb6428", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:46.924939+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1001562.xml", "bytes": 3599557, "sha256": "4df671832975c08ecbf0a0ec8dde701ed7dcfcba472102a655838732b1b53b2c"}
+{"file": "followup/spectrum-1011467.json", "bytes": 362, "sha256": "a76c0ee2efde75f91cffda21dde4578fe4fbe5fd6458f3f7acae3bcb574d89b7", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:47.114552+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1011467.xml", "bytes": 3599626, "sha256": "66b4ab2f52693c8fe38a3ae7bf199757ca0db93cadc1ca231694a45aa06746d9"}
+{"file": "followup/spectrum-1011558.json", "bytes": 362, "sha256": "ae33af2e640a970449f0d7f762eb7bfc267c3fbee36d67411ea2af3705d2384c", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:47.553253+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1011558.xml", "bytes": 3599605, "sha256": "741b56ff997661861e1dd23731f322644048b8cb2a828ca48ca8dd6b0ac2a3be"}
+{"file": "followup/spectrum-1011747.json", "bytes": 362, "sha256": "7d0c635f7562880f4ede5f789347e5e2a8c5d24d53ab91722c3ee29ed6d17c37", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:47.669518+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1011747.xml", "bytes": 3599628, "sha256": "433585c72a9081af03d70b32d5536eafa3ed44b5723429cbadd30f0d9fb12b96"}
+{"file": "followup/spectrum-1012034.json", "bytes": 362, "sha256": "7e580f9e3252d85207a3f2c97b5ea142bd44206ddd9161b4c8b9352c210e230e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:48.965175+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1012034.xml", "bytes": 3599602, "sha256": "0cfd565be934641b6ed8380dcc0898b94ba7d533dfbde1417efed68d6c2f5eec"}
+{"file": "followup/spectrum-1092233.json", "bytes": 362, "sha256": "94cc9318ac31da73b11dc395ef709f2f0eaa1076410fe01526922f3848386166", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:57.174579+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-1092233.xml", "bytes": 3599643, "sha256": "6da4017415e50abe0f6f4f9fcbf56b897babe6221f268fc09cc5b5f77f54f71b"}
+{"file": "followup/spectrum-333980.json", "bytes": 362, "sha256": "3fa1f9cdf0ae12cc1f755971f5f6f6102a5fe6a1482b382dde57aee8f0615de9", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:55.227158+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-333980.xml", "bytes": 3598270, "sha256": "18f492ab53fbfcd26c682c6fc1a8c6b92e6734a25ad74084d8c4a61fe9f946f7"}
+{"file": "followup/spectrum-334889.json", "bytes": 362, "sha256": "6a48e57a4b21f2b56f89663aaa0d5c5f67cb9beb838a01874c459b4398266dd3", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:57.252632+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-334889.xml", "bytes": 3598287, "sha256": "e977b6e1a18287fc1f6201792c5441bf7cd8e89faa22e8775c2eaca02d087da1"}
+{"file": "followup/spectrum-340885.json", "bytes": 362, "sha256": "446a4580b3ce7a1c4e494ccca2d2628b0634bf6073566c4efc2155375f78cfd6", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:57.338839+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-340885.xml", "bytes": 3598267, "sha256": "d3194e94ad54f139fe6d22eed97b20a35be6f3b3cbc7f915ea60bd965629969a"}
+{"file": "followup/spectrum-342707.json", "bytes": 362, "sha256": "6f7dc328fbcbed51572aa950f22a16a9386fe2b896ca7499f4bafd1679ba7056", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:58.179057+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-342707.xml", "bytes": 3598308, "sha256": "16b07dd651d6e2d92b69678db19f166173c5cfbc9da10bf1036c31311f8130f6"}
+{"file": "followup/spectrum-344604.json", "bytes": 362, "sha256": "53cfd4941a0dee79a0d7aabafb4da1b9c89bc097a8fd671ed6c0f20092660a57", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:59.715562+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-344604.xml", "bytes": 3598289, "sha256": "02b12e766eea54b7e84c61385269e2de9a72361b860667ec688f832e14b2c83f"}
+{"file": "followup/spectrum-351684.json", "bytes": 362, "sha256": "1b33aefbda6f103a984715f98cf2747b90ba11e4cdbe0749805e28ee36bebceb", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:00.683538+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-351684.xml", "bytes": 3598308, "sha256": "78cd818daec42ad16d8571dc2ddd6cd63eb025993a7802fa791add87c671f03a"}
+{"file": "followup/spectrum-359219.json", "bytes": 362, "sha256": "a8e667380c79d0b04520c8c2200eb53fc6bded49f045af5310b412cdcdf6463e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:00.760572+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-359219.xml", "bytes": 3599405, "sha256": "2785c41b198390da9903f9d1b148f7160c1d8833105124f9e9378eb011ed657e"}
+{"file": "followup/spectrum-360944.json", "bytes": 362, "sha256": "35038cf29c29620ed9a363835444269a61206da9dbcba54eac43530e766634ee", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:01.154979+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-360944.xml", "bytes": 3599364, "sha256": "4eec96d081f42d2221fdaa3049243d694c8f1beff1a426ed0029c3ee976122ec"}
+{"file": "followup/spectrum-367242.json", "bytes": 362, "sha256": "567fc0a60af82a5c7724e5cc578a1c6ab19cd003074e514135902997a4314471", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:01.640976+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-367242.xml", "bytes": 3599340, "sha256": "7b4ca69c9df170f22e0da2438a08be1c4fee0f71a648fe7222f627129a5729e1"}
+{"file": "followup/spectrum-374229.json", "bytes": 362, "sha256": "1af2b9be1f9b485e08da702a97e4201dde6e52b818d6761e97fbb10337866770", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:03.659799+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-374229.xml", "bytes": 3599357, "sha256": "95ccd8fc57a4cd057c05fee08ecc7839ced596603125b8a9dd39fa056b4c1f0b"}
+{"file": "followup/spectrum-393523.json", "bytes": 362, "sha256": "44162f6021a89d12373b37ef9d481d9b35ff87e863709f4e69e5d3f9985f35b7", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:03.813545+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-393523.xml", "bytes": 3599440, "sha256": "b1398001f41600b1cf6ec87d747c9de219361865beddfaaf4ffa49dc7bd0ae13"}
+{"file": "followup/spectrum-396882.json", "bytes": 362, "sha256": "189ee2c485ea2acf762f893bf69216f3587ae6b0c07c036a624e2c6e5e2f3846", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:03.901284+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-396882.xml", "bytes": 3599419, "sha256": "e3d0a79b0095757d90b6c09cf887a8b82deaeea3f2ed9d81c6f884c5920ac274"}
+{"file": "followup/spectrum-406272.json", "bytes": 362, "sha256": "e7575a8b33d0ffd6e322f5fa6f23d4bcb2278f149dbd091e9a17f35175492632", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:04.502597+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-406272.xml", "bytes": 3599419, "sha256": "e21ca43b32adfbd01126a925c6a1f095f7d737662bcd0341d922f4c5aa5d7e69"}
+{"file": "followup/spectrum-412110.json", "bytes": 362, "sha256": "85a678695004629c20d0a8573b4ca86b1e4bb4aa076c41151ccd0d26d5092ac0", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:06.185641+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-412110.xml", "bytes": 3599441, "sha256": "3f9d263ba8e13531111c98f76feed815444f94495aee859d9d42ec421d09c1d1"}
+{"file": "followup/spectrum-414912.json", "bytes": 362, "sha256": "4d8afa43af9fba11eb3c41b8fcabaf4d806c9a358e93c7b59dd54f5fc53b3d5f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:07.142868+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-414912.xml", "bytes": 3599512, "sha256": "26b4fdbf6ac6c21041101794cab974aa35e09d2b27cdacf099cbe9dfd6c46d7a"}
+{"file": "followup/spectrum-420670.json", "bytes": 362, "sha256": "ebf56ac1fc8b61da5096705edc8e4084208031664d1bab8a778f98d0e6cf7130", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:07.558506+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-420670.xml", "bytes": 3599440, "sha256": "5f7f315cd8ddd01598e7ae6851c404862dacad09ea31123178f698fbf71cc152"}
+{"file": "followup/spectrum-448538.json", "bytes": 362, "sha256": "822c9148e15ace16c0b6b09fc9c2a357c6fc8e73099d4d789610088cf994cd75", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:07.734726+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-448538.xml", "bytes": 3599546, "sha256": "fa08bb34bfbdd46bd6b8e72a18a5f7195a2ee569f4551ef9c2d8d6d92e1aaa3a"}
+{"file": "followup/spectrum-456103.json", "bytes": 362, "sha256": "60497b0bf8fdeb48e55ad4fd604c81e7fbf68e5c26ccb745c2a3f9b9569e68fb", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:08.656589+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-456103.xml", "bytes": 3599525, "sha256": "27a9d904c9ad95eaf0fa896858076b0f818bde9a13c27460f249b94a411b2257"}
+{"file": "followup/spectrum-456163.json", "bytes": 362, "sha256": "7084485ebe6142ec0fb7c7d3088cd3bf341fd8ed84377191790934e9bc417179", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:49.247921+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-456163.xml", "bytes": 3599522, "sha256": "992aeff815eaa2297ddbcc72fbcae5f4992e2972e75327879654d46699ec38e5"}
+{"file": "followup/spectrum-456433.json", "bytes": 362, "sha256": "1963385485e88c94ae62d2aef5aebf53c18ef5a9ad854e46972b3379683d674d", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:51.054493+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-456433.xml", "bytes": 3599521, "sha256": "e039f4bcef83cb6fee8f442f1f3a821027acbd35555540d0ddace7e965e291bc"}
+{"file": "followup/spectrum-469384.json", "bytes": 362, "sha256": "d4dd3bca232f9302535a2a3093869a8e91dbf4d6ff6b2a8c871b2e7c3120ab24", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:10.278888+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-469384.xml", "bytes": 3599522, "sha256": "770e59e5a1126cbc8d69812ed008edc67ded6d2aac467729363a55c5796c0313"}
+{"file": "followup/spectrum-469607.json", "bytes": 362, "sha256": "51dff48ba44e296e1953339b8a20ddaac916e2819688249101feca33fcf30ea8", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:51.991964+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-469607.xml", "bytes": 3599548, "sha256": "7406ec5ca4ac0db25ba9d05da5d1030091f9bf6ad83cff116206d68525d8b304"}
+{"file": "followup/spectrum-473154.json", "bytes": 362, "sha256": "ce3efd0d4799b4d6785c55961647575bd308e233911e6323729deb277991df37", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:10.611214+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-473154.xml", "bytes": 3599520, "sha256": "8dd322d9a0515259534b0f8892c59707115616502eda2d572059b5f660cd8820"}
+{"file": "followup/spectrum-473367.json", "bytes": 362, "sha256": "526402b22f2651fd4e4792dfe5a4dd046d3aa4cdb79de16b7c82cf4c770379f1", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:10.722295+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-473367.xml", "bytes": 3599520, "sha256": "6beb21065f645d8a037a357bd3ec205f19f7803bee4af798508bed3c10f632c8"}
+{"file": "followup/spectrum-473535.json", "bytes": 362, "sha256": "224a6b9c328d5db399669af2497caf250d6c90c53c048cdf304fac4c7c59d315", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:11.212030+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-473535.xml", "bytes": 3599545, "sha256": "c2fad999384d8d29e1be71263d1f8c73a1e4d2fe0d3bc00d34fd6e3b7b43c58b"}
+{"file": "followup/spectrum-474423.json", "bytes": 362, "sha256": "8a4820f154d1b06c38bea3083836c0372159fc682efec4bea6e8fbed90a09d1c", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:12.625411+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-474423.xml", "bytes": 3599511, "sha256": "d1b65a49a3584869ec75716d96b998d08fa0c290185d19f3e54cb098cdc274d1"}
+{"file": "followup/spectrum-474506.json", "bytes": 362, "sha256": "7d8e7e2e03f1cf98fd4de25accd17476626d87663ba9f63a7f8e97b3dfc9cb22", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:13.938872+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-474506.xml", "bytes": 3599503, "sha256": "ce52bef531f17520104a7a576b5701468edacda19413cf9f7b15d2ae087851d3"}
+{"file": "followup/spectrum-474877.json", "bytes": 362, "sha256": "c3cedffd53a20f4070daacea07b80939943604e2ccd547a1bec0119ad731fb31", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:13.978216+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-474877.xml", "bytes": 3599525, "sha256": "0c00b25bb58c12ce3b3b0b73d9ac52575b6a3227306e7db5d9ad140ce48c65f5"}
+{"file": "followup/spectrum-507125.json", "bytes": 362, "sha256": "dcfcae03c26932cc031bbe57c245a4d8a897139e78072d5f52ad918ad194cbbc", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:17.507551+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-507125.xml", "bytes": 3599553, "sha256": "50c314b4d0ee2f5a06a0470fae915d56246c9232aa6d8f3420de3655899071c4"}
+{"file": "followup/spectrum-532461.json", "bytes": 362, "sha256": "131e6cb4701fcc84b5d915b0e3579106ff0a93b86912dfd3ead48eb140c3fddb", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:19.886422+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-532461.xml", "bytes": 3599532, "sha256": "49b23f4c1b85ed5fbc8e8cd2e24109e43a63e9a04e665e80eb3c44deec50a7fb"}
+{"file": "followup/spectrum-554310.json", "bytes": 362, "sha256": "0dd4626eef73fc9040fcc0317f9e0d0bb388cb9569e940b9d967b7d996f37b8b", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:52.047769+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-554310.xml", "bytes": 3599522, "sha256": "8378e3440bb1579886bef1807eeb1b67701b50258068b2ac46b3480c496e4d4e"}
+{"file": "followup/spectrum-554889.json", "bytes": 362, "sha256": "066da3b95fc824b0408bf24c402a2aa7867fc599865f1d85e9e2592b8651f44f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:52.380023+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-554889.xml", "bytes": 3599503, "sha256": "4dcbdfa212d1a86d0ad0fc42d7bb60c89d745c92315b60282c793020a646a6ea"}
+{"file": "followup/spectrum-556780.json", "bytes": 362, "sha256": "ab0f7de621df85d6fce41f6fe0603bddb8419043b43a03b599e966cfcec7a929", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:20.015714+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-556780.xml", "bytes": 3599520, "sha256": "de72a8c287d0dbdae1bb325df9378231e938dbe7840b718a06ca6dc6a474dd99"}
+{"file": "followup/spectrum-560595.json", "bytes": 362, "sha256": "cf79a01d6670f454e95692a1732eda8684e7b697c8fb9a713d4a4fa28c132ef1", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:20.253314+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-560595.xml", "bytes": 3599536, "sha256": "3c2a238655ef81699d645f612df432b2d2da6196acf94917b003b7f3ffc0adb7"}
+{"file": "followup/spectrum-562199.json", "bytes": 362, "sha256": "b30ca474812a73798e19ea646b3d66d0bdb048f4f306261c54eac2c4b3f87572", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:43.717164+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-562199.xml", "bytes": 3599543, "sha256": "4fc140ea031205048cac46ac60a72fd96ec47facd7b7a8258d13b8f1735c8722"}
+{"file": "followup/spectrum-573482.json", "bytes": 362, "sha256": "52598f9aa28bb0ce293c4b2cc72acb33b53931e5f997da9afce28c09de4dd3db", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:20.456572+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-573482.xml", "bytes": 3599520, "sha256": "084a0aaff869f7bc5bf30541b1aa61686b13086a46b1e9a660ac7af81ed73fc9"}
+{"file": "followup/spectrum-574392.json", "bytes": 362, "sha256": "8fdf3053e832e31fd2c314f0448eaea637f7345d03561d578cae892dd92608e5", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:23.261448+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-574392.xml", "bytes": 3599541, "sha256": "156c560729325c4c29b542f6428ba2c67b91e2c7a63299094dc436dc5b18919d"}
+{"file": "followup/spectrum-596543.json", "bytes": 362, "sha256": "48cc57ee2f81b2ba3d2d3063753c61353d37aa7a18296f1cd2735daa7849ac2f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:54.314320+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-596543.xml", "bytes": 3599555, "sha256": "4e09c6438ff89415e999abdbe1a28310a841afd37816f3ad621a0d40f7700c35"}
+{"file": "followup/spectrum-626072.json", "bytes": 362, "sha256": "1d9d656398509db635ace72d274de48abe11d4218b7ce0a1dcc132e47d5f8a4c", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:23.286157+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-626072.xml", "bytes": 3599564, "sha256": "7535ba314415b7ca81eb5f8a1908e5b57d8afe61321966f745e90d360bf97282"}
+{"file": "followup/spectrum-631279.json", "bytes": 362, "sha256": "c57105d3f635ecda79b2acf2dbd1ed2d1418c955f38075c6328573abb5daf76e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:23.391195+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-631279.xml", "bytes": 3599521, "sha256": "c9510126d75097793973dc88718cc2a0e29183eaf160d578410f0b68994a95b2"}
+{"file": "followup/spectrum-641495.json", "bytes": 362, "sha256": "f0803b4b9b321f689692f305a5fe6a39bc793575c4e338c529ecbcfa1a06d02f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:23.563266+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-641495.xml", "bytes": 3599537, "sha256": "ff47ebd3a654b5d1679f2e51d6050b89009a16497f0fa443808102248b3c4765"}
+{"file": "followup/spectrum-650341.json", "bytes": 362, "sha256": "2da296974e0e6023750388b25285f0bef207444c84dbeaea7848a6a949d40baf", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:26.196012+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-650341.xml", "bytes": 3599541, "sha256": "c882fca8ef84b81218a1e78477a75b2b9c70c67920d134540885c35acb5e5853"}
+{"file": "followup/spectrum-670836.json", "bytes": 362, "sha256": "482b2cdde57578d4e3f58bee68e09447a0404af98e941c8eb607880ef714084a", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:54.436421+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-670836.xml", "bytes": 3599492, "sha256": "d8f328babdcf551bf384b71b9026b72baf5f99dba4027fec73a6fa206e8d89c1"}
+{"file": "followup/spectrum-700781.json", "bytes": 362, "sha256": "1f3ce5971b07db40abdf5998253048163069fe979ff27d7d95d07b46961d3531", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:26.228659+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-700781.xml", "bytes": 3599563, "sha256": "e814b3e24772e630a0390f554ab116e9c0e1668e02a7598de84fd13f6d2bea91"}
+{"file": "followup/spectrum-700901.json", "bytes": 362, "sha256": "bfaa70c1598f3351e5014023b138fdee6eaddee2f26b950c0802f82c635ad7bb", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:08:54.447030+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-700901.xml", "bytes": 3599555, "sha256": "66f9bfa0236a79281395586bc8912382bf1de099fa61dc188d0f0eb73521556f"}
+{"file": "followup/spectrum-707750.json", "bytes": 362, "sha256": "d184426cad7adadd45c862b3dc95cc0dccde7e5d981d3d2943db20ee4c6be0e5", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:26.627462+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-707750.xml", "bytes": 3599538, "sha256": "c011b04dbed5dc8c5dc64003251846c401babcbdd102caf1eda86f264571e6f2"}
+{"file": "followup/spectrum-709448.json", "bytes": 362, "sha256": "d8c520f8e864df8c5845a714b1ef75ff8c24b4a64b7ad90f91e9b356d84439b9", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:26.665624+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-709448.xml", "bytes": 3599564, "sha256": "4ffd1acdaae7681313f7726006ebb707848060221f77f5c0e2284e7b3ec389fe"}
+{"file": "followup/spectrum-729260.json", "bytes": 362, "sha256": "ab0bec1ecc03c09992f956a86e9105a720df598c6fdb85c969eaff32aadd5c27", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:28.232443+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-729260.xml", "bytes": 3599550, "sha256": "84c485be9ab8f25d88f13845f9b48caa81bc56f3f51730e75d01d4452846262d"}
+{"file": "followup/spectrum-768795.json", "bytes": 362, "sha256": "1733d2abb679b95b0f1645d6901578ca08843c427006032db398f0430bc2f45f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:28.242532+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-768795.xml", "bytes": 3599561, "sha256": "bbb80b19b67b4e05457dbcf64402757e0a21d9cba35e2cb156f0eacb4aa14e41"}
+{"file": "followup/spectrum-780099.json", "bytes": 362, "sha256": "9b86f1f66672f68b2f835826bbe6557409bb5c0de6a0e07738891021526b0c3e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:29.749022+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-780099.xml", "bytes": 3599519, "sha256": "20ab13a01dc10c64ef191dcbc41a99e990b642a3378edc70dafa0b1a9963202c"}
+{"file": "followup/spectrum-833540.json", "bytes": 362, "sha256": "b17014d56eea4af35bfd432a6051783d9f507a79d6a93f983a2405bce808776b", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:29.758896+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-833540.xml", "bytes": 3599500, "sha256": "f9c9a7bbfa756cbe70d022c3c56d97fec9c441d59b78314361099e3f93ed8582"}
+{"file": "followup/spectrum-842940.json", "bytes": 362, "sha256": "e0643cd295de048054a109b55b94e36b4067e6504bf2c0955f3019ebcd888abe", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:31.730159+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-842940.xml", "bytes": 3599501, "sha256": "394db65944b3b0fc12c336d0fd04cfe742600932e15de75830d4a62c0aeaf54d"}
+{"file": "followup/spectrum-870711.json", "bytes": 362, "sha256": "dcfcd9d396a3da3d095e1aed90ec787b4454d2c6f5e14f1433a40ff684f69f3e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:32.008554+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-870711.xml", "bytes": 3599501, "sha256": "7b8a6c014ffc620ecda3cb090d16a744612d1bb6779e8f3fd69bc7449b2af3e7"}
+{"file": "followup/spectrum-877935.json", "bytes": 362, "sha256": "26af4450e43fdec25186954861e40ec2b642b7fe4ba5927109e04023e3b6cedf", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:32.262329+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-877935.xml", "bytes": 3599667, "sha256": "dd72974342109ab337f06dfdabc529875b56baf23ecd26c68e46cd26bf305b19"}
+{"file": "followup/spectrum-885097.json", "bytes": 362, "sha256": "f742f00039d28a2f409e3ee727d3babae5f1156a08b1faaeee88d24c0684daa9", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:32.481236+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-885097.xml", "bytes": 3599885, "sha256": "a1470a0ac7a8603bccdf7ff423896dffdcf66d1bec1e1f33189e01e76fcf3715"}
+{"file": "followup/spectrum-887346.json", "bytes": 362, "sha256": "dedfe0715bd499cfd921be3fe6a28a22b85cc9626472f3d62d4d808e65bacc20", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:33.537324+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-887346.xml", "bytes": 3599775, "sha256": "552b653d8ac00b1ac161557eef2c47678f6e622dc363a164fc0afefa14ced25e"}
+{"file": "followup/spectrum-891071.json", "bytes": 362, "sha256": "644c6939c37712d902a8cb400687f2dbb74c9e633712ec1f1cf20cfe2b3f4672", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:14.044419+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-891071.xml", "bytes": 3599643, "sha256": "ed9eac6e89bee35458160e115cdc856abcdb2dcb16c644dc87e90e75f339c38b"}
+{"file": "followup/spectrum-891215.json", "bytes": 362, "sha256": "30690806cf556ce7647d83d2ed741817d3219a295dde3bff3ffab4b6c1c59d79", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:14.760132+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-891215.xml", "bytes": 3599627, "sha256": "78fe99403dc99982e9124ebbe3ee85d84d68eb376de1e7b77239cee8c281e06e"}
+{"file": "followup/spectrum-891332.json", "bytes": 362, "sha256": "63c1cf5ef7069d826cbf40ccfb6667682a5e09c53ee659fd86a2dad7e19a6d95", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:16.200042+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-891332.xml", "bytes": 3599690, "sha256": "ff0b7e893e450817e6f9f66da0f8c299aeeb078642686f657fec8d0f5d872180"}
+{"file": "followup/spectrum-891636.json", "bytes": 362, "sha256": "3bf2c7a5fa7f4fc5dc8ba98ae0a9ec3270beb3d9a1a1a78378a65e3d0d9ddf77", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:16.889068+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-891636.xml", "bytes": 3599862, "sha256": "d6b822c64a560db2601bfa2c4dbd4983cfaa4fcafacc094e186b0ef4c8fdfbf9"}
+{"file": "followup/spectrum-909328.json", "bytes": 362, "sha256": "3d90d53b6bc03ba7d21f491fe6dec324b7b0accd9ed082becce7fe22b2edbf4a", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:34.127591+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-909328.xml", "bytes": 3599597, "sha256": "db70a11c613a384494824278627ba27210e3dfb65ca79cc0a1fa47ad5c9f42af"}
+{"file": "followup/spectrum-915412.json", "bytes": 362, "sha256": "6f20d4ef9b1de238a5f474e114e495acde5837ec6355f8343b0309b7c48ccd16", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:36.100919+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-915412.xml", "bytes": 3599606, "sha256": "29512aef89f9f542ab04b0ca68f2c62b2b8dcdded00fde825e621556e8c87ae2"}
+{"file": "followup/spectrum-971883.json", "bytes": 362, "sha256": "4fbe58cb27d5a9c6b7c264688de0d9343e7843679502fe209fdd6bec2e984fe4", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:09:17.413319+00:00", "http": 200, "outcome": "response"}
+{"file": "followup/spectrum-971883.xml", "bytes": 3599519, "sha256": "780e5576f600522c632fd8b2e405033239c548a9febd43586d78093985fa02e4"}
+{"file": "followup/supp.csv", "bytes": 202, "sha256": "41a95375d69656c8164ea0dadff87b25aedaaab0112b4bc8b7e55d584ecbe336"}
+{"file": "followup/supp.json", "bytes": 731, "sha256": "b863fa9ebbc53e0f8b11502dd83ea50ae3de75629595500c67776a8c3f1e4906", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:04.549341+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "followup/telluric-drift-and-known-binary.json", "bytes": 42166, "sha256": "38bd8e4e2e6f344a53eca98276535ba1e9bf046b20282208ec24e9d03a78e8d3"}
+{"file": "hermes-groups.data", "bytes": 26, "sha256": "976c997aac230b879ccbdcdd9fd91f3e234c0ac8f0ecdcdb7fa0d5e751c98be4"}
+{"file": "hermes-groups.json", "bytes": 721, "sha256": "1328987b76d63021397aec2caf77f64ad411365a167cca6a594216fda4f6e42f", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:02:28.950125+00:00", "http": 200, "outcome": "response"}
+{"file": "hermes-public-groups.data", "bytes": 432897, "sha256": "5ae766e902516f034827e64cf338375ac0da9fedeed8d428c0d27e8511c3e955"}
+{"file": "hermes-public-groups.json", "bytes": 770, "sha256": "5192ac08a774c9faac544ccaaaa53dd237ab31d0a38a87ebad11edd2740221d4", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:02:46.504106+00:00", "http": 200, "outcome": "response"}
+{"file": "hermes-standard-v2.csv", "bytes": 5166, "sha256": "fd42227c068f071f6bba0a7dba4aa554a8a848ea4ec961af5baec27576c4a005"}
+{"file": "hermes-standard-v2.json", "bytes": 597, "sha256": "43b30858448759b3ae85950a8b476f4a5154f26040c9461fb8c0c05818c7d37d", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:08.825423+00:00", "http": 200, "rows": 14, "outcome": "rows"}
+{"file": "hermes-standard.csv", "bytes": 1160, "sha256": "d0b09fd2289036f4ba60d89c3bbdf16fd1250a7afe5cb6bf219551ae33d7643f"}
+{"file": "hermes-standard.json", "bytes": 596, "sha256": "f58c4473241679d2253cc82c5c043b9470ebfae9abb7260120ab6f5392a68b35", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:04:59.458932+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "joined-0-upload.xml", "bytes": 8572, "sha256": "0110f83dd9c3759f8f163f317fb459ad19646f4767ccaa2b54d47666c7ed7fb4"}
+{"file": "joined-0.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-0.json", "bytes": 564, "sha256": "0a5eddda88d92647f8ed70531fa9ba97ec37e8a89b9dcedb4492d4058df9109f", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:02:51.015555+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-100-upload.xml", "bytes": 8669, "sha256": "8a357eca48340c43e9f3b5425d7bffb8274949fb01e9a92da952ab566d255950"}
+{"file": "joined-100.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-100.json", "bytes": 233, "sha256": "a254014443137a3f20934a0a8aa4537ba74bd3def46efc9a35bb1fde30784688", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:02:51.016420+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-1000-upload.xml", "bytes": 8777, "sha256": "18a10c2c28687b885b417890b22cd26d0ee0dfd64af86d50e98e772224879cc3"}
+{"file": "joined-1000.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1000.json", "bytes": 564, "sha256": "adebb17f22ea7c5139bb95c513799dd865716d06710be0d2ed67ff8bfafd8870", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:05:08.979844+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1100-upload.xml", "bytes": 8779, "sha256": "108e558e943021d123c47586284ca04d84a2c6113128c2f849aeb0d349dc1ebe"}
+{"file": "joined-1100.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1100.json", "bytes": 564, "sha256": "03aa6d7029beb27483462e1ee6c113d5e468f4ceaa634b1334e4d0f0e142f242", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:05:18.956474+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1200-upload.xml", "bytes": 8769, "sha256": "a000f9dbf8d6bad9bc22d5393012e9f19956fb85de1a71b3865b6b66ece247a9"}
+{"file": "joined-1200.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1200.json", "bytes": 564, "sha256": "63057bfe559634ebf2ae565b45addddbe30f8f934e3ffc7ba7854ecf1ff77e55", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:05:24.017822+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1300-upload.xml", "bytes": 8766, "sha256": "ec20bd6108930eb3337a10bdd88b559f11367bb35a3edf70b6918ab481b541b7"}
+{"file": "joined-1300.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1300.json", "bytes": 564, "sha256": "b7fda720ce016c9a44739dcb4dca49c8ee1906b36b1fcd53a00d4f2355d8e659", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:05:41.359142+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1400-upload.xml", "bytes": 8764, "sha256": "0a4df3d0461d07175f45feb7d210a9314e1bdc7ec0643977132bcf412f35476d"}
+{"file": "joined-1400.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1400.json", "bytes": 564, "sha256": "e7d3d852e1312ff908d3b858c08ce4dcb10dfd5733f16601851fb4d617e13547", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:05:41.360760+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1500-upload.xml", "bytes": 8757, "sha256": "e1c16da73c9e1ff89fd6f5b2a51e849d196d4fa95a128d986d8790188cf89094"}
+{"file": "joined-1500.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1500.json", "bytes": 564, "sha256": "8e33e6c2e66223b38b3f9138cac60e4f680f0c18c7ddb8ad9e45f2b23b35d01e", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:06:12.576120+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1600-upload.xml", "bytes": 8756, "sha256": "fbab866864a0500fa71d82768faf44c84c46b6a571c2f89e95b86037e049696a"}
+{"file": "joined-1600.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1600.json", "bytes": 233, "sha256": "4a67690f0618fdb7f7886d5565a29242105d1ce194fc986b116feb7ebb60c40d", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:06:25.498190+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-1700-upload.xml", "bytes": 8749, "sha256": "3a2b8b9fff91ea7fbece3f6965d0775c7920e8546c649225f02ccc55c1efe5f8"}
+{"file": "joined-1700.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1700.json", "bytes": 564, "sha256": "9c7a9ad9f6f4012eb9030579b6e97e69f2117376643f59572c09129eb444a930", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:06:29.206476+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-1800-upload.xml", "bytes": 8779, "sha256": "d4aeb73ba5ef5a6230578d34f87c01330fc3eb9ce08282c2fe9f89f0777ee1b9"}
+{"file": "joined-1800.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1800.json", "bytes": 233, "sha256": "abf7eec7f1aef0c6c7b96dcbb71fbf429aa5397ac1b19b75270b9e0106e3c07e", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:06:48.247449+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-1900-upload.xml", "bytes": 8764, "sha256": "10a31305290e30436355e867ecca4061961c4611f2e54da84c86d994e72eac44"}
+{"file": "joined-1900.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-1900.json", "bytes": 564, "sha256": "d2e642a95eb35345154afc5b85331a2a1b749449e5430a0e6800e9f4c6a02192", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:06:52.586567+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-200-upload.xml", "bytes": 8659, "sha256": "43ad21717b1b0935e6cd0d27be78460b1fec96cc454007fbf3565061a8b8ba0c"}
+{"file": "joined-200.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-200.json", "bytes": 233, "sha256": "a43bc869d43f8efedf6b9487956955af0368ceb95c3aad4805cb18a7a8dc08b3", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:02:51.016503+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-2000-upload.xml", "bytes": 8783, "sha256": "ef45e15feaf71736bae1f6d333bc02c7bdcf9204f2cdec0e33b6af8c0d5ff190"}
+{"file": "joined-2000.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2000.json", "bytes": 564, "sha256": "8aaa5d5ac0cad0bc7b3c4c12c6ef0e436b3d4006201b13c0adcb5842336548e9", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:07:16.925180+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-2100-upload.xml", "bytes": 8764, "sha256": "5afb4c434d03030d30e12111f8d50f3b6d551338bdf2b115dc492986b8322bc5"}
+{"file": "joined-2100.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2100.json", "bytes": 564, "sha256": "146ce9d93ef036ce8367821240d451be716ec31e33ce7d0dde952ce432b8b1c9", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:07:32.519842+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-2200-upload.xml", "bytes": 8762, "sha256": "5ec64ac21490c091d3e1076da4ac5f7142672becab0892e2cd6291964f340084"}
+{"file": "joined-2200.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2200.json", "bytes": 233, "sha256": "33a417a25f572c28997d57a20fd4a619626c6f8df7e6482b0b5d1beed46fca68", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:07:50.646536+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-2300-upload.xml", "bytes": 8744, "sha256": "eb3cf9e2147d99a321c5591031b131ea0dca7891a3f95ce7eda097797fab1aec"}
+{"file": "joined-2300.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2300.json", "bytes": 564, "sha256": "521070996f96767fa462777c3ddf79e7d67c0c5728fbd6a37aa46da54cd320d3", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:07:56.332378+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-2400-upload.xml", "bytes": 8773, "sha256": "35d3eef9b4396569016357b2c1002c7a6b1f65b742a4eaf15a2e4e64c9e0de76"}
+{"file": "joined-2400.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2400.json", "bytes": 564, "sha256": "64c5ca052a660bea98a08b77daa5e452cb2a192e9bfc77c97029b597570162fd", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:13.393626+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-2500-upload.xml", "bytes": 1967, "sha256": "7caf29b8917307eb8f8e0fe2c0f07f8af268c5042577870be900cccaea2682f0"}
+{"file": "joined-2500.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-2500.json", "bytes": 563, "sha256": "c285821e8304fcfd10c92d68328504735b9868aec8b513550771826727c4fad8", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:08:24.403160+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-300-upload.xml", "bytes": 8663, "sha256": "a271a43914c722828da540287173ad06437514c53ff9b68b13f29749d2bd20c5"}
+{"file": "joined-300.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-300.json", "bytes": 564, "sha256": "4bc3e66e95cfb5868af68500a1b44a2685f68652822910e2a727eaa29e6aa383", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:02:51.016664+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-400-upload.xml", "bytes": 8664, "sha256": "170aaa963b8209ed27cb5688ba923c80cfc4764b023211c99aa64a18285c868f"}
+{"file": "joined-400.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-400.json", "bytes": 564, "sha256": "260c0b984d807a9faaf353325bcccd6ae4188f2fbacaf360cfb5eea1b43f2b3f", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:02:51.016634+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-500-upload.xml", "bytes": 8684, "sha256": "3d03b092fac2bf80a0060efcb92c0b45d5f2fd563aebd0dbe38c2faa340e43b3"}
+{"file": "joined-500.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-500.json", "bytes": 233, "sha256": "9b4d57e634b1d0ed0e20eff969271acad587a6577c447b0f6b0cb30525b6e37a", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:03:53.812633+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-600-upload.xml", "bytes": 8658, "sha256": "3ad7e877cc9513dabc50381a7e39487a212d51d258df5cafa897128c94c0d18d"}
+{"file": "joined-600.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-600.json", "bytes": 233, "sha256": "025561124ab231d6ad17f7ce1db2288330872779682ca237b10869957fdd59e8", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:03:58.835282+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-700-upload.xml", "bytes": 8658, "sha256": "5341af0c6af68dd9cdbae0601276e0e1c488f7e20dd4a5d72d436bf9c8d67b98"}
+{"file": "joined-700.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-700.json", "bytes": 564, "sha256": "dd16c45cb65ebfc664e9c000e5b061c4a53901062712016450ae608b5befc93f", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:04:04.958446+00:00", "http": 408, "outcome": "error"}
+{"file": "joined-800-upload.xml", "bytes": 8665, "sha256": "d0f2b138b5f78d4db849545f4f4bc7ca8e9920bf2a07a0c33ef2798f18911047"}
+{"file": "joined-800.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-800.json", "bytes": 233, "sha256": "30a3be6e2ad8bf733e82906bbf160541599297c78fd2ed48c92b4413df96b8c3", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:04:16.212480+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "joined-900-upload.xml", "bytes": 8671, "sha256": "8bfa8037507990d9cd054f6bef733745b25f97fa87b2cbb3e36a0b4dc8800f84"}
+{"file": "joined-900.adql", "bytes": 385, "sha256": "15d078efe25621a904bc9be7d3628838fc3c74649bba09f8315f5cb8a98ce930", "tables": ["gaiadr4.gaia_source", "tap_upload.rvdata"]}
+{"file": "joined-900.json", "bytes": 233, "sha256": "c920d93fe773db8c0a9e6dc3e14d2ce45bc8ff779d06f167e74aef9658eb90b5", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:04:16.216813+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "standard-1077605.fits", "bytes": 3599617, "sha256": "c8cdfe8de8790c1ec85d91b28da3fa2540fd6fd8207bbcfca9b807f87d05a13b"}
+{"file": "standard-1077605.json", "bytes": 362, "sha256": "6c2ae4ae1d1033790f7c3e5ddcb7ebbc6bbb944369923c027f586fa75caec6f1", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:13.334582+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1079789.fits", "bytes": 3599593, "sha256": "17b9a75e20c18bc8e9405dd5919e11d80ad6772f47f70cfa0fbe1d42236725b3"}
+{"file": "standard-1079789.json", "bytes": 362, "sha256": "30a29f76059f30a0971f385502cd7f388f2b0539dea4df7fe60298e445008c91", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:13.197656+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1079792.fits", "bytes": 3599592, "sha256": "dc188b92881050849cd4240f53083d1ec45bc0997e90f718c208991bfdbfb735"}
+{"file": "standard-1079792.json", "bytes": 362, "sha256": "00b9bee265c5c43481f0d12e17b1cbeef205ed2bfb78d2312416c6fa575b7e0e", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:12.704657+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1080001.fits", "bytes": 3599636, "sha256": "8547a596548c7c2c294cff4a5ed4f75cd5f8bd9e5a49f18dfcce80cb3ed84b21"}
+{"file": "standard-1080001.json", "bytes": 362, "sha256": "95a4f0e1f44eccc03856d5fdda09d62ca998394f7e1f69a59e22b6b01bed377a", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:12.499602+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1080108.fits", "bytes": 3599635, "sha256": "8dd145f982fc428bd93d6bb50894121e5c7c5ff85a9260895b93be1908b9b386"}
+{"file": "standard-1080108.json", "bytes": 362, "sha256": "059c220f944840e53ac0f354ee016b7682a4501b5ea80693150e6092f8a2c0e7", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:09.087662+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1080215.fits", "bytes": 3599613, "sha256": "7d615f14e22d032085dd51ae0224127a2944dacc1ab0f64f629a7ea3c0f26b71"}
+{"file": "standard-1080215.json", "bytes": 362, "sha256": "3263ce88f48e013d91f896c0c2d932703952919607caa557284b4dae9a0c8209", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:09.086640+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1080423.fits", "bytes": 3599637, "sha256": "f61714fc452113beb52fc3a417c83103a3f6789c89c365bbdaac2945cbfe5436"}
+{"file": "standard-1080423.json", "bytes": 362, "sha256": "cc9fe90d0261e480d43c531b9a8ef46d924fb5f8c988e2156203396f1b7d1ae9", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:09.086353+00:00", "http": 200, "outcome": "response"}
+{"file": "standard-1080807.fits", "bytes": 3599591, "sha256": "c51ebe7492626d8600df3dedc70419ff7a975b2590ea1781c5ba85afb85c5d23"}
+{"file": "standard-1080807.json", "bytes": 362, "sha256": "77ed1e01655196fb29e43f0a28f9973f0c222bac2dccc511ef3adbac0f6997c2", "host": "mercatorvo.ster.kuleuven.be", "utc": "2026-12-10T19:05:09.085942+00:00", "http": 200, "outcome": "response"}
+{"file": "targeted-gaia-astrometric.data", "bytes": 606922, "sha256": "cdb159b8bd7d4e1d8a42d2648a6c7bf0cdf53fdea27f7b2536f66dcf24f855fd"}
+{"file": "targeted-gaia-astrometric.json", "bytes": 711, "sha256": "cf549fe33d999ced8e0d87132f466fd3fec3b7fdd6192f8d8929679bab546d2f", "host": "gea.esac.esa.int", "utc": "2026-12-10T19:04:21.549461+00:00", "http": 200, "outcome": "response"}
+{"file": "targeted-geometry.json", "bytes": 5503, "sha256": "baf171d93f93343e3c2639e3f5d2c7ba408650e03124ac7724fec2bca32e7465"}
+{"file": "upload-plan.json", "bytes": 890082, "sha256": "629153621da05e1662064cc52dc68b6c144ed16fc824c642a67fe37887367b69"}

@@ -1,0 +1,16 @@
+# Annual-parallax single-lens check
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+**Earth's annual acceleration improves the long light curves, but does not reproduce the withheld main departures.** For GaiaDR4-ULENS-0414 the ground-fitted annual-parallax lens leaves centre-minus-flank excesses of **+9.4%, +13.4%, +7.9%, +11.1%** (Australia/Chile/South Africa/OGLE). For GaiaDR4-ULENS-0953 its principal dip remains **−12.2%, −14.5%, −11.9%** at the three KMT sites. OGLE doesn't have enough flank samples there. These are differential flux residuals after fitting, not planet-to-host mass ratios. Neither event has a confirmed companion.
+
+| Withheld window | Fixed Warsaw RC3 parallax geometry projected to Earth | Freely fitted ground rectilinear | Freely fitted ground annual parallax |
+|---|---|---|---|
+| 0414, HJD−2450000 8199.71 ± 3.2 d | +10.4/+14.3/+9.9/+11.9% | +10.5/+14.2/+10.4/+11.3% | +9.4/+13.4/+7.9/+11.1% |
+| 0953, HJD−2450000 8714.68 ± 3.2 d | −4.7/−8.8/−8.4% | −13.1/−15.4/−12.6% | −12.2/−14.5/−11.9% |
+
+Fitted to ground data outside the windows at all sites jointly, with nonnegative blend/source flux fit separately to each dataset, 0.6% fractional uncertainty floor, robust weights and both impact-parameter signs. The off-window robust losses decrease from 9,259 to 6,134 (0414) and from 3,866 to 3,552 (0953), so omitting parallax can bias the background, but neither dip nor excess disappears. The best ground parallax fits trade timescale and blending (e.g. 378 d for 0953); they are predictions for an omitted window, **not secure measurements of physical parallax or mass**. Only the leading window of each event was tested here. A full multimode physical model, source variability/binarity checks and systematic tests remain necessary.
+
+Computed ground-Earth positions/velocities in AU using Astropy's built-in solar-system ephemeris; subtract the position and tangent at the fixed reference time, project onto true North and East, and form the geocentric trajectory following the [MulensModel convention](https://github.com/rpoleski/MulensModel/blob/master/source/MulensModel/trajectory.py). Input ground times are published HJD, treated as dynamical JDs for ephemeris lookup (minutes-level approximation, unlike the multi-day test). For the additional *transferred* catalogue geometry, `paczynski2_tmax` is BJD(TCB) minus 2455197.5, converted to TDB; `paczynski2_t0_parallax` is already JD minus 2450000. This predicts Earth photometry, not Gaia's L2-spacecraft light curve, and assumes the archived vector uses the standard geocentric sign/normalisation. The independently fitted ground branch does not rely on the Gaia catalogue vector or its sign convention. A check at the reference time verifies the projected displacement and first-order drift vanish. [Original OGLE absolute-magnitude check](OGLE-GEOMETRY.md) · Ephemeris calculation and fits (`check_ulens_annual_geometry.py`) · [Model coefficients, costs and per-site predictions](inventory.jsonl#L188).

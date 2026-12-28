@@ -1,0 +1,21 @@
+{"file": "RESULTS.md", "bytes": 8814, "sha256": "b17c351fe98ac871fe9ec4165d68cce914be856843abed602c502d0c4f25ce7b"}
+{"file": "alternatives.json", "bytes": 24405, "sha256": "12c5bdb2cf5f8559271664c3d2c5e99405b35540b3add16e51d634e2b39544ff"}
+{"file": "alternatives.py", "bytes": 4059, "sha256": "407fc4fe9197d685616ae06d0aeb76e8c43af19b72f41e486309dd4cfd4ac32a"}
+{"file": "bounds.json", "bytes": 58354, "sha256": "bf8a4a2c273a9b0f31f5afccd2cf9aaba53b154f39f080653fc493a8e5c655fd"}
+{"file": "bounds.py", "bytes": 1915, "sha256": "aaf3eca1ee49f4c8b1a73a8697333e0468429c20ce95a2405a5ae6365d5a7ae3"}
+{"file": "calibrated.json", "bytes": 181604, "sha256": "a08f4d0bb4a9fdb334606377ef289afd013a9d3da73c409e88499100ec8b4667"}
+{"file": "calibration.py", "bytes": 2685, "sha256": "6a4b0ae5a31322595f93e78cd2d41f226024348c56f943b49b07d250dc32657c"}
+{"file": "chart.py", "bytes": 2589, "sha256": "e377d70c183e6695dec1929e23d605da0957709c8c6dae4c5d3f50c1f17aeb73"}
+{"file": "dr3-retry.download", "bytes": 15385, "sha256": "6eb5e66dcd345ce7682316920037e978663dae5afafeed83ff9c475c57efbe3f"}
+{"file": "dr3-retry.json", "bytes": 477, "sha256": "33b87b4fccdc30e4480e07d28549b85bbe6537f6b07baec6a709d494ce7dc65f", "host": "gea.esac.esa.int", "utc": "2026-12-26T03:47:13.707501+00:00", "http": 200, "outcome": "response"}
+{"file": "dr3.json", "bytes": 490, "sha256": "3476e063c009512f7275a964ddb57754f02e04f60cb8c9b7155933b782b44b50", "host": "gea.esac.esa.int", "utc": "2026-12-26T03:47:06.377567+00:00", "outcome": "error"}
+{"file": "dr4-retry.download", "bytes": 14549, "sha256": "b241febfdb91600b481c8b7773b74223445314fdd6494e0fdd057f450e065794"}
+{"file": "dr4-retry.json", "bytes": 480, "sha256": "8e2a7cdcd5565dc801643d759b0b94db95d22c7c6f72603bf1c3318a40f6d808", "host": "gea.esac.esa.int", "utc": "2026-12-26T03:47:13.707762+00:00", "http": 200, "outcome": "response"}
+{"file": "dr4.json", "bytes": 493, "sha256": "05945ce71e5ce43769e9cbb075fb0968f318606651b584db45cbf3111d70f639", "host": "gea.esac.esa.int", "utc": "2026-12-26T03:47:06.377333+00:00", "outcome": "error"}
+{"file": "eclipses.json", "bytes": 41534, "sha256": "8683e224aab5d3dedada5098ffb0b3200bf5ce2bcd901bfbee728cd47a8a9bd8"}
+{"file": "eclipses.py", "bytes": 3222, "sha256": "bbb18889f13c1979e4e4e1968e3459ee8097b0b31c86ad8109bbfccbefa2c85d"}
+{"file": "initial.json", "bytes": 21103, "sha256": "1c64c1239ec8222f6b937859e8e094abbf4220530285bd5d381b62ad60d5df86"}
+{"file": "models.json", "bytes": 169188, "sha256": "08b8ed02f1363d4e3464d484a77b7d61654b48c68b2b3964356f06ba69b309bd"}
+{"file": "models.py", "bytes": 6888, "sha256": "a8102aa260c2812ce18b298b3872736a65eb212ef6c9067757730d177cbbdc76"}
+{"file": "retrieve.py", "bytes": 1401, "sha256": "91390876ba867fa5cd5f9041427b15ef9e7e335f3e09f90f5a6421ae16374303"}
+{"file": "spectrum.png", "bytes": 141420, "sha256": "b6622a10293b5ba419a26cc33b9d6cf1294c61d98b73b4d095bf2a14911e9bba"}

@@ -1,0 +1,12 @@
+{"file": "RESULTS.md", "bytes": 3752, "sha256": "06b1b1a622f9453ad9ce30bea9a2d01ac0f51443b2792264519c0850c12c1210"}
+{"file": "dace.json", "bytes": 490, "sha256": "e3aa14ac9fcf7a1777ed814364e8399ab69a0f00ebced0bf29086a9759809833", "host": "spectroscopy-webapp-pg.obsuksprd2.unige.ch", "utc": "2026-12-12T00:16:40.677412+00:00", "http": 200, "outcome": "response"}
+{"file": "dace.payload", "bytes": 1196174, "sha256": "9f63e3a08c2027e3a8eed60acfd89d6a7772c42fe6193579a199103bbeab383c"}
+{"file": "follow.json", "bytes": 22466, "sha256": "089782d8cf232cc3c16c4a697ae05e65e101519d193dcff26daee1796905c3d6"}
+{"file": "gaia-retry.download", "bytes": 13932, "sha256": "b8694fd10fc4646484aef847fc88fcef0a38ed9fbce0121db649baeab5b339e7"}
+{"file": "gaia-retry.json", "bytes": 422, "sha256": "592883219d57fb5827db12b44d20c92998df70c0ccab7946c2e62d9e67e341b9", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:16:01.771327+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia.json", "bytes": 435, "sha256": "3e2dfc1947ee3a9955e46e769df4040cd20721523f6cb5ad83ff335c686226a3", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:15:52.426927+00:00", "outcome": "error"}
+{"file": "hires-retry.json", "bytes": 432, "sha256": "a1cd453f8b9b5efdad8b239b4895533d452fc54f2ee26e4e445d51c03f63f157", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:16:01.771553+00:00", "http": 200, "outcome": "response"}
+{"file": "hires-retry.tsv", "bytes": 45919, "sha256": "690b2f96e18bccc756edd79924bf06b0355c0ba2657a2c3aa487602e1d0318c9"}
+{"file": "hires.json", "bytes": 435, "sha256": "7199d75845718b95722a46cfa2754ddf4d2c6563a98a338e831f6f444bf179dc", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:15:52.427149+00:00", "outcome": "error"}
+{"file": "slow-colour.json", "bytes": 31940, "sha256": "214f54d460cb0bdcaf73e95844596527ba295985156338ccd2c9f39390ee372b"}
+{"file": "tng-public-inventory.json", "bytes": 214, "sha256": "465bb2df473173290742fb1df139b68e5bdad7813e84408e9613edf528ddbe64", "host": "archives.ia2.inaf.it", "utc": "2026-12-12T00:17:32.580540+00:00", "reason": "timeout", "outcome": "error"}

@@ -1,0 +1,13 @@
+# Does GaiaDR4-ULENS-0898 change colour during its double peak?
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+**No resolved change, but a weak constraint.** In [KMTNet's archived public photometry](https://kmtnet.kasi.re.kr/ulens/event/2016/view.php?event=KMT-2016-BLG-1142), the second shoulder's ratio of V- to I-band differential light is **0.989 times** the first shoulder's. The change in instrumental differential V−I colour is **+0.012 mag**; the conditional 95% interval is **−0.184 to +0.173 mag**. Two lensed stars of similar colour, or two stars whose changes partially cancel in these exposures, remain compatible. Colour neutrality does not establish a planet.
+
+The test uses the two previously I-selected windows (HJD−2450000 7501.219 ± 1 d and 7508.359 ± 2 d). Chile provides five V exposures with I partners within 2.3–4.6 minutes: three in **one night** in the first window, and one on each of **two nights** in the second. The first-shoulder V exposures have much brighter sky (3,637–4,792 in archive units) than the second (242–266); restricting sky to below 2,500 removes the whole first shoulder. South Africa has no valid shoulder pairs; the Chile and South Africa measurements in the valley are flagged with invalid seeing. The event archive lists no Australian V series.
+
+The script uses signed difference-image counts (not absolute calibrated colours), separately per telescope, and only the four verified V/I files. For Chile the off-shoulder relation was fit robustly on 70 pairs from 66 nights with two free parameters (offset and scale), then frozen. The estimated scale was 0.01412 V counts/I count; the shoulder estimates were 0.01431 and 0.01415. The random-error interval includes the V and I uncertainties and 1,600 resamples of the calibration nights. Exposures on each night were conservatively treated as fully correlated. It does **not** cover an unknown seeing/background bias, colour-dependent blending or nonlinearity. The shoulder I signal extends beyond the off-shoulder intensity range. Tightening all pairs to within 7.2 minutes gives the same central estimate. This tests the **net event colour**, not the colour of the excess above a particular single-lens model, nor the component source colours individually.
+
+[Input checksums, timestamps, quality checks and numerical result](inventory.jsonl#L2) · Reproduce the calculation (`test_ulens0898_colour.py`)

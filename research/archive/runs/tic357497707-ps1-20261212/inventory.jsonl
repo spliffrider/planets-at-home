@@ -1,0 +1,41 @@
+{"file": "RESULTS.md", "bytes": 5998, "sha256": "b11265a81600438313baa8da55e9a5712d27041db770d43065fec8042bbb841d"}
+{"file": "central-primary.json", "bytes": 400, "sha256": "ad8a139c2041dd3e08f0b63a78c5444025259ea478fdcced7a7a7d3213dfa874", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:19:45.585735+00:00", "outcome": "error"}
+{"file": "central-retry.csv", "bytes": 67958, "sha256": "597fa3b38efe11aaa12a677865a72028d6402e2fac0fc7fd73c40fe3818b3a59"}
+{"file": "central-retry.json", "bytes": 409, "sha256": "b715c6b1d085083a17bd620783c9f1034e81381dcba43d1f5a585190e8592aa8", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:19:54.624036+00:00", "http": 200, "rows": 67, "outcome": "rows"}
+{"file": "compare-group.json", "bytes": 639, "sha256": "0b073d91a10d74333863927264ea032bdeb2fab03e15d6b946fdd62209a2f7b9", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:13.105257+00:00", "outcome": "error"}
+{"file": "compare0-batch.csv", "bytes": 227613, "sha256": "85aad62be52718f347a75b2211de05c3531dc9122aa8b48a3fd44b941316ba20"}
+{"file": "compare0-batch.json", "bytes": 650, "sha256": "ed35811c2ad8c03929a7e49bac597a9eb006897ecbfde5ac5e377e434cbc5e11", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:21.419007+00:00", "http": 200, "rows": 850, "outcome": "rows"}
+{"file": "compare1-batch.csv", "bytes": 227613, "sha256": "85aad62be52718f347a75b2211de05c3531dc9122aa8b48a3fd44b941316ba20"}
+{"file": "compare1-batch.json", "bytes": 650, "sha256": "4237e9b05fc2eaf85682551b373a80c88723ede77a243dd7cfa170ae347f157b", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:21.419237+00:00", "http": 200, "rows": 850, "outcome": "rows"}
+{"file": "field-primary.json", "bytes": 588, "sha256": "921781b5a12d8df2b9a12b6d0c28236fe3798a4f9877f83d14346dc7212da417", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:19:45.585566+00:00", "outcome": "error"}
+{"file": "field-retry.csv", "bytes": 2408, "sha256": "3033d77bdc3d6d097bed0e9a26c2a4af11350dd330cd9407d84ccc57749f9a3c"}
+{"file": "field-retry.json", "bytes": 596, "sha256": "7ab4976fe08e8e8314e7f6b8ebf6680d1876698fedaf3275bc2975c70a9472a5", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:19:54.623800+00:00", "http": 200, "rows": 15, "outcome": "rows"}
+{"file": "model.json", "bytes": 235926, "sha256": "765604ef3ec511509433bfbc9b765ebdad5cafd11b8b6cf065246884a527e1e3"}
+{"file": "star-143372465024629809-controls.csv", "bytes": 16753, "sha256": "72d51d56e7c10e8d9b057c1c9fc0787354cf9a1c84c45e52182c09c05cb53be7"}
+{"file": "star-143372465024629809-controls.json", "bytes": 616, "sha256": "fef0a8b91b97c70dca264f1b22324f8f48a2c3b5b4f28c4c5d1ef05fcec093a1", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:32.748414+00:00", "http": 200, "rows": 61, "outcome": "rows"}
+{"file": "star-143382465118148173-controls.csv", "bytes": 17372, "sha256": "9b8f1d9ea250b641dba25ce4af485d4608175a9d70b19830e3e5be86ac443910"}
+{"file": "star-143382465118148173-controls.json", "bytes": 615, "sha256": "003cd460b67a09ac753775e55d729d124f671d417aedef9738c359f48e6cfc6d", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:35.758706+00:00", "http": 200, "rows": 63, "outcome": "rows"}
+{"file": "star-143422464360954904-controls.csv", "bytes": 16989, "sha256": "a9f1933927558992a4b5c25aef5df25dafb7d9e091974b5911ca4a97999c4aaa"}
+{"file": "star-143422464360954904-controls.json", "bytes": 615, "sha256": "32739ef6783e94fc98b3450d46b4a1874f24e005466bc309fd41bd950ead9d42", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:35.767374+00:00", "http": 200, "rows": 62, "outcome": "rows"}
+{"file": "star-143422464544576394-controls.csv", "bytes": 21088, "sha256": "0172679d3b5863fd32f016f3c8a534363e2550229cdc781f24a4a57e9eee84ee"}
+{"file": "star-143422464544576394-controls.json", "bytes": 616, "sha256": "51eaf1a0a6e913eaff5eaea105b02f2a625aecb5d14797ec36c23be22b0096f1", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:34.982958+00:00", "http": 200, "rows": 77, "outcome": "rows"}
+{"file": "star-143422464583675056-controls.csv", "bytes": 21631, "sha256": "8ce0b8b98090c6714ef4cfdc0e182e26f540a15b48b885ec5a8f187709bc8b25"}
+{"file": "star-143422464583675056-controls.json", "bytes": 615, "sha256": "b84aa348eb4bc578056e53625238704f26fcf13a6e99a7c0d93f7519e56aea0e", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:35.018027+00:00", "http": 200, "rows": 79, "outcome": "rows"}
+{"file": "star-143462464265074453-controls.csv", "bytes": 19804, "sha256": "ffa9fe58ee6004b18f38c8dc839a68efa8f0b55009ca89ae2458e97f601009dd"}
+{"file": "star-143462464265074453-controls.json", "bytes": 616, "sha256": "a314d25af010eff57722b5e06ae41126a170ecf6804528eda2fd3fe6ac1e3c1c", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:37.327894+00:00", "http": 200, "rows": 72, "outcome": "rows"}
+{"file": "star-143472465931807297-controls.csv", "bytes": 19773, "sha256": "f7d02c12d564088f3a3823a2e1ad494157db7c998810e729732e964642932885"}
+{"file": "star-143472465931807297-controls.json", "bytes": 616, "sha256": "b840616e2c0f0edafa876a5ab31da5743e95c6e835d66bacec36e7c70e89713a", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:33.509476+00:00", "http": 200, "rows": 72, "outcome": "rows"}
+{"file": "star-143492465173345865-controls.csv", "bytes": 17038, "sha256": "b47c0c252e1befc20db479b1f42339748bbac8e9bb4f0250ff40202e8e7901dc"}
+{"file": "star-143492465173345865-controls.json", "bytes": 615, "sha256": "cb0a72ade9aee0943de16bf8183add777839be29d2cf5b33755f7847ef45738c", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:37.235804+00:00", "http": 200, "rows": 62, "outcome": "rows"}
+{"file": "star-143492465558609330-controls.csv", "bytes": 20053, "sha256": "d94177a45cee79390bd0a4c6474f3d47bc6b39607c125758879648102c8d7479"}
+{"file": "star-143492465558609330-controls.json", "bytes": 613, "sha256": "ba31b0b3e14f1a6aee2a1070ad5fd378def4fc800f475a0fda7e72d3b3cd3c20", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:36.508839+00:00", "http": 200, "rows": 73, "outcome": "rows"}
+{"file": "star-143502464597326962-controls.csv", "bytes": 19511, "sha256": "963dd76c2855f0e1ab61b2a533fec36592f367e49c6d0c9045647e8151c5f00f"}
+{"file": "star-143502464597326962-controls.json", "bytes": 616, "sha256": "b303202229cdcbde1cdb88e0b7f7c3494f956ef391ae4842157d524febc8d045", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:36.521146+00:00", "http": 200, "rows": 71, "outcome": "rows"}
+{"file": "star-143532464505789866-controls.csv", "bytes": 19539, "sha256": "9bc4ea7e31d3508b761ec1274c1cd468a746c5bb41be1058e638d26099d9ef95"}
+{"file": "star-143532464505789866-controls.json", "bytes": 615, "sha256": "af605b1aa22c45d877f473a7d8619cfc2861d499e6a81fa26a5599a9690264c9", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:34.228503+00:00", "http": 200, "rows": 71, "outcome": "rows"}
+{"file": "star-143532464748123270-controls.csv", "bytes": 15953, "sha256": "2bb9930ee05abc00cde2f8b5f81c6b0308f5e6bce8e3e8c9577fe06830db1eff"}
+{"file": "star-143532464748123270-controls.json", "bytes": 615, "sha256": "dceec8b5a81368521933c5160bbd2e1a2ff9706bbbe41f56e25d6bcfe1cc1463", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:34.266845+00:00", "http": 200, "rows": 58, "outcome": "rows"}
+{"file": "star-143532465741780399-controls.csv", "bytes": 18142, "sha256": "16b7c2a3ab75b92e46e0a4a096b0509f9e8e49bc48726a3f5df2fc8bb24987c7"}
+{"file": "star-143532465741780399-controls.json", "bytes": 614, "sha256": "90174cbac04038610edc92df8a3e96d9ab0bed06103c970b8d89948428741efd", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:32.748604+00:00", "http": 200, "rows": 66, "outcome": "rows"}
+{"file": "star-143562465340192350-controls.csv", "bytes": 14862, "sha256": "b2b59b0a8f36c7e3556eaf5d8c6f5599498d045731f9eb70fa841b78ee92ad43"}
+{"file": "star-143562465340192350-controls.json", "bytes": 616, "sha256": "432dfc31c057707ecab6a079693eade4bb40633c8b6002f85a70c1db1011f36e", "host": "catalogs.mast.stsci.edu", "utc": "2026-12-12T02:20:33.502778+00:00", "http": 200, "rows": 54, "outcome": "rows"}

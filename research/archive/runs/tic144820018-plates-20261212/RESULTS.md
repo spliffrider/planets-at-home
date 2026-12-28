@@ -1,0 +1,36 @@
+# TIC 144820018 and HATS755-013: independent ground archives
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+11 December 2026 UTC (run directory suffix retained). **ASAS-SN independently recovers the 7.324-day HATS755-013 transit signal. Harvard's century-old plates do not have the sensitivity to test TIC 144820018's 1% dip. No new planet is confirmed.**
+
+## HATS755-013: a third photometric survey
+
+The [ASAS-SN Sky Patrol V3 public service](https://asassn-v3.ifa.hawaii.edu/docs/api.html) returns 6,445 original aperture measurements and a unique **Gaia DR4** match to `4902788014009947904` (DR3 `4902788014009178240`) and ASAS-SN `94773308`. The recorded positional association is 0.430 mas; it is **not** the resolution of the images. The [TESS-trained clock](../hats755-013-mass-audit-20261208/RESULTS.md) is fixed to **7.3240710 days**, zero point **2458357.9725693 BJD(TDB)** and **3.625 h** duration. No period or phase is trained on the ground data. Use the same camera/field/season and seeing treatment as in the [TIC 144820018 ground check](../tic144820018-skypatrol-v3-20261210/RESULTS.md). Uncertainty is the scatter from 6,000 whole-night residual-sign replays. The second aperture size request returned a valid but empty table; it is not included.
+
+| Ground reduction / time split | g points | Predicted cycles with data | Depth (mmag) |
+| --- | ---: | ---: | ---: |
+| Calibrated aperture, all | 4,104 | 30 | **18.16 ± 3.83** |
+| Calibrated aperture, before 2022 | 1,947 | 13 | 19.14 ± 5.90 |
+| Calibrated aperture, from 2022 | 2,157 | 17 | 17.57 ± 5.07 |
+| Difference + reference, all | 4,342 | 29 | **23.62 ± 5.23** |
+
+The nominal g reduction has 84 in-window measurements and a conditional 95% interval of **10.77–25.60 mmag**. The g depths in the looser and stricter cuts are 18.22 and 17.70 mmag. The subtraction fit has 82 in-window measurements and its central 95% interval is **13.58–33.75 mmag**. It uses 5,857 verified image IDs common to the parent aperture release (5,930 rows received), with consistent mid-exposure dates; these two reductions are **not independent survey detections**. The largest positive loss on 36 control phases is **9.17** and **10.89 mmag**, respectively, versus the depths at the fixed transit phase. These controls are not a population-wide false-positive rate. [Exact identity](inventory.jsonl#L23) · [aperture fit](inventory.jsonl#L32) · [subtraction fit](inventory.jsonl#L31).
+
+At half an orbit neither g reduction detects a secondary dip (−3.52 ± 2.92 and −3.41 ± 4.99 mmag). The aperture even-minus-odd depth is **+2.40 ± 9.30 mmag** and changes sign across the split. The g/V errors, differing epochs and aperture/subtraction depth difference prevent a useful claim about eclipse colour. The default 1.5-pixel ASAS-SN aperture cannot resolve the proposed **0.22″** [Gaia feature](../hats755-013-host-20261210/SM-XP-RESULTS.md), so the good photometric repeat does not identify which star dims or establish that it is the star with the FEROS Doppler motion. The transit is already in [T16](https://arxiv.org/abs/2604.18579); this is new archival corroboration, not an original transit discovery.
+
+## TIC 144820018: photographic plate limits
+
+The [DASCH DR7 public API](https://dasch.cfa.harvard.edu/dr7/web-apis/) finds positional and proper-motion matches in both the APASS and ATLAS-referenced reductions. APASS `J084518.5−475642` and ATLAS `ATLAS2_239227211` are about **0.31″ and 0.30″** from the requested position and have motions of roughly −17 and −5 mas/year, consistent with Gaia. There are **571 and 591 calibrated detections**, after keeping nondetections separate, and **550 are common physical exposures**. The relaxed time and quality cuts give 380 APASS and 332 ATLAS series/night bins, whose usable dates run from April 1896 to June 1989. [Identity records](inventory.jsonl#L7) · [all plate results](inventory.jsonl#L8).
+
+At the frozen **3.9107609-day** Gaia/TESS clock, APASS has **nine** usable nights in or on the transit shape, ATLAS has **seven**, and strict APASS has **five**. The relaxed depths are **+0.011 ± 0.047 mag** and **−0.042 ± 0.058 mag** (night-resampled scatter). Formal uncertainties are 0.058 and 0.065 mag respectively. Excluding plate-quality failures, restricting photographic depth, adjusting representative times for logbook timing errors and trying a stricter quality cut do not give a meaningful detection. The plate residuals scatter by about **0.23–0.25 mag**. Under these sampling and noise models, 90% recovery at a fixed 5% threshold would require about **0.14–0.17 mag**, over ten times the optical eclipse depth. These are sensitivity scenarios, not physical upper limits or planet probabilities. An optimistic ±4-minute time-system check does not change the result, but ±0.00001 d period changes alter the fits substantially across the many extrapolated cycles; neither assumed ephemeris stability nor historical period changes can be measured here. No same-clock secondary or odd/even result is secure.
+
+The same method recovers the published 1.0929431-day phase of the eclipsing binary [RY Cnc](https://www.as.up.krakow.pl/minicalc/CNCRY.HTM) from the [DASCH demonstration sample](https://doi.org/10.1088/0004-6256/140/4/1062): **0.131 ± 0.044** and **0.165 ± 0.047 mag**. It does **not** recover the shallow transit of confirmed [WASP-8 b](https://exoplanetarchive.ipac.caltech.edu/overview/WASP-8) consistently across cuts. For HATS755-013 the plates supply just three or four sampled in-window nights; they cannot test its 0.01–0.02 mag eclipse either. Strict/relaxed results reuse plates, not separate observatories.
+
+The [NOIRLab single-exposure catalogue](https://datalab.noirlab.edu/data-explorer?showTable=nsc_dr2.meas) returns ten rows for two nearby TIC 144820018 objects; none belongs to the target, with the closest source **3.40″** away. Even the nearest neighbour frame in phase starts approximately **2.47 h before the predicted centre**, outside the ~1.58 h half-duration. Seven catalogue measurements are exact matches for HATS755-013, but the nearest starts **11.82 h before predicted centre**. This only tests the specific catalogue entries, not otherwise uncatalogued or saturated images. The S-PLUS DR4 URL attempted in this run does not exist and the ASTEP request did not provide a usable inventory; neither is classed as a coverage exclusion. [Resolved catalogue clocks](inventory.jsonl#L36).
+
+**Decision:** retain TIC 144820018 as the leading unlisted candidate and HATS755-013 as the previously listed transit with both an independent ground recovery and a FEROS planetary-scale velocity. Neither has sufficient evidence to exclude all close stellar alternatives. No outreach.
+
+The datasets used `query_144820018_plate_and_survey.py` (`get`, `curves`, `follow`, `asassn`, `asassn-more`) in a fresh directory, then run `check_144820018_dasch.py` (plain, `--nsc`, `--asassn`, `--asassn-subtraction`).

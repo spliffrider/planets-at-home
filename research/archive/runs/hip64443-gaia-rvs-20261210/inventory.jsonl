@@ -1,0 +1,35 @@
+{"file": "47544.H114692B.fits", "bytes": 25920, "sha256": "744ccbb088382c5df251a19c5c0fabc7ae29715397a4e0e7bd8859057cdb5b85"}
+{"file": "47544.H114692B.json", "bytes": 307, "sha256": "a3b4f455e4acd2ba8025f046b8da1a2c8c4868e115940ab0add5ad2c8fbe8cc1", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:42:09.387435+00:00", "http": 200, "outcome": "response"}
+{"file": "47545.H114692A.fits", "bytes": 25920, "sha256": "47c0fb46a14b721f9544d4756f7d12a19ebe85a5c4dba2a2132cefd92157ee44"}
+{"file": "47545.H114692A.json", "bytes": 307, "sha256": "dd94035670b5995e206bb8240ddcf4c6c8aa2889b2aa27aed4a26286464559c6", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:42:09.387658+00:00", "http": 200, "outcome": "response"}
+{"file": "RESULTS.md", "bytes": 5844, "sha256": "6223809df9892588b02db02c2f814fbe9b74fd9855facf9d945fd4d0d8811e07"}
+{"file": "candidate-epoch_spectrum_rvs.json", "bytes": 450, "sha256": "77f00eaa5c84301cfecb0e1966a6be97595b91622e54ed71ee6729398d714963", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:51.698771+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "candidate-mean_spectrum_rvs.json", "bytes": 449, "sha256": "1e225268715feae056c7632dc396b61f7d4e2441d2df146e2219d3fe9d83179e", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:42:09.387737+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "candidate-rvs.json", "bytes": 2443, "sha256": "59e0587a247bdbfd2a94f15dd87cc26c7b5b17c4a310bee36762fdbbea3c04d4", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:51.698974+00:00", "http": 500, "outcome": "error"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:41.247.fits", "bytes": 187200, "sha256": "62b0df50d149f5ca333c53a9a72c02f6c51700668f742a67d568a5d65936606e"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:41.247.json", "bytes": 363, "sha256": "a77ef41afb7b2a10e66215f24d2b5ab2ac4c7d75e50bf93eba24124f97525c42", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:33.503326+00:00", "http": 200, "outcome": "response"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:49.930.fits", "bytes": 187200, "sha256": "2e1cae3c1b24e50b672a100dad5a9dfcb5da5bc32f6c6050feb374e49e6dc479"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:49.930.json", "bytes": 363, "sha256": "60faf4e3869abdfba2ffa97d6aaf3fceeda034b1298abb0689b3c7cef33890b6", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:32.137020+00:00", "http": 200, "outcome": "response"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:49.950.fits", "bytes": 187200, "sha256": "671db46d00b5b9660c8674013d80e39d683fb9f803e206b4224c1a1542d0de0a"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:49.950.json", "bytes": 363, "sha256": "a64e421993aa345ee1cc34098854ccf0d386efb4c6f34ff694edda2b9c9a413d", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:32.136678+00:00", "http": 200, "outcome": "response"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:50.045.fits", "bytes": 187200, "sha256": "c46fb7fa62f788e17b48226084f3393097f28892fe795bc29b23c8333e25b272"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:10:50.045.json", "bytes": 363, "sha256": "dcd2bd30937fecae056f05220bd703a991f4eb8a5027a89528a1242e8e5db93a", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:32.136924+00:00", "http": 200, "outcome": "response"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:11:06.033.fits", "bytes": 187200, "sha256": "9c76c8106b853a7f984a2d3475cd4074a75985fb3272bab7208a395c3976152e"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:11:06.033.json", "bytes": 363, "sha256": "2b30360ddb30018131dadb41da939740ee60ea2d530cb00f375728c835803e4c", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:33.522725+00:00", "http": 200, "outcome": "response"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:11:27.945.fits", "bytes": 190080, "sha256": "8aa0ed9f08973a5bf72caa2ab2c4796e50aeb0c54476036a5ddcc2a6522a4ef1"}
+{"file": "coralie-mgb-ADP.2026-11-06T14:11:27.945.json", "bytes": 363, "sha256": "12883c73414441d455c4ad29743e2ea8402f83eb03f3d4425adc89e8a37750ea", "host": "dataportal.eso.org", "utc": "2026-12-10T13:43:32.137088+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia4-positive-epoch_spectrum_rvs.json", "bytes": 450, "sha256": "5a9bd171e654aa3812076f571c0f5640735f57b772bdfc43c162270809659d79", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:51.699151+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia4-positive-mean_spectrum_rvs.json", "bytes": 449, "sha256": "5a84b39bd658fe0d2041e76e4d6838c08b09d7685079fa3947c24e3f8292613b", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:42:09.387866+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "gaia4-positive-rvs.json", "bytes": 2443, "sha256": "ffa681d2081fa60c596d17d6f048411a11836fc16e4fa72eea2f9391e559ea5e", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:57.690262+00:00", "http": 500, "outcome": "error"}
+{"file": "hd189733-positive-cfa.json", "bytes": 400, "sha256": "15b02925091c3e4fd7b00aa7ac412a66b110003e08e546ba8c383f77e2368711", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:40:59.230221+00:00", "http": 200, "outcome": "response"}
+{"file": "hd189733-positive-cfa.xml", "bytes": 15987, "sha256": "d4756e019c8fecd7c366fb8cbfa24e7956cc183e5b0ac16327ff144ab6d3500a"}
+{"file": "hip64443-cfa.json", "bytes": 417, "sha256": "9aecb24ead148832ae9e744f68c065ee8cb631553620c0809fca70baaceaf4c0", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:40:58.076780+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64443-cfa.xml", "bytes": 19465, "sha256": "81119503bb025011ab9d94f21e154475eb2085b714c2958a13d142031f6d0dcc"}
+{"file": "m67-field-control-cfa.json", "bytes": 392, "sha256": "b30d62016d6743b694e660557997db4cac2c2b48d5c48292f3c4412e2223618c", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:40:59.728100+00:00", "http": 200, "outcome": "response"}
+{"file": "m67-field-control-cfa.xml", "bytes": 176962, "sha256": "d4a5238eaf4a58cc124ce531a21472767033470517ac4b2324e6f120f665163b"}
+{"file": "reticon-independent-check.json", "bytes": 80309, "sha256": "de6b0daa7dfc331cb8459062bd98706180cd472a537006e0f5763ea7a063c4d1"}
+{"file": "tic144820018-cfa.json", "bytes": 410, "sha256": "5bf25c7e9f67d485a6a6fd93b63a88279b643b844da5b9433bfa28d1e0dceb95", "host": "oirsa.cfa.harvard.edu", "utc": "2026-12-10T13:40:58.725383+00:00", "http": 200, "outcome": "response"}
+{"file": "tic144820018-cfa.xml", "bytes": 15988, "sha256": "433952e42b0e2aa4d72ecab6a073594bdb6fcbe72c5a3ec0984bc5131937f1de"}
+{"file": "wide-positive-epoch_spectrum_rvs.json", "bytes": 450, "sha256": "068df79088e2e8aa3492b783c5b8a0ff0d05b871e4b65a88713c100f04347742", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:51.699049+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "wide-positive-mean_spectrum_rvs.json", "bytes": 449, "sha256": "6542da8548c4b6daaa99288d52f45474615347d56d3d85bd3c3c7834244c32d9", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:42:09.387809+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "wide-positive-rvs.json", "bytes": 2443, "sha256": "b07096cc12c7a809e8a353c33f9c03a13a863c72944658f47fc9d5b07362e488", "host": "gea.esac.esa.int", "utc": "2026-12-10T13:40:51.699103+00:00", "http": 500, "outcome": "error"}

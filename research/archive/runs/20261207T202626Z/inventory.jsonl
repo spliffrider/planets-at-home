@@ -1,0 +1,4 @@
+{"file": "01-gaia4-control.adql", "bytes": 174, "sha256": "a54c221adf778ac67f19a35213c964a467773efdfa7ecce1dc051268904fdc0d", "tables": ["gaiadr4.gaia_exoplanet_candidates"]}
+{"file": "01-gaia4-control.csv", "bytes": 203, "sha256": "3af1f91a76ce4a127d4e432ea9e807ce06bb744433c7f80fdbd0ff3002d13bd2"}
+{"file": "01-gaia4-control.json", "bytes": 428, "sha256": "5eaa71b95abb85f3e40e27dddf81937fb49e03174e810204755c1fa2d63e3eed", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:26:26.345419+00:00", "rows": 1, "outcome": "rows"}
+{"file": "02-gaia4-orbits.adql", "bytes": 160, "sha256": "e4589d8a796396b233ee91a359725f6fe5273452e71057efe27b17123db66e3e", "tables": ["gaiadr4.nss_two_body_orbit"]}

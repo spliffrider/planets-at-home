@@ -1,0 +1,16 @@
+{"file": "2017-01-01.json", "bytes": 102184, "sha256": "23453ef55d907d8f6fe90cf0fbffae21837b7d3df853d0a8a27a6f289ae3b00b"}
+{"file": "2017-07-01.json", "bytes": 102207, "sha256": "dec32f9b27a9f9ad864cc292472f81913c799812a07499d04fc5b25bfef8f8e0"}
+{"file": "2018-01-01.json", "bytes": 102647, "sha256": "809515fbc77dbe27e67fa6473d19b241691784259028076269fb343a9695e0ac"}
+{"file": "2018-07-01.json", "bytes": 103141, "sha256": "3838e45ce63c75a5aa275faa296dc37158a93db45dd30b34d60b48b58680f479"}
+{"file": "2019-01-01.json", "bytes": 103505, "sha256": "c1cf7acd34f7a3d407be245fbf9c96b7b2aed54e6ce8ef0c20bee65b2b706567"}
+{"file": "2019-07-01.json", "bytes": 103439, "sha256": "8734ac0b7a83f15859a6092c6b817067b9a7301d1a14841d68aeeed741d8f09a"}
+{"file": "RESULTS.md", "bytes": 3419, "sha256": "c5c0249d110e30829f5f58e83e9cd298b67d41ec2ece35ff525aa79b89ba8fb4"}
+{"file": "empirical-2017-01-01.json", "bytes": 52429, "sha256": "df2dadcc370368ec9d86deb2ced8b8826e1bea23469b2862f85d801964fb1cee"}
+{"file": "empirical-2017-07-01.json", "bytes": 52328, "sha256": "10dac9d32c214788f363c38d55d1b875bbda7165b6b4afe851f2966d5b698475"}
+{"file": "empirical-2018-01-01.json", "bytes": 52769, "sha256": "c1381f9f7e26beecc930ae74653aa29a8566f5467c5afda8a8909a89d8cdfd04"}
+{"file": "empirical-2018-07-01.json", "bytes": 53190, "sha256": "e70f0afc6125f09ee7276d43874423fcc62e18807915c8260575587c0f507031"}
+{"file": "empirical-2019-01-01.json", "bytes": 53236, "sha256": "0c89727f7135017bcb574f3b473e46f9eebf655ddbcb133663460d2798db2b3a"}
+{"file": "empirical-2019-07-01.json", "bytes": 53310, "sha256": "8d6825725450a50706656ab7cd1649e267b7a319d7ed93d5ffc0033b890b80a7"}
+{"file": "empirical-full-fit.json", "bytes": 53171, "sha256": "de6db5f3bc04e44ca43e085fbd459bad761452a40865c7f133d41eed9ef4bfc6"}
+{"file": "full-fit.json", "bytes": 103285, "sha256": "a255c5668b93d47c5b3f81cd7c2868b4657d44a17b0e06f18628913d27e390c7"}
+{"file": "summary-with-empirical.json", "bytes": 55695, "sha256": "c0f11089a8e25f26275c5903127bfeef8012e169e28426e329b2385b83ba51a8"}

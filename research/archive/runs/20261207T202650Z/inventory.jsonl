@@ -1,0 +1,11 @@
+{"file": "01-gaia4-control.adql", "bytes": 174, "sha256": "a54c221adf778ac67f19a35213c964a467773efdfa7ecce1dc051268904fdc0d", "tables": ["gaiadr4.gaia_exoplanet_candidates"]}
+{"file": "01-gaia4-control.csv", "bytes": 203, "sha256": "3af1f91a76ce4a127d4e432ea9e807ce06bb744433c7f80fdbd0ff3002d13bd2"}
+{"file": "01-gaia4-control.json", "bytes": 428, "sha256": "fcb40e2dc0e2338f4751e6e99553489fd79fd8a0c61ec4a9e1217a391589b8b5", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:26:50.519769+00:00", "rows": 1, "outcome": "rows"}
+{"file": "02-gaia4-orbits.adql", "bytes": 196, "sha256": "d202834007dbb4fdc8d42054e45788d8e9f32ee314e794a40c9441ab813a0b42", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "02-gaia4-orbits.csv", "bytes": 364, "sha256": "a649e2bef5382e8c96e9f629a10566076a3151b5e8442520b8d198c0f80c01cb"}
+{"file": "02-gaia4-orbits.json", "bytes": 450, "sha256": "d008ce153cc14fd5d4280df6367ea9614cae607ff8542931fde112508c95c173", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:26:53.266947+00:00", "rows": 2, "outcome": "rows"}
+{"file": "03-heart-gaia-candidates.adql", "bytes": 402, "sha256": "a166f2d25cef404f937ece8d2d4c1dbc65d5e0f462b7b752817d608e4f8f03f8", "tables": ["gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source"]}
+{"file": "03-heart-gaia-candidates.csv", "bytes": 2024, "sha256": "3d262eefe1cab2c0d4cfd7ef74dab41c14ee11234a3db76db137c8126962df02"}
+{"file": "03-heart-gaia-candidates.json", "bytes": 662, "sha256": "c62f434107894979c0fc642a2b752da527079ae9fea9410d8f21ebbc6e1626bb", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:26:55.689474+00:00", "rows": 14, "outcome": "rows"}
+{"file": "04-heart-nasa-box-error.txt", "bytes": 268, "sha256": "038ca4ae25a71467957ea7d8212ab39ac2dfb8dbad7777d8da794e184e9826e3"}
+{"file": "04-heart-nasa-box.adql", "bytes": 244, "sha256": "e7d6529dec604b7297845e6bbbd8229edf5b92c73b70d7defa755b50b2b88d18", "tables": ["ps"]}

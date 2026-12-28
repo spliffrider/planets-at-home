@@ -1,0 +1,17 @@
+# 84 additional Gaia–KMTNet events: one strong anomaly, no new planet
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+11 December 2026. **None of 84 newly screened Gaia DR4 microlensing events passed the strict simultaneous Gaia-and-ground test.** GaiaDR4-ULENS-0466 has striking repeatable ground structure but no Gaia visits in the three strongest contrast windows; the subsequent physical fits do not isolate a planet. See the [0466 follow-up](../gaia-microlens-0466-20261211/RESULTS.md).
+
+## Selection and coverage
+
+From 209 previously untested eligible exact or close Gaia/KMTNet overlaps, select four disjoint bands of 21 by source brightness, Gaia model residual rank, shorter timescale and identity/sky agreement. Exclude the earlier pilot, the mass-selected run and the 40-source joint screen using their saved selections. The 84 new targets and two known controls return usable epoch data; no load failures. Across all 86 events there are 5,502 quality-cut Gaia G crossings and 242 tested windows, 49 with at least one usable crossing in the window. Repeat the earlier cross-country, signed-residual, time-coincidence test. The cut also misses full strict recovery of both known planet controls; this is a sampling-sensitive triage, not a population exclusion or a complete sensitivity assessment. [Selection receipts](inventory.jsonl#L1173) · [window scores, Gaia visits and inputs](inventory.jsonl#L1174).
+
+The [KMTNet exoplanet inventory](https://kmtnet.kasi.re.kr/exoKMTNet/index.html) supplied 305 planet/free-floater rows. Parse 151 named aliases from the [public paper-linked data](https://kmtnet.kasi.re.kr/ulens/kmtnet_data_archive/webpages/DataByPaper.html) and [microlensing publications](https://kmtnet.kasi.re.kr/ulens/), then check the candidate/ground aliases and a 3″ planet-list cone. Both planet controls are identified, KMT-2018-BLG-1996 and KMT-2018-BLG-2602. No other candidate matches these checked products. The inputs also excluded exact/cone hits to the earlier NASA archive inventory. A paper may omit the exact alias from its title; these checks do not prove novelty. [Match and provenance receipts](inventory.jsonl#L1181).
+
+The strongest signal by the two-country score is [OGLE-2016-BLG-1260 / KMT-2016-BLG-0526](https://kmtnet.kasi.re.kr/ulens/event/2016/view.php?event=KMT-2016-BLG-0526). The dip window centred at HJD−2450000 7636.514 and positive windows at 7640.599 and 7642.594 repeat in more than one country and in [OGLE](https://ogle.astrouw.edu.pl/ogle4/ews/2016/blg-1260.html). The same procedure flags a much weaker later negative ground contrast at 7645.634; Gaia observed twice in that window but has the **opposite** smooth-model residual sign, with no qualifying same-sign near pairing. These are local contrasts relative to neighbouring data and site-specific refits, not absolute lens magnifications or detection probabilities. The strongest windows say nothing about a lens mass without modelling.
+
+The analysis used `screen_ulens_joint_coverage.py`, `--per-bucket 21 --exclude-previous runs/gaia-microlens-joint-coverage-20261210` at planning, then catalogues, ground and screen. Run `check_ulens_public_dispositions.py` first to fetch inventories, then with the new `--plan` to compare. No outreach.

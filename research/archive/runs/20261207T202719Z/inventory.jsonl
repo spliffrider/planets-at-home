@@ -1,0 +1,34 @@
+{"file": "01-gaia4-control.adql", "bytes": 174, "sha256": "a54c221adf778ac67f19a35213c964a467773efdfa7ecce1dc051268904fdc0d", "tables": ["gaiadr4.gaia_exoplanet_candidates"]}
+{"file": "01-gaia4-control.csv", "bytes": 203, "sha256": "3af1f91a76ce4a127d4e432ea9e807ce06bb744433c7f80fdbd0ff3002d13bd2"}
+{"file": "01-gaia4-control.json", "bytes": 428, "sha256": "5c0f2b51b8640e784091ec4800dd75ad30ea53dbe0e70de59ac5b89b241f5f06", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:27:19.624789+00:00", "rows": 1, "outcome": "rows"}
+{"file": "02-gaia4-orbits.adql", "bytes": 196, "sha256": "d202834007dbb4fdc8d42054e45788d8e9f32ee314e794a40c9441ab813a0b42", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "02-gaia4-orbits.csv", "bytes": 364, "sha256": "a649e2bef5382e8c96e9f629a10566076a3151b5e8442520b8d198c0f80c01cb"}
+{"file": "02-gaia4-orbits.json", "bytes": 450, "sha256": "d1892a2d82b5d95a50d6e1557e67893999cfc7a8fdcb2a95388c053f253f8423", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:27:21.664911+00:00", "rows": 2, "outcome": "rows"}
+{"file": "03-heart-gaia-candidates.adql", "bytes": 402, "sha256": "a166f2d25cef404f937ece8d2d4c1dbc65d5e0f462b7b752817d608e4f8f03f8", "tables": ["gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source"]}
+{"file": "03-heart-gaia-candidates.csv", "bytes": 2024, "sha256": "3d262eefe1cab2c0d4cfd7ef74dab41c14ee11234a3db76db137c8126962df02"}
+{"file": "03-heart-gaia-candidates.json", "bytes": 662, "sha256": "abad48c3906c81805050889b1953925479c94bd72ca14a06772816aa54208c10", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:27:22.440543+00:00", "rows": 14, "outcome": "rows"}
+{"file": "04-heart-nasa-box.adql", "bytes": 241, "sha256": "6a144d9324e1d41a6e463185465f2b41fc7c6ec797456b8dbe2aaf1b2710326a", "tables": ["ps"]}
+{"file": "04-heart-nasa-box.csv", "bytes": 195, "sha256": "1e932e67e7122595b90c1546dff51eb9c777677bd6a63b592b3045eaa803e1b0"}
+{"file": "04-heart-nasa-box.json", "bytes": 437, "sha256": "381da0ff0385ee20761c29a4fb30aa2806facd387f0da2d7c3c98e11d9a068f8", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-07T20:27:26.593960+00:00", "rows": 1, "outcome": "rows"}
+{"file": "05-in-frame-orbits.adql", "bytes": 218, "sha256": "2b5204c22f7b0f802f1f14b000ace90282ec189e35bcf6c2630719d4b37e4438", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "05-in-frame-orbits.csv", "bytes": 566, "sha256": "37a816436ca0b32d2a0d75824fbedcabff577f8e2179bee6af16758cdf3c7619"}
+{"file": "05-in-frame-orbits.json", "bytes": 472, "sha256": "37c55eac1c55d730434db681f7294c82f2e509d16960a2ffc33a8605ec0cd53d", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:00.817828+00:00", "rows": 5, "outcome": "rows"}
+{"file": "06-in-frame-masses.adql", "bytes": 229, "sha256": "41dd222ca93dbf6a1b80fde88d190004ea77ad58090e12d6b7ae4671351a234f", "tables": ["gaiadr4.nss_masses"]}
+{"file": "06-in-frame-masses.csv", "bytes": 292, "sha256": "73575cdadecb5f5cd8a907bf8f13011db3caf3d7cb744d4d4a5bf5ff6aed0ae9"}
+{"file": "06-in-frame-masses.json", "bytes": 483, "sha256": "89d89f1aef10e387e0e54a19b59149236c0d34b44267ab3e76ceda943f109fc5", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:03.032008+00:00", "rows": 3, "outcome": "rows"}
+{"file": "07-in-frame-masses-supp.adql", "bytes": 234, "sha256": "eca15334e60d39386e00247fc204b7770431824fe1753b5f7e9d6fdb8624c3c6", "tables": ["gaiadr4.nss_masses_supp"]}
+{"file": "07-in-frame-masses-supp.csv", "bytes": 186, "sha256": "43f7c0c055eec28b9cbd56d9a6640272addb35933eb6f1fa23765e3eed4b730c"}
+{"file": "07-in-frame-masses-supp.json", "bytes": 488, "sha256": "4e246fbc8ba188451f0895a70c89fc10451dd7d3c8cc87d47faa224dd8aab4d2", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:05.442258+00:00", "rows": 1, "outcome": "rows"}
+{"file": "08-nearby-outside-frame-orbits.adql", "bytes": 275, "sha256": "c42348f1252eaa6cc3511356872858bfcee35544fd2a6f60a7f724f563759ebe", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "08-nearby-outside-frame-orbits.csv", "bytes": 495, "sha256": "9845fda79801ed57933801625fc005b1225c6da3c4e713f775d014e07cc3ccbf"}
+{"file": "08-nearby-outside-frame-orbits.json", "bytes": 529, "sha256": "9f0d9c0b9c04a940e9162977a4404fdb8629df7c0965e3100c7675c619619ff8", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:38.258799+00:00", "rows": 4, "outcome": "rows"}
+{"file": "09-nearby-outside-frame-masses.adql", "bytes": 286, "sha256": "b4c4824ffac7bdac52973b0f1beb8b8b5f9bf31ac896f1390b396dcc0c8eb292", "tables": ["gaiadr4.nss_masses"]}
+{"file": "09-nearby-outside-frame-masses.csv", "bytes": 410, "sha256": "69842729c5277609978c6e50047ac38904167c3434c8eccde9b5a69fa27b2592"}
+{"file": "09-nearby-outside-frame-masses.json", "bytes": 540, "sha256": "2fab9017e61801676d3efbae606ace550baa1902945cbebb13f32983f05008b1", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:39.079869+00:00", "rows": 4, "outcome": "rows"}
+{"file": "10-nearby-outside-frame-masses-supp.adql", "bytes": 291, "sha256": "25f82ee5affaf8e2d67edcc07f2578f8bb9cbeb5b309ee872d2a0d0469e291ef", "tables": ["gaiadr4.nss_masses_supp"]}
+{"file": "10-nearby-outside-frame-masses-supp.csv", "bytes": 268, "sha256": "889407aaf6399960fc887bbd0dee292bce4d198c579b29d5e30a84e7e0db7484"}
+{"file": "10-nearby-outside-frame-masses-supp.json", "bytes": 545, "sha256": "11c1ebdc5e1169406a71b657937cc815dee4f6973b30d657e167b9dfaa14314c", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:28:41.204225+00:00", "rows": 2, "outcome": "rows"}
+{"file": "11-cone-orbits-supp.adql", "bytes": 337, "sha256": "ea054aee69237c9b5fa6e0bb663c8efa07a3ac4b1deba78e4e8a6552341e38ab", "tables": ["gaiadr4.nss_two_body_orbit_supp"]}
+{"file": "11-cone-orbits-supp.csv", "bytes": 411, "sha256": "dab95b4df0cb93aa186ddcf77a6b30fb78aae82742670e4db86e994fa4d0fe48"}
+{"file": "11-cone-orbits-supp.json", "bytes": 591, "sha256": "610944b73c0f2e8e013e7ba0c68a8e28123f74bf0ff2968cb07e577425acffb4", "host": "gea.esac.esa.int", "utc": "2026-12-07T20:29:16.648780+00:00", "rows": 3, "outcome": "rows"}
+{"file": "summary.json", "bytes": 10159, "sha256": "5703224fe4c9c326f2e036d832d93c79963ddc0b3afafd34b5010bfcc855825a"}

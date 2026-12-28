@@ -1,0 +1,28 @@
+{"file": "J01013+613-retry.csv", "bytes": 107170, "sha256": "72ff3c2c8d2ff6395c036ba5b31e6e0189a7e8b2471fef44f79d9b94795cde6a"}
+{"file": "J01013+613-retry.json", "bytes": 353, "sha256": "91ef30b263ddce526dce43fca8381706354c4e86be543568282280411c36e8db", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:57.954658+00:00", "http": 200, "rows": 10, "outcome": "rows"}
+{"file": "J01013+613.json", "bytes": 331, "sha256": "f24cc44a16cd4d89f7e76e6ed0a5de73319b1cf371b6174ea9f71072bbfd1428", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.439635+00:00", "outcome": "error"}
+{"file": "J01433+043-retry.csv", "bytes": 225231, "sha256": "e7c173881568f16aeaba8b7846967c683fbc15ce8f655436c45d23f3f1c4b734"}
+{"file": "J01433+043-retry.json", "bytes": 353, "sha256": "28dad7b07289f3478e1aa5ac60e032bb655ec8ef8e3326d48246ef4118a57dad", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:57.954537+00:00", "http": 200, "rows": 22, "outcome": "rows"}
+{"file": "J01433+043.json", "bytes": 331, "sha256": "cf2ad2bd98b4687a60b2dcda14814c2be98802e344e55cb0c62d9b9e1337d3c8", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.439905+00:00", "outcome": "error"}
+{"file": "J11126+189-retry.csv", "bytes": 202194, "sha256": "83cdab87a49896596f5459323324e25cda1ced996fb50e6e8e32255316e6fdf0"}
+{"file": "J11126+189-retry.json", "bytes": 353, "sha256": "2302a26799fd97b6b17f6dd9b5dae27118b6df7b17d7f9730c02393e8fb6fed5", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:57.954751+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "J11126+189.json", "bytes": 331, "sha256": "2bdacb3e231ff3cc1d85945c69e94ba5ad797b14ff6f16e6c61c13826b46b137", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.439821+00:00", "outcome": "error"}
+{"file": "J15598-082-retry.csv", "bytes": 186564, "sha256": "dd709ca5ef706044776bd37d67fa70da9ec7288f0a956ccf8421e4876701c76c"}
+{"file": "J15598-082-retry.json", "bytes": 353, "sha256": "95a009b432a59aee9034afe2bdc4d8cad29a3304b2b574a1d016ff917164bf76", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:58.457677+00:00", "http": 200, "rows": 18, "outcome": "rows"}
+{"file": "J15598-082.json", "bytes": 331, "sha256": "2f3c63edd7a9e7a599e584b6098361adfadb7a8d9aad28609f6ba4e9b09c4686", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.451119+00:00", "outcome": "error"}
+{"file": "J16254+543-retry.csv", "bytes": 333572, "sha256": "99cb6cbe8bdd5fd0ccc22c5698b1536d18d030854b95bc26009e7c43bfe6b274"}
+{"file": "J16254+543-retry.json", "bytes": 353, "sha256": "1b798e2bf8e05e4b93b06cd6d36e76c0201d0318b85d20b3ee45c6904a4a9405", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:58.477099+00:00", "http": 200, "rows": 33, "outcome": "rows"}
+{"file": "J16254+543.json", "bytes": 331, "sha256": "778110c8e0ccc7b7ffcee00d2c29659ab8afcbbe5481c6aef3be7201e24ac683", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.451055+00:00", "outcome": "error"}
+{"file": "J17166+080-retry.csv", "bytes": 196341, "sha256": "980e25c012b4fbb8bd46f04dd3802a188cdfc9029451db1d19db43b0926f6cba"}
+{"file": "J17166+080-retry.json", "bytes": 353, "sha256": "a3d15a3617172d7f42066a88b04d8b3006b6aeb4fb04452da4318bf666c358d1", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:58.486553+00:00", "http": 200, "rows": 19, "outcome": "rows"}
+{"file": "J17166+080.json", "bytes": 331, "sha256": "74d7434e389db2cac09ffc6d2cceeefcb8373b0ff0d51b81fcf21d9643d52a4c", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.451357+00:00", "outcome": "error"}
+{"file": "J18580+059-retry.csv", "bytes": 344191, "sha256": "cdf76c6215e4ce649385f1405d0cb28e6ea96fc1166b3999ac7a08aa11537dfe"}
+{"file": "J18580+059-retry.json", "bytes": 353, "sha256": "d9b9f7e4de3fb9cec9007987e7b419b720be537220f87055049b444cc4c5314c", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:58.846861+00:00", "http": 200, "rows": 34, "outcome": "rows"}
+{"file": "J18580+059.json", "bytes": 331, "sha256": "97246fbe70f69f3e40bfebe797712a7403d114c7a45ef96de8bb89b5e3d50409", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.451569+00:00", "outcome": "error"}
+{"file": "J22559+178-retry.csv", "bytes": 117678, "sha256": "c4e83ea32afd48066dff4edc67c8cc7771f80a78b4e2ae936fa4823e323e429b"}
+{"file": "J22559+178-retry.json", "bytes": 353, "sha256": "5de2c49a0fc95335c61849e656a8921ccccccf7a11545940ac770ccb59860d70", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:58.888113+00:00", "http": 200, "rows": 11, "outcome": "rows"}
+{"file": "J22559+178.json", "bytes": 331, "sha256": "af1d9fa7b025a8c44937a691d13ec00a3eb90d607f50fa68a75a1c9192404e49", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-12T01:52:49.451678+00:00", "outcome": "error"}
+{"file": "RESULTS.md", "bytes": 7571, "sha256": "ff88926e09029fd8af7de362d41d250368e75ba7f80560bbc04184e2c416498a"}
+{"file": "frozen.json", "bytes": 324357, "sha256": "8bd1b357b8e5b9eeedc091bd9f8da7309bd4b39257a6591758d01fabc8cafe6f"}
+{"file": "scores.json", "bytes": 434458, "sha256": "a45efe934c0cca0f576b07d6cdefc987b077865232f5d27a6804520f4091a5a8"}
+{"file": "seasons.json", "bytes": 231377, "sha256": "94fa4f00c587b52fcebf1398368b09d6f55b7b9bac37bce008756100cd1c6ce0"}

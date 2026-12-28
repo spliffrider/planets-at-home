@@ -1,0 +1,61 @@
+{"file": "RESULTS.md", "bytes": 6419, "sha256": "975aaecb8fae1250a4c02e1f0343c81db77669525ab6ef9c36ffc3dc2977d4e2"}
+{"file": "boo-bridge.adql", "bytes": 134, "sha256": "339ec18c25bf8c1ab1dae129b6d87794c74861be4af0e5331be1e876cc4dd000", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "boo-bridge.csv", "bytes": 112, "sha256": "6bbd2452f8a475dede1a5f3242dfb56dcecf2561fd42f9cae3b22febde8f7cb1"}
+{"file": "boo-bridge.json", "bytes": 500, "sha256": "f3886994319be387bb0b24f323720ec8a99fd4e000af9a5018d89f2de102638f", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:21:20.606432+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "boo-bulk.json", "bytes": 21467, "sha256": "a2d764fc95e127432e97874132cbb4013782ce1cbd3f079c135992e0b3b552f9"}
+{"file": "boo-s3-20.xml", "bytes": 325, "sha256": "450093f7c63a0b7ac00db096caba2347b56edf5179849407b5b7e58f409ed21a"}
+{"file": "boo-s3-202.xml", "bytes": 456, "sha256": "3bd6b605941e4a2e50327ffcaaa517ee6804f386372ce71718a512969d195fdd"}
+{"file": "boo-s3-2023.xml", "bytes": 327, "sha256": "ba52b9fe024c4340280e649f9b35fabe92d804b5ee1ca6679bc9f579ca71b165"}
+{"file": "boo-s3-20232.xml", "bytes": 328, "sha256": "76d897f1e75d5857b7b490eb80bc0a8d9a3f190e67f5deba1aafdbdf81f353ea"}
+{"file": "boo-s3-202321.xml", "bytes": 329, "sha256": "8bf560ec795771f28baf2089d6b93ff67795154b063b52cfc8daa98fa926a7c3"}
+{"file": "boo-s3-2023213.xml", "bytes": 330, "sha256": "f88575df0e0184854e148d61f41d30ac090fade526d431ec738cca6af5ce28b4"}
+{"file": "boo-s3-shards.xml", "bytes": 14964, "sha256": "3afba469e4de6ea2b7b4ac703ebe83c7b5ecb5c0f3694a9dd5d400985f11566e"}
+{"file": "control-bulk.json", "bytes": 3261889, "sha256": "4e4cd08f18121732f5fb7dbfd1a790e352b5378c419247b558d070332833a732"}
+{"file": "control-profiles-105-v2.json", "bytes": 67111, "sha256": "2fcce36b4e841973b52d8e88209cd757a6bcf428bc1caa50d48057fb6ec56eab"}
+{"file": "control-profiles-105.json", "bytes": 61978, "sha256": "c5a013dd5f203a557a7f38a62b15cde4f146c87d5712f742cf4ab311676e602d"}
+{"file": "control-s3-50.xml", "bytes": 325, "sha256": "3cd2aa1ff046ef985682461f388bdfaedebca5db0dacf70505a0eaac43c4f3b2"}
+{"file": "control-s3-502.xml", "bytes": 326, "sha256": "6c354e79128da3c978a1e864be3d5742fb3758bdf8cc6cbe1fd837bd67ca4c30"}
+{"file": "control-s3-5020.xml", "bytes": 458, "sha256": "ec9292630841199432f3340280c9bcc007c7945e2a6a0a7e25cab49b0425e77d"}
+{"file": "control-s3-50203.xml", "bytes": 328, "sha256": "7eab6d611cfd8065ca110b82115442504c615f36eae5c0136bf56d395c9f40c4"}
+{"file": "control-s3-502032.xml", "bytes": 329, "sha256": "1f6f3918a21a26bf95a3d323717ffef7ab8742bce1c6b472c98d8be7c3923db0"}
+{"file": "control-s3-5020323.xml", "bytes": 330, "sha256": "d3367fa7062581935be8c58d2ead5326096fa5f52de0513b1036bd6bcddb705a"}
+{"file": "control-s3-shards.xml", "bytes": 14078, "sha256": "0c90c7e5ab8730e8dd487b0a132107a4700257668e29943df962e3bcf0d90fb8"}
+{"file": "gaia4-bulk.json", "bytes": 2475623, "sha256": "c5d5d48357749b11e89c66439221a6fa6f28851c66b2da1c61e31d29a0148f05"}
+{"file": "gaia4-epoch_spectrum_rvs.json", "bytes": 460, "sha256": "8d1c054bb148f632786f7ebe6f4cd70ab377a3ec2621733ec87384a6a1f4a31f", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:23.699208+00:00", "outcome": "error"}
+{"file": "gaia4-profiles-105-v3.json", "bytes": 7934, "sha256": "529a492a57265fb4518e19c117b353757e47744cd9277118cf600c1ee6a8c10b"}
+{"file": "gaia4-s3-22.xml", "bytes": 325, "sha256": "a766c048bf13d11e20641a8e33417ea9173a52e04da8bbfe682aad599d0ade5c"}
+{"file": "gaia4-s3-220.xml", "bytes": 586, "sha256": "57e5f29753886da1c73f0e0315b08aa39f0356c69b5986fade37db385eecfc91"}
+{"file": "gaia4-s3-2201.xml", "bytes": 327, "sha256": "e5d8b7aaa76c2027ea911f57a4031cd8441d216bca96d55d8904734d94dd1274"}
+{"file": "gaia4-s3-22013.xml", "bytes": 328, "sha256": "89009cfbb0e45a809965efab072013c34b3b815b4a818eb8c44cb63d152c50ba"}
+{"file": "gaia4-s3-220131.xml", "bytes": 329, "sha256": "a2a31e0738dd98c46e20c8f7009b42eac9b6e8f9e50f98216285a8bfdf5a2dbd"}
+{"file": "gaia4-s3-2201310.xml", "bytes": 330, "sha256": "de68943382d99e470e77f5a83d70e6f2944b2a598602592fe00e474a5392c5b0"}
+{"file": "gaia4-s3-shards.xml", "bytes": 16856, "sha256": "8e991792bb314ce1902ed4a8672a423e4b7d5142a07e0be8fdffbd6d2da03dfb"}
+{"file": "hd343752-bulk.json", "bytes": 34812, "sha256": "ae3faf63cf60349997fc4abcaf1393473680d69ad21c5467e9a0aff0ffc53cff"}
+{"file": "hd343752-s3-73.xml", "bytes": 325, "sha256": "58f634ee139adf076b045c89356005d2cd4960c315591ecd35a77853f3785cd9"}
+{"file": "hd343752-s3-731.xml", "bytes": 326, "sha256": "d2c04783837d367b95d2c1511edcb7490d3b8503d6ff445948042c36a296aa70"}
+{"file": "hd343752-s3-7311.xml", "bytes": 327, "sha256": "2047fdac0abd0a2ddb4a1d8df215bcf67f96334fdf1d24c5ef12154c7973504f"}
+{"file": "hd343752-s3-73113.xml", "bytes": 592, "sha256": "a7c06913b1d430b4d7e433e1c12ba973541aa8639ee9b07df39fed4dacadb105"}
+{"file": "hd343752-s3-731130.xml", "bytes": 329, "sha256": "2c38ad6e69fd737308e0422733b02984ba6d486ce5ad7558920d5372204093fd"}
+{"file": "hd343752-s3-7311303.xml", "bytes": 330, "sha256": "943688980ae7da66ba324c207f83442e93c4184ff8024d9ef00e8a3b0ca4d45b"}
+{"file": "hd343752-s3-shards.xml", "bytes": 24154, "sha256": "84d65b57db9ed2f19cdaab5d3289f26390a40ae2363345fa03c8f275f6e29d51"}
+{"file": "kic4581084-epoch_spectrum_rvs.json", "bytes": 460, "sha256": "d0f3823ac7e2c205e532959f0262af81a2c3f6cc4edab43edaa0fe5320d30eda", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:23.699072+00:00", "outcome": "error"}
+{"file": "ross196-bulk.json", "bytes": 1071156, "sha256": "45dc51993657fdd0f12b787994cc0405125bc608dee6ca0666e7c0bdc8d0dfb2"}
+{"file": "ross196-epoch_spectrum_rvs.json", "bytes": 460, "sha256": "ef76ec43cc73ac0b447fa17d56564022cf806f871d163090100318969e591f9b", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:23.698879+00:00", "outcome": "error"}
+{"file": "ross196-profiles-105-v2-plus.json", "bytes": 175538, "sha256": "e57cf37cc19d557e9b56f9ff302ed3e6278d221be1518ada8961a4c242bd13d1"}
+{"file": "ross196-profiles-105-v2.json", "bytes": 175529, "sha256": "0257f2f8747b70a250741ec87211fd1b5b615bce72ac69972b659562ad4766ee"}
+{"file": "ross196-profiles-105-v3.json", "bytes": 175737, "sha256": "3f32088ba51ea4228a78dd572905e7a2699e3102f9f6800454535860bb3a4497"}
+{"file": "ross196-profiles-105.json", "bytes": 149861, "sha256": "adbcabf612a6c013ea9ea6cc6d2e17b6ec754fbaa928ae060c118c9164aebd1c"}
+{"file": "ross196-profiles-155-v2.json", "bytes": 175833, "sha256": "764798f1f9d2ef502a2d7183b51e2ff873d26b2a8110e1b46c1c53890a2708ea"}
+{"file": "ross196-profiles-155-v3.json", "bytes": 176041, "sha256": "5425b81966d2ba621ee70cb8ed18d936973ccf487fdf654a41841c81e162ac55"}
+{"file": "ross196-profiles-155.json", "bytes": 150203, "sha256": "1cc689407b42656e66bd31299a702fc609f8bf26abb0671a77e4d2ddf2956e05"}
+{"file": "ross196-s3-33.xml", "bytes": 325, "sha256": "5a7938ae2019a4f0195d4873f60f9e3939dd75c3176cbaf6c92b0e41eb3f6c65"}
+{"file": "ross196-s3-330.xml", "bytes": 326, "sha256": "42548b656f9df26753fd5998a146e1847f2ccb3cbd04787535fe069d871876e8"}
+{"file": "ross196-s3-3301.xml", "bytes": 327, "sha256": "9e49fee0e80d8506b3995db430ae2ff25697246ae4030ccdbdf5eff93b7d645f"}
+{"file": "ross196-s3-33012.xml", "bytes": 460, "sha256": "83cd6d25f8f34c49b287607ad3c430b029937765262aea1cf0e40090a610b305"}
+{"file": "ross196-s3-330120.xml", "bytes": 329, "sha256": "c4d44ab86a4af99f7540c7fd15439383eacfbd0217b433c3e44b42ca2fcbbed6"}
+{"file": "ross196-s3-3301203.xml", "bytes": 330, "sha256": "e92ed0ee401de9066ecf431eb47a80daa2ca55c6b417c9a8399fae8dc2998545"}
+{"file": "ross196-s3-shards.xml", "bytes": 9367, "sha256": "3b0e6d3e6d316dbf658850dc6b80d006d777f6ea33c09aa58fc3e89c1aab24a5"}
+{"file": "sb2-control-epoch_spectrum_rvs.json", "bytes": 460, "sha256": "55032db1ba2dc8d737fac554c031e836b739fb9d3f2d7e611756d0e49e7e9204", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:23.699255+00:00", "outcome": "error"}
+{"file": "spectra-flags.adql", "bytes": 254, "sha256": "fe354c2f6a758ba92a231c59b7f102d06b961ec67ff2990159991b75a69f86aa", "tables": ["gaiadr4.all_source_flags"]}
+{"file": "spectra-flags.json", "bytes": 1568, "sha256": "94a6bd85fc821a673647746a02f42be193fa6c67700ec2a14caa44e72e367cb9", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:33.958704+00:00", "http": 400, "outcome": "error"}
+{"file": "wolf140-epoch_spectrum_rvs.json", "bytes": 459, "sha256": "2b545802dffb49ac054933e439c56bce0a54d9d40d4cf7e78f46666c09e29912", "host": "gea.esac.esa.int", "utc": "2026-12-10T22:16:23.699149+00:00", "outcome": "error"}

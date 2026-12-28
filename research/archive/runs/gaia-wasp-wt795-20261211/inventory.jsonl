@@ -1,0 +1,74 @@
+{"file": "6577573677445347584-astrometry-golden.json", "bytes": 119051, "sha256": "dadca5a201206c178b824a91acb1f6426fb2152d2ced5e72bbc3f75703af1e23"}
+{"file": "6577573677445347584-gaia-rvs-epochs.csv", "bytes": 5837, "sha256": "4119e1ab42e193093d7ed6b13bb121675e959c953a56b4596fdfb4fb77694f80"}
+{"file": "6577573677445347584-gaia-rvs-epochs.json", "bytes": 1277, "sha256": "604a21af5b667dfc03c6907407d4583f0f254bdc34207707cbd0bccad0f19633"}
+{"file": "astrometry-golden-index.txt", "bytes": 1129398, "sha256": "5d429d911fcdc090d9bea6d8b25c2c221258383c1e0df17eeaa4408334d7abfe"}
+{"file": "astrometry-golden-partition-receipt.json", "bytes": 2869, "sha256": "38f3ead12a60cc4283636a92544fc944f3a82fbbcb8c8b67fafa0efa75ac232d"}
+{"file": "eso-ground-gj1002-control.adql", "bytes": 234, "sha256": "4bf85138be98d8568a3c25ade28d6d3a308235eff4c836d9145fa4c587b8ac7d", "tables": ["dbo.raw"]}
+{"file": "eso-ground-gj1002-control.csv", "bytes": 48, "sha256": "724c304b4bbcc2f0e25475a27f9ff076a1fdaa1a8e63fca326dcdfd46886e6e6"}
+{"file": "eso-ground-gj1002-control.json", "bytes": 591, "sha256": "a848373a4e2969ef46a86dd17ae5495a7e8eb3b3785dc67fa021125793035a79", "host": "archive.eso.org", "utc": "2026-12-11T00:43:37.772893+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-ground-hd102365-control.adql", "bytes": 242, "sha256": "f88e1e7139d262149b48dce42dc9aeb5b6561ce8cab4002e6ff1962aa4f6e55c", "tables": ["dbo.raw"]}
+{"file": "eso-ground-hd102365-control.csv", "bytes": 36782, "sha256": "c81cc89d768bed9f327f8f1303fba297949ce7e335aee69425dbef058a1501c3"}
+{"file": "eso-ground-hd102365-control.json", "bytes": 604, "sha256": "0723076142f58e4547e739598af20d461dcf76afc3893019ad979adc11c48367", "host": "archive.eso.org", "utc": "2026-12-11T00:43:37.079323+00:00", "http": 200, "rows": 400, "outcome": "rows"}
+{"file": "eso-ground-wt795-2017.adql", "bytes": 262, "sha256": "b33c3bb3d7086a34ac5ebe2f05ec17e7eab60f3ef9b9389b6fc8395bfa926cef", "tables": ["dbo.raw"]}
+{"file": "eso-ground-wt795-2017.csv", "bytes": 48, "sha256": "724c304b4bbcc2f0e25475a27f9ff076a1fdaa1a8e63fca326dcdfd46886e6e6"}
+{"file": "eso-ground-wt795-2017.json", "bytes": 619, "sha256": "4f942654178a834aa44d3d940df576b35ae18042da4f5757c3fe56c8b9224a6f", "host": "archive.eso.org", "utc": "2026-12-11T00:43:37.392178+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-ground-wt795.adql", "bytes": 253, "sha256": "e6059492f4425ed44aaee0b0e6cddf5acbd12e69ee659d63931b208c3f46440a", "tables": ["dbo.raw"]}
+{"file": "eso-ground-wt795.csv", "bytes": 48, "sha256": "724c304b4bbcc2f0e25475a27f9ff076a1fdaa1a8e63fca326dcdfd46886e6e6"}
+{"file": "eso-ground-wt795.json", "bytes": 610, "sha256": "e83fc2bdf3b7d630f6021e998d31c194e1601485e7262382de2b2ac4868da18b", "host": "archive.eso.org", "utc": "2026-12-11T00:43:36.203013+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-other-wt795-2017.adql", "bytes": 262, "sha256": "0ebb6541b07beea7e8aff8691ed8f9ec41646530788d7b56f50e639b546820dc", "tables": ["dbo.raw"]}
+{"file": "eso-other-wt795-2017.csv", "bytes": 48, "sha256": "724c304b4bbcc2f0e25475a27f9ff076a1fdaa1a8e63fca326dcdfd46886e6e6"}
+{"file": "eso-other-wt795-2017.json", "bytes": 619, "sha256": "7d123d6712453104ed128ede761f0c22c67398ae454026f228403dbc183a290c", "host": "archive.eso.org", "utc": "2026-12-11T00:43:37.658151+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-other-wt795.adql", "bytes": 253, "sha256": "c3ff39589155328c8ea770cf1fda32b8d016af574d767915ed1d3e035ff28a04", "tables": ["dbo.raw"]}
+{"file": "eso-other-wt795.csv", "bytes": 48, "sha256": "724c304b4bbcc2f0e25475a27f9ff076a1fdaa1a8e63fca326dcdfd46886e6e6"}
+{"file": "eso-other-wt795.json", "bytes": 610, "sha256": "2dd49d918a32b49d4c145a7a0a3199668e81ed34615c6a2858d4dee69eb2d5d9", "host": "archive.eso.org", "utc": "2026-12-11T00:43:36.810234+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "eso-reduced-hd102365-control.adql", "bytes": 220, "sha256": "d00315dcdb5378780dc82046cf1e744174deeebfb280257428d6ee538bf7dd13", "tables": ["ivoa.ObsCore"]}
+{"file": "eso-reduced-hd102365-control.csv", "bytes": 70902, "sha256": "795a40bd30d8907f8270b4c64d7d1b1260c5e039471c79f2b42c4ef9e395165c"}
+{"file": "eso-reduced-hd102365-control.json", "bytes": 582, "sha256": "1be4415892481bdd8d3d9d4de4c5336e193d4158b792e58b63304e3e6d55d8a2", "host": "archive.eso.org", "utc": "2026-12-11T00:45:17.531556+00:00", "http": 200, "rows": 700, "outcome": "rows"}
+{"file": "eso-reduced-wt795.adql", "bytes": 234, "sha256": "1344eb974946020de65b6a04f55077a186a17f23960e60a86e779b26d8fb745d", "tables": ["ivoa.ObsCore"]}
+{"file": "eso-reduced-wt795.csv", "bytes": 68, "sha256": "f7537a6fab72336501351b7b13a7543d21abb4844fbbc59a8d245629376b77fd"}
+{"file": "eso-reduced-wt795.json", "bytes": 591, "sha256": "6dc3911286cad53a8709a0af27c4480b2fedcfb266929672cd18fe522bf99209", "host": "archive.eso.org", "utc": "2026-12-11T00:45:17.273559+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "gaia4-control-epoch_astrometry.json", "bytes": 458, "sha256": "bfe584df61af0d1dee3d5f556fd93d06230c95367c4cc9c61e051dfd8ea0ede9", "host": "gea.esac.esa.int", "utc": "2026-12-11T00:45:17.273172+00:00", "outcome": "error"}
+{"file": "gaia4-control-epoch_parameters_rvs_single.json", "bytes": 469, "sha256": "983a2a066dd608232f980fc459e736452350c9fd12fe6de56577f474018b57c6", "host": "gea.esac.esa.int", "utc": "2026-12-11T00:45:17.273260+00:00", "outcome": "error"}
+{"file": "hats755-013-J010210.13-610725.9.json", "bytes": 314, "sha256": "5fcd2cdf7d437127b3cb7569db57d417a21ee9809d33660b269582cc8f38f6eb", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:57.664925+00:00", "http": 200, "outcome": "response"}
+{"file": "hats755-013-J010210.13-610725.9.tbl", "bytes": 60929, "sha256": "901f2b4022c8290bd553acacf0b968600d0f3fda4986b15585c27af114453235"}
+{"file": "hip64443-J131230.22-344516.6.json", "bytes": 316, "sha256": "d473b7df20ec58cae68adaf932eb115c0515ce80db19cdb496097a9cd4a36bfc", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:57.665293+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64443-J131230.22-344516.6.tbl", "bytes": 1241502, "sha256": "588ba3f5849fea67274f9c51871e61a27ccc1d96cfbbd128a971f1c61e22a9e3"}
+{"file": "hip64443-J131231.89-344452.9.json", "bytes": 316, "sha256": "c6a326b1a4eb8516731e44441667701515dbaeb956754c7fe4f37e02a73ed458", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:57.665220+00:00", "http": 200, "outcome": "response"}
+{"file": "hip64443-J131231.89-344452.9.tbl", "bytes": 1240738, "sha256": "cdd4cffe30139b77e2b540394f9fcc8c2244ba3cb9f518fabba4359d4cb1b5c7"}
+{"file": "nasa-wasp4-ephemeris.adql", "bytes": 155, "sha256": "ed8241331fcafbecedad16594269903b55ec93d7bc816395acacb4be2422daf9", "tables": ["ps"]}
+{"file": "nasa-wasp4-ephemeris.json", "bytes": 3681, "sha256": "79a02a24dbb62b8dac5ee2374585af7fa6fea024927c5247472b4cf5a199c417", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:38.033758+00:00", "http": 403, "outcome": "error"}
+{"file": "pass-jupiter-table1.json", "bytes": 348, "sha256": "5d60dd1c081478d21d25176e2f8d2f488e4d49b6736ae4d972d84da31bc6d8c7", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-11T00:47:44.751798+00:00", "http": 200, "outcome": "response"}
+{"file": "pass-jupiter-table1.tsv", "bytes": 26698, "sha256": "c66c12d82c0ef8f508292b60d2f99d50c1944a99fb6cf6241024dc098cfa71ee"}
+{"file": "pass-jupiter-table2.json", "bytes": 348, "sha256": "e36b7907ae0f8ce0f0b25a216a2b70d10ee9762fa529c217f97382646170a9cf", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-11T00:47:44.752006+00:00", "http": 200, "outcome": "response"}
+{"file": "pass-jupiter-table2.tsv", "bytes": 23500, "sha256": "32206aa1353040392cf347222f2a167b05c760e298225dd5e371a464c45bb28d"}
+{"file": "phase-tests.json", "bytes": 233304, "sha256": "b0b2cad6bd75852e262f4a3dd09b2e65d87f39468e25bd6a2b3bfa0788999feb"}
+{"file": "wasp-4-control-J233415.06-420341.1.json", "bytes": 316, "sha256": "b687d3faa74d6b28cab1bfb5f2831bc4582ec5c5458f115857c1388fff8e69da", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:57.665130+00:00", "http": 200, "outcome": "response"}
+{"file": "wasp-4-control-J233415.06-420341.1.tbl", "bytes": 1840287, "sha256": "9425d27cbb227f321f86fc51f696fe619eb0f531dce40e80231103a9e943fe37"}
+{"file": "wasp-hats755-013.adql", "bytes": 222, "sha256": "f5b3cf0651674127d18ac1e76538a356b936912b6381bed31e53cb804b554e80", "tables": ["superwasptimeseries"]}
+{"file": "wasp-hats755-013.csv", "bytes": 210, "sha256": "c3e08e35dde3c9f6f38852849e92733585aeb54efee3e11be81b569997b644b1"}
+{"file": "wasp-hats755-013.json", "bytes": 596, "sha256": "261d4278949cfff359ac5c48e1fc8b13813580a5c04bbb1a7f82f7d8f9650dc6", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:36.202798+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "wasp-hip64443.adql", "bytes": 223, "sha256": "5002ba305d98c4175173eb1812dccd5bb0c76cafd5c16f63571959911f05c1a0", "tables": ["superwasptimeseries"]}
+{"file": "wasp-hip64443.csv", "bytes": 620, "sha256": "a17f5684d2e76457fb1f40e4287db3a28c6b9d3db32f829a0198b82c5c7ce179"}
+{"file": "wasp-hip64443.json", "bytes": 597, "sha256": "4b8bd2fa5b949b87fcbb4a100e6049df7d4d64abf099f778b3d44f22fec4c2c5", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:36.202904+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "wasp-matches.json", "bytes": 3621, "sha256": "5f2a0531364222786720eb1d92e8f84d02a8c5ecd7928c367b5f9c2cbffe45be"}
+{"file": "wasp-tic144820018.adql", "bytes": 225, "sha256": "e0b2508bcc0d858832ef61f5b9eecbf06214038ff602b97b96adac33330407a6", "tables": ["superwasptimeseries"]}
+{"file": "wasp-tic144820018.csv", "bytes": 76, "sha256": "54433ba1f809bb964a09ea2e7c8aa4c9df5492dd8da1041d12c08c5123092890"}
+{"file": "wasp-tic144820018.json", "bytes": 598, "sha256": "2d7f16da98ed5795cb5a26fe340e2c13c5ae4afc2c9676b4e9252f8dda4f0b8e", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:36.202951+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "wasp-wasp-4-control.adql", "bytes": 207, "sha256": "1ccba179ff98cb582ca793006add66dc45c73e7a7019346d75d77e204b319f11", "tables": ["superwasptimeseries"]}
+{"file": "wasp-wasp-4-control.csv", "bytes": 484, "sha256": "5cda1354158d9b07feee985b86b05a7607d8e6d362d01c243bf425cfc8075549"}
+{"file": "wasp-wasp-4-control.json", "bytes": 581, "sha256": "b61b0e76ed98ee3e776045304ad59c9aab854db1e10cd8414f46742613259304", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-11T00:43:36.202482+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "wt795-epoch_astrometry.json", "bytes": 458, "sha256": "099b0f8e4887e529c6728a9282585d3bbaea06bdd2ff455e374aded6f184143d", "host": "gea.esac.esa.int", "utc": "2026-12-11T00:45:17.272828+00:00", "outcome": "error"}
+{"file": "wt795-epoch_parameters_rvs_single.json", "bytes": 469, "sha256": "d573b2737a9a7ca393671db0d3234aacef08e904c4a6be3b5de2d3cb7734cec8", "host": "gea.esac.esa.int", "utc": "2026-12-11T00:45:17.273064+00:00", "outcome": "error"}
+{"file": "wt795-eso-name.adql", "bytes": 232, "sha256": "85500a539c143ddc453cd6e36da68ed39beb6ca755efbb558a678efcbb8ded79", "tables": ["dbo.raw"]}
+{"file": "wt795-eso-name.json", "bytes": 1169, "sha256": "dfc2ebe9df5f62cb44a766ee2d383f73b91d41081324f84434196102a9e7ea1c", "host": "archive.eso.org", "utc": "2026-12-11T00:43:37.781210+00:00", "http": 400, "outcome": "error"}
+{"file": "wt795-gaia-source.adql", "bytes": 70, "sha256": "7616a7efedb1a79f65bb912655ffae052dd1354c9449cf6078ba5d6b6b3b07c6", "tables": ["gaiadr4.gaia_source"]}
+{"file": "wt795-gaia-source.csv", "bytes": 3335, "sha256": "d7041085706ddd036f8925f455e4977a558065a667b1d5673351103016e23186"}
+{"file": "wt795-gaia-source.json", "bytes": 437, "sha256": "d9461c53e20f7dc1dd623007a80ffb7169bbcc82f8970dace6904cbf84c139e6", "host": "gea.esac.esa.int", "utc": "2026-12-11T00:43:37.975449+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "wt795-rvs.json", "bytes": 12265, "sha256": "cb022d3cc5678847d7157defa5c6ace2d9b9ebcd0b8d08979704e9c1b7c98132"}
+{"file": "wt795-scans.json", "bytes": 46214, "sha256": "0cf0939ce44088f50a23a86c5e3ec23dc862ba4bc8d6001262493bcc9f4d481b"}
+{"file": "wt795-simbad-velocities.adql", "bytes": 124, "sha256": "c9e6a32c94feab2d57e6b2cb605cb62aa2e209741707cb7afff8e5b991e64736", "tables": ["basic", "ident", "mesVelocities"]}
+{"file": "wt795-simbad-velocities.csv", "bytes": 265, "sha256": "331f6824f449142af1963caeda3a1ad4f16d12f0f9f7d749ef810d96131a0daa"}
+{"file": "wt795-simbad-velocities.json", "bytes": 510, "sha256": "a8190c2a284bff4a8b48ccfc66b9add9255d21b55bc3ffcd97fea95644d287f6", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-11T00:43:37.903303+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "wt795-simbad.adql", "bytes": 143, "sha256": "dbe63f8d3e196e28eaead2b9e37bce6ec0324bb397b67ea39d768ab2bcb1c509", "tables": ["basic", "ident"]}
+{"file": "wt795-simbad.csv", "bytes": 785, "sha256": "cb87234470ad4b221e6784fdf3ad6de78ab8da5d58b20b69f759c45ff87bfadd"}
+{"file": "wt795-simbad.json", "bytes": 529, "sha256": "2bd04354613d75fbb9b00e0e01dbf0fe36f732cd6fa68db99ae662d46f34cd88", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-11T00:43:37.823817+00:00", "http": 200, "rows": 9, "outcome": "rows"}

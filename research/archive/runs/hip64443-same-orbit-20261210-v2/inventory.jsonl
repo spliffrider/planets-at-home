@@ -1,0 +1,12 @@
+{"file": "RESULTS.md", "bytes": 6006, "sha256": "274dd49fee3ce9aef8eb31f11da01d5ba991a0b3ea0be9ca035fed53480b75a0"}
+{"file": "same-orbits.json", "bytes": 40759, "sha256": "bd303d670c9305db8f22824ce6565a3b1326cb18e6e62cdc5ff4ff861a613767"}
+{"file": "transfer-integrated-omit3.json", "bytes": 19458, "sha256": "6eeec5a032391f51cb627d5cefdaae873979e12716a5660561767304e869433d"}
+{"file": "transfer-integrated-season.json", "bytes": 19430, "sha256": "c5fcf720dfe99327280c0031cd0571be9dd6806defce3b3fa733e6dc9dbcb075"}
+{"file": "transfer-integrated.json", "bytes": 29643, "sha256": "f6802f556ecce04b8d57e93bfc69227f549ddb4a60521e8a101529df70919e5e"}
+{"file": "transfer-standard-free-light.json", "bytes": 44001, "sha256": "8f0849756e205c56a3ebef5e44e3ed3e2a51145220ad005c6fcbe2cafcf923ed"}
+{"file": "transfer-standard-gate8.json", "bytes": 8187, "sha256": "93932dd1ebc8cea2f282c240afca90fcd165dcbaf87fef76038fd743e4570da3"}
+{"file": "transfer-standard-omit3.json", "bytes": 8323, "sha256": "73e6fa2de0222b583d40e9b24f1ea8cfc7386afa48e2033ea2f5604275f985dc"}
+{"file": "transfer-standard-planet-control.json", "bytes": 8520, "sha256": "3bf1e11f3d7bf7181e40ebdd665709b5cbf89bc69a0ac3f4d816a1e2e0b26b51"}
+{"file": "transfer-standard-season.json", "bytes": 19455, "sha256": "4a7d17d50d0938519c6ad3b4f17ab457f009cc477f569fbd74a1e8ec2645241c"}
+{"file": "transfer-standard-wide.json", "bytes": 8236, "sha256": "0e3d7273bcb6e9b10cd7e45d547fe9cc5c7a1cc3e7151ccf7dfc61f99a2ac7cb"}
+{"file": "transfer-standard.json", "bytes": 29781, "sha256": "10763b3321861c887ce30b365769e107f980be1747cf70b0233547b83114d616"}

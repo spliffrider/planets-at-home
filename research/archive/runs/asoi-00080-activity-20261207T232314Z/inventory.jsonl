@@ -1,0 +1,9 @@
+{"file": "RESULTS.md", "bytes": 6440, "sha256": "12f80dc8036979b7cfbc3cb7e67982f282d7663f34b44969be79d338aac4a23c"}
+{"file": "activity-test.json", "bytes": 45849, "sha256": "e83149a535ee0320dcb23c847d82ba0a316d947a9060e3cc7f78d95d7cbd40cd"}
+{"file": "crowding-and-scale.json", "bytes": 2677, "sha256": "83e05a43a4a9e26342a4b21d9f97c9a4604d2bfb288ff54d4ca6dff36bf90072"}
+{"file": "matched-transits.csv", "bytes": 41367, "sha256": "e9d59a69bf3a267fa211f637804f4ac82dade89d273c3a488eede1cca65d56a9"}
+{"file": "xp-crowding-aip.json", "bytes": 439, "sha256": "f1d5d28e4bbb289cbd620efccea389bca10d1aa4d483faa0d9dbf6535bdd1b0e", "host": "gaia.aip.de", "utc": "2026-12-07T23:24:02.638381+00:00", "http": 200, "outcome": "response"}
+{"file": "xp-crowding-aip.xml", "bytes": 651, "sha256": "dc2026f5a123ad2ae85d6ade77ef1c167b88354fd09b652b418f2a4f4709e29c"}
+{"file": "xp-crowding-retry.download", "bytes": 6861, "sha256": "95d56b85ff9c2808272f210ee8b10873bdbd95c0ad1f2ff5e46750961667efee"}
+{"file": "xp-crowding-retry.json", "bytes": 488, "sha256": "63cdc2484232ffc0031f3027ee324a5ec96c2b0b77fcf6c08eb5cd7dd84a3706", "host": "gea.esac.esa.int", "utc": "2026-12-07T23:24:02.638042+00:00", "http": 200, "outcome": "response"}
+{"file": "xp-crowding.json", "bytes": 460, "sha256": "c892fdb688161273554addc773662fc19d584336df60c9a93dd6c2a8b97ddde5", "host": "gea.esac.esa.int", "utc": "2026-12-07T23:23:14.100233+00:00", "reason": "timeout", "outcome": "error"}

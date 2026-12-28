@@ -1,0 +1,5 @@
+{"file": "RESULTS.md", "bytes": 5430, "sha256": "555373e8c09bbcbab3880aead510ecf1939d826d74911cdf90d60b8b422812d2"}
+{"file": "audit.json", "bytes": 26807, "sha256": "0cfbd78b40f9ce6f028dbac21e581f33b80dda4d8ddfbf98606180d8c9a595b7"}
+{"file": "spectra-retry.download", "bytes": 440585, "sha256": "01f46d500c18d644553869195436ff4f9db6e925bf52f38c0c87aa60a8608110"}
+{"file": "spectra-retry.json", "bytes": 483, "sha256": "c86337075e48fc1fc871a496e89f5931291ca180640091782d5700907f0b263b", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:52:48.688223+00:00", "http": 200, "outcome": "response"}
+{"file": "spectra.json", "bytes": 495, "sha256": "36dff00d8d8fed1fe6952a857087fb107b48d08ca0ffa4c5617a5c3475a36f8a", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:52:41.864594+00:00", "outcome": "error"}

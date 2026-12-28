@@ -1,0 +1,21 @@
+# Additional signals around Gaia-matched known planet hosts
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+**No new planet established.** HD 153950 deserves another look, not a discovery claim. No outreach.
+
+[Sample](inventory.jsonl#L486) · query (`query_harps_additional.py`) · search (`check_harps_additional.py`) · [fits](inventory.jsonl#L485) · [controls](inventory.jsonl#L68) · [transfer](inventory.jsonl#L487) · transfer code (`check_extra_transfer.py`)
+
+236 Gaia-matched hosts, 32,135 ESO HARPS records. Two incomplete period lists excluded. Simultaneous fixed-period fits of known planets (free phases and amplitudes in a circular basis or projected eccentric basis where usable), mask and era offsets, linear slope, 2.5 m/s extra scatter. Use [NASA composite parameters](https://exoplanetarchive.ipac.caltech.edu/docs/pscp_calc.html) as starting ephemerides, not guaranteed self-consistent elements. These may use some of the same observations. Search residual sinusoids on training nights only (1.53 days to 90% of training baseline capped at 5,000 days). Annual gaps define seasons. 122 forward, 115 earlier, 127 interleaved fits usable; these overlap, sometimes exactly. Hiding the largest-amplitude known planet in 56 multies recovers its period as the highest training peak within 2% in 32. Not a calibrated discovery rate.
+
+Twelve post-selected cases. [DACE](https://dace.unige.ch/) HARPS diagnostics use largely the same spectra, not independent data. Compute correlations with the predicted wave after removing baseline terms from both. HD 7199 and HD 93083 show calcium correlations of 0.90 and 0.89 and width correlations of 0.93 and 0.87: activity is a serious alternative even with improved CORALIE predictions. HD 93083 also has extreme outliers with large errors; unweighted scatter is misleading. HD 190622's 311-day residual resembles the [published 315-day companion](https://research.chalmers.se/publication/536914/file/536914_Fulltext.pdf#page=1), not a new planet. GJ 367's 51.28 days matches [reported activity](https://elib.dlr.de/201985/1/Goffo_2023_ApJL_955_L3.pdf#page=9).
+
+Independent instruments: compare the frozen extra wave against no wave, refitting known orbit coefficients and offsets in both cases with/without slope. ESO public headers: require identity, position, time, barycentric frame and reduction/drift QC; 25 HD 114729 ESPRESSO headers lack the required RV fields, not counted. DACE HIRES pre/post and UCLES used separately. HD 114729's 36.75-day wave hurts both HIRES and CORALIE. The HD 175607 and HD 196050 results do not give robust support.
+
+## HD 153950: exploratory only
+
+- HARPS 36 training nights predict 26 later nights better with a 3.800340-day, 3.0 m/s wave (6.47 to 3.99 m/s RMS). But on 26 separate ESPRESSO nights the same prediction **hurts** (2.84 to 3.68 m/s without slope). ESPRESSO's own highest peaks are 3.989 or 5.417 days depending on trend.
+- [Frequency profile](inventory.jsonl#L13) · code (`check_153950_phase.py`). All 62 HARPS nights, local frequency scan ±1 HARPS baseline resolution. With slope, best 3.800512 days worsens ESPRESSO by 11.75 chi-square; without slope, best 3.800706 improves by 3.08. Linearized changes to the known orbit give similar sensitivity. Nearby ~3.8010 fits both retrospectively. Arrays: period, HARPS gain, K, ESPRESSO gain, ESPRESSO RMS.
+- [Replay](inventory.jsonl#L14) · code (`check_153950_replay.py`). Choose local frequency on HARPS + first 15 ESPRESSO nights using HARPS wave coefficients. Test final 11 nights, refitting no parameters there. No slope: chi-square 27.76 to 9.34. With slope: 511 to 616, both extrapolations unreliable. Replay designed after viewing aggregate results, not independent validation. No correction for surveying many stars and periods. Next: jointly refit the known giant with physically shared elements, test sensitivity to alias and stellar noise, look for genuinely unused spectra.

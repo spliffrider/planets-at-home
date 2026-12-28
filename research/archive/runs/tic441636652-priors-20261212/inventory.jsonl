@@ -1,0 +1,36 @@
+{"file": "RESULTS.md", "bytes": 4309, "sha256": "92189049fbb7b3a798888b384175c9b217af71a7bcf6e7b4b667bdb67cb9c946"}
+{"file": "asas-eb.json", "bytes": 417, "sha256": "52a43f1c26b886dcc0b9936cab0982ef4d681d21ccf1139bbf7e400607cda0a4", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:19.500845+00:00", "http": 200, "outcome": "response"}
+{"file": "asas-eb.tsv", "bytes": 8802, "sha256": "c512382f3ab7321d8efa7c5c24380b816aa19321f41528d8c433996001d5bf8f"}
+{"file": "asas-g.json", "bytes": 423, "sha256": "ac55c9cf54469557f78eeff7954ff133316cbe5707aa8b63b6e3e73acfb90a28", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:55:10.674573+00:00", "http": 200, "outcome": "response"}
+{"file": "asas-g.tsv", "bytes": 9563, "sha256": "25a67b0c8c3fa510bda71c8753ccd71d4870b2ad97810efb75eb2d112cc29c8b"}
+{"file": "asas.json", "bytes": 417, "sha256": "1eab492bfce6e17e2d2dba3426e3bc75418623d01e91f90381b3c20e1df54be5", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:18.919970+00:00", "http": 200, "outcome": "response"}
+{"file": "asas.tsv", "bytes": 11717, "sha256": "a21ea6a7b3974246ace5f5c5f77b8161d65dec0047f1ca7d30145a24bf482246"}
+{"file": "atlas.json", "bytes": 421, "sha256": "3d6857e6d4476732ed56fc4630b823f176aa0ef8001f1cef12702744fc1c8cf5", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:18.919833+00:00", "http": 200, "outcome": "response"}
+{"file": "atlas.tsv", "bytes": 34225, "sha256": "8f6d9cb6bf3aaec44403fd17177bd7009f0ec5aeed627cfe385441f8abcd5cb3"}
+{"file": "audit.json", "bytes": 3798, "sha256": "381a29458817f509442a7be63f43de0ef6f478d9b210ff8b27f3e3dd54c1d35f"}
+{"file": "classification-dr4.csv", "bytes": 1406, "sha256": "cd357fdbfe2fdd47eb2a93f30b6698e2db3ed8da539135cb81a13fe06bf2400a"}
+{"file": "classification-dr4.json", "bytes": 453, "sha256": "ac68f2675837abc85ca213e086181489de1df7fabd2b0cb9ce81e01195521172", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:53:31.065128+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "features-dr4-retry.json", "bytes": 420, "sha256": "bf17ca8e4d59be5cf55a2ba79b9c69cb1de17171e3e0c0f16ddcbf92ac7def86", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:54:18.161268+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "features-dr4.json", "bytes": 420, "sha256": "aac8d0ddc5cf902499a5a0629541a18774aa12345f7c244620d8ce9ea60500ee", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:53:20.989881+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "flags.csv", "bytes": 279, "sha256": "873b345158abb387489cd5796e555bc94f09afd5444635c81957c768638d42e5"}
+{"file": "flags.json", "bytes": 651, "sha256": "8677bef1b107bef0ac3acb33c0171431a3e637d176e5342362702ac5759d6e42", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:55:01.634514+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "freq.csv", "bytes": 146, "sha256": "96ae831b425e1a309c8f37167c1fd4927069e38364325fa10134876a5d812cdf"}
+{"file": "freq.json", "bytes": 541, "sha256": "77bd6583baba9ca37e56812b4c34c28b7347fa563544d66e623bf77d30585961", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:55:43.427987+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "gaia-tess.json", "bytes": 414, "sha256": "1d857fd47ce15857d19c3cc60116f9a909d436dd3e74c96281525d6ae22eeaab", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:19.515795+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-tess.tsv", "bytes": 8248, "sha256": "d9213292b54837221ccb7045ec1a3c5bcd98cc01600b5a47335fed27854cfaa7"}
+{"file": "tess-eb-lamost.json", "bytes": 414, "sha256": "8404f849abedb1622178e1b10d116761007c5957d2bb8dcb56a754c45e88cf57", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:20.147307+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-eb-lamost.tsv", "bytes": 8275, "sha256": "80d0abde2e12d97a1d22ef6690276d43bf69c8da076e1fad584130c1473ab9e1"}
+{"file": "tess-leo.json", "bytes": 413, "sha256": "773a67a829d322e3216d6e5a6771e0ec9cc19458f088af975878b97d0f383f67", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:55:10.674130+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-leo.tsv", "bytes": 7940, "sha256": "43d8cb77a03f69a00d07ac253c057a7b02f4922992761f94ab9d629a894431c0"}
+{"file": "tess-obaf.json", "bytes": 425, "sha256": "31b8cd6bc02b53176720aa381307e633daee05912e3f95e2db60b3b15e1c020b", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:20.037472+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-obaf.tsv", "bytes": 22671, "sha256": "ba698fcb3b9ce6233202f7c5612a88ccb88319144669ea4db6b5e6840af9fbfb"}
+{"file": "tess-short.json", "bytes": 419, "sha256": "13630bc7cf660a404843d610f89f91f8bf9ae72ec1f46120bca295cb27bf4dab", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:19.633809+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-short.tsv", "bytes": 4244, "sha256": "4d631cfad5e980d551433feea6a7f56a67d2c093bcd994d00123547bf17cb13a"}
+{"file": "variables-dr3.csv", "bytes": 1173, "sha256": "541a3503e473b547a20e01cabb5dd4892130e9960516bc17ebf57dad817cf555"}
+{"file": "variables-dr3.json", "bytes": 443, "sha256": "592942a0078cd1d1d02342089a47b3bec0489ef0e17371c5c884b365ecd6acf8", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:53:20.679963+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "variables-dr4-retry.json", "bytes": 634, "sha256": "09332c0c361ec9ad6efffe7e971c05d9a6f8259c5ba3ddb6dd803bf0418cf642", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:54:18.160718+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "variables-dr4.json", "bytes": 634, "sha256": "77105bb1e61897a2ca6b2c72d62454ed2b32b122c56d668417ad20330a8f7b7f", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:53:20.184513+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "wise.json", "bytes": 414, "sha256": "d2b0cc313afb04097a1837ba3b703e219ad43c10b393205d7ed5e0ab66c16d15", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:55:10.674441+00:00", "http": 200, "outcome": "response"}
+{"file": "wise.tsv", "bytes": 4501, "sha256": "c06e12317b65546452698312882d24348d7c10da92a29806d75c7f4b3103b1e6"}
+{"file": "ztf.json", "bytes": 414, "sha256": "a29aba9f7c5dadb881a7008ed7c1e98a808c1ef4d0c1137467021800246bd14f", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-12T00:53:18.919471+00:00", "http": 200, "outcome": "response"}
+{"file": "ztf.tsv", "bytes": 6367, "sha256": "50148c95cffdabba008907e5ca9d6585af7867278d7d882d3b3129277f82330c"}

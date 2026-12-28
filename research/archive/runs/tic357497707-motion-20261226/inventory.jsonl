@@ -1,0 +1,7 @@
+{"file": "RESULTS.md", "bytes": 6710, "sha256": "97b093d5ba86dfb7e1a1b45cac658f5dddfd6eb4a9d00ea9d2960384da65daa4"}
+{"file": "directions.json", "bytes": 38914, "sha256": "2cb2725731ecc3de18801e599a538555011e2f8bab93d3b910877de93e1f3df6"}
+{"file": "directions.py", "bytes": 1057, "sha256": "216be2a5d3b827b60fa8b7f829ad6fc75fd178258aeb4c020c3b6f93970250f8"}
+{"file": "field.json", "bytes": 24883, "sha256": "cbf5b3f1d7e1380599ce69dc7049b1450aab0d26c76023ab3631714cd888e7de"}
+{"file": "joint.json", "bytes": 20657, "sha256": "adf89b405ebd145c13afa869bac50f891cd89bac864b9ddac39ce1e5e3946b7a"}
+{"file": "joint.py", "bytes": 8697, "sha256": "a60933054279f153f1645b56210dca0e292555eaf48eb1c0034137368763296d"}
+{"file": "motion.json", "bytes": 30932, "sha256": "bd5ddfacb4f5f037caad004fe7cc3d952d3763bcd846ae73f3b9343dd9c412c5"}

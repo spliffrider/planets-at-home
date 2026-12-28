@@ -1,0 +1,5 @@
+{"file": "RESULTS.md", "bytes": 7557, "sha256": "09fc066873e30d6c806399e09a935c729f6ac0005a6f5dcc0cb73946c946bba7"}
+{"file": "frozen.json", "bytes": 81541, "sha256": "939d05cc38065c4759bae19db3d10acc46ad3f69fbb098de9bf4248cc630ca54"}
+{"file": "inputs.json", "bytes": 194519, "sha256": "1702290c4d43a9ef895097ffd528b1280ac7a9a463905a59767711ccccf5965a"}
+{"file": "kepler2-alias.json", "bytes": 63568, "sha256": "3fed7ec2cab284f3075c4dd9304334d8a08ee8ac70e515a895dceb5e220d51dd"}
+{"file": "tests.json", "bytes": 1665315, "sha256": "3a5352fe199c72bfa85762546f9934edf797c553885c19bf9cdd7dc38553451c"}

@@ -1,0 +1,4 @@
+{"file": "RESULTS.md", "bytes": 4580, "sha256": "bd1485f154b8f5bbe9cca2c0268746598dd7b0f3700511af7f7160f710a839e0"}
+{"file": "density.json", "bytes": 19025, "sha256": "7a3b9159aad2f8fa5a0d9f6e653f27b849a6b52bf4376b9f9563e0fae80323b3"}
+{"file": "ring.data", "bytes": 372871, "sha256": "c218e2ff3cf9837c62b4510319853ee19a025b6697a70166a3a77c4faa7a6229"}
+{"file": "ring.json", "bytes": 701, "sha256": "dbd1209c62377313db9ad28b44bbacc5e4cc3e8f973f3da71ae7803e95777fcf", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:22:57.508430+00:00", "http": 200, "outcome": "response"}

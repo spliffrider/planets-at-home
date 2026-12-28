@@ -1,0 +1,47 @@
+{"file": "RESULTS.md", "bytes": 8304, "sha256": "83101deb410ead63147b9c983e3e3fb0c6613e5e9b76952dd8b38dea656239d8"}
+{"file": "astrometry-shared.adql", "bytes": 112, "sha256": "a2c4291cae65130030927429aac67d4f55f057e933f9466f3e13c62fad98e484", "tables": ["gaiadr4.all_source_astrometry"]}
+{"file": "astrometry-shared.csv", "bytes": 3501, "sha256": "7b6ea14d4fbd108ffb8ecbce6cee09319ed91f78a34286e2485373124f52bc1f"}
+{"file": "astrometry-shared.json", "bytes": 479, "sha256": "94e070dbcf1da8b76988f5e476502e7d644cc2c3b42e44df8228e37a31facc18", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:45.525785+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "blend-velocity-budget.json", "bytes": 9112, "sha256": "59e1aa4d4be333193b03b3da65bde51a854a2e4e95fc526745b3fe82cdc51f37"}
+{"file": "detector-confounds.json", "bytes": 11817, "sha256": "593304458e24ec90dbadfb75662873fcb8fb615cef62486bf4ebfe1259104737"}
+{"file": "dr3-crossmatch.adql", "bytes": 108, "sha256": "ed3217404f729baa33cb4bdcc3e1ebc082b40c5590a9595056bc3f5a183f18d4", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "dr3-crossmatch.csv", "bytes": 175, "sha256": "5187fcf312198a3a7fe682652387bff4335a2edf9ce9bfbe107c7187b6df566b"}
+{"file": "dr3-crossmatch.json", "bytes": 474, "sha256": "57610b12cbf300a176b9eb1225ee742e8e43c9cf37f56b3134f6e8bbf281656b", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:45.526461+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "dr3-crowding.adql", "bytes": 203, "sha256": "0bd412329b64cbc7a3eecb9f481455ad794f3275b019c5d8b5d1e6f830637667", "tables": ["gaiadr3.gaia_source"]}
+{"file": "dr3-crowding.csv", "bytes": 161, "sha256": "73c39a87855e03caddf2a26749ce5794e606eac5b5a8d4834d688e645c4636c3"}
+{"file": "dr3-crowding.json", "bytes": 569, "sha256": "7ce30f6d1fa733e2e70c4373adf78a3c1da119622aa5322d645641fee5e423db", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:45.526409+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "environment-corrected.adql", "bytes": 194, "sha256": "e308607ed6e0cc220a5e55d4218ea02bb7eedb2ebfa215d07ca414de4638e2fd", "tables": ["gaiadr4.gaia_source_environment"]}
+{"file": "environment-corrected.json", "bytes": 527, "sha256": "9006ce9515a9eb9f83a18d06cb2c6b414c7299e9dc9a349c122ace7571eec6b3", "host": "gea.esac.esa.int", "utc": "2026-12-08T23:00:04.056819+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "environment-shared.adql", "bytes": 113, "sha256": "e17570bb9cb8f5b485daa38594093ef2e9585646cedc53cbabeaecdd0f4c88d9", "tables": ["gaiadr4.residual_image_summary"]}
+{"file": "environment-shared.json", "bytes": 1136, "sha256": "1f672cb4428230c5c68162f93addd03eb3c92822037019d3033156eaf8e03744", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:47.086173+00:00", "http": 400, "outcome": "error"}
+{"file": "flags-shared.adql", "bytes": 107, "sha256": "2f4f70570c0d751edc94de3119495d0e6759b14e4ad604151846f67671ee57bc", "tables": ["gaiadr4.all_source_flags"]}
+{"file": "flags-shared.csv", "bytes": 1012, "sha256": "36c21dae605e1fea9c454f17b2246086e8f6a0f1c06216e35676cf2f5bc30b2b"}
+{"file": "flags-shared.json", "bytes": 474, "sha256": "d0413c7a5089478f86ba97b2e7f6c7decbd7898451ecf27b04cf98c13829509e", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:47.370699+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "image-depths-v2.json", "bytes": 241210, "sha256": "f8628f95decb81ee4a95a48cf2808dc990100ad2e5c2cbd5de22a6922c1acbf6"}
+{"file": "image-depths.json", "bytes": 119677, "sha256": "9a592b73b9008a2067e6078f77ed7039d98b4a8326f20dd2b52b80143cfb6546"}
+{"file": "image-profiles-v2.json", "bytes": 3421165, "sha256": "b2b2d0c0cd095eade48c2ebf7af5d81caf269bbcd7e33bfd1ef4555dc03f202a"}
+{"file": "image-profiles.json", "bytes": 3406886, "sha256": "643ca5837545709e078d1ab8dadca143fe07e868425b254330127569486367bc"}
+{"file": "main-shared.adql", "bytes": 102, "sha256": "0888046000bd4edb41c0d082f713f7ff0f8c0c0911686a4ac8b0e1a75a22e619", "tables": ["gaiadr4.gaia_source"]}
+{"file": "main-shared.csv", "bytes": 3335, "sha256": "59f687cf4c982f4c269dfa67ceb31cd62fa8f70729dbd4dc53ab5a71ba5bbea5"}
+{"file": "main-shared.json", "bytes": 469, "sha256": "fb97a9498316a6da6cafc480e816b191115a5360623f6ff90858e24fc18e5de2", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:45.526349+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "nominal-epoch_astrometry.json", "bytes": 458, "sha256": "4f8e7b51485e0b8aaeec2ed2a60b78d4401054e013bd1f1a369f46d832599f2e", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:49.508229+00:00", "outcome": "error"}
+{"file": "nominal-epoch_image.json", "bytes": 446, "sha256": "72040ab4073231609971710d5d4d0f364f6b509396dbccd368c839ee4e7aa130", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:49.409435+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "nss-all-columns.adql", "bytes": 109, "sha256": "a194b34e0124b23af428ba8e455d3d15e8002782a8adb9f6e0cc7a68578ce151", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "nss-all-columns.csv", "bytes": 2027, "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"}
+{"file": "nss-all-columns.json", "bytes": 476, "sha256": "e9e6a1a869510a80ab77e0d8ab49a022c1cc8b30e9d7e764daf17dd3cf9ba529", "host": "gea.esac.esa.int", "utc": "2026-12-08T23:00:04.056860+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "offlist-epoch_image.json", "bytes": 446, "sha256": "90c9def7f27b0a37d28abad19dcd3f461b787e0a96139ae985774b05b23688e5", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:58.955297+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "offlist-tess-covered.json", "bytes": 322, "sha256": "da7a75f08dc2276219f131e3d5ff8d60a8eaa24e3dc8710ab2f50f745205384f", "host": "mast.stsci.edu", "utc": "2026-12-08T23:02:22.862436+00:00", "http": 200, "outcome": "response"}
+{"file": "offlist-tess-covered.txt", "bytes": 439, "sha256": "6a6237d5a3dcd1ceaf7b0da0d9ce13f677ea1291eb1ae4292c0da6f29898da6b"}
+{"file": "orbital-table-shared.adql", "bytes": 114, "sha256": "d0e22f5dd0a64eb64c9efab2edf18c9475f8793d2dd579b13d1ca542a872a173", "tables": ["gaiadr4.nss_two_body_orbit_supp"]}
+{"file": "orbital-table-shared.csv", "bytes": 2027, "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"}
+{"file": "orbital-table-shared.json", "bytes": 481, "sha256": "40c02aa6fc1b1d7e554d432a3fcc242df4056aac35a119d389c6983b113ba107", "host": "gea.esac.esa.int", "utc": "2026-12-08T23:00:04.056763+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "photometry-shared.adql", "bytes": 112, "sha256": "b5b0acbed80750d939b8028f1348e1731fa830872f8c240b37604f7fbf357298", "tables": ["gaiadr4.all_source_photometry"]}
+{"file": "photometry-shared.csv", "bytes": 3781, "sha256": "3c6f92ebb3a2bf5afbd5354fe3f0682c91ecc3db3fd3e6b6b4482d6cc923bb51"}
+{"file": "photometry-shared.json", "bytes": 479, "sha256": "3f17a68945356f110a13d49e3b2a5ae0c7d6c0e46a2849719fd9d4d7c1a8164d", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:45.526218+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "shared-astro-valid.json", "bytes": 450, "sha256": "b90e67ec80955a8e97534d87189d1142ce0b70f99023d91e8210c35cd3957a59", "host": "gea.esac.esa.int", "utc": "2026-12-08T23:00:04.056692+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "shared-epoch_astrometry.json", "bytes": 458, "sha256": "6d4384605c20a2485e37a0966a09dbdf9235a6379c9e8294fb555d23d72e70ce", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:48.792831+00:00", "outcome": "error"}
+{"file": "shared-epoch_image.json", "bytes": 453, "sha256": "7572032e8419673f3d39c1e98279e2342692d53da563485ed275458bef3e690c", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:48.777636+00:00", "outcome": "error"}
+{"file": "shared-epoch_photometry_ccd.json", "bytes": 462, "sha256": "d2a6d39ace593599147b2ecc8ea2df62c89e429fd6d4db8e544c69e002054439", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:48.890764+00:00", "outcome": "error"}
+{"file": "shared-image-valid.json", "bytes": 445, "sha256": "c9ce2e8d63a7c7495de7ba146a30caca685b265b7f3171ba5edfd916db996fea", "host": "gea.esac.esa.int", "utc": "2026-12-08T23:00:04.056379+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "ss-shared.adql", "bytes": 158, "sha256": "6380f5e771c2242111349cc7c5ea05a91fd450641c150d7c95c0f019614d3342", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "ss-shared.json", "bytes": 1141, "sha256": "63f00a34d1543e5da88d4e6dcb34295759fa0c5c4486cc27c58a1cd7ef9d567a", "host": "gea.esac.esa.int", "utc": "2026-12-08T22:56:47.543429+00:00", "http": 400, "outcome": "error"}

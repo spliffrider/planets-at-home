@@ -1,0 +1,15 @@
+{"file": "A-epoch.download", "bytes": 128940, "sha256": "2ed7426c12fe797edc36fc39ce1dcaca7b51eef2155d45a8116e4db3aab3784b"}
+{"file": "A-epoch.json", "bytes": 480, "sha256": "5b5dc6b6f2d97691d9c28a0746689653fd834dbbfd8b1210ceea2a0774441d10", "host": "gea.esac.esa.int", "utc": "2026-12-07T22:54:05.822964+00:00", "http": 200, "outcome": "response"}
+{"file": "A-transits.csv", "bytes": 30712, "sha256": "79dd645d199237455889f81c9c8134d0971a4b4bfde5bdbba93f1d9af1db1b3d"}
+{"file": "A.json", "bytes": 11691, "sha256": "3ae0b50b8b0bfe2d7a7b818a5060bcd2327408fb117a35600da8be847e287cf5"}
+{"file": "B-epoch-image.download", "bytes": 1667594, "sha256": "8f581b8fb23a2d0925ebd6a32cd626b7444b5ece79879148f48135e447bdeb67"}
+{"file": "B-epoch-image.json", "bytes": 476, "sha256": "cd4d7b024f5c4de78539d7c3b657bd9323bd439aebf353ff39d4204681a5df16", "host": "gea.esac.esa.int", "utc": "2026-12-07T22:54:05.823130+00:00", "http": 200, "outcome": "response"}
+{"file": "RESULTS.md", "bytes": 5984, "sha256": "c96c917447bc1eb4a8d7a2bdee4a1cb4223aab141bea9b0f8d1307614e01c535"}
+{"file": "actual-window-cut.json", "bytes": 4601, "sha256": "ab961be03867527dd35ab3e38cc6a9292c8a0ba167a6048e7dce2fbe9bbe5a9b"}
+{"file": "broad-controls.json", "bytes": 7854, "sha256": "b0d6d01db7f76b1f3cd644f72ca33368066831845ec5208e92ff122268065192"}
+{"file": "broad-forward-controls.json", "bytes": 7382, "sha256": "c39f6c7cc2042b5d69b7bd10fc5da20a99a52a67e0c29d5c9f61e67d09ff4b83"}
+{"file": "broad-transits.csv", "bytes": 34305, "sha256": "c0a1c65b8699d19296b9c51dafaf9db657fca24e3b0766b57e0aef1a3b4412b6"}
+{"file": "broad.json", "bytes": 36191, "sha256": "f580ec88c857c52803a693c420a3243267d767401c899cf212fedc317bcb82e9"}
+{"file": "quality-transits.csv", "bytes": 28811, "sha256": "b8edbc8b3003b306b4881bde6dba8ff38aa67e8322370d8ce81f8555abd86e8a"}
+{"file": "quality.json", "bytes": 36099, "sha256": "b0892eca3230ab1f653cc168abc354af7c105fea21f1a69d88a7c5f3ed71c868"}
+{"file": "windows.json", "bytes": 36569, "sha256": "c94e6a0a80ac798a42b5eec0aad3ef451b2c8d69dea7ef3d7c5859c19368ef30"}

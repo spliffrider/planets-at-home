@@ -1,0 +1,39 @@
+{"file": "RESULTS.md", "bytes": 6314, "sha256": "5ebb3ba5596ddcb2adbd08520bc7e8a16767faa10c3fb31039ed5e409743afaa"}
+{"file": "binary-control-epoch_astrometry-fits.json", "bytes": 447, "sha256": "0d88d4ab442de55305336443e1e975c3b1f85820590a22fe4fc7d7fbae4dc28a", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:58:59.196958+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-epoch_astrometry-votable.json", "bytes": 450, "sha256": "8ac3b195027d9f7bc90a77dfee9e869b08c1a6d1fcb44825c5d4fd103260fede", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:58:59.196737+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-epoch_astrometry.json", "bytes": 451, "sha256": "cc26a3e1bd52966399171d0742e836152284a26459232cf4b1448ed57b199890", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:56:39.414241+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-epoch_image-fits.json", "bytes": 442, "sha256": "e932eeb671bf79554a6408a669cac0d43ab7e462f6414017c25e5cdf836e6de4", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:58:59.196446+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-epoch_image-votable.json", "bytes": 445, "sha256": "3c7d3b9cc45730d5040d56adc06ca450be164975613bf1d4c9251918c81e9b05", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:58:59.195990+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-epoch_image.json", "bytes": 446, "sha256": "501a4b03e59efbdb5488c1d20463fb3655375df76785947a38ea6a02b5f638dd", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:56:39.414018+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "binary-control-gaia.csv", "bytes": 3346, "sha256": "4dd361c88423450ba1fb125d6e4e7e4c559eaa446a636e8b6700635a620d0285"}
+{"file": "binary-control-gaia.json", "bytes": 437, "sha256": "a2a1d2669a9b38413838ca97909365cc3960bb00dc3f7d181998a54115fbfe84", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:56:39.414357+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "planet-control-epoch_astrometry.download", "bytes": 80996, "sha256": "8e9c5929e8d10ab0bc117c634329938176092689b5e098e23cc1f2cf06bc5ebf"}
+{"file": "planet-control-epoch_astrometry.json", "bytes": 480, "sha256": "6ab933a9a6501b25fce11069ff97fcd5771531261a42cf88322f5086f6a25233", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:28.847141+00:00", "http": 200, "outcome": "response"}
+{"file": "planet-control-epoch_image.download", "bytes": 1005665, "sha256": "cd4fd00ab9188a4c28ae695c1201b92d37746fc1b9aa0bd346e949fb50df7e55"}
+{"file": "planet-control-epoch_image.json", "bytes": 477, "sha256": "7fd72f96a56d23a297a951b5278763f632ae6d7f6471d770060520199480d25e", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:03.209281+00:00", "http": 200, "outcome": "response"}
+{"file": "planet-control-gaia.csv", "bytes": 3241, "sha256": "45df22202704ca7d1c40d185dbec737decb0001daecfea984ced2d741194b764"}
+{"file": "planet-control-gaia.json", "bytes": 437, "sha256": "1343cbd2e2ff330f031daf72855413273c4db36e6372306be34baaa0201009de", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:29.209851+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "planet-control-standard-width-v2.json", "bytes": 36328, "sha256": "3ab34759e5721c0d8f4f25dafc351602146f39be1c5321433e7fa82b3970200f"}
+{"file": "planet-control-standard-width.json", "bytes": 17494, "sha256": "8a742e1da75527c92205d11a7b89850f607ec83b12ef64112e3b427b5533981f"}
+{"file": "target-epoch_astrometry.download", "bytes": 55424, "sha256": "aeeca4497ce2db32cb7fe0b54af07dff73e06438ea8eff7536d5b834dfc9a820"}
+{"file": "target-epoch_astrometry.json", "bytes": 480, "sha256": "dec98eaedcf56a47cb9082288234a3884adbcad2d19c16ad600ea3b374b47597", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:03.209110+00:00", "http": 200, "outcome": "response"}
+{"file": "target-epoch_image.download", "bytes": 683416, "sha256": "4437cbc4924d5bc2dfdaf8405c15f3dfff396d5a71ad93ae4ccf93cb9e4d6b37"}
+{"file": "target-epoch_image.json", "bytes": 476, "sha256": "3b2b796303f97182ddd3ac010919f7bee411529762d37eb6903edc8d1cdfc5bd", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:03.208663+00:00", "http": 200, "outcome": "response"}
+{"file": "target-gaia.csv", "bytes": 3237, "sha256": "74b93217a2fffaad8a9c8cf834b5859af7b7ff49624cb3a5677d9e2b14518e29"}
+{"file": "target-gaia.json", "bytes": 437, "sha256": "cf738f93b14dfec12262d3bec06063035f6d17e5a81164714d4c5b13dff0c23c", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:28.974050+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "target-integrated-width-v2.json", "bytes": 46425, "sha256": "db399eb8c3b3e1d8acfbb35f9d334597bf1cc65c2e0f370dd401a0f167e1c4d3"}
+{"file": "target-integrated-width-v3.json", "bytes": 135558, "sha256": "e09b5965541c1ee054af0995891cb71d12b5070fe0b0f73c57ce0f8905e0e7ef"}
+{"file": "target-integrated-width.json", "bytes": 17434, "sha256": "8ea8709b91470f51b7c9be7ef8dcb3abd7c4360906a0da9263194b13d2ebd982"}
+{"file": "target-standard-gate8-width-v2.json", "bytes": 46519, "sha256": "fcb5f38a83f9d75664066565b2525333ce58480846f1b5d7226827998f254f7d"}
+{"file": "target-standard-gate8-width-v3.json", "bytes": 135596, "sha256": "14581a754383fa45339240cf76fdd6c895cc183de9bdce5f1e72b6084f122e71"}
+{"file": "target-standard-width-v2.json", "bytes": 46469, "sha256": "3fb8568365a230bcb9987beb5fcdc908253639a999955dfe11b42e5b825acb54"}
+{"file": "target-standard-width-v3.json", "bytes": 135566, "sha256": "f12b1cbf58268d265b43da612a381ce62cde4bdf03dc500d0c7bc917c1102ae8"}
+{"file": "target-standard-width.json", "bytes": 17455, "sha256": "1385e000b450101f8c8eba341de96d45e17095b461ba3a10d998d92e84ff913c"}
+{"file": "wide-epoch_astrometry.download", "bytes": 63172, "sha256": "b1018d0f7bf3924151c3fa859ce0a3066cdd40686131327a3187a6c5f5fb03f9"}
+{"file": "wide-epoch_astrometry.json", "bytes": 480, "sha256": "1da84024f2376fcf5f9448398f7573303cdb67794e75e24c66098f60727d4b93", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:03.209230+00:00", "http": 200, "outcome": "response"}
+{"file": "wide-epoch_image.download", "bytes": 799588, "sha256": "7051b97657098f13a31581ec8543d095e40595137365da813bc1cfe1850d184c"}
+{"file": "wide-epoch_image.json", "bytes": 476, "sha256": "f2c73f0174dac6adf1aa86e63b22f884315922df225f73f3f32732c5323c6a91", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:03.209178+00:00", "http": 200, "outcome": "response"}
+{"file": "wide-gaia.csv", "bytes": 3219, "sha256": "dbbe7ecebd8d8e06e41adc38503a6ed392a00ed9e8537ba452d0e0a8eeb71e33"}
+{"file": "wide-gaia.json", "bytes": 437, "sha256": "36db52b3237c4ce773fc297375ed8e5b52f85e890904f3d7764f39d28545798a", "host": "gea.esac.esa.int", "utc": "2026-12-10T17:51:29.049918+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "wide-standard-width-v2.json", "bytes": 36249, "sha256": "5581d60bffcd7eeb26e484772547d81182636cbca1b6d83fbab7d9d9cfadd22f"}
+{"file": "wide-standard-width.json", "bytes": 17443, "sha256": "52d0cc43df611a6b9dc3c2a4e8009a3481e8eee8d4d3e0b75ebc3c2a8951f4d3"}

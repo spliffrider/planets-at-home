@@ -1,0 +1,10 @@
+{"file": "lead-lco-all-reductions.data", "bytes": 75, "sha256": "1a278c6be5a24e0ce063d9f1a0d5df1fff5358fd7aaa952be85ae3ab702a1666"}
+{"file": "lead-lco-all-reductions.json", "bytes": 324, "sha256": "233c0535a6b4e550a35a9d81c7ebb84f6656734d97bfdb38903d55a3686a63c0", "host": "archive-api.lco.global", "utc": "2026-12-10T22:56:47.772980+00:00", "http": 200, "outcome": "response"}
+{"file": "lead-lco.data", "bytes": 75, "sha256": "1a278c6be5a24e0ce063d9f1a0d5df1fff5358fd7aaa952be85ae3ab702a1666"}
+{"file": "lead-lco.json", "bytes": 367, "sha256": "58b27a2e4de0a0a966fe038b56d632ce5940a30d40d85d8bd39e8e2ad88a3ed2", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:46.272954+00:00", "http": 200, "outcome": "response"}
+{"file": "m42-lco.data", "bytes": 172802, "sha256": "a28e976bde8253f5b0a809b835bbcf8b99bd1d2a44afce8bcabda755d4350d76"}
+{"file": "m42-lco.json", "bytes": 355, "sha256": "7c795c7c39251a4a7e600b88ce407f433703aad027cda5bad12044425772fdae", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:46.273274+00:00", "http": 200, "outcome": "response"}
+{"file": "ngc3372-lco-all-reductions.data", "bytes": 107683, "sha256": "3012d74b0b5341dc65a677f09104226dccf93b903bf05fedef3bb284b781325c"}
+{"file": "ngc3372-lco-all-reductions.json", "bytes": 313, "sha256": "bdf423c446ff378905d5495cd2c3d653e5e38c29b811fcc27dd0947de10b0a6d", "host": "archive-api.lco.global", "utc": "2026-12-10T22:56:47.773213+00:00", "http": 200, "outcome": "response"}
+{"file": "ngc3372-lco.data", "bytes": 222967, "sha256": "b8479c0b02691ab4f49244de11e499eef25ccc3145d28968c8c26d94d47fe4e9"}
+{"file": "ngc3372-lco.json", "bytes": 356, "sha256": "a456dea72f00c86314cad28aff8e2e645d50959d2427598b01a6581b911b736f", "host": "archive-api.lco.global", "utc": "2026-12-10T22:52:46.273177+00:00", "http": 200, "outcome": "response"}

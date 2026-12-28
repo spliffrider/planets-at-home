@@ -1,0 +1,11 @@
+{"file": "RESULTS.md", "bytes": 7940, "sha256": "8c98532b92656d102e3c4797c97f6a4eea154d3b03f02025d8330ed35d6a632c"}
+{"file": "af-close-refits.json", "bytes": 2924013, "sha256": "5dbf5a434cd9ed3a31d06dc7387fc59f01265d1253fda7b968aa2542f675e863"}
+{"file": "af-close-shape.json", "bytes": 2672, "sha256": "4d0b342caf55c6ce05e7cfaf43da8c2e23d3e1d3f1cf69e99cdd1edc2826f998"}
+{"file": "af-close-widths.json", "bytes": 5578, "sha256": "e4e2fe88e256070a333898cecfe6e57f0df49ec77f7bd312213e9d17a50bd6d7"}
+{"file": "af-core.json", "bytes": 25142, "sha256": "9eb6b5a9d89b5be63e6a30c3977699d2e00086e77300c5f11d948f4189729fc8"}
+{"file": "af-detector.json", "bytes": 3388, "sha256": "3dbd68197bcf025208635a90c2924a976700ef7dd8228ed8d0157df2fcd5d016"}
+{"file": "af-grid.json", "bytes": 57705, "sha256": "5b13eb866a7cf2648cc2c9f0dd26bb7d03f57cc426d8fde05165bf7d9e37ee42"}
+{"file": "af-shapes.json", "bytes": 221218, "sha256": "2e70780dd91b1c88b907d37e676ef9af0b17802fc62c72e7e3686acb3386dc9d"}
+{"file": "audit.json", "bytes": 27577, "sha256": "0c682e7a688fe5dfe1075b67ca7cc308349dad82e42986dabf47d0ed766fece6"}
+{"file": "image.download", "bytes": 139176, "sha256": "66749e7c207f5ef2e97219b7582bf18bf0f4ee46cd8554ac575f5760b71dd638"}
+{"file": "image.json", "bytes": 475, "sha256": "427f8d865cabb256f6f6766b9be1f856d629593e3e035408eebf4048f086e141", "host": "gea.esac.esa.int", "utc": "2026-12-12T01:26:51.296513+00:00", "http": 200, "outcome": "response"}

@@ -1,0 +1,21 @@
+{"file": "RESULTS.md", "bytes": 5344, "sha256": "09617c4c0d02414fa12608f6a6a6fbb3af8df23a3d7c6d0f054b6c27e86938ec"}
+{"file": "gaia-dr3-vbroad.csv", "bytes": 175, "sha256": "f85df0199508d32faf34f9b445ba5588952a0636c219b71e652b4cbf1565caf5"}
+{"file": "gaia-dr3-vbroad.json", "bytes": 511, "sha256": "01ef61b682ce1b6bcbb3ac46af31cd7d849ec1e414c9e14d1647f63d67a66f4d", "host": "gea.esac.esa.int", "utc": "2026-12-10T16:00:51.514640+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "matches-replay.json", "bytes": 13949, "sha256": "debfe1c25fe24c364f27fb75cf0907cf8cc4a0773619542d83268b01b2be01c3"}
+{"file": "matches.json", "bytes": 13015, "sha256": "d2a68879a8f9521394b654f3e424d6dae7f9035102b6a02006694717ee49961d"}
+{"file": "soar-2020-t2.json", "bytes": 285, "sha256": "5d918fa27ce74a4e0aa6318e19f4e89f2578c3cc9508e7d10563f6d299f89538", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.129163+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2020-t2.txt", "bytes": 259521, "sha256": "0bd24bbc626afad0e89beb0d611165c5e59d7f09908561785db8b84ec9354578"}
+{"file": "soar-2020-t3.json", "bytes": 285, "sha256": "7799ab0312b1581edf01deccbdc6894daf45f0971b4fa2f82f48744e908e3762", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.129353+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2020-t3.txt", "bytes": 135513, "sha256": "29d84e21c5f46bef1c514f4bb4c95ed732ee6b8d8c3108da8c6771275e156640"}
+{"file": "soar-2021-t2.json", "bytes": 293, "sha256": "3ad9477f1bdadd68f699d4de1a9fdb8ca96cd4495b70cd2c7b16103b91531715", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.129442+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2021-t2.txt", "bytes": 391109, "sha256": "738f18d433d871c33e9f37171046130dccc270beeac4f47caeeb13cb7c6fd24a"}
+{"file": "soar-2021-t3.json", "bytes": 292, "sha256": "0100b0e41f20ded06af4cd8b562d3cddb0fa60b2919924e234b729858e5ac7f1", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.129510+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2021-t3.txt", "bytes": 91039, "sha256": "efcaabca0424015e7c2acb74803912cf113527f181896d6709a2878ca2e97f58"}
+{"file": "soar-2022-t2.json", "bytes": 294, "sha256": "352eb5b50c9691c19e01d5510e52f9fd29da4c09953bf9fdbf726d01b5e76e0c", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.129572+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2022-t2.txt", "bytes": 338327, "sha256": "95cac8f2af42cd2715a12592673b7c7eaf2506ba3e4746bb2a843f90912e52a4"}
+{"file": "soar-2022-t3.json", "bytes": 293, "sha256": "0c160829f5d5b80a1e010e8bf094157a29363030a6c80b7c87c40b20f1f778be", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.479515+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2022-t3.txt", "bytes": 67945, "sha256": "a4b8ec8761b88c94c063334bc0b32d552a4327967499d659ad51086e5aee45be"}
+{"file": "soar-2023-t1.json", "bytes": 293, "sha256": "4a9022658d57df15b75f926e03bf9a612c38dfe4d038b83ada3bcfc4f5a89fe1", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.493903+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2023-t1.txt", "bytes": 262967, "sha256": "04ec9774f8037cc95fc4cd7830887f21b778089df555f77f1e4f71177e396766"}
+{"file": "soar-2023-t2.json", "bytes": 292, "sha256": "bedb6456299a00788ddd620193d46fb21974437f021629c7c497e21432b2261a", "host": "content.cld.iop.org", "utc": "2026-12-10T16:00:51.507561+00:00", "http": 200, "outcome": "response"}
+{"file": "soar-2023-t2.txt", "bytes": 64642, "sha256": "36584756227f0c0cec19989bac42405882931b33d1c4d48bb9c0891ca9e1b55c"}

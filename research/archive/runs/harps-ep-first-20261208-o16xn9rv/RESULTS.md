@@ -1,0 +1,32 @@
+# Search for Gaia transit leads with HARPS observations already in hand
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+8 December 2026. **No new planet verified.** The reverse cross-match retrieved known planets and a known stellar binary, but no unlisted system with independently confirming velocities. WASP-134's lone additional TESS dip is real in its pixels, but is already listed, and the HARPS evidence is explained by its two published planets.
+
+## What the archive search covered
+
+Start from the [ESO HARPS RV catalogue](https://www.eso.org/qi/catalog/show/416) pointing inventory: 6,319 names/pointing groups with at least three reported exposures below 100 m/s. Require >1.6 days between first and last listed epochs (therefore not just repeated exposures within one night) and collapse identical coordinates: **5,592 positions**. Independently query Gaia DR4's [variability classifier](https://gaia.aip.de/metadata/gaiadr4/vari_classifier_result/) in four source-ID intervals, requiring best class EP and `prob_ep>0.72`. These uncapped-in-practice responses contain 1,370 classifier rows on **1,239 sources**, with catalogue coordinates recovered for all. EP is a classification of transit-like variability, not a confirmed planet or a mass estimate.
+
+Match within 2″ at either native DR4 epoch or approximate proper-motion-propagated J2000, obtaining **57** distinct Gaia sources. Of those, **47** were already in the saved Gaia dedicated transit table and 10 were not. A broader reverse server-side geometry query including Gaia eclipse flags failed (TAP timeouts); it is not included in the counts or used as a null. This is a classifier-selected exact-position sample, not a complete census and not proof of novelty. A 13″ aperture blend, for example, is deliberately not treated as an exact HARPS match. [Inventory](inventory.jsonl#L193) · [matches and geometry](inventory.jsonl#L104) · replay code (`crossmatch_ep_harps_inventory.py`).
+
+## The ten systems outside the dedicated Gaia transit table
+
+| HARPS aliases | Identifications | Result |
+|---|---|---|
+| SW1117−1903, HATS602−072, SW0207−2039, SW0331−2349 | WASP-31, HATS-55, WASP-53, WASP-22 | Previously confirmed planets in the queried NASA table |
+| SW0018−1516, HATS568−001, SW1301−2731, SW1355−3209 | WASP-26, HATS-25, WASP-25, WASP-15 | Previously confirmed planets in the queried NASA table |
+| J0353+05 | EBLM J0353+05 | Previously published eclipsing stellar binary; 33 usable HARPS measurements span 22.55 km/s |
+| SW2150+0411 | WASP-134 / TIC 388909695 | Two planets already published, and an additional **listed** single TESS transit with an undetermined orbit, TOI-5812.02 |
+
+Using this run's TGLC files, three of the ten have two usable sectors. The only signal that passes the pre-ranked blind latest-sector holdout is HATS-25 b: the 4.29882-day training clock predicts four sector-37 events, with 14.74 ppt aperture and 10.90 ppt PSF mean depths. This recovers the [published 4.29864-day planet](https://doi.org/10.3847/0004-6256/152/4/108). The non-recoveries in this narrow holdout are not exclusions. A coordinate-only NASA table query returned no WASP-134 confirmed rows, but [the 2019 discovery paper](https://arxiv.org/abs/1812.09264) establishes both companions: this is a concrete example of why an archive omission is not novelty. [TESS files](inventory.jsonl#L139) · [holdouts](inventory.jsonl#L130) · follow-up code (`followup_harps_ep_first.py`) · [earlier exact EBLM check](../gaia-offlist-ep-20261208-5wd_6hsd/RESULTS.md).
+
+## Does WASP-134 need a third planet?
+
+- **Photometry:** the [ExoFOP entry](https://exofop.ipac.caltech.edu/tess/target.php?id=388909695) already lists the 2024 single transit and mentions the possibility that it is the RV planet WASP-134 c. At its fixed BJD TDB 2460536.083418, raw sector-82 pixels show a **4.53–4.76 ppt** median dip in the three apertures, with the expected transit of WASP-134 b masked. For the published c orbit (70.01 ± 0.14 d and historical conjunction JD 2457234.2 ± 1.8), conditioning on the one TESS midpoint gives an illustrative best grid period of 70.235 d. Its prior-likelihood penalty versus the historical best is 2.80 in the simple independent-error calculation; the true historical covariance is not included. **None of the 29 nearby period-grid values** within 3.84 of this conditional minimum yields a covered predicted transit in sector 55. This neither confirms c transits nor requires planet d. [Pixel check](inventory.jsonl#L211) · reproduction (`check_wasp134_single_transit.py`).
+- **Spectroscopy:** 36 HARPS exposures joined by its observed alias and verified pointing. Remove the 17-exposure in-transit sequence of planet b and one exposure outside the stated line-FWHM quality band; aggregate the remaining measurements to 11 nights. With the published shapes, free amplitudes, one shared HARPS zero point and a 10 m/s jitter floor, the fit gives **b: 119.6 m/s**, **c: 33.2 m/s**. Leave-one-night-out RMS drops from **17.6 to 5.5 m/s** when adding the known c orbit. The published paper uses some of the same spectra, so this is not wholly independent. Scanning twelve fixed-period circular third-signal examples anchored to the single transit gives none above one formal standard deviation; close to 70 days, the extra term is nearly degenerate with planet c. The limited sample does not rule out an unseen third planet. [HARPS exposures](inventory.jsonl#L15) · [fixed-phase RV and Gaia tests](inventory.jsonl#L210) · reproduction (`check_wasp134_archival_rv.py`).
+- **Gaia:** 55 usable exact-target G crossings after deduplicating by transit ID. At the published b clock, one Gaia crossing near transit centre is 7.44 ppt faint. Not one crossing lands within ±0.115 d at the illustrative c clock tied to the TESS event. This supports replaying b but is not a Gaia null result for c or a third planet. [Gaia receipt](inventory.jsonl#L203).
+
+**Decision:** no advancement of WASP-134 to a new-planet claim. TIC 144820018 remains the strongest potentially new off-list transit lead, without a usable mass measurement. No outreach.

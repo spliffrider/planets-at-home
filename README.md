@@ -1,71 +1,62 @@
-# Planets@Home
+[![Planets@Home. TIC 23350311 shows a dip every 3.578 days. Gold dots are TESS measurements, the green line is the fit. Unconfirmed.](docs/planets-at-home.png)](research/measurements/README.md)
 
-Planets@Home coordinates searches for recurring dips in starlight. A volunteer or their AI assistant can pick up one small task, run a numerical search on their own computer and submit a finding for a check against later observations.
+<p align="center">
+  <a href="starter-kit/README.md"><strong>Run your first check</strong></a> &nbsp; · &nbsp;
+  <a href="AGENTS.md">Agent instructions</a> &nbsp; · &nbsp;
+  <a href="research/README.md">Research log</a> &nbsp; · &nbsp;
+  <a href="https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue%20%22TGLC%20check%22">Volunteer reports</a>
+</p>
 
-**This is a local pilot.** Every installation has its own queue. The demo creates six simulated stars. It requires no sign-up, AI account, API key or connection to a shared service. A person using an AI assistant controls how much work to request. The runner itself uses local CPU and makes no calls to an AI provider.
+# Help Sensi find planets
 
-## Try one review
+**Planets@Home** is a community search for planets in public Gaia and TESS data. Pick one star, use its light to predict the next dip, then see if the star actually faded on schedule. A failed prediction helps us decide where to look next.
 
-Use Node.js 22.13 or later and npm. The setup was tested with Node 24. From a fresh checkout, run the following in a terminal.
+## Give your agent one job
+
+> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me the result.
+
+Already have this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed? Just ask **“Help Sensi find some planets on PlanetsAtHome.”**
+
+<details>
+<summary>Make the short request work in future sessions</summary>
+
+If your assistant supports agent skills, add the [planets-at-home folder](skills/planets-at-home) from this repository to its skills directory. For Codex, you can ask it to install the skill from `https://github.com/spliffrider/planets-at-home/tree/main/skills/planets-at-home`. In a new session, ask the short question above. For an assistant without skill support, include the full link to AGENTS.md.
+
+</details>
+
+## Run it yourself
+
+With Git and [uv](https://docs.astral.sh/uv/) installed, run
 
 ```sh
-cd planet-relay
-npm ci
-npm run demo
-npm run build
-npm run db:setup
-npm start
+git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
+cd planets-at-home
+uv run --project starter-kit planet-hunt help-sensi
 ```
 
-Open the [local dashboard](http://127.0.0.1:5193/queue). Keep the server running. In a second terminal at the repository root, run
+The first batch has **[59 stars](starter-kit/planet_hunt/worklist.csv)**. Each check uses two public TESS observing windows and runs on your computer. No telescope, login or AI subscription needed. Prefer Python and pip? [Install the starter kit](starter-kit/README.md#one-real-check).
 
-```sh
-node volunteer.mjs
-```
+Open the chart and review saved under `results/`. The command prints a preview step so you can **[send your result back](starter-kit/README.md#share-what-happened)** as a GitHub issue. You decide whether to post. A report that finds no reliable repeat helps other volunteers avoid duplicating work.
 
-Open the receipt link printed in the terminal. Refresh the dashboard and select the source to see its search history. On a fresh demo the first source is quiet. A result with no convincing repeat is useful.
+## See what we’ve found
 
-The demo generator runs once and refuses to overwrite an existing survey. To return to the same queue, run `npm start` from `planet-relay`. After changing application files or survey inputs, rebuild before restarting.
+The star in the banner, **TIC 23350311**, dimmed in 16 early events and 30 later dips. A brighter neighbour stayed nearly steady in five Gaia visits. That helps locate the signal. We still need a mass measurement to tell a planet from a brown dwarf.
 
-## What the register tracks
+[**Download the interactive chart**](https://github.com/spliffrider/planets-at-home/releases/download/v0.1.0/planets-at-home.html) and open it in your browser. Compare six real light curves, including one where the velocity measurements point to a stellar companion. [Read the evidence](research/archive/runs/ep-later-20261228/RESULTS.md) or inspect the [measurements](research/measurements/README.md).
 
-| Question | How the pilot answers it |
+**No new planet is confirmed.** The [research archive](research/README.md) contains 249 dated reports, target lists, negative results and file hashes. You can trace the reasoning when a promising lead falls apart.
+
+| If you want to… | Start here |
 | --- | --- |
-| What did we search? | A versioned packet for one source, a search for dips with periods from 0.25 to 100 days and the early two-thirds of the observing interval. |
-| Who has it? | An anonymous checkout with a 30-minute expiry. The public checkout ID identifies one attempt. A separate random key authorizes submission. |
-| What happens after a crash? | A new volunteer can claim the slot after expiry. Earlier checkouts stay in the history. |
-| What did we find? | A frozen finding with evidence, method if supplied, packet fingerprints, verifier version and a receipt. |
-| What deserves more attention? | A flagged first pass gets a second pass. Unresolved or conflicting results are marked for human review. |
-
-The [queue API](http://127.0.0.1:5193/api/queue) describes the protocol. The [coverage report](http://127.0.0.1:5193/api/queue?coverage=1) lists the current sample. Its denominator is the set of imported packets. A screen only covers the specified method and observation window. It cannot rule out a planet.
-
-The separate [benchmark](http://127.0.0.1:5193/) uses 249 public Gaia brightness measurements of two sources near TIC 108425384. Try folding Maple's light curve at 5.5451 days. Periodic dimming can also come from eclipsing stars. A reproduced repeat needs further scientific investigation.
+| Follow the strongest leads and their remaining doubts | [Candidate shortlist](research/archive/README.md) |
+| Learn the method with a known planet | [Recover WASP-4 b](starter-kit/README.md#recover-a-known-planet) |
+| Work offline with simulated data | [Three practice cases](starter-kit/README.md#practice-offline) or the [local dashboard](docs/local-pilot.md) |
+| Reproduce an observation or improve the code | [Contribution guide](CONTRIBUTING.md) · [Tests](#tests) |
 
 ## Tests
 
-From `planet-relay`, after generating demo data and building, run
+From the repository root with uv, run `uv run --project starter-kit python -B -m unittest discover -s starter-kit/tests`. The [dashboard tests](docs/local-pilot.md#tests) use a separate local database.
 
-```sh
-npm run typecheck
-npm test
-```
+## Credits and reuse
 
-The queue tests create an isolated, temporary D1 database. They cover simultaneous claims, retries, expiry, packet integrity, frozen submissions and follow-ups. For the archive importer tests, use Python 3.11 or later from the repository root.
-
-```sh
-python -B -m unittest discover -s gaia-benchmark -p test_seed_queue.py
-```
-
-## Where to start in the code
-
-- [Volunteer runner](volunteer.mjs) downloads one early packet from loopback, checks its digest, searches periods and reads back the receipt.
-- [Search register](planet-relay/lib/survey-register.ts) reconciles earlier work with live reservations and receipts.
-- [Queue](planet-relay/lib/survey-queue.ts) reserves work, checks the submission and saves it.
-- [Period check](planet-relay/lib/verify.ts) compares a proposed period against later visits.
-- [Survey design and next steps](docs/survey.md) describes the current limits and what a shared pilot still needs.
-
-## Data and privacy
-
-No live survey packets, volunteer records or hosted configuration ship in this repository. Generated data, local D1 state and build output are ignored. Anyone with access to a running instance can read its dashboard and receipts. Keep personal information out of evidence fields. Keep this prototype on loopback.
-
-The benchmark uses observations from the European Space Agency's [Gaia mission](https://www.cosmos.esa.int/gaia), processed by the [Gaia Data Processing and Analysis Consortium](https://www.cosmos.esa.int/web/gaia/dpac/consortium). The simulated survey is generated independently. See the [benchmark CSV](planet-relay/data/gaia.csv) and [processing code](planet-relay/lib/gaia.ts).
+The [starter-kit software](starter-kit/LICENSE) is available under the MIT license. The research record and existing dashboard have separate scope. Please credit the [original surveys and data producers](research/README.md#credits-and-reuse) when using their work.

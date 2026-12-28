@@ -1,0 +1,32 @@
+# HIP 64443: Gaia detector images weaken the near-equal stellar-pair explanation
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+10 December 2026, CET. **The image broadening predicted by the tested nearly equal-brightness stellar pairs is much larger than observed.** The result strengthens the planet interpretation of HIP 64443 / Gaia-ASOI-00130, but is not a new planet confirmation or an exclusion of all close companions.
+
+## What was measured
+
+Successfully retrieved [Gaia DR4 epoch images](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_astrometry/ssec_dm_epoch_image.html) after earlier timeouts: 78 field transits for HIP 64443 (source **6167087430874983552**), 94 for the wide neighbour HIP 64444, and 115 for the known Gaia-4 b host. Verify exact source and transit IDs against the separate epoch-astrometry deliveries. Decode the documented 18×12 AF2–9 order, discard charge-injection/saturation flags and bad geometries, sum over across-scan columns, and fit both a sampled Gaussian plus wings and a pixel-integrated two-Gaussian profile. That gives **423–424** usable target CCD windows, **70** field transits, and **33** independent visit groups. Keep whole visits together and give each visit equal weight; estimate detector baselines by field of view, detector row, CCD, exposure gate, subpixel centre and other image metadata, with and without secular terms. Also test the largest uniform subset: **317 windows from 29 visits**, all gate 8, for the sampled-profile fit. The Gaia-4 and wide-neighbour results use 796 and 478 windows respectively; their gates are different, so neither is a matched calibration star.
+
+For unresolved sources with light fraction f and projected separation s, the ideal variance increment is f(1−f)s². The [previous joint orbital analysis](../hip64443-joint-20261210/RESULTS.md) found that a luminous pair could mimic a small centre-of-light orbit by balancing the mass and light fractions; such a model can still produce changing image width. Test 21 orbital templates (two handedness choices, orientation and phase offsets around the ~826-day luminous solution, plus alternatives around the 840-day clock). A correction to the fit to one two-star profile is not an independent astrometric or RV detection: it uses the same Gaia detector photons that determine the astrometry but a different observable.
+
+## How strongly the pixel data test the twin
+
+Insert artificial companions **before re-fitting each profile**, hold total light and photocentre fixed, and resample whole-visit residual signs 5,000 times. These injections are conditional on the adopted profile families and data-derived noise: not a confidence guarantee for every unknown binary. For the representative 30 mas, 49%-light trial, the standard drift-calibrated inner profile measures **0.13** units (central conditional 95% interval **−0.30 to +0.55**) on a scale where the actual nonlinear injection contributes **0.91**. The simpler calibration has small nominal width signals, but the result is not stable to drift calibration, temporal holdouts, or the gate-8-only subset. The wide neighbour also produces low formal false-alarm probabilities for one of the narrower width observables even when using HIP 64443's templates, so a small formal p value is not a diagnostic on its own.
+
+| Injected geometry / source light | Recovery across the 21 tested orbits, both full-window AF fits |
+|---|---|
+| 30 mas, 49%, with drift terms | Core-width grid recovery 100% in the tested sign replays. The more conservative inner profile has minimum recovery 66–67%; 20/21 realizations of geometry predict a larger inner profile signal than observed at a conditional 5% lower-tail threshold, in both AF fits. |
+| 25 mas, 49%, with drift terms | Core-width grid recovery at least 99%; the more conservative inner-profile minimum is 48%. The latter disfavors 17/21 tested geometries. In the single-gate model it disfavors 21/21, but the subset is not independent. |
+| 30 mas, 49%, one width 10% different, or 35% light, reference orbit only | At least 97% grid recovery in the drift-calibrated inner profile, both fits. This is not a test over the whole geometry grid. |
+| 30 mas, 10% light; or 25 mas, 1.7% light, reference orbit only | Drift-calibrated inner-profile power only about 42%, and 9%, respectively. Such cases are not reliably excluded. |
+
+The table gives recovery at the search threshold, not the chance that the hypothesis is true. The lower-tail rows instead ask how often that exact injected pair would give a width statistic as low as the real one under this replay. Low-contrast or differently shaped companions, and orbital geometries outside the templates, need separate tests. Gaia-4 likewise shows no full-strength width imprint at the HIP 64443 template; this is a null check plus synthetic recovery, not a real binary positive control. The proposed real positive control is the [independently resolved 26.964 mas pair 2MASS J05082729−2101444](https://www.aanda.org/articles/aa/pdf/2026/07/aa59905-26.pdf#page=6). Its Gaia window and astrometry requests timed out both on the initial delivery and the separate FITS and VOTable retries. This is not a nondetection or successful positive control.
+
+**Decision:** tighten the case against the near-equal-light ~25–31 mas alternative that survived spectroscopy. Do not convert a width limit to a universal companion-mass bound: if luminous, 13-Jupiter-mass kinematic alternatives required only ~1–2% of the G light in the fixed-primary model, which this test cannot probe consistently, and this work does not independently verify the CORALIE signal at another instrument. HIP 64443 remains the leading astrometric candidate. No outreach.
+
+[Standard profile and complete injection grid](inventory.jsonl#L30) · [Pixel-integrated profile](inventory.jsonl#L25) · [Gate-8 replay](inventory.jsonl#L28) · [Gaia-4 image control](inventory.jsonl#L16) · [Wide-neighbour image comparison](inventory.jsonl#L38).
+
+The analysis used archive retrieval (`query_hip64443_detector.py`) and width fits, held-out tests and synthetic pairs (`check_hip64443_detector_width.py`), using the target options --stress --completeness and, separately, --gate 8.

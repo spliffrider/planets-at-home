@@ -1,0 +1,6 @@
+{"file": "RESULTS.md", "bytes": 5256, "sha256": "19c6cb5ea8303653e1d154b757ce16a74028f94e94175626dcdf426397f3d817"}
+{"file": "apertures.json", "bytes": 35495, "sha256": "6aec8b086177e3fc900b325de2e625937028f36dfd0619c149edb2ad8b38a9ef"}
+{"file": "pointing.json", "bytes": 4828, "sha256": "77b5b71afb0d2fd2e3b7ba3e92f20ddbf327e1620ba7bfcda8b32bc9c035c89b"}
+{"file": "rotation.json", "bytes": 48516, "sha256": "23fb323609cbf0371b609de2295ded33d6941b18157b1b8c85b20631409bc067"}
+{"file": "spots.json", "bytes": 20888, "sha256": "999dc856bbee00204f3948fe12076e3ae55ec6f9f898b633cd72d8d13153b22e"}
+{"file": "spotshape.json", "bytes": 10920, "sha256": "402690488588bca6d8ac75f59fe04497e257fc6254d5719bda6bf8c06ba97bb7"}

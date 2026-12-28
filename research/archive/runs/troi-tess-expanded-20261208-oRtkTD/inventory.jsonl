@@ -1,0 +1,295 @@
+{"file": "00862-neighbours.adql", "bytes": 227, "sha256": "11017cd344f708a083d35433b11202062105e380ad6ba8cf15721b0f3b6ee2d7", "tables": ["gaiadr4.gaia_source"]}
+{"file": "00862-neighbours.csv", "bytes": 5423, "sha256": "54265040672adc027794ee03b8b1dc6694e052bcd11be2b498d09b115411198c"}
+{"file": "00862-neighbours.json", "bytes": 595, "sha256": "a21f5411fef8ffc23dc2ad43729a9824f09893bff892bccc8fd5344732a0798d", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:30.482222+00:00", "http": 200, "rows": 41, "outcome": "rows"}
+{"file": "00862-pixels-24.download", "bytes": 2108414, "sha256": "a66d1569f59fba30f6df86866bcec9c8337801e4be0a6dd6a359c6d9caf23309"}
+{"file": "00862-pixels-24.json", "bytes": 387, "sha256": "9288bc0a0dba12d28a9625fb0db68453049ae3db7a5be1bf04e9f65d3ce472de", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:31.149246+00:00", "http": 200, "outcome": "response"}
+{"file": "00862-pixels-85.download", "bytes": 18150014, "sha256": "6bc4b27d736a283de72b2b9937c20b7e90fe0773d571dddece970714a68ed330"}
+{"file": "00862-pixels-85.json", "bytes": 388, "sha256": "75888d501fcd6808df760ab836758f9a3fea79cc6e4b3bba45cb359e9631366e", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:31.807276+00:00", "http": 200, "outcome": "response"}
+{"file": "00976-neighbours.adql", "bytes": 226, "sha256": "419dfff4db535f2ba3dd383f1c889e53f1f9c0d2f84f1a5b0d6ebe48d3290ed3", "tables": ["gaiadr4.gaia_source"]}
+{"file": "00976-neighbours.csv", "bytes": 1968, "sha256": "98562824c11f40582736485caf453ff3f5d13ba3f206affbb12a2f58a39c4eb7"}
+{"file": "00976-neighbours.json", "bytes": 594, "sha256": "5e62668ac56e6acdda85a62aa054d0f3523447faa4e9b7200a2735bc817e35e8", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:28.581908+00:00", "http": 200, "rows": 15, "outcome": "rows"}
+{"file": "00976-pixels-24.download", "bytes": 2108416, "sha256": "b7e709a872cf36241f25bb189998b1830b5f16b2ca7a857a9a9ca2b1e9645fbf"}
+{"file": "00976-pixels-24.json", "bytes": 386, "sha256": "ead8b7c2c45da0d5349d247279e82606041a28236bdf8036532db12c2d65aed4", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:28.581601+00:00", "http": 200, "outcome": "response"}
+{"file": "00976-pixels-78.download", "bytes": 10918336, "sha256": "747d7a0ac94c8df95b040a646b83e7e362d18bfea6dd72e6bc384966007a46a1"}
+{"file": "00976-pixels-78.json", "bytes": 387, "sha256": "f8db0702693aa1c681145614745f35abb6c557a0b1e4ab751475fdbe9faecfa1", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:28.581746+00:00", "http": 200, "outcome": "response"}
+{"file": "00976-pixels-79.download", "bytes": 19353856, "sha256": "b0ba68a8661e9364718339adf97d46f7b9b2086197ebcf73665a035b375b22fd"}
+{"file": "00976-pixels-79.json", "bytes": 387, "sha256": "c528b95e2095da90c3844e00408b9401415dcf4b5be9a38f1dbda9fc283d3280", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:28.581841+00:00", "http": 200, "outcome": "response"}
+{"file": "00976-pixels-85.download", "bytes": 18150016, "sha256": "b9a74532f57db602e41195da6088604dbad1fdcc1c28f65951b1dc96344f604e"}
+{"file": "00976-pixels-85.json", "bytes": 387, "sha256": "75ef908c6c91de5142198571419b774ccd5eadb07ab1da5e8abeab2c846a053f", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:29.293092+00:00", "http": 200, "outcome": "response"}
+{"file": "01091-neighbours.adql", "bytes": 227, "sha256": "e3ebfda55f63b5eb5ea917f4e761f580ee86d3bfb99212771a097569d55c73d1", "tables": ["gaiadr4.gaia_source"]}
+{"file": "01091-neighbours.csv", "bytes": 2738, "sha256": "4932d164109e30549c792fcf5b77ce14831f4924dc331314bf40f08e1d357750"}
+{"file": "01091-neighbours.json", "bytes": 595, "sha256": "da145ce031e4f3b61c1c9a79861aaefd570f5b24e4f2e2c781547d850aa894db", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:36.883029+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "01091-pixels-40.download", "bytes": 6661696, "sha256": "87bb51391abc826450991802a93e8c03439f229f24a0342db4cd7dbdd9fc8717"}
+{"file": "01091-pixels-40.json", "bytes": 387, "sha256": "ce9a51b98df9c3b67f7612ed097888515f1ad01a5c628524eca376645457b115", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:37.613048+00:00", "http": 200, "outcome": "response"}
+{"file": "01091-pixels-53.download", "bytes": 5886976, "sha256": "7d46bbecc2c80b2797798f8cc25453e3e4630803cb8cb806e079dbf96a0d6fb9"}
+{"file": "01091-pixels-53.json", "bytes": 387, "sha256": "e4eb961cf22a4f89f441afb5d08c4240cea71ab46287fdce3d701bb55064d2a1", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:38.207322+00:00", "http": 200, "outcome": "response"}
+{"file": "01091-pixels-80.download", "bytes": 18852736, "sha256": "9161893ac5bcb3ad74d0cb14245e2aa5be68e62c15b8c60177e3abd501c86b31"}
+{"file": "01091-pixels-80.json", "bytes": 388, "sha256": "3162812855352c752209cdd4924da8d17e56796fd09c6523a4bec3f714243b24", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:38.395422+00:00", "http": 200, "outcome": "response"}
+{"file": "01231-neighbours.adql", "bytes": 225, "sha256": "789db889046768082c868e6f10afd0e116808e2f363d1302e2bde62b109b33f9", "tables": ["gaiadr4.gaia_source"]}
+{"file": "01231-neighbours.csv", "bytes": 13810, "sha256": "f710cd27d127781ddd4a0bab6a364ee36268c22b0da0793a8017f201738bb355"}
+{"file": "01231-neighbours.json", "bytes": 595, "sha256": "dc40b9f5bbfc61084143b210ec9b1724bd088833c1fcc70b3742afa045d82ce5", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:32.976349+00:00", "http": 200, "rows": 103, "outcome": "rows"}
+{"file": "01231-pixels-38.download", "bytes": 6287298, "sha256": "eac2323ec37745036f38ce20571d7483617ece72af8f5f7f31058d17893b2955"}
+{"file": "01231-pixels-38.json", "bytes": 385, "sha256": "1c379928e5dbb835712223e250d8085a5a200213033e796c90c8633edb056cb3", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:33.392136+00:00", "http": 200, "outcome": "response"}
+{"file": "01231-pixels-93.download", "bytes": 18668418, "sha256": "e529d9fc75ba761973223a6b6e11674051b29ec705b316e614cea4df181505c9"}
+{"file": "01231-pixels-93.json", "bytes": 386, "sha256": "ad996dd41f8a540c7e756c33db971b82da05ad65b0e0c5565a692b8ce4daf3e8", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:33.765762+00:00", "http": 200, "outcome": "response"}
+{"file": "01231-pixels-99.download", "bytes": 14590338, "sha256": "c2825367e92e1df04257c88dee96e54348f1a774af6066c84e233108c247ec8a"}
+{"file": "01231-pixels-99.json", "bytes": 386, "sha256": "8b1b250f22dd022d9e7a16b2036d4050c31a0bc986e2f5bc8075455ec5996c19", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:33.864193+00:00", "http": 200, "outcome": "response"}
+{"file": "01236-neighbours.adql", "bytes": 227, "sha256": "3805170c9486f38ca8a784da046f85bede2020af54075a3624c40dcfc5a55310", "tables": ["gaiadr4.gaia_source"]}
+{"file": "01236-neighbours.csv", "bytes": 21454, "sha256": "82a475c92355e34307f82909e90ac15390514ad23125ecd50b2eefcc58423cc8"}
+{"file": "01236-neighbours.json", "bytes": 597, "sha256": "381af64d76e4d81fda3096bd819a0b604944cec1f24967163584c1d9685a4797", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:34.252256+00:00", "http": 200, "rows": 163, "outcome": "rows"}
+{"file": "01236-pixels-39.download", "bytes": 6581058, "sha256": "c102faa84484709339826139ce4b3edce190021aeda94bba7ff26650c3783d70"}
+{"file": "01236-pixels-39.json", "bytes": 387, "sha256": "459d4eebba953b28f21994cc46c4bd660941ed598a918c8ce17f93e12818f8b2", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:35.053582+00:00", "http": 200, "outcome": "response"}
+{"file": "01236-pixels-93.download", "bytes": 18668418, "sha256": "8bfa4eba08e4b99fb78f7faf28979dcaf2b055752c1099a8aaa9f6b78a600b8e"}
+{"file": "01236-pixels-93.json", "bytes": 388, "sha256": "2cdc49f4bdc4195d788328892443ee01bab4359268168f12e1f936b81459dac6", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:36.343030+00:00", "http": 200, "outcome": "response"}
+{"file": "01301-neighbours.adql", "bytes": 227, "sha256": "2c8b786d0ac010f5156210b208fc7ae89232485d7fb58007348c265b8b9dea29", "tables": ["gaiadr4.gaia_source"]}
+{"file": "01301-neighbours.csv", "bytes": 20399, "sha256": "ba728c6ff0846ec3a7e0a5409ac14d3f8c5a4ccd11171a52c5c3e60c7709eb80"}
+{"file": "01301-neighbours.json", "bytes": 597, "sha256": "469fc2702aa818fc41b3b738b9fcc28787257179bf9ddbec5f0f2d700d8841d2", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:38.601760+00:00", "http": 200, "rows": 154, "outcome": "rows"}
+{"file": "01301-pixels-39.download", "bytes": 6581058, "sha256": "6d200bc7585ac9fc5ca7557464b0ac29b725bf1e26f8a3242fee208a54c27a3d"}
+{"file": "01301-pixels-39.json", "bytes": 387, "sha256": "fad04edad45d063cebde3029c382b92d0fdf3d9e575219f10d8038ae7c64d64f", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:39.359151+00:00", "http": 200, "outcome": "response"}
+{"file": "01301-pixels-66.download", "bytes": 20534658, "sha256": "eb29b1bc857156187bd766c06d6fb9175503c1aeae707cdcad1a1dfdef7fccca"}
+{"file": "01301-pixels-66.json", "bytes": 388, "sha256": "bf73cb8cb2dc860293435880df7a188dde206e87fdcbe7db411fdaef7703d10e", "host": "mast.stsci.edu", "utc": "2026-12-08T04:00:41.273530+00:00", "http": 200, "outcome": "response"}
+{"file": "1107980654748582144-gaia-rvs-epochs.csv", "bytes": 20548, "sha256": "d2dabbc4f238c73ce6bf8e93542a272ad52538068e4339c6d5e36bbccc77042d"}
+{"file": "1107980654748582144-gaia-rvs-epochs.json", "bytes": 1276, "sha256": "3a5e5d0925c57a262dfbe59f2c6028076cb427207fe06f5e1d45b8554dcf1fa6"}
+{"file": "1832979105797142016-gaia-rvs-epochs.csv", "bytes": 7673, "sha256": "216046e4eea15f3a663b107634e57edbb76272621280955286ea07e9896403d3"}
+{"file": "1832979105797142016-gaia-rvs-epochs.json", "bytes": 2099, "sha256": "a7585e4d0aa9f665180a537f8a64f399cd1904a99a08417e1ff8de24eac6eb32"}
+{"file": "2008099972007162368-gaia-rvs-epochs.csv", "bytes": 5226, "sha256": "eb61ce41256f08cc50dfc3e9cd8571841c5c512c594b11c6cb8fdb4567c16cd9"}
+{"file": "2008099972007162368-gaia-rvs-epochs.json", "bytes": 1678, "sha256": "4f0ba147e2822c9540a69a345bb102b364b4a841177b98c3075a3f5694b3ba27"}
+{"file": "2232761567990029312-gaia-rvs-epochs.csv", "bytes": 6676, "sha256": "250a64e21b9a0be735e08ddb485f92cf6e9bf4521e6d0be49826b566a7b9e7e5"}
+{"file": "2232761567990029312-gaia-rvs-epochs.json", "bytes": 1709, "sha256": "c29a9f0f860cb91f08e8fcd325d459d319ae169bd5d63c0ead517cf7767e3364"}
+{"file": "2232761567990029312-phot-g-minimal.csv", "bytes": 7450, "sha256": "c84a41fbbe5f3324495aefb1e495b187736873e22d8ccdbc3f990b71b2efe29f"}
+{"file": "2925716127016976000-gaia-rvs-epochs.csv", "bytes": 12084, "sha256": "cc39bafc582a40f42e3f29205f2c231358ab4302123a1e81beedba647dd3a0a2"}
+{"file": "2925716127016976000-gaia-rvs-epochs.json", "bytes": 2527, "sha256": "5e0a3d5c046583e37ac7cc9c626b6e9ae5d814f673198c71ca620610198e4b3b"}
+{"file": "2930070089987088384-gaia-rvs-epochs.csv", "bytes": 11491, "sha256": "6e8062f7f42be85d2ced405452b6676afd89d87bd7ca117a42fc0780431877ef"}
+{"file": "2930070089987088384-gaia-rvs-epochs.json", "bytes": 1690, "sha256": "9dd05acdc0c7a6e0f051e5bc5c2eebefbee4056fdb95aaa96a2f45f81457bf17"}
+{"file": "3382743287742450176-gaia-rvs-epochs.csv", "bytes": 4452, "sha256": "32f8237c6fa1a1169f120b72ce57705978043e8104eba29e6f2a62b59346dfb0"}
+{"file": "3382743287742450176-gaia-rvs-epochs.json", "bytes": 1709, "sha256": "9745d7e223ef8851a57978be9192b0760880c9db5f1950c8a529b9abc9910057"}
+{"file": "4322678498023745792-gaia-rvs-epochs.csv", "bytes": 5756, "sha256": "06b255d7b71b4e7cfe729f7a6ef61bfd8be2f9fe67765d5cb8b67267da615f4b"}
+{"file": "4322678498023745792-gaia-rvs-epochs.json", "bytes": 1690, "sha256": "ff4cd97681e461ac1ec593f4fd219a81d329ed3495956ebd81bc0a111e60654a"}
+{"file": "4575807996243052032-gaia-rvs-epochs.csv", "bytes": 10553, "sha256": "2927e7d86a07ef9898ea8216748913b975029ceb097867ce34bc1e1530795740"}
+{"file": "4575807996243052032-gaia-rvs-epochs.json", "bytes": 2090, "sha256": "b11d5c85b23b77ce0312ac55881673a0caa29f7451582173ec7e59016258aa98"}
+{"file": "4575807996243052032-phot-g-minimal.csv", "bytes": 11837, "sha256": "de9ffd9604c282afbae971c70f70a10f76f9ecab1f41c1e934bea3df05ca22ae"}
+{"file": "510700959018196352-gaia-rvs-epochs.csv", "bytes": 8324, "sha256": "9e2bfdf0f2443c363aaa4dad5905c48d18766f146a2c1a2c0cf7f8d546584d90"}
+{"file": "510700959018196352-gaia-rvs-epochs.json", "bytes": 1689, "sha256": "afe8f44082bde0e905c1cba7db457b0a4903ce9353b3e6df22ca1e193a710e43"}
+{"file": "5192053271122803328-gaia-rvs-epochs.csv", "bytes": 5068, "sha256": "267898c42a8fe634a2e01a276f25ad2bf10a5e1772b1e4ea97befe46073bb618"}
+{"file": "5192053271122803328-gaia-rvs-epochs.json", "bytes": 1683, "sha256": "4a8c5a46e2a09ddaaea02775883e078e6f1c1da5ddaffe33fe9a647f97d01c66"}
+{"file": "5618946769512988800-gaia-rvs-epochs.csv", "bytes": 9008, "sha256": "a636cdd94472d55c20b036b7565594ffd9f17d164ee7d563f36d9afd3ac44b70"}
+{"file": "5618946769512988800-gaia-rvs-epochs.json", "bytes": 1715, "sha256": "6c1247a1d6d79f2d011e6cd0729e4ad98a3e636d0d645f50d5f27e36ddc28498"}
+{"file": "5719084103816265216-gaia-rvs-epochs.csv", "bytes": 6373, "sha256": "3471d442709e1472736ebb349fea642122fa3e16d301a4c28ee975f8ad3c87a0"}
+{"file": "5719084103816265216-gaia-rvs-epochs.json", "bytes": 1303, "sha256": "6af55b55cfb9b3af94a6a3c71b9885913feae40e36731460630c1288874dee2d"}
+{"file": "5823583235126384640-gaia-rvs-epochs.csv", "bytes": 8136, "sha256": "b740354f92b562b52ff1a32e8077a6c4c3ed8b9170fe7e06b6d0001e45b72a16"}
+{"file": "5823583235126384640-gaia-rvs-epochs.json", "bytes": 1281, "sha256": "963628b81009a1660ffe052974aebf49aa0ddd1e3a71def8fb976e4cc998b020"}
+{"file": "5823583235126384640-phot-g-minimal.csv", "bytes": 10984, "sha256": "0ad4f29bf420d40c09495109eb5841d66b1d8341e93dc3521fc7f91b2658d1b0"}
+{"file": "5832777450116260736-gaia-rvs-epochs.csv", "bytes": 5212, "sha256": "327ad16a4a677e2b5bbed2b57e22f864e1bd2ab0f1c5ccc54acacdffb4d11b4e"}
+{"file": "5832777450116260736-gaia-rvs-epochs.json", "bytes": 1283, "sha256": "8f404fb2772c77142ea767224e832c40006593d66eb8b7d0db7aad6134bca0f6"}
+{"file": "5832777450116260736-phot-g-minimal.csv", "bytes": 7594, "sha256": "2cd22bf2dc54fc5e57b00d0bb186b7663c862840b04742e130148ea15f052e13"}
+{"file": "6724011686944625408-gaia-rvs-epochs.csv", "bytes": 3360, "sha256": "e682130db66d731783de6cab266fa09b6dc34d81ddff416999a93a65ed43164a"}
+{"file": "6724011686944625408-gaia-rvs-epochs.json", "bytes": 1274, "sha256": "2475094887e340a3c2f6104f796eea63dfad7eb807407a70b2b2dd5bd08de757"}
+{"file": "6743103916061378560-gaia-rvs-epochs.csv", "bytes": 5492, "sha256": "6f4682d8b0ff41ef97891e229adc977a97cf304d7a9aaf74bc427d7cf97beb67"}
+{"file": "6743103916061378560-gaia-rvs-epochs.json", "bytes": 1706, "sha256": "9a71f7cde7762ff33432ce6c4969a3226e2fe509068a7c286c5250b8134bc7c4"}
+{"file": "Gaia-TROI-00002-tglc-s0020.fits", "bytes": 51840, "sha256": "6edc22dea3052012b2fb66db0d209070db683b4ace10e834c1b8505728b86960"}
+{"file": "Gaia-TROI-00002-tglc-s0047.fits", "bytes": 146880, "sha256": "e0535e0b43e95447ab777322f30ec17ccbdaf994cbb3062dd753e83260be3dd8"}
+{"file": "Gaia-TROI-00015-tglc-s0038.fits", "bytes": 144000, "sha256": "5fa7c85833c2f4b37015054f6aff41a99633538f6030a8ba532d6cec83120e9e"}
+{"file": "Gaia-TROI-00023-tglc-s0012.fits", "bytes": 57600, "sha256": "4f7676d3af7eb0717a9b340aed7006cde2805fd6e229ffe2d74289242bf0adc7"}
+{"file": "Gaia-TROI-00023-tglc-s0039.fits", "bytes": 149760, "sha256": "4d2187a7f4e09694affbb477cfd6fa857565fdc32f2ccb8738fef9c34f091b3d"}
+{"file": "Gaia-TROI-00030-tglc-s0033.fits", "bytes": 135360, "sha256": "0fcf793e896921f67143008e988d9d23215d2fb5868a742aab19debf3be10b51"}
+{"file": "Gaia-TROI-00030-tglc-s0034.fits", "bytes": 135360, "sha256": "79cf6f6eadb3092f1b35ca08614bb5594f6d0ec468829f2a2209a7f27c2f4198"}
+{"file": "Gaia-TROI-00834-tglc-s0018.fits", "bytes": 48960, "sha256": "29019cee5986495969311fc412124a15710040afc72a02e4001248a9c6a1d684"}
+{"file": "Gaia-TROI-00838-tglc-s0018.fits", "bytes": 48960, "sha256": "954da0360a44bea511bb33a7925b55c35f7e8d479288b7ba6218dfcc2c95f0f0"}
+{"file": "Gaia-TROI-00839-tglc-s0019.fits", "bytes": 51840, "sha256": "d062e51901bdf6cae0370b02d3e6d5ad767ea1c3b90b305c14645146c38a90d3"}
+{"file": "Gaia-TROI-00845-tglc-s0018.fits", "bytes": 48960, "sha256": "b312226af83dd0a1004077a72b6734a3e3bcc963c7864738e682871e962d23d6"}
+{"file": "Gaia-TROI-00862-tglc-s0018.fits", "bytes": 48960, "sha256": "4e80822104a1fe8097be57fb5818cbb8f84094717e5fec69c519c7c197f9503f"}
+{"file": "Gaia-TROI-00862-tglc-s0024.fits", "bytes": 54720, "sha256": "0db90059f38ee97a0c57e39e27aed8815c6089c5b8d8e804d2e24edded67b43a"}
+{"file": "Gaia-TROI-00862-tglc-s0025.fits", "bytes": 51840, "sha256": "46437c657424b6d999d1d2520f252357853dd2a83b6d87b2916b843b91f45c7f"}
+{"file": "Gaia-TROI-00867-tglc-s0018.fits", "bytes": 48960, "sha256": "31a99286d98835b159e057d767143825c6615c7fda0551ea3f5f31b9d1abfd2b"}
+{"file": "Gaia-TROI-00867-tglc-s0019.fits", "bytes": 51840, "sha256": "0f1388afa82dbb94f32b8fc829908e01205f82315e6580dbb49044e685cefd84"}
+{"file": "Gaia-TROI-00867-tglc-s0024.fits", "bytes": 54720, "sha256": "53b3c9891dc8dce3207575c2a93a1d27ee6edcae93e9bdc24c32002255a6c083"}
+{"file": "Gaia-TROI-00867-tglc-s0052.fits", "bytes": 129600, "sha256": "4d005acb669512a635f601ee4bcc3db44f609cc2c9f092aaee9e147239745515"}
+{"file": "Gaia-TROI-00869-tglc-s0045.fits", "bytes": 135360, "sha256": "7ae20bb3ccbcd505669dab1b992ced5b1d148396d772401f677dcdccb5007d86"}
+{"file": "Gaia-TROI-00875-tglc-s0021.fits", "bytes": 54720, "sha256": "e44b3e9dd7b8fd8e20a6dc2ff19fb3fda016c4303670b69c34c284d164b6ff1d"}
+{"file": "Gaia-TROI-00875-tglc-s0048.fits", "bytes": 146880, "sha256": "4e8dfe2e33f338d8d1ebdc909aa5257eab76bcb0fa31457a3271780295e4238d"}
+{"file": "Gaia-TROI-00882-tglc-s0021.fits", "bytes": 54720, "sha256": "fa2c3f96a07d47c9294a24f5f937a6135ce8fd5c7ed94cc1f26f410bb677198f"}
+{"file": "Gaia-TROI-00882-tglc-s0047.fits", "bytes": 146880, "sha256": "c32c5739ba4f3d19a4ba181fde200676b9b6e20e7b92c596eb85b9453776c88f"}
+{"file": "Gaia-TROI-00886-tglc-s0050.fits", "bytes": 141120, "sha256": "e72e529043c765bc72ccc99238fa2ad61eb4691415d164adeb6e35e18a7d02d5"}
+{"file": "Gaia-TROI-00889-tglc-s0023.fits", "bytes": 54720, "sha256": "b2b7818454a8b266da9ffc6f23eda0550b6994ade1c78db772551f81f8ac4fad"}
+{"file": "Gaia-TROI-00889-tglc-s0024.fits", "bytes": 54720, "sha256": "88c0af3f4e9ae255c68c990f3c37ca034f2ad4a25b9b3d365d0d857cd8fe02bd"}
+{"file": "Gaia-TROI-00890-tglc-s0025.fits", "bytes": 51840, "sha256": "d48a8dc462df4a55da7b73df1d4ce8f7e93bc94350b4ddc70a7462f5abbee84c"}
+{"file": "Gaia-TROI-00890-tglc-s0052.fits", "bytes": 129600, "sha256": "9ad7affc0d80782116701cc8721c3ed84abf3379305353dc0ac58eb67a00f8dd"}
+{"file": "Gaia-TROI-00891-tglc-s0024.fits", "bytes": 54720, "sha256": "c13c277130814c7347fcb86acc2f9ad69ca3c88e3f0a4e3e3b7af576dea03aa1"}
+{"file": "Gaia-TROI-00891-tglc-s0025.fits", "bytes": 51840, "sha256": "7bf5d01ee862d9ede43259f7f304adde85d454260185d16987bc6b518ad70dad"}
+{"file": "Gaia-TROI-00891-tglc-s0051.fits", "bytes": 132480, "sha256": "3d9565dcb4d198b4dcc2ac85b4027fde51e9873095240a1aed69e529cf2c3ab8"}
+{"file": "Gaia-TROI-00891-tglc-s0052.fits", "bytes": 129600, "sha256": "653778b40c7fbee37a7f8b9eee26c314f6b197928d7d076214b1a0b5e095ee0a"}
+{"file": "Gaia-TROI-00904-tglc-s0014.fits", "bytes": 54720, "sha256": "c5e656227e9eaf66cc71a4f419af393b4ac5bd23a5cc28cf33e4e4683d095d7c"}
+{"file": "Gaia-TROI-00904-tglc-s0041.fits", "bytes": 141120, "sha256": "e689afda5a214fadb76482e4ddf14e54d57e8475e0f1870b6afc69a64b565e58"}
+{"file": "Gaia-TROI-00905-tglc-s0014.fits", "bytes": 54720, "sha256": "43ac28560edbba73254805eb2e424c36a33f1b2aa2688bcedcc9ed2543a8d1dd"}
+{"file": "Gaia-TROI-00905-tglc-s0041.fits", "bytes": 141120, "sha256": "0cd4be8317a865ddf9f97b34aa2fef00f2407cec9e5f1c48feed17495ea5132f"}
+{"file": "Gaia-TROI-00906-tglc-s0014.fits", "bytes": 54720, "sha256": "fa22d5af5a8ea040fcbbe63ad510af968e79818730d9c8abab009f5f21d5d9d9"}
+{"file": "Gaia-TROI-00906-tglc-s0041.fits", "bytes": 141120, "sha256": "44e9b7ccc30cd207876b636268423f35f4dad9a350229c7015446369017567cb"}
+{"file": "Gaia-TROI-00943-tglc-s0016.fits", "bytes": 51840, "sha256": "d9684b2517bb0d0f177df0cb67273e4919e0ef9ce75803d9054d1ae51aa5692f"}
+{"file": "Gaia-TROI-00943-tglc-s0017.fits", "bytes": 51840, "sha256": "b67af2bfdca14123f55e0100c3bbe3c8046dd01cd78b0d7d58938b19d7a3104a"}
+{"file": "Gaia-TROI-00943-tglc-s0024.fits", "bytes": 54720, "sha256": "8a7a08cf997bd73cf664aa481834a0f8eed0c1d6ae588051a66d0c991bc0abfe"}
+{"file": "Gaia-TROI-00951-tglc-s0014.fits", "bytes": 54720, "sha256": "4b0761e88e0e66affe6537203241d3745a213413fe5004332d4b56eb54ae6ee8"}
+{"file": "Gaia-TROI-00963-tglc-s0014.fits", "bytes": 54720, "sha256": "2db0f7843d94ec7cb1ab62230ee1c402966672e6a461693480c1f7fecd0f3b11"}
+{"file": "Gaia-TROI-00963-tglc-s0026.fits", "bytes": 51840, "sha256": "679dddb8c691965abfc43feedce4a283af9e4ae892dbddce40f49ad0cb43572c"}
+{"file": "Gaia-TROI-00963-tglc-s0041.fits", "bytes": 141120, "sha256": "d4b7f312eee008e9dc923b3538a6ad1140dd6167a34edfddcb5bb39195d7d5b3"}
+{"file": "Gaia-TROI-00975-tglc-s0016.fits", "bytes": 51840, "sha256": "fbcad1f0245cb56713dbbcaccfc37c2af85d0a81bf0e9f458e983751c7ba2317"}
+{"file": "Gaia-TROI-00975-tglc-s0018.fits", "bytes": 48960, "sha256": "7766dab4f0ae00aac4f8a11e3efa1a825b03fd9315ca9b9301fc40a16498f93f"}
+{"file": "Gaia-TROI-00975-tglc-s0024.fits", "bytes": 54720, "sha256": "d299ddbb87f2720e99a781fa0f25a08bd9e01315001fc6d6fc75bb3a5d98903e"}
+{"file": "Gaia-TROI-00976-tglc-s0017.fits", "bytes": 51840, "sha256": "fc080944b81d9fe546e79c418cb018a644d3e2be895b63996224f76fdaae4373"}
+{"file": "Gaia-TROI-00976-tglc-s0019.fits", "bytes": 51840, "sha256": "3c56cbe1fa8c74727e49b1df58b74cad50204bf9e12afe45e3e5c6cff548f18e"}
+{"file": "Gaia-TROI-00976-tglc-s0024.fits", "bytes": 54720, "sha256": "e3d9a3f5228c7a96cc86b650d7661a719e52f0b135ec1bbc0aad3d3b79ccf104"}
+{"file": "Gaia-TROI-00976-tglc-s0025.fits", "bytes": 51840, "sha256": "b21a2a6efd93a2fbf7a5960c8d13db725f30810e7bafdeaac0602a7ca21bf9f3"}
+{"file": "Gaia-TROI-00977-tglc-s0015.fits", "bytes": 51840, "sha256": "dbd3fed56e76fd540560fcd69177bcd1a2e21945610d39e9eb11b7e35fafad0d"}
+{"file": "Gaia-TROI-00977-tglc-s0016.fits", "bytes": 51840, "sha256": "bc45f186f721e4c8d8e726bbafdddd5569dce9e52604963b5c22fa7d134207ad"}
+{"file": "Gaia-TROI-00977-tglc-s0018.fits", "bytes": 48960, "sha256": "0cb1e8f4549671aa223b6ee680e4dd85c473bb3a40cc02295a33337d716ba6df"}
+{"file": "Gaia-TROI-00977-tglc-s0048.fits", "bytes": 146880, "sha256": "2406917927b3feb591feb305a9114bae5450b148cf06d9050b454b9b6fb3dfd9"}
+{"file": "Gaia-TROI-00980-tglc-s0014.fits", "bytes": 54720, "sha256": "53be20056ef916e5f47c3a686262f387c671249933d4690b8cd6d8ee51e1e4b0"}
+{"file": "Gaia-TROI-00980-tglc-s0017.fits", "bytes": 51840, "sha256": "30bd0b1268b6f2bb5f87b59c70c6bb1bdf0f5fe9953e30d4a94397ef8c70b28f"}
+{"file": "Gaia-TROI-00980-tglc-s0019.fits", "bytes": 51840, "sha256": "2ebddd645eaf66feb2eccc1fc2831aed921a5c94c16917bf4efb6e750eb63d20"}
+{"file": "Gaia-TROI-00980-tglc-s0026.fits", "bytes": 51840, "sha256": "5060186c65c5d6fc8ac8ff5628c24c64d2dda4ee2a2bc9d8915d1a2a7936534f"}
+{"file": "Gaia-TROI-00980-tglc-s0053.fits", "bytes": 135360, "sha256": "442a22e8e9b797b9a5bf104b2a524f29e0f211f77138f8139f9bc352761d0d13"}
+{"file": "Gaia-TROI-00981-tglc-s0014.fits", "bytes": 54720, "sha256": "0f302d766ef851ddc9c4c633ca1862cb11e192f6fc3630a5b2f123351738eeaf"}
+{"file": "Gaia-TROI-00981-tglc-s0018.fits", "bytes": 48960, "sha256": "ea690fb6a79a36dc9d1a5952d7398e39e1f3edaa0f2db92a41ead5c0db537e68"}
+{"file": "Gaia-TROI-00981-tglc-s0020.fits", "bytes": 51840, "sha256": "bb266684aaa143a17709bff49f918bffd9d73a126453d05b67184d308793ed33"}
+{"file": "Gaia-TROI-00981-tglc-s0040.fits", "bytes": 152640, "sha256": "ddbc1b1d51515acdca7b512b2d3b69fce42055907433b8343bde678cb52f1dd6"}
+{"file": "Gaia-TROI-00981-tglc-s0053.fits", "bytes": 135360, "sha256": "974c80653504bd69b79419614db56b25efae7dd7016a660ae720b846790b3104"}
+{"file": "Gaia-TROI-01001-tglc-s0006.fits", "bytes": 46080, "sha256": "b843c93fb06cf31806f02a43cdd19cf50814060f8a5437a19fbd15e33a3d0a63"}
+{"file": "Gaia-TROI-01001-tglc-s0007.fits", "bytes": 48960, "sha256": "f7e4049c443ec68b06c754505351aea7aec8e43573cd3ade8a639354762ff9cd"}
+{"file": "Gaia-TROI-01001-tglc-s0033.fits", "bytes": 135360, "sha256": "669c3eed5e6bce896c6fe82bfbccc2186ef7a7860fbae478d86760e711e8e08b"}
+{"file": "Gaia-TROI-01003-tglc-s0007.fits", "bytes": 48960, "sha256": "ce94d077dba256324e74bf37a7bb503faba79b1fd5ae00e2f2da748f7faa7e6a"}
+{"file": "Gaia-TROI-01003-tglc-s0033.fits", "bytes": 135360, "sha256": "a4d1dcab85aecc85d77282e8fc4a29f9e138f8232c2e1476b49c182a9c907ca7"}
+{"file": "Gaia-TROI-01003-tglc-s0034.fits", "bytes": 135360, "sha256": "54e538b690763cfba3be45d593d5770b8dd5cfc1d93a71d6700f6fa2f71e06a4"}
+{"file": "Gaia-TROI-01010-tglc-s0006.fits", "bytes": 46080, "sha256": "19d43a26aa177c2439168c6382c4fee51a69bd1ad5615f054cd5370460e21d44"}
+{"file": "Gaia-TROI-01010-tglc-s0033.fits", "bytes": 135360, "sha256": "0f4a879e6f0fa2c836a92372f1f6e99bf24b740ba21868cb4a6d865438eca933"}
+{"file": "Gaia-TROI-01018-tglc-s0007.fits", "bytes": 48960, "sha256": "bfc8a24dc98aa92621e1360d027cd99d7166bea02ab509dbe52c1f413d0702c9"}
+{"file": "Gaia-TROI-01018-tglc-s0033.fits", "bytes": 135360, "sha256": "87b80cf270f7d5d10de61fb25636bb2f65457251257611532277e4427402dea5"}
+{"file": "Gaia-TROI-01020-tglc-s0007.fits", "bytes": 48960, "sha256": "3774aec2b1739389d275c2738344897f3ca8bfde3e712767692ba4940ad11d03"}
+{"file": "Gaia-TROI-01020-tglc-s0034.fits", "bytes": 135360, "sha256": "b7ab58780f58af6196bc918131a3013f47708d705774679a6e49ab264691f4aa"}
+{"file": "Gaia-TROI-01031-tglc-s0006.fits", "bytes": 46080, "sha256": "f3816c3d08b8fe01ba618d203542c1d3383972372df2976fbaf4701bd3397ca2"}
+{"file": "Gaia-TROI-01031-tglc-s0033.fits", "bytes": 135360, "sha256": "2d2d7331d65939ee216a912dfc937c623796c5f8d80fc3374996cc3ab57a0c98"}
+{"file": "Gaia-TROI-01033-tglc-s0043.fits", "bytes": 132480, "sha256": "62c5648aaa22342e5aa69180675509de15136bc62d69e6d2a5ed61f286489609"}
+{"file": "Gaia-TROI-01033-tglc-s0044.fits", "bytes": 126720, "sha256": "fabfc3c8b63164280b8887289ccd4750adfda6acf5523f4aea0ce819adeb1d9a"}
+{"file": "Gaia-TROI-01033-tglc-s0045.fits", "bytes": 135360, "sha256": "accd5bad4de07b8b5ce94219196d263041149749f26c78b08349a25a2f90f78b"}
+{"file": "Gaia-TROI-01039-tglc-s0010.fits", "bytes": 54720, "sha256": "e31f9b29ae76cff2f2bd4e352e79615e02feee02c96b5d995ec59689889467e0"}
+{"file": "Gaia-TROI-01039-tglc-s0036.fits", "bytes": 135360, "sha256": "a44bebbfc820f54114a4259880092ee58b56197a42797d6924e0a228db2cff90"}
+{"file": "Gaia-TROI-01042-tglc-s0046.fits", "bytes": 144000, "sha256": "35468feae098de012640b12375708672c6df2a75750c06227473ea587c08478e"}
+{"file": "Gaia-TROI-01072-tglc-s0014.fits", "bytes": 54720, "sha256": "acd601c3e14d44fa77e2610cb35d3d06b524f2d762bcf8a9a40585deeab91297"}
+{"file": "Gaia-TROI-01072-tglc-s0040.fits", "bytes": 152640, "sha256": "9c418f17ff3c76826b48cfa4d293f9e7ebcdee18982cea67f3daea50caeb9703"}
+{"file": "Gaia-TROI-01081-tglc-s0026.fits", "bytes": 51840, "sha256": "c81f945c1518d757620cba0cde53f7b0af285a195643804d872cd463fb76d078"}
+{"file": "Gaia-TROI-01081-tglc-s0040.fits", "bytes": 152640, "sha256": "9ec40376b6da8dfffcb5ea9c49cc7663d8bc5b8f80e81bbf10dd115f3980ade7"}
+{"file": "Gaia-TROI-01081-tglc-s0053.fits", "bytes": 135360, "sha256": "7391c193d7ae4b256e6814441a115124e37584273e8fdd4954fb67fb7bd343ad"}
+{"file": "Gaia-TROI-01090-tglc-s0025.fits", "bytes": 51840, "sha256": "21029c723739ac7769b9f775eb51708ec0d12a1366a8e11dbbd1471ff2666609"}
+{"file": "Gaia-TROI-01090-tglc-s0026.fits", "bytes": 51840, "sha256": "c7c764d6d5b30a97fef3424177c42eb2fc9f29921b2b674a9d13f0be9645131e"}
+{"file": "Gaia-TROI-01090-tglc-s0052.fits", "bytes": 129600, "sha256": "3c11a9989fe306f527b84bd14c67fbb70276801a98accd65a2ba236548825736"}
+{"file": "Gaia-TROI-01091-tglc-s0040.fits", "bytes": 152640, "sha256": "c82ecd8a4da479e8693b77306f7708570fce1b593c2a9862a0276dc97aa6866a"}
+{"file": "Gaia-TROI-01091-tglc-s0053.fits", "bytes": 135360, "sha256": "7d91ae806bcad26223de2eb897a500e72e78c45e8c2050dfe1aeb33cf45cc41e"}
+{"file": "Gaia-TROI-01093-tglc-s0026.fits", "bytes": 51840, "sha256": "5acc717b6182933cd0e9951f1a209468d14dd725f52596aaec56d9097329ebea"}
+{"file": "Gaia-TROI-01103-tglc-s0001.fits", "bytes": 57600, "sha256": "2a2dc0050db201cbe8e20f83817ee8e382878afa8911d6ea81071d3ff148a6e1"}
+{"file": "Gaia-TROI-01103-tglc-s0002.fits", "bytes": 54720, "sha256": "ec39966911406968a38426bce33f0f782bc97d41237af7d7802ddab02fb5210f"}
+{"file": "Gaia-TROI-01103-tglc-s0027.fits", "bytes": 129600, "sha256": "440e941bf7bcc5a40252e30d72f113e264c11f164a62e3337974d735032e8405"}
+{"file": "Gaia-TROI-01103-tglc-s0029.fits", "bytes": 141120, "sha256": "37834e2a404cd3c87dd1c66d86d4349e353919f9a8b91bc8c9bd80b4ad18656c"}
+{"file": "Gaia-TROI-01105-tglc-s0002.fits", "bytes": 54720, "sha256": "4ca322547573d309627ff29ec154930eba78f7528a11c488077eaf84388a5cec"}
+{"file": "Gaia-TROI-01105-tglc-s0003.fits", "bytes": 57600, "sha256": "47d40864d4ceb47c4ba8ae96d812277e441d45f8614742aad42716a6b3f51736"}
+{"file": "Gaia-TROI-01105-tglc-s0029.fits", "bytes": 141120, "sha256": "8b03fe4ffe52c322d3847fe7ba452d07a4610ea961ca3b0c11cd141367fe9484"}
+{"file": "Gaia-TROI-01105-tglc-s0030.fits", "bytes": 146880, "sha256": "3da6c3756ca158ba38e93186b05a7c54c3f6ea5672e6951ee7e6c98ed5f241d2"}
+{"file": "Gaia-TROI-01105-tglc-s0031.fits", "bytes": 135360, "sha256": "94d8f27f67e72424bddb67fb4fcd92c127b1c671d2b25af929c02df4f94a8ba0"}
+{"file": "Gaia-TROI-01110-tglc-s0005.fits", "bytes": 51840, "sha256": "bcf8f075ee2630477c531a39f3616c7cdc57b711d32d18116c7dcf8c63541a92"}
+{"file": "Gaia-TROI-01110-tglc-s0006.fits", "bytes": 46080, "sha256": "7b734a9a6d566438bbfeb6353c30528dc35dad9f2c1e4438ebbfdc2953853446"}
+{"file": "Gaia-TROI-01110-tglc-s0032.fits", "bytes": 138240, "sha256": "5ccd8ef2477e18985c09cfe0114fd4ca41a82a25e82734ed40502c0a6bdd45eb"}
+{"file": "Gaia-TROI-01110-tglc-s0033.fits", "bytes": 135360, "sha256": "9d76344e2dbd4d6487d65372064c401e5fd16b3d21b9a2984ea26cdfc8a528ef"}
+{"file": "Gaia-TROI-01116-tglc-s0011.fits", "bytes": 54720, "sha256": "5e59e4371e6fd3a879f3d360a415a00489b3fe294004b6de415ec96b0c0485d9"}
+{"file": "Gaia-TROI-01116-tglc-s0013.fits", "bytes": 57600, "sha256": "6250cf229bf4e35b156debc61d1c041ed54829b456f0f468c664725968a571dc"}
+{"file": "Gaia-TROI-01116-tglc-s0038.fits", "bytes": 144000, "sha256": "cd2c11379b0c75170df673e881f533c0bb7ea9085721bf2f063da0bbf5eecff3"}
+{"file": "Gaia-TROI-01120-tglc-s0011.fits", "bytes": 54720, "sha256": "46f25915abf1118aaf0d368978bd592b7219e5ab79d89d6de1745805e0186144"}
+{"file": "Gaia-TROI-01120-tglc-s0037.fits", "bytes": 135360, "sha256": "e66c7c7ee596312de074776b2bad95f063bbabc90b8185a7cd567243206adbfa"}
+{"file": "Gaia-TROI-01129-tglc-s0009.fits", "bytes": 51840, "sha256": "543225d4c1dfcb52becf30bfb866c2234a66d95180c169ccf48d79337f9eb689"}
+{"file": "Gaia-TROI-01129-tglc-s0010.fits", "bytes": 54720, "sha256": "edc00e4ca294491283efddfc43d817b54490c177d7437fc2c9719b28c9113154"}
+{"file": "Gaia-TROI-01129-tglc-s0035.fits", "bytes": 129600, "sha256": "b97934004a42d797af12a48d719b702ace7f58096adbc65b34753557c909f038"}
+{"file": "Gaia-TROI-01129-tglc-s0036.fits", "bytes": 135360, "sha256": "ae98abf70b7bda40ab3d52a39d4232493d7559a33060a4dc99d31e87cedf806a"}
+{"file": "Gaia-TROI-01131-tglc-s0008.fits", "bytes": 46080, "sha256": "708259cae4e92dc1a6e63d5771185ef72ddf21e76a39c8773e461a7b3b113f67"}
+{"file": "Gaia-TROI-01131-tglc-s0009.fits", "bytes": 51840, "sha256": "35f8f726c28c10c3d112676555dfab473fd542539bc70d18bc38a52b8baa56aa"}
+{"file": "Gaia-TROI-01131-tglc-s0035.fits", "bytes": 129600, "sha256": "89443fdc172ce304d3bc56049f253d4f0e23e315340bb815df3cc6eb88e8fa25"}
+{"file": "Gaia-TROI-01137-tglc-s0009.fits", "bytes": 51840, "sha256": "58266a3c26abcdef85f3bc3aba1a844722fde1a901c22b7385143f3cae6b8ea2"}
+{"file": "Gaia-TROI-01137-tglc-s0010.fits", "bytes": 54720, "sha256": "edcdc3410fc5017b0f48dfa95645a16ef9eca08e7182726409a74ff46f706078"}
+{"file": "Gaia-TROI-01137-tglc-s0036.fits", "bytes": 135360, "sha256": "3f9c141c30ff3dd955361c459e14de7dcb5de10f7179fd0b2ddc44da8fac445c"}
+{"file": "Gaia-TROI-01137-tglc-s0037.fits", "bytes": 135360, "sha256": "769c2ef35645e85c62bfa390e301681c7abd306ffb93d93f8bc6bf6d2bb93349"}
+{"file": "Gaia-TROI-01190-tglc-s0007.fits", "bytes": 48960, "sha256": "486fa7e0f5c7a620e4b2dd783bffa9085c39ee579aaa0c636223658ca1a316cc"}
+{"file": "Gaia-TROI-01190-tglc-s0034.fits", "bytes": 135360, "sha256": "c4727d6db76ec9e3ba6440297575bb093f99855c00869cc7b8ea9be3a6abe42d"}
+{"file": "Gaia-TROI-01194-tglc-s0008.fits", "bytes": 46080, "sha256": "4a070ea7e50b5157e8d4fb876efee25d88d02e09e62f9bf1a143d769a75228e4"}
+{"file": "Gaia-TROI-01194-tglc-s0009.fits", "bytes": 51840, "sha256": "699e8c1dc68d3a537791a44bb6bfa581a6b03a977b63be80f0670bc2f797167c"}
+{"file": "Gaia-TROI-01199-tglc-s0008.fits", "bytes": 46080, "sha256": "094c760675be93f9b41f63ae5f2a2147b30e7d4456bd52243c269b2e07054e50"}
+{"file": "Gaia-TROI-01199-tglc-s0035.fits", "bytes": 129600, "sha256": "1cfd2d35b7d6a7dcaec661405328aac7d1f4cb2d4baedd9cdbcb3bfb69dd9918"}
+{"file": "Gaia-TROI-01211-tglc-s0007.fits", "bytes": 48960, "sha256": "f8d882272052bc8f1c2f730f80c1bbfc68790087a83f83f14ab8e2e2789be12c"}
+{"file": "Gaia-TROI-01211-tglc-s0034.fits", "bytes": 135360, "sha256": "8291deedee721deb24ce70c9473bf1bf603d70c34c1e3064a4b9b484389f58dc"}
+{"file": "Gaia-TROI-01213-tglc-s0007.fits", "bytes": 48960, "sha256": "8885be6f60ee0a0bc43be7341930a90c6b47c88a13a19e667df55980c860859f"}
+{"file": "Gaia-TROI-01213-tglc-s0034.fits", "bytes": 135360, "sha256": "e97f1e2421ae3a4bc8e91934d9b7d2e440eba6ac7b0400458abf475a14fd39a7"}
+{"file": "Gaia-TROI-01216-tglc-s0008.fits", "bytes": 46080, "sha256": "349646e2d6f42a7a1ff55c7c59ab3e38eab2654f284ab388153fb2d32628bcda"}
+{"file": "Gaia-TROI-01216-tglc-s0035.fits", "bytes": 129600, "sha256": "2d883c3ab3b73740f6aedb72d09fc5e756e2fc78c51f3abfaa2eb909e8b59e9b"}
+{"file": "Gaia-TROI-01231-tglc-s0012.fits", "bytes": 57600, "sha256": "78183ab72f60b134e729e80b0ca96c5cdfb61def0a9e32c2da8cda550ace099e"}
+{"file": "Gaia-TROI-01231-tglc-s0038.fits", "bytes": 144000, "sha256": "a441434100f333dfabb6a5d35d43cc96bfa663197b473aacc46158df0cc4dca0"}
+{"file": "Gaia-TROI-01231-tglc-s0039.fits", "bytes": 149760, "sha256": "dc41b0f38441de4dd7c81ab4761a4678d5ea3e3225e95b53ea7ac6ffcc87cdc7"}
+{"file": "Gaia-TROI-01236-tglc-s0012.fits", "bytes": 57600, "sha256": "d11f9e4a8b6b961e95a27eab93ceabda3fba56764fff7b2142b7c6caedfd245e"}
+{"file": "Gaia-TROI-01236-tglc-s0039.fits", "bytes": 149760, "sha256": "4aa8bf1b8fb0fbaf8bd9167d33957ced6746a99425ed4fe80da6591c865c9f6b"}
+{"file": "Gaia-TROI-01242-tglc-s0011.fits", "bytes": 54720, "sha256": "35bb5942eb6ab73e8550796752708adb0fd4a40c7c942be55ebc8ee1747698d4"}
+{"file": "Gaia-TROI-01242-tglc-s0012.fits", "bytes": 57600, "sha256": "f6315c97b3379e9ad4ca85b017d55951f942ac0c64b5977cb311b5ee66da678e"}
+{"file": "Gaia-TROI-01251-tglc-s0011.fits", "bytes": 54720, "sha256": "d436a9e82032da58750d6d897528c20dd75ea3d664d45c1f68b1a1fc84e84299"}
+{"file": "Gaia-TROI-01251-tglc-s0037.fits", "bytes": 135360, "sha256": "69826ec9e553ba2b158d6d04188aec3154fe1401020793dfdbe8aea320d09e95"}
+{"file": "Gaia-TROI-01251-tglc-s0038.fits", "bytes": 144000, "sha256": "b0bf827cff878fe9d8afcee83f29cb4519f488d194b6db11f7c012e37ecb639b"}
+{"file": "Gaia-TROI-01256-tglc-s0011.fits", "bytes": 54720, "sha256": "26a28a36d1b7a7005ba154b9d4b7c52d6f91ad61fd6b6a14b8f409d1f3eea44f"}
+{"file": "Gaia-TROI-01256-tglc-s0037.fits", "bytes": 135360, "sha256": "6b418322e9af10b276d8c9f5d54c6198cf5811064059e48684e67de365580d5e"}
+{"file": "Gaia-TROI-01256-tglc-s0038.fits", "bytes": 144000, "sha256": "aef9d16e88e9744657889b9c85aec0904c641024843450f7c3442cb113bcae29"}
+{"file": "Gaia-TROI-01257-tglc-s0011.fits", "bytes": 54720, "sha256": "9e3d59b787bd75e21a28706076792d07a2b64b9e73b6523aa66b316f698144ec"}
+{"file": "Gaia-TROI-01257-tglc-s0037.fits", "bytes": 135360, "sha256": "69a43837e176d92f4f30e209d600c731b3d15520942c608fe5b6b982a1353d2d"}
+{"file": "Gaia-TROI-01257-tglc-s0038.fits", "bytes": 144000, "sha256": "888e08e910535a2a9028cf43d8005afc774560ffcdee80282bf47e4c2116d6ed"}
+{"file": "Gaia-TROI-01259-tglc-s0011.fits", "bytes": 54720, "sha256": "ca34773d963f6d9859ad188c5642a80f715f135691da91f9b90ac8ef9e4e9ae3"}
+{"file": "Gaia-TROI-01259-tglc-s0038.fits", "bytes": 144000, "sha256": "5dfb5bd49b617e4107f12203911f598059a52568c3eb4297813876aa33a42988"}
+{"file": "Gaia-TROI-01263-tglc-s0010.fits", "bytes": 54720, "sha256": "2e2792588b0a98a44f124f34a97f6b1b45468ab0dee8aaff355344eab09e8e1f"}
+{"file": "Gaia-TROI-01263-tglc-s0037.fits", "bytes": 135360, "sha256": "6e06fa0130081bd8276cc310ce96441c3dca96d5d54dce8c98d252915a32372f"}
+{"file": "Gaia-TROI-01265-tglc-s0010.fits", "bytes": 54720, "sha256": "881feb73776cecebf4675caad8c2fdfc0ca0590e93b7d60cfbcb8b8f8ca4a39c"}
+{"file": "Gaia-TROI-01265-tglc-s0011.fits", "bytes": 54720, "sha256": "1a941851ca2930a86ef86b80c01816d232ce6b72cfa2324b4b7103224426f800"}
+{"file": "Gaia-TROI-01265-tglc-s0037.fits", "bytes": 135360, "sha256": "499a268a030eb5ba230225d8c94e6c97fe98f40d21f702ec829ec4eefcdd86ba"}
+{"file": "Gaia-TROI-01278-tglc-s0013.fits", "bytes": 57600, "sha256": "429c7e7d3e7592ab40ffd1ea73045576cf9dcca537d45f968d56ceb57922adcb"}
+{"file": "Gaia-TROI-01292-tglc-s0013.fits", "bytes": 57600, "sha256": "d920cace168ceda34c5ffc9ac19733681d261154284df6f5f56badfc62862f81"}
+{"file": "Gaia-TROI-01301-tglc-s0013.fits", "bytes": 57600, "sha256": "e008629aacab305bb557e5d3a95aca211a20269c1d5faee13025e2bfded00e7c"}
+{"file": "Gaia-TROI-01301-tglc-s0039.fits", "bytes": 149760, "sha256": "c2aa86641f0c796ee2da55871fc40edcadcb257274ec666e833da789ecb7e73c"}
+{"file": "Gaia-TROI-01303-tglc-s0013.fits", "bytes": 57600, "sha256": "45bd3290556036ea5ed72e58f02d725e69118956c6f3f0205681d50aba41ccb4"}
+{"file": "Gaia-TROI-01303-tglc-s0027.fits", "bytes": 129600, "sha256": "37ff9cda645f94a98c6a838e1b796f0fb7dce6160a035a32194f8324e990fcdc"}
+{"file": "Gaia-TROI-01307-tglc-s0001.fits", "bytes": 57600, "sha256": "052b874af26ac41a5b3ca01ec03ef7e698f4ed85892a25df890967058d4aa5b6"}
+{"file": "Gaia-TROI-01307-tglc-s0027.fits", "bytes": 129600, "sha256": "c2329707d462fef053e56e55bd45cd676a543ec50f0c732820b791425a286410"}
+{"file": "RESULTS.md", "bytes": 4876, "sha256": "f5e167a2d54a4fa2517c82f8cb19ffff943869a260fbabd3646e2c34bf6fab5f"}
+{"file": "candidates.adql", "bytes": 709, "sha256": "363e565da5a746ab9967a11def2d7b11af3798793a038e1834b00e94698f1c8c", "tables": ["gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.vari_planetary_transit"]}
+{"file": "candidates.csv", "bytes": 37062, "sha256": "6ca4772c4b79a1e3cdf988ae375fcaaa857e46d8e4d5b4953641cdbb30ff61b6"}
+{"file": "candidates.json", "bytes": 1089, "sha256": "5abea09d33f92c27d5267d48de5cd487b0d8df207ac0e3c69b846ab5922335a2", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:32.714214+00:00", "http": 200, "rows": 195, "outcome": "rows"}
+{"file": "dr3-bridge-0.adql", "bytes": 1409, "sha256": "122b9b7ebdd967efc302a85af6d0873747af9ebf7ba248a45900112c7c4aadd7", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "dr3-bridge-0.csv", "bytes": 4097, "sha256": "14cedef9bbaaf9703d35e51936f6427052ec402e4acabc6a20494a000fd29396"}
+{"file": "dr3-bridge-0.json", "bytes": 1777, "sha256": "33fa6c9599030421fe099fc58cadce7b83def117c8ca5db95b04e2e86bb41ac7", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:35.431592+00:00", "http": 200, "rows": 72, "outcome": "rows"}
+{"file": "dr3-bridge-65.adql", "bytes": 493, "sha256": "402115b671029c8f7eb84389d6fae02fbb022b449b02346b8c8347ed3852e926", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "dr3-bridge-65.csv", "bytes": 1180, "sha256": "c112e1d9ca5dfcf509e212dfc9e3e9169b215873995f5e0b459ba71916cd795d"}
+{"file": "dr3-bridge-65.json", "bytes": 861, "sha256": "fdd85d1b9105b5963619bac220229eed950904ce46ba61aea98fc81e861a2fbd", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:37.266237+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "epoch-phot-index.txt", "bytes": 2661706, "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"}
+{"file": "expanded-pixel-vetting.json", "bytes": 144436, "sha256": "b201742b39ad37b065beb3d038ab0fbcf1ad52cc6662617c6191e898846f9337"}
+{"file": "expanded-rv-vetting.json", "bytes": 41254, "sha256": "befeadac0faa2257b3c11af82f73a16687959001099330a618305cbbc9731bf6"}
+{"file": "gaia-eb.adql", "bytes": 412, "sha256": "0d3e2a1c1fea848ca933d120072905b59d91d7ddc9f10435ce94618ac987972a", "tables": ["gaiadr4.vari_eclipsing_binary"]}
+{"file": "gaia-eb.csv", "bytes": 1280, "sha256": "0471eaeba0448e2377feeadaf3a6b922fe5483f8de34bc6cc52a47457536ea1f"}
+{"file": "gaia-eb.json", "bytes": 779, "sha256": "fa0c23d0473a1645b5ba3ef72ff74b0ab89b4c005729921ee7f9468c505590da", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:58.773947+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "nea-confirmed-cones.adql", "bytes": 2031, "sha256": "4225a28ac72e47a2d3b6113335b05355931fa333a3a8f758df6d30064600ad7d", "tables": ["pscomppars"]}
+{"file": "nea-confirmed-cones.csv", "bytes": 134, "sha256": "ff509aa447cd521498c092d8a3ce8c018aa9691ee6e413bb67e4e0267e30e114"}
+{"file": "nea-confirmed-cones.json", "bytes": 2339, "sha256": "73ae39a528516fc748589ee77ac9b3321ad5f420e59e7fb75fb618952d038a50", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T03:58:58.158431+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "nea-toi.adql", "bytes": 225, "sha256": "9e478697cae0bfeb923e50340606093aa67ebc2936c02635a1041b49ef2be24b", "tables": ["toi"]}
+{"file": "nea-toi.csv", "bytes": 100, "sha256": "201378a984e19d410ef0955e081369913d172204622f7a791c37daf6bc42b173"}
+{"file": "nea-toi.json", "bytes": 533, "sha256": "3365b02fc87de0eebeaad7e0191a9c313113e23ad9b824041bac064167ae509d", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T03:58:58.158339+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "nss-main.adql", "bytes": 409, "sha256": "0b5e1017123f36b83b8433f87029063ae819af7652c96ac3be3a7f626245e6ad", "tables": ["gaiadr4.nss_two_body_orbit"]}
+{"file": "nss-main.csv", "bytes": 2027, "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"}
+{"file": "nss-main.json", "bytes": 776, "sha256": "213f591f3bc00998846c1a24161e1cb3f5e87c23ce968198497381395734b859", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:58.158551+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "nss-supp.adql", "bytes": 414, "sha256": "a4f497fa8029612f6ebffdbb39a03dcea374844f27e8b35dfe84cabcb80800a4", "tables": ["gaiadr4.nss_two_body_orbit_supp"]}
+{"file": "nss-supp.csv", "bytes": 2027, "sha256": "bfa985df5c5ef24e0649f7894a885022a9fbd2d982307df31c96a2fbab669a4b"}
+{"file": "nss-supp.json", "bytes": 781, "sha256": "b9e0f5d92c2c87bcf12d56064e5cec7d190f9104dbaf5bd2d33ec5ceeddb8167", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:58:58.158621+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "phot-g-minimal-partition-receipt.json", "bytes": 37909, "sha256": "5f2f71e6a21ee8c5de997f18c1540afd369788b7c0418e1d4ba41861ab02547e"}
+{"file": "simbad-tics.adql", "bytes": 414, "sha256": "5e28fd61228cb55bfae7ccf3ccd1cd8971438153545b7fc36ca4314eb5f50cc7", "tables": ["basic", "ident"]}
+{"file": "simbad-tics.csv", "bytes": 277, "sha256": "e503fabf0f861be4e99483dbb0706a6b58b2986e338d68cb7550839d70cfcf3a"}
+{"file": "simbad-tics.json", "bytes": 800, "sha256": "7458960f79ab73c6f817ca4a427b6f68200565658fab61670334d7455d3dfd0b", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T03:58:58.158249+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "stellar-ap-xp.adql", "bytes": 457, "sha256": "d0d04dede134e093acdc09c9a7897b642922c0716f67eef2c28f9ea61ede1600", "tables": ["gaiadr4.ap_xp"]}
+{"file": "stellar-ap-xp.csv", "bytes": 1149, "sha256": "1561d8cba916427cb31f7564f8329aa4c05564e187454f72208c903f91fafd9a"}
+{"file": "stellar-ap-xp.json", "bytes": 825, "sha256": "d6c7ec063d9c61e11fe0088c6cf346595ea8b806c18d24cae7e29441c7ea58ed", "host": "gea.esac.esa.int", "utc": "2026-12-08T04:00:28.581954+00:00", "http": 200, "rows": 17, "outcome": "rows"}
+{"file": "tess-download-receipts.json", "bytes": 238228, "sha256": "a8795cc75cfb99ab3e4506e6c000700b492318a5d5e6ae50b608c18cfbc3830b"}
+{"file": "transit-search.json", "bytes": 813839, "sha256": "21bccde1d05498dfc1d3d22a9be6ca0290901a07f1cb858098a07003908d0d60"}
+{"file": "troi-00976-profile.json", "bytes": 47519, "sha256": "134cda2c3cf3c811acd1f0e187b872c178627115ebbfde0be5b59505d97c0b0c"}

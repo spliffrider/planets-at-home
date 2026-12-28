@@ -1,0 +1,29 @@
+{"file": "CONTROLS.md", "bytes": 3261, "sha256": "f16357cc0b499e3112e597f6d81cc78c15b48911b77e4c4ba83b694008a23ff9"}
+{"file": "RESULTS.md", "bytes": 8948, "sha256": "406056df33e62a4cf46b2967460cd87f260ffafa21651ca0ec4873d17e47386c"}
+{"file": "controls-exact.json", "bytes": 682071, "sha256": "9888c344a725b8ca2af3bef20e5812757307f3e22a395ed07e20e11848eb0e5f"}
+{"file": "controls.json", "bytes": 682599, "sha256": "43f9321603cc0d92ca5f8c6a2541ae26594f577fa77e95f51e8c8217e4c7417e"}
+{"file": "detector-retry.download", "bytes": 1629097, "sha256": "f4263603a0f60df5789523cef2bb3898de5d7e1a312c4805d56f408337d57d31"}
+{"file": "detector-retry.json", "bytes": 477, "sha256": "ab69085eccee73f7a94fddf7af757b81a6eadc7da65faddd69845d5702b943c3", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:24:24.075160+00:00", "http": 200, "outcome": "response"}
+{"file": "detector.json", "bytes": 488, "sha256": "24c706d4db138ad388b71e6a9ee72a06dbdbfbb058d1d19b0314c1c59f3417b4", "host": "gea.esac.esa.int", "utc": "2026-12-12T00:24:15.950539+00:00", "outcome": "error"}
+{"file": "etaantB-bulk.json", "bytes": 2657544, "sha256": "d6eb056c0fad094ebca6b5debe7534cff145e794a6a53392fb3f6165e6def600"}
+{"file": "etaantB-s3-91.xml", "bytes": 325, "sha256": "107bffd7997e545088d650f36fd71fbce5a7cc078d8bbad28bd2e572a12e811c"}
+{"file": "etaantB-s3-912.xml", "bytes": 326, "sha256": "fcbf555c1b9c121ab0e9a9c1fc12e8039f801c62e53fa842c15a9d37e959038f"}
+{"file": "etaantB-s3-9123.xml", "bytes": 720, "sha256": "2aa87cf489f9001bf27fc005254aba1c719d0d783ccfe6e407b38926a29ee310"}
+{"file": "etaantB-s3-91231.xml", "bytes": 328, "sha256": "5f223dee0e443b81d3b6ce0edd20782f82ef60dea583d4cd8f8034869469117a"}
+{"file": "etaantB-s3-912311.xml", "bytes": 329, "sha256": "0b45d8d677f9ceb084b184c1c6e37e74e294e1ef616895c5691482e2e49282ca"}
+{"file": "etaantB-s3-9123112.xml", "bytes": 330, "sha256": "6d3ef83f613c82264752c734eb98f226da8e6fd5251323ad7469118e1df24d98"}
+{"file": "etaantB-s3-shards.xml", "bytes": 36876, "sha256": "6a7762309b42a29e1643fc457632b28c6e99c1cda43fb9c2f8bd9a9b192ad7dc"}
+{"file": "integrated-af.json", "bytes": 961012, "sha256": "ab47885418784ec799c8e1a0132e9979a06ef16674c5d78cfb553ddd9910ec74"}
+{"file": "line-splitting.json", "bytes": 46558, "sha256": "3695e279aafb3459aa933fe3ff20a7b0e5fbd4faa0dee0b5b0f99875d976dc30"}
+{"file": "prediction.json", "bytes": 42320, "sha256": "962365b5ab9da8af5a0c37ce7d3fe4985ac288b0cdaf2d4403d9c679fc608d83"}
+{"file": "rave-retry.json", "bytes": 736, "sha256": "02a3c583516428fa9658da58323857750e7a8b2826a901522184dc07f98d01aa", "host": "www.rave-survey.org", "utc": "2026-12-12T00:24:24.075391+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-retry.xml", "bytes": 3255, "sha256": "5706052e7b7f7c99be3532f662cd8260b54ec920472411f65d8229caa9b4e093"}
+{"file": "rave.json", "bytes": 750, "sha256": "ecf0dfa35083d92a99db61821d2755835846463e02869a0a2a1e57ca01fa8f55", "host": "www.rave-survey.org", "utc": "2026-12-12T00:24:15.950680+00:00", "outcome": "error"}
+{"file": "standard-af.json", "bytes": 960843, "sha256": "ce5d55e145d900ba890896eefd6996bf89ca04775b6c20671cbc0dfd10ddfffd"}
+{"file": "two-mass-retry.csv", "bytes": 175, "sha256": "7633cc0caeeaff607893d3dc1d6d2ed2ee20c3f9ffbf9d6650482708603daa8e"}
+{"file": "two-mass-retry.json", "bytes": 500, "sha256": "6d53a016f9f274fced798cb5856059a4f76eb8cf4251551f9718a266dec3ea21", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T00:25:11.690120+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "two-mass.json", "bytes": 509, "sha256": "e40edef45e8045ca422fd99fda7f9dfec01ba8bd76881ed9dd7797cc01e56ca6", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T00:25:05.438028+00:00", "outcome": "error"}
+{"file": "weak-lines.json", "bytes": 7942, "sha256": "f0d94e2d5415801a7856523d7ead675d89db44efba8baedc58c75fffd604666b"}
+{"file": "width-geometry.json", "bytes": 64844, "sha256": "77a814c4ae2a2da40ac467cc4608468eb5c1f4e003192a12b06484ab16fc3377"}
+{"file": "width-rvs.json", "bytes": 97645, "sha256": "573ac5be55e6be318162e23674aa459a2f5af058112d98d1721a3467d8f499c3"}
+{"file": "width-score.json", "bytes": 48179, "sha256": "0313bbc4b6d6097ccb8dc97130a215a78360ad837021f609821d06389df471a4"}

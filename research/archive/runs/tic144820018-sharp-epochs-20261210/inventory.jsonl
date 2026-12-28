@@ -1,0 +1,64 @@
+{"file": "RESULTS.md", "bytes": 6735, "sha256": "8369f113f490d705672305ad74aeaa3b7b729253aa5fb0707da3c41136fc0208"}
+{"file": "alternate-cuts/Y-3.fits", "bytes": 33534720, "sha256": "91a6f73583cff23be4451c694522b1500168e0eefb0d2086ce0bd9a52e87b555"}
+{"file": "alternate-cuts/Y-3.json", "bytes": 418, "sha256": "b0f8f1c363c2f1cea1eebb97a7bb8405058bcb169f5deff4acc169c5e9f24954", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:50.697699+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/Y-4.fits", "bytes": 33534720, "sha256": "870759aade68c2592cca468660960ad9a056a6a0186f66ea298c413f5a64368e"}
+{"file": "alternate-cuts/Y-4.json", "bytes": 418, "sha256": "ef159aa2cebf6cbb33cf0b6d626e14ce19e0ed3ded6f05744b2606834e78e621", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:53.594850+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/i-3.fits", "bytes": 33534720, "sha256": "ec033b9cdbe36e2b64e6db1dba6524a65526f52b2c3861c7e5798a8e1dc72e5f"}
+{"file": "alternate-cuts/i-3.json", "bytes": 418, "sha256": "06f284419767d314851ace59e29db3c6bf3da80e9ea8c7d9cd978357491d2f12", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:41.345222+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/i-4.fits", "bytes": 33534720, "sha256": "e2fe71c1215576b7673ef57d6a5a97ae74f425c0877579aaf2365c5c4306a4b1"}
+{"file": "alternate-cuts/i-4.json", "bytes": 418, "sha256": "eb3deb2a67f2f586975fdf5be25813b23d02a20e6b3800f392949a3e2e983348", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:41.345335+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/verified-detector-epochs.json", "bytes": 2481, "sha256": "35aad61035f073b7231c395f269bc4a2426ae8f3b28f3f4e72d6a7779e81feeb"}
+{"file": "alternate-cuts/wider-noir-footprints.json", "bytes": 359, "sha256": "ad2c2d103109518acd3b71f41b73b78d27e1f53caff8683a5d185afb6fc80051", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:29:41.345005+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/wider-noir-footprints.xml", "bytes": 29697, "sha256": "a9c996ea1f9191287e94591eeacfc24078c5fed92ce7dea08704b8ccd3b66f47"}
+{"file": "alternate-cuts/z-3.fits", "bytes": 33534720, "sha256": "22c1e7ce53afe56056950dc72ab519e07756782312fd5f1559e18a52f6b4f7ea"}
+{"file": "alternate-cuts/z-3.json", "bytes": 418, "sha256": "08aeb0f8115df4aed52107edc4951394e3a893b175c276d78bb9d65179e525d0", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:41.345419+00:00", "http": 200, "outcome": "response"}
+{"file": "alternate-cuts/z-4.fits", "bytes": 33534720, "sha256": "9d4f2232bb9b6d2e7e38388fcd3b83b8ea858d4fdaa2446ccc53082e641c3469"}
+{"file": "alternate-cuts/z-4.json", "bytes": 418, "sha256": "2ae598f57838291ae1354a48ab136beab2b31ccb8f909647327f4ef08d087852", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:29:43.639149+00:00", "http": 200, "outcome": "response"}
+{"file": "ast3-release.html", "bytes": 42780, "sha256": "f319dccc3df6da54d87c4111ccf3056ca0321694003be45696bdbd43dd6dbd96"}
+{"file": "ast3-release.json", "bytes": 280, "sha256": "923260c2f757f8ae48e37e24867ffc6bbfc957bbcb347999f199e832812f2488", "host": "nadc.china-vo.org", "utc": "2026-12-10T21:23:47.361734+00:00", "http": 200, "outcome": "response"}
+{"file": "ast3-search-form.html", "bytes": 21104, "sha256": "6efe06b2d2d03861ed36a6eb560d78a386c6d5600db5e28e2f90406cea16ab7a"}
+{"file": "ast3-search-form.json", "bytes": 271, "sha256": "97921c77e7860d54cea50c7104a2ac63f6c405c25218c5393b5765795220fdfb", "host": "nadc.china-vo.org", "utc": "2026-12-10T21:23:47.740556+00:00", "http": 200, "outcome": "response"}
+{"file": "c4d_160325_002220_opd_Y_v1.fits", "bytes": 74880, "sha256": "99239ce74db520b3db68fae1eca5955f41fd6821e3d28a000b04fe40b68736fa"}
+{"file": "c4d_160325_002220_opd_Y_v1.json", "bytes": 308, "sha256": "f2dd0ad3ffd5f8948916699a846ba0e599c932df52f224b5d68264001b6ae619", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:56.119034+00:00", "http": 200, "outcome": "response"}
+{"file": "c4d_160325_002220_opi_Y_v1.json", "bytes": 284, "sha256": "3ee04274eae21ab4bd98b9c465e1b6df5d73d9747fb16baad0bc6c31ba747398", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:56.134037+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "c4d_160325_002319_opd_z_v1.json", "bytes": 284, "sha256": "c48accfeb523df70af43ee5e1ed08c6260acc832ece7349f3bf2fe398673bd2d", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:30.596446+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "c4d_160325_002319_opi_z_v1.json", "bytes": 284, "sha256": "3040a0db826fda9264da863fe6e7f8dc315878b9f0624e9c17fdd8ad37e2eb25", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:30.596374+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "c4d_160325_002421_opd_i_v1.json", "bytes": 284, "sha256": "d833cf72c240928cf8a3d4e44ec075ded186bd11494ae832fff48fd2dad4e99f", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:30.596272+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "c4d_160325_002421_opi_i_v1.json", "bytes": 284, "sha256": "f0ccc53f70b4af03d4d80fe5b51088c704562014d8730b6f4d7bf594cd1dd6d2", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:27:30.596165+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "control-eso-covering-all.adql", "bytes": 239, "sha256": "28335e0d0aff3fa4bd27fb8d76d742ef753a670a91e4a46324d28e4236bbf8a0", "tables": ["ivoa.ObsCore"]}
+{"file": "control-eso-covering-all.csv", "bytes": 13000, "sha256": "cbf84ca33911515aafc26c5f6b5ee2382382b2296c8811c22470da72a0aec9f2"}
+{"file": "control-eso-covering-all.json", "bytes": 601, "sha256": "380cde1d268f23d77045accdbddb548d25ef1dda57f928c00ea74d8c90a42d80", "host": "archive.eso.org", "utc": "2026-12-10T21:23:46.893179+00:00", "http": 200, "rows": 118, "outcome": "rows"}
+{"file": "control-eso-raw.adql", "bytes": 275, "sha256": "1079114444b965348bbf56c801aadcb9c37cfc122726ac441e06ce2e9f62e2b8", "tables": ["dbo.raw"]}
+{"file": "control-eso-raw.csv", "bytes": 92801, "sha256": "d3a93bf17d2b9e50342667505476f4dc0edf910436ef6269832c051a8e27a70c"}
+{"file": "control-eso-raw.json", "bytes": 637, "sha256": "d8f52500b536c8f7babd3735316380f6ee6b9133c270b4e95b173a54745c8b70", "host": "archive.eso.org", "utc": "2026-12-10T21:23:46.807143+00:00", "http": 200, "rows": 900, "outcome": "rows"}
+{"file": "control-noir-footprints.json", "bytes": 375, "sha256": "7cfe21c1e20ed591d54a2110f2be955f93ce05d9ac72b07472a21ef2713c42f5", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:23:44.831846+00:00", "http": 200, "outcome": "response"}
+{"file": "control-noir-footprints.xml", "bytes": 1542973, "sha256": "144273cfdf9042069d73b2d300e269583aaa41080bc1782a0b1fe2ec332e0fc3"}
+{"file": "control-noir-pointings.data", "bytes": 818467, "sha256": "873a7e640a99c173686ad074a71cacbbec438ab70ee39f0fedfbc1f45b5cd3dd"}
+{"file": "control-noir-pointings.json", "bytes": 760, "sha256": "410d2f876b938b3783a11e547cfbb79f0407fc56fd6dba1542d98ef427ee7248", "host": "astroarchive.noirlab.edu", "http": 200, "rows": 1000, "outcome": "limited"}
+{"file": "control-nsc-id.adql", "bytes": 129, "sha256": "9dc396b906022a3f3abbe0dc297e2dde149e54fbf4ab0f42c6abdcb3e45b698e", "tables": ["nsc_dr2.object"]}
+{"file": "control-nsc-id.json", "bytes": 454, "sha256": "58f10bed97deae9330d719063f3e5b3ca5a34beaee1f58cfd08f7f22489cb69d", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:46.625176+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "control-sia-decaps_dr2.json", "bytes": 353, "sha256": "507c1f74b7da1aef810cf15957c702082793412d74a0d4239457598fe11bbc59", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:46.245530+00:00", "http": 200, "outcome": "response"}
+{"file": "control-sia-decaps_dr2.xml", "bytes": 14550, "sha256": "094855522935417c8ac60e7ead73e4444f746a5158a23e89f2f8bbb85f218fa1"}
+{"file": "control-sia-splus_dr1.json", "bytes": 352, "sha256": "364c7382c41efd8e574dcfe74cac33a759d29f58e0ea24194139c0362f276ee3", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:46.169649+00:00", "http": 200, "outcome": "response"}
+{"file": "control-sia-splus_dr1.xml", "bytes": 14548, "sha256": "b6e470a7fbfc58b7771e92aefae92f05283df51d1e2c6bc37d07a6014cafc6a9"}
+{"file": "control-sia-splus_dr2.json", "bytes": 1140, "sha256": "8aa30cc2a6f0ff7b418734653f7f8ebf834261e9ff1bbc9eaf4166be40c51daa", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:46.136493+00:00", "http": 404, "outcome": "error"}
+{"file": "decam-detector-epochs.json", "bytes": 19922, "sha256": "acb9cb3f87f3b33d7b5470b6b898358744c9f1d07d293709954583c4e25a9c5a"}
+{"file": "target-eso-covering-all.adql", "bytes": 254, "sha256": "b62255dd47cece9426e4dc8854fea6d304f4549631f29ef0895c446eb3d57c30", "tables": ["ivoa.ObsCore"]}
+{"file": "target-eso-covering-all.csv", "bytes": 9423, "sha256": "d4e8f0c429f2584194ec28186681620177109815f9c9978413463949cc6c712f"}
+{"file": "target-eso-covering-all.json", "bytes": 614, "sha256": "287a4f129e55a42b1dd850d73496c801db27c5c23a60defe9842aafccc779cbc", "host": "archive.eso.org", "utc": "2026-12-10T21:23:44.304356+00:00", "http": 200, "rows": 85, "outcome": "rows"}
+{"file": "target-eso-raw.adql", "bytes": 309, "sha256": "6cebdecbf819de4299d62562e9fbf574643a88efacc266122b3faad256b622d9", "tables": ["dbo.raw"]}
+{"file": "target-eso-raw.csv", "bytes": 90846, "sha256": "2549311e71daf37601e0b1efc4fa62a3b0c91cd0c4144a495d48f5f3fdd059dd"}
+{"file": "target-eso-raw.json", "bytes": 671, "sha256": "ef537cbe8c7c3d7bf4fe46179164c2bff014f672540284026e58a10bdc33f7f5", "host": "archive.eso.org", "utc": "2026-12-10T21:23:43.779509+00:00", "http": 200, "rows": 900, "outcome": "rows"}
+{"file": "target-noir-footprints.json", "bytes": 388, "sha256": "5b11fe741b3176d0cffc90a21b357b53b51c4c9b5f93a44bbc6f6b2134e17e8e", "host": "astroarchive.noirlab.edu", "utc": "2026-12-10T21:23:43.779069+00:00", "http": 200, "outcome": "response"}
+{"file": "target-noir-footprints.xml", "bytes": 28818, "sha256": "5be643dc3f15b5cac2e93175550f2aad1545803898edae785697ae000afd180c"}
+{"file": "target-noir-pointings.data", "bytes": 835531, "sha256": "06fac4b710313593a6afe42b0947b7579c57ba4d1d70b550a5ba6a6ac01036ca"}
+{"file": "target-noir-pointings.json", "bytes": 794, "sha256": "6505cbb911486e21ed8f9417f1ef403b65719961e774e0327781b76ae4066f1e", "host": "astroarchive.noirlab.edu", "http": 200, "rows": 1000, "outcome": "limited"}
+{"file": "target-nsc-id.adql", "bytes": 153, "sha256": "67cb83b51d3225a8e199d049d17b8106815969ef8f084317bd79b139d232994b", "tables": ["nsc_dr2.object"]}
+{"file": "target-nsc-id.json", "bytes": 478, "sha256": "7a3539e161dbbe951c8dd2966e2fd22fcc24bd53b6bb2ff0ca7aa18341b1548e", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:43.779455+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "target-sia-decaps_dr2.json", "bytes": 366, "sha256": "c2124e13111fcca827b205f12ff0fb5ec0a00a19fdb03b6f45e55844748939c1", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:43.779239+00:00", "http": 200, "outcome": "response"}
+{"file": "target-sia-decaps_dr2.xml", "bytes": 611, "sha256": "b1734c80db4e36053b7f24fd427aa2bc227dcedb972357f0625a2b5ed7b85f8b"}
+{"file": "target-sia-splus_dr1.json", "bytes": 365, "sha256": "daf25ddea31872161c7f54ebd1f10caa84a1601e524303bde8f78b7926b93f93", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:43.779192+00:00", "http": 200, "outcome": "response"}
+{"file": "target-sia-splus_dr1.xml", "bytes": 610, "sha256": "5e7ff003d477415b99b5c6104f29f09a443e0610653d7bb1bbca55e2c887f77d"}
+{"file": "target-sia-splus_dr2.json", "bytes": 1155, "sha256": "aacef429ed526c34d437d49c583b36518344cee60ac4ebbd61b9d3e524d3bfa2", "host": "datalab.noirlab.edu", "utc": "2026-12-10T21:23:43.779138+00:00", "http": 404, "outcome": "error"}
+{"file": "vista-psf-epochs-v2.json", "bytes": 646789, "sha256": "ba4017e4f3dd40fd0bae71552e7776429099f369f0c17cab59687c64e71108d3"}
+{"file": "vista-psf-epochs.json", "bytes": 633676, "sha256": "809820b79fd5edbb9e7e69cd5d7786dfe6e14ee7a7f68e5c0e506bc4b93c12b5"}

@@ -1,0 +1,61 @@
+{"file": "RESULTS.md", "bytes": 6416, "sha256": "8768e1c6de8a27316721e258b2d396c68f83ae25fccf645a01ec43af0bd669ca"}
+{"file": "adleo-2023.html", "bytes": 396384, "sha256": "7064c118fae434fd763a7e18cd8a3fa77aabd02ca67bde705546bed9f13448c2"}
+{"file": "adleo-2023.json", "bytes": 256, "sha256": "55bbd90048164a99ec89d85bcf7f03b15c2e27b29b17d8cfebe5cf3b6f4c50a0", "host": "arxiv.org", "utc": "2026-12-08T02:02:39.270865+00:00", "http": 200, "outcome": "response"}
+{"file": "carmenes-readme.json", "bytes": 333, "sha256": "ddcf88ea715c1604af1eccef634ba62199c0b217a09f856c4df668d173fa398e", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-08T02:02:39.271204+00:00", "http": 200, "outcome": "response"}
+{"file": "carmenes-readme.txt", "bytes": 22353, "sha256": "bac0d76860f062e03812a258157e81d8aeeddb74e4db7da476eac4afe933020e"}
+{"file": "carns1-a.json", "bytes": 333, "sha256": "2afe3d2810dd1ff4965e97ed39d981422942396b7b766648d08ac4fd8dd3d5fc", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.734017+00:00", "http": 200, "outcome": "response"}
+{"file": "carns1-a.tsv", "bytes": 6663, "sha256": "b517c8f1c2d8fddcc4fab8a94b0fcb90910fd83bef517a0af7f6d12d4f1d728e"}
+{"file": "carns1.json", "bytes": 331, "sha256": "2d24024b2c4dc931ce256be9faf8e0088b1b19e1ab278e46e1e3c168d608b399", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.150630+00:00", "http": 200, "outcome": "response"}
+{"file": "carns1.tsv", "bytes": 3422, "sha256": "34bc9927b842bdc5ac89d63d28e001776e90eea0246a2b708ba9368383ba0503"}
+{"file": "carns2-a.json", "bytes": 333, "sha256": "ff95b6e6361decececb0ed4f220dc8542f4dff6a7919c0b24408be8bb546865c", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.738275+00:00", "http": 200, "outcome": "response"}
+{"file": "carns2-a.tsv", "bytes": 5763, "sha256": "08aefd722fe7f3eb399a8052164984d91c9d49be8a74511b6d9ba5a64e30658f"}
+{"file": "carns2.json", "bytes": 331, "sha256": "ec6fdc12a475fd0bfd785ecc4b99c43678e07b9861fe466043d1b15b80744ddc", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.150701+00:00", "http": 200, "outcome": "response"}
+{"file": "carns2.tsv", "bytes": 3086, "sha256": "e021683ba1aa4b2d41b4a3634c5397855889fc9fd9f6dde15e7a7bd0c7892525"}
+{"file": "carvs1-a.json", "bytes": 333, "sha256": "bf8f7a06579367bdf838f0fbabc885843e881d2760c355092e67d621724491f6", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.713780+00:00", "http": 200, "outcome": "response"}
+{"file": "carvs1-a.tsv", "bytes": 7676, "sha256": "c3bcdbb25847985a9201e64d05a4ba249b8547a553d1563b35fb0a7bf3bc3e74"}
+{"file": "carvs1.json", "bytes": 331, "sha256": "064817f72b27a305d583d8f3edd95dc8a2ed756fe998491cc3ef8677756ffec2", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.150317+00:00", "http": 200, "outcome": "response"}
+{"file": "carvs1.tsv", "bytes": 3422, "sha256": "0f5ceadaf402e42451ae2f72e2b3a42e161bdc985549f75eba8d95c0d735b50d"}
+{"file": "carvs2-a.json", "bytes": 333, "sha256": "358ab7598038998305980be21d83e631da34e085281c5920287512155f37b38c", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.726995+00:00", "http": 200, "outcome": "response"}
+{"file": "carvs2-a.tsv", "bytes": 6596, "sha256": "9f0449639b42986fff040913a06c34972b0d66df130a4f3a72dbdd95ec48f48c"}
+{"file": "carvs2.json", "bytes": 331, "sha256": "eff745af9ff13e761fd3c13e5ee8528413c455d07fd92825575ecf54a92f1824", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.150535+00:00", "http": 200, "outcome": "response"}
+{"file": "carvs2.tsv", "bytes": 3086, "sha256": "05e073fa9aeddbd70cd941fbd3d294953df641b96304e63d6316b94e489883af"}
+{"file": "gj445-carmenes-dr1.json", "bytes": 339, "sha256": "2a2e42c364faaaa672a4b649dad0e03de75d745ed425ef9438020fdc763165a6", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-08T02:02:47.812536+00:00", "http": 200, "outcome": "response"}
+{"file": "gj445-carmenes-dr1.txt", "bytes": 706646, "sha256": "2151b9c22894c42575448e5053aa3a7b4cc6de8f41b6fb76bdb4d64b6691481b"}
+{"file": "gj445-carmenes.json", "bytes": 382, "sha256": "ff543d88b9fa808bda163bca7a6f4109506ded17ed9da8fa218db914662d2cce", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-08T02:02:39.271102+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "harps-a.json", "bytes": 332, "sha256": "97e2c2a02bbc1affbc8d8082e0b203e9aca86459ac2483f49d2c6f70de6ca8e8", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:33.251821+00:00", "http": 200, "outcome": "response"}
+{"file": "harps-a.tsv", "bytes": 6564, "sha256": "00bad945032c5b815ac617c94b18c86bebdb939c615430089c2000f9aea8cea9"}
+{"file": "harps.json", "bytes": 330, "sha256": "6125d2650275ae952d2304c155c3aa5f2e3e00ecf45f56667cd0c9a9f48410eb", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.150762+00:00", "http": 200, "outcome": "response"}
+{"file": "harps.tsv", "bytes": 4579, "sha256": "c6f57170d3bacf2ffdb27590406079c55e8b13fb2c8aa29447bcb9439081249d"}
+{"file": "hd10476-cls.json", "bytes": 374, "sha256": "7ed90d584adf5d8acb0ee1e95e24b08ca3af121addff1e321ac6552484bd2f86", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:09:10.981940+00:00", "http": 200, "outcome": "response"}
+{"file": "hd10476-cls.tsv", "bytes": 86149, "sha256": "11f421c980327018dee90578ed28a4ec0c318fdf75532df142c1a40ffbde3b61"}
+{"file": "hd10476-epoch.json", "bytes": 449, "sha256": "e7df9d8f8f125a038309f49266ea6686b1470a5fd7e69d8392112fc638cb01df", "host": "gea.esac.esa.int", "utc": "2026-12-08T02:08:31.446257+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "hd10476-harps.csv", "bytes": 71, "sha256": "25c5d64f8354b06d9ee941bfaa5d7e31f0bf8e434774c0405a5c28a94d21bf1f"}
+{"file": "hd10476-harps.json", "bytes": 530, "sha256": "a9976868061366e33ad4f66b97bc007088e01d03d7d714f2c87a2df5b0c9cfd4", "host": "archive.eso.org", "utc": "2026-12-08T02:08:31.446043+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd10476-neid-exact.json", "bytes": 375, "sha256": "edfa8de9b060e61190f16f982dfc03df14a8ac67958931b6fa4b70daed6907a2", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:09:39.859136+00:00", "http": 200, "outcome": "response"}
+{"file": "hd10476-neid-exact.tsv", "bytes": 10377, "sha256": "8d870e3428d7fe0185f724d2c26b84d5529572445ce36278e3ccc19d33e35234"}
+{"file": "hd10476-neid.json", "bytes": 374, "sha256": "cac98cbb61d8eb5d5ba9da5a9d237b14768c6b4db8203b12a37630ad371774b8", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:09:10.982168+00:00", "http": 200, "outcome": "response"}
+{"file": "hd10476-neid.tsv", "bytes": 37599, "sha256": "a89645a24e7aefd9613bc9dc6bced751520593b28dfb82d6f6bc6b45757e6527"}
+{"file": "hd10476-nss.csv", "bytes": 1107, "sha256": "58074165b768eac4d3db006ad1c7f67ac116c6a407105989bdd935f711261a9f"}
+{"file": "hd10476-nss.json", "bytes": 444, "sha256": "a82603371d027b49d498a2699a2fce6931991d47e56bf4c91058e5c8a5b65d2d", "host": "gea.esac.esa.int", "utc": "2026-12-08T02:08:31.446333+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd149661-cls.json", "bytes": 374, "sha256": "2925caca161dea92a53b9f84ed728cc1306b0fd9e35c09f4d3403cc658c46264", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:09:10.982243+00:00", "http": 200, "outcome": "response"}
+{"file": "hd149661-cls.tsv", "bytes": 21349, "sha256": "9104345cceaf1e59f143ddb1546712ef21f518507c34a6d1d69d6fc937ead45c"}
+{"file": "hgca-checks.json", "bytes": 2819, "sha256": "cd4675a8171c662c93f331987939b91a812f302a3fba03baca63c38c5ea1df2d"}
+{"file": "hgca-paper.html", "bytes": 313411, "sha256": "d52e4130ecfc016dafb5ba0342138c48a136967abfad79310a12140f09621fc8"}
+{"file": "hgca-paper.json", "bytes": 256, "sha256": "78c059adc2aee528a1e269c600059a6d0ff0546638ab0c92bfc98edfbabf3cc4", "host": "arxiv.org", "utc": "2026-12-08T02:02:39.271385+00:00", "http": 200, "outcome": "response"}
+{"file": "hires.json", "bytes": 330, "sha256": "611714d48b581aa2e1e03433d4135b3ecea923f63958d6041c9e6864870b1dfb", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T02:01:32.698816+00:00", "http": 200, "outcome": "response"}
+{"file": "hires.tsv", "bytes": 4353, "sha256": "8133df720c07a14b0dcbabdff7904ddf5bef2e8b2bd6e70b238cf7127618d6ce"}
+{"file": "l3512-espresso.json", "bytes": 509, "sha256": "50a4d0aaa53e2fa57a9e8a1d6976824abf9dc4b46ee1a71e174b81ca3ee8ff6c", "host": "dace.unige.ch", "utc": "2026-12-08T02:05:37.036270+00:00", "http": 404, "outcome": "error"}
+{"file": "l3512-harps-name.csv", "bytes": 832, "sha256": "c44d215b545ade230a25c91accd019d5fdd7a3f964a1e875a7df15765ece8b23"}
+{"file": "l3512-harps-name.json", "bytes": 505, "sha256": "5f6ccf7bd47acd1e37def6a8419f181ca344407b7b6709fa6367f8e2e9ede617", "host": "archive.eso.org", "utc": "2026-12-08T02:05:56.622083+00:00", "http": 200, "rows": 7, "outcome": "rows"}
+{"file": "l3512-harps.json", "bytes": 872, "sha256": "487a6ad26ffd4abf0511c048a374aefe9bfe2d0e24ca611e9f00a2038439d49a", "host": "archive.eso.org", "utc": "2026-12-08T02:05:37.036499+00:00", "http": 400, "outcome": "error"}
+{"file": "l49956-espresso.json", "bytes": 293, "sha256": "3a9a009feeb156f88c7551fcd6a1db72bd80508b7aba71a75f138cea8ab25f1a", "host": "dace.unige.ch", "utc": "2026-12-08T02:05:37.036039+00:00", "http": 200, "outcome": "response"}
+{"file": "l49956-espresso.txt", "bytes": 10189, "sha256": "329446e987923cd87197cba0b50429b99eedaeadaf347d7c0eb224fd9ac32462"}
+{"file": "l49956-harps-name.csv", "bytes": 626, "sha256": "1c016a7d4ed2c39b875b01487448f547087bf6023e35d8a62c7718529460d1e8"}
+{"file": "l49956-harps-name.json", "bytes": 506, "sha256": "0114768835fceb9d9877f5f10d382221277007aa2989afe3fa1b03bd0aae5a1d", "host": "archive.eso.org", "utc": "2026-12-08T02:05:56.621853+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "l49956-harps.json", "bytes": 873, "sha256": "c2c8229ae6d78be628d76abf7ddbfde43e4de43976d65827f350adc54f45bd57", "host": "archive.eso.org", "utc": "2026-12-08T02:05:37.036439+00:00", "http": 400, "outcome": "error"}
+{"file": "nearby-paper.html", "bytes": 1492106, "sha256": "0dd27fd1e879c0a36bb742d7a0d3daaca607e81f3d1e89b9690f1831492af821"}
+{"file": "nearby-paper.json", "bytes": 259, "sha256": "807cc35d2e07ab8a447f459c2917f76c12bfa007639be1edcd2c19c77539671f", "host": "arxiv.org", "utc": "2026-12-08T02:02:39.271304+00:00", "http": 200, "outcome": "response"}
+{"file": "rv-tests-expanded.json", "bytes": 26506, "sha256": "67daa56051ad34ff2304f792ba17fc7b048f605bf068dc06091251f709b0c99b"}
+{"file": "rv-tests.json", "bytes": 16012, "sha256": "acf582e6f05b442c907c65f3e2580a131c009ced8eb37a2dc0cfa4b7c831fc13"}
+{"file": "v374peg-carmenes.json", "bytes": 339, "sha256": "dc50771dfe21a5436b94bf10cc54735c7eff4b7278903113102699b046df2a1a", "host": "carmenes.cab.inta-csic.es", "utc": "2026-12-08T02:05:37.036362+00:00", "http": 200, "outcome": "response"}
+{"file": "v374peg-carmenes.txt", "bytes": 119583, "sha256": "52795211b965fb01a314455d5273bc8b7e6a7505007badf6b138736460b8070c"}

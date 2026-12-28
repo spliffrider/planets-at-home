@@ -1,0 +1,4 @@
+{"file": "RESULTS.md", "bytes": 7327, "sha256": "62fce35407498157e97953ea9ba2689457336eedeb732b4eb7743ad909538fde"}
+{"file": "primary-rv-audit.json", "bytes": 153441, "sha256": "8879d43841e1be1e9fb9c7bec091bfdb34c3a3a3929e05a4166c35f8363e3d2d"}
+{"file": "primary-shape-holdouts.json", "bytes": 116343, "sha256": "fcfa3fb475e8339140119930e19561369d2072a47560b1b6e1385b3a9c3b0535"}
+{"file": "primary-shape-joint-epoch.json", "bytes": 140966, "sha256": "dd7cfa17bdb854c8a6fdaa686b4dd161ad342c18aa4bdc3ee8358ddfaf829d9f"}

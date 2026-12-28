@@ -1,0 +1,19 @@
+{"file": "2mass.json", "bytes": 434, "sha256": "c9b7f07690532749711313a9285572baab83d08e7de8a909f4c507b0ed268517", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T13:14:28.758947+00:00", "http": 200, "outcome": "response"}
+{"file": "2mass.tsv", "bytes": 8943, "sha256": "d5f909ec1283123fc58edc4d54298ed116459582c3b6e22891ac7844611b9bfe"}
+{"file": "RESULTS.md", "bytes": 7891, "sha256": "a93b244e1caaabf313cf059bfbbaff95e61c6e9f5c6e5b261842a53f3ec3720a"}
+{"file": "cfht-hip64443.adql", "bytes": 348, "sha256": "4ce9c1764cde036194acba1ff07f8207f340e9340ba456686062a45385f2f300", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-hip64443.json", "bytes": 766, "sha256": "5d7c53b9da87a0dd5818da1e840d617100b56c6d3492f6fb4fe18535d026eb9c", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-10T13:14:28.759357+00:00", "http": 503, "outcome": "error"}
+{"file": "cfht-tau-ceti-control.adql", "bytes": 325, "sha256": "d790dee45da384fa9622160c1609746c5a63a3b4a8fe90124a2562f47d46fc7c", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "cfht-tau-ceti-control.json", "bytes": 743, "sha256": "5e8ba0c092160fdbe21c06ce0360dd724b6a013e22f0b34f0764ef7f9990a699", "host": "ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca", "utc": "2026-12-10T13:14:28.869735+00:00", "http": 503, "outcome": "error"}
+{"file": "dwarf-colour-alternatives.json", "bytes": 1529, "sha256": "259e6614b69ea2cc9475bad3adf1f6afaf93e3baaf65f1a4d41f1e812c1ed8f8"}
+{"file": "gaia4-control-v2.json", "bytes": 941, "sha256": "851eac8bd619085ca638b037d4202388d9e7a1fa6b3c31df705e4f869033f8e4"}
+{"file": "gaia4-control.json", "bytes": 941, "sha256": "95fca13771a98655316b1f43059612a89251932998f8202f08f3b07cb606968b"}
+{"file": "gaia4-published-rvs.json", "bytes": 320, "sha256": "dc0c18a9bf0fded4637053493fd5b4f9470731eb20cb7b2b5b3f50a088de03b9", "host": "raw.githubusercontent.com", "utc": "2026-12-10T13:14:28.759104+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia4-published-rvs.txt", "bytes": 1429, "sha256": "8baeb0d68b32196b2018de9dd3eaaf16be26081583750906e429857fdcca4ee6"}
+{"file": "joint-fit.json", "bytes": 110837, "sha256": "53fc09986dfcc927e207a797bf48d3415ab254ce215ad98a7479e87ca9c58007"}
+{"file": "joint-forward.json", "bytes": 4855, "sha256": "864636ada4f9904ece85b9dd07048cf47845ff2629caa0fbe19341640581457b"}
+{"file": "mass-light-profile.json", "bytes": 22889, "sha256": "191f0c14796d94353eb575987933f6caefeb6e2eef8358d75272fe9595c2d401"}
+{"file": "rave-matched.json", "bytes": 727, "sha256": "eb4a87c93ad13555b14fbb2b96736498fc62a3de56fde73a3cf47202ee06ef06", "host": "www.rave-survey.org", "utc": "2026-12-10T13:14:28.758733+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-matched.xml", "bytes": 2505, "sha256": "13d28b9389d5b273b4182c771fe1a41461ea833cd39099cdc48dcdb479c3db19"}
+{"file": "wise.json", "bytes": 439, "sha256": "f9360f4ccee34d55866ca8445da602e59bbe0cad5087839e41d9b3b619b30c65", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T13:14:28.759029+00:00", "http": 200, "outcome": "response"}
+{"file": "wise.tsv", "bytes": 10087, "sha256": "546d5d0837907d97740aaa6ef28ddb8f88a19286ae184bf319d1d75ad01c4b68"}

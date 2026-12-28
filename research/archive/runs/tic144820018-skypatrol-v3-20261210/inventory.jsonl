@@ -1,0 +1,30 @@
+{"file": "RESULTS.md", "bytes": 6193, "sha256": "636bf4d95d87adaefd50741e599e7d03e3206c21315d1d0e60b25b014ab71366"}
+{"file": "binary-control-default.data", "bytes": 1267899, "sha256": "0dd73ae39443e2ddd9acba1e85bc4aef218a05d28a5f1327745b1b1276842788"}
+{"file": "binary-control-default.json", "bytes": 438, "sha256": "e34b3d9b7a0c3335dedd517f26a9a13d57e0aebcf44fdf4d586322872a145c3d", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:54.387387+00:00", "http": 200, "outcome": "response"}
+{"file": "binary-control-identity.data", "bytes": 542, "sha256": "6c6dada2a577f009126f9f28cee0b90c30c5dab53e76fb476faa50b41cb152f9"}
+{"file": "binary-control-identity.json", "bytes": 297, "sha256": "22ce70bb9bb00411254f5f3c30c9d302ffabb6711222ed31d75c67260b09b067", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:53.098339+00:00", "http": 200, "outcome": "response"}
+{"file": "independent-parity-and-timing.json", "bytes": 3908, "sha256": "e9d392fb00dc42027313309a4f5a3e5b50fa67d51a2f38309089058637cd2920"}
+{"file": "independent-photometry.json", "bytes": 30586, "sha256": "a0aa81a1c7a7be1258cab908b7bf5188285c425682448d1bacfa75f6818157b4"}
+{"file": "independent-subtraction-replay.json", "bytes": 9343, "sha256": "05c287e9279aa844df30a91c4453f1cf1aa3073d89a7025a257b7bd055ae1949"}
+{"file": "neighbor-default.data", "bytes": 4184161, "sha256": "176e57c3a30c1e9af3cde0c6c55730a4dfc167490e51328d41805dd2fd6e85ad"}
+{"file": "neighbor-default.json", "bytes": 439, "sha256": "db600c12be1aac1e5844f4eb32d151e19c948da44d332f1223b09fe07279c349", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:53.733929+00:00", "http": 200, "outcome": "response"}
+{"file": "neighbor-identity.data", "bytes": 544, "sha256": "0d1ade38708c79bccee812897854e76fb72d8c3065fff6ec82df8d76c6e33c30"}
+{"file": "neighbor-identity.json", "bytes": 297, "sha256": "db79fa391044e70f37fa97a5cae6ab700efe079890f1c6e66f01e2cff915b648", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:53.057945+00:00", "http": 200, "outcome": "response"}
+{"file": "neighbor-subref-pinned.data", "bytes": 2923813, "sha256": "8c5e886f68953ce90a7cadad3ab0a14c29bc330c236218839db69660c7529b1e"}
+{"file": "neighbor-subref-pinned.json", "bytes": 448, "sha256": "2dcebf5311755c0f2837b43d541b1e16f873a0dbf7fd9303c01b5b6ee936ccb9", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:48:31.161051+00:00", "http": 200, "outcome": "response"}
+{"file": "neighbor-subref.json", "bytes": 775, "sha256": "e0d667b25984997c0f27f08fb538dfdb6b678e8815618ad8266dc7402ffe0e44", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:47:39.697421+00:00", "http": 404, "outcome": "error"}
+{"file": "primary-ap1.data", "bytes": 6129, "sha256": "7b1a218ea21e282badc961709e1a15290ca6b0addc8af0492341763ffcb16d11"}
+{"file": "primary-ap1.json", "bytes": 430, "sha256": "00f0f85094cbc8a55168a5b7c5daff0ac2ac46bcca98bde744eb3c4aebf8c151", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:53.733583+00:00", "http": 200, "outcome": "response"}
+{"file": "primary-default.data", "bytes": 4209251, "sha256": "69475452c3bcb6d8e6500ff833153b223da85a5e542baa207b2b3a9bec4510b8"}
+{"file": "primary-default.json", "bytes": 439, "sha256": "ac860c1c794b1432a6abd54c907240af7c64b0065e6b4d22a82e4b47891e1ae8", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:53.733255+00:00", "http": 200, "outcome": "response"}
+{"file": "primary-identity.data", "bytes": 546, "sha256": "e6a19dde08e205b24911b11e89636a51b2e9a5c1e00de346f59d48acb7a2e850"}
+{"file": "primary-identity.json", "bytes": 297, "sha256": "65946ffb8c52cd9446a2bde462f63836eeb5ef3cc821c7cc32a69fb92d116ba6", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:52.409364+00:00", "http": 200, "outcome": "response"}
+{"file": "primary-subref-pinned.data", "bytes": 2942327, "sha256": "d18ce0c5b9b031e651752039614d97f8ed0a1e109ff7348a842805b1897d7c2b"}
+{"file": "primary-subref-pinned.json", "bytes": 448, "sha256": "242e9a31d8e6a0a2e2b686ad1156fe0c2be6b47246436c6aa21fd763fb5c256f", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:48:31.160791+00:00", "http": 200, "outcome": "response"}
+{"file": "primary-subref.json", "bytes": 775, "sha256": "4c2043a48424dcd9d99eeea07145496b6943eb97868c672b01a70b9576f82997", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:47:39.697173+00:00", "http": 404, "outcome": "error"}
+{"file": "quality-definitions.data", "bytes": 6556, "sha256": "7928d55956a0051732c936903a6010c29ffc8bdc11eff0793763f6cd0c60d95c"}
+{"file": "quality-definitions.json", "bytes": 269, "sha256": "9aa276ff141bd5365728fbf2bf5ae078e656a77285d04d85d83da7f024e3207f", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:52.409232+00:00", "http": 200, "outcome": "response"}
+{"file": "release.data", "bytes": 2904, "sha256": "cf211a70857682feb47946e2acc2c7411d9eb3570d2349941ab39da1dbb2a506"}
+{"file": "release.json", "bytes": 271, "sha256": "00efe270d6d7c329bf64b77ec6abdbbfa13e694c2d4128afaa69f2e5191da8b2", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-10T14:44:52.409033+00:00", "http": 200, "outcome": "response"}
+{"file": "tess-sectors.data", "bytes": 439, "sha256": "6a6237d5a3dcd1ceaf7b0da0d9ce13f677ea1291eb1ae4292c0da6f29898da6b"}
+{"file": "tess-sectors.json", "bytes": 315, "sha256": "00be2491d048288343410ac212230b623886203182c0ab9c93532c579c95800a", "host": "mast.stsci.edu", "utc": "2026-12-10T14:44:52.409317+00:00", "http": 200, "outcome": "response"}

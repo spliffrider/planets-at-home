@@ -1,0 +1,15 @@
+# Gaia-TROI-01147 — can TESS brightness variations measure the companion mass?
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+8 December 2026. **No. The cleanest available TESS light curve cannot resolve the expected tidal brightness variation near the planet/brown-dwarf boundary. Combining it with Gaia velocities barely changes their mass constraint.** The independently recovered ~8.143-day transit remains a strong candidate signal, not a confirmed planet.
+
+The analysis uses six public TESS pixel time series (sectors 9, 10, 63, 90, 99, 100), three extractions from those cutouts, and [TGLC](https://archive.stsci.edu/hlsp/tglc) PSF light curves in sectors 9, 10 and 36. These are different reductions of overlapping TESS data, not independent instruments. Mask both the transit and the expected phase-0.5 eclipse for a circular orbit, use 90-minute bins, and fit both orbital harmonics with a constant, linear, or quadratic trend in each uninterrupted piece. The physical tidal term is proportional to minus cosine at twice the orbital frequency. A residual sign bootstrap uses 0.4- or 0.8-day blocks. [TESS phase-curve model example](https://arxiv.org/abs/2301.07772) · [KELT-1b example](https://arxiv.org/abs/2006.09750).
+
+The default TGLC model (linear trends, 804 bins, 0.8-day blocks) gives **−17.8 ± 61.3 ppm** for the tidal term (central 95% bootstrap range −137 to +100 ppm). The alternatives are similarly inconclusive. The circular, edge-on model, with the Gaia FLAME stellar mass of 1.082 solar masses and radius of 1.172 solar radii, predicts only **4.4 ppm at 13 Jupiter masses** and 13.3 ppm even at 40 Jupiter masses. The orbital sine term is not significant either and is not uniquely attributable to Doppler beaming.
+
+At the fixed nominal transit epoch, the most optimistic Gaia RV circular Δχ²=9 ceiling in this comparison goes from **33.18 to 33.05 Jupiter masses** when adding the TGLC tidal likelihood. With the larger velocity floors the matching cases go from 35.24 to 35.08 and 39.38 to 39.16 Jupiter masses. These are illustrative conditional likelihood limits, assuming an on-target dark companion with a circular orbit and an independent Gaussian error approximation between the instruments. The TESS model does not update the [earlier eccentric velocity profile or blend constraints](../troi-tess-20261208-R3DGW6/VETTING.md). It neither proves planetary mass nor excludes a brown dwarf or an unresolved eclipsing system. No outreach.
+
+[Full harmonic fits and sensitivity](inventory.jsonl#L9) · [combined likelihood profile](inventory.jsonl#L8). Reproduce with `check_troi_01147_phase_mass.py` and a fresh run directory, then run with `--joint` for the fixed-phase mass comparison. Very-high-mass extrapolations in the raw harmonic output are not interpreted.

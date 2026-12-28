@@ -1,0 +1,14 @@
+{"file": "RESULTS.md", "bytes": 1041, "sha256": "83eabd5c6ee7ecd70465d68fe8348b94d8f0c440ea9e152f3aadf5884218d5c9"}
+{"file": "cfht-candidate-coverage.json", "bytes": 418, "sha256": "0ad568a0e60f65e671d1cf6cdd6c2ab2f32297e63f31af90ea3026d0b5de439d"}
+{"file": "hip64443.adql", "bytes": 353, "sha256": "a0ba4db9741febd95a93c3dc26c0a3338b843fbd431769778acc022ae70a03a9", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "hip64443.csv", "bytes": 93, "sha256": "2c5dc4e7665c7586817ea80859299fffc0f24140e3d436cbd8e3fedb75e3b91e"}
+{"file": "hip64443.json", "bytes": 724, "sha256": "3e20d1c7bfeb3ea53da7c80f4fdd7735870604666f7c00b794faf97f05af24d0", "host": "sc2.canfar.net", "utc": "2026-12-10T14:03:18.723815+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "lp768113.adql", "bytes": 353, "sha256": "c92c0cd98931baa33bd5862eab3a2994fbace131301c669aca301e035cc751f9", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "lp768113.csv", "bytes": 93, "sha256": "2c5dc4e7665c7586817ea80859299fffc0f24140e3d436cbd8e3fedb75e3b91e"}
+{"file": "lp768113.json", "bytes": 724, "sha256": "c68b7e0325041a3ec8f3a7bbce041a935543e5441e93874fe39fea7475fe492d", "host": "sc2.canfar.net", "utc": "2026-12-10T14:03:18.723873+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "public-spirou-series.adql", "bytes": 377, "sha256": "f76fd2f27b2bcf19b460bad7dcd8101a9df33f14de78442ec56b947ebc365641", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "public-spirou-series.csv", "bytes": 66, "sha256": "38033cf10c6c8303cfdae37a19d210352fe86278cb6af6c63599025c47907db6"}
+{"file": "public-spirou-series.json", "bytes": 748, "sha256": "2fb22bc1d70e9297bc0cc9ad2087c25408f0e06df30db8133b1cee7600b0413c", "host": "sc2.canfar.net", "utc": "2026-12-10T14:03:20.160874+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "tic144820018.adql", "bytes": 354, "sha256": "3d2ca520d1d0b0fe10f4442b4c37f9e17efd6b9257ac025908099aa7d4892577", "tables": ["caom2.Observation", "caom2.Plane"]}
+{"file": "tic144820018.csv", "bytes": 93, "sha256": "2c5dc4e7665c7586817ea80859299fffc0f24140e3d436cbd8e3fedb75e3b91e"}
+{"file": "tic144820018.json", "bytes": 725, "sha256": "d1c1ece099531fbe47c74ae020c6a88416c74f5837a2a33625fa7559f6c2195b", "host": "sc2.canfar.net", "utc": "2026-12-10T14:03:18.723437+00:00", "http": 200, "rows": 0, "outcome": "empty"}

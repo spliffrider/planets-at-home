@@ -1,0 +1,32 @@
+name: Report a setup problem
+description: Get help installing the local pilot or starter kit.
+title: "[Setup] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the problem in your own words. Do not paste terminal output, logs, screenshots, paths or credentials.
+        Keep results, claims, unpublished targets, data, keys, receipts and personal details out of this form. Use the starter kit preview for PH1 reports.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which guide were you following?
+      options:
+        - Local pilot guide
+        - Python starter kit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and software versions
+      description: Include Node.js and npm for the pilot or Python for the starter kit. Omit machine and user names.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Where did setup stop?
+      description: Name the guide step, what you expected and what happened. Use only steps from the public demo.
+    validations:
+      required: true

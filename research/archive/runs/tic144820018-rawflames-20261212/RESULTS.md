@@ -1,0 +1,17 @@
+# TIC 144820018: full-field search for raw FLAMES spectra
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+12 December 2026 UTC. **No candidate FLAMES pointing and no new velocity.** The one FEROS exposure in the wider search was of a different star. The [two useful phase ranges](../tic144820018-tidal-20261211/RESULTS.md), 0.44–0.48 and 0.89–0.93, remain untested here.
+
+**What changed?** Could an off-axis fibre have recorded the star despite the [small raw pointing box](../tic144820018-spectroscopy-20261208-5co69bbl/RESULTS.md), [subsequent pointing check](../tic144820018-archives-ir-20261210/RESULTS.md), reduced-product search (`runs/hats755-013-host-20261209/tic-eso-highres.adql`) and [Gaia–ESO DR5.1 and 4MOST checks](../tic144820018-fibre-archives-20261210/RESULTS.md)? The [AAOmega fibre search](../tic144820018-spitzer-20261211/RESULTS.md) was a different telescope. Reuse its [checksum-verified Gaia DR4 row](../tic144820018-spitzer-20261211/inventory.jsonl#L46): 5329091830578000512, 2MASS J08451853−4756421, (131.32711953°, −47.94506568°). No new light curves, velocity fits or spectra.
+
+**Test.** [ESO raw archive](https://archive.eso.org/cms/eso-data/programmatic-access.html), all dates and programmes, SCIENCE rows, ±0.40° RA and ±0.27° Dec. This covers at least 16′ in every direction, compared with the [FLAMES patrol radius of 12.5′](https://www.eso.org/sci/facilities/paranal/instruments/flames/overview.html) and less than 1″ of target proper motion across the instrument lifetime. Retain any centre within 14′ for fibre inspection; a centre alone would not demonstrate coverage.
+
+- [Target query and receipt](inventory.jsonl#L15): zero GIRAFFE, FLAMES or UVES records. No qualifying field, hence no [OzPoz fibre assignment](https://ftp.eso.org/pub/dfs/pipelines/giraffe/giraf-pipeline-manual-2.17.1.pdf#page=28) to inspect. [All instrument counts](inventory.jsonl#L8) independently check the name filter against the **same** archive: eight APEXHET, three OMEGACAM and one FEROS. These counts do not test wide-field imaging coverage.
+- [FEROS.2021-01-30T07:58:41.335](inventory.jsonl#L11), programme 0106.A-9013(A), targets TIC 28646511, [599.05″ away](inventory.jsonl#L2), not the target's [2″ object aperture](https://www.eso.org/sci/facilities/lasilla/instruments/feros/doc/manual/FEROSII-UserManual-1.4.pdf#page=28).
+- [Nearby control](inventory.jsonl#L5): identical instrument and geometry filters near [08423641-4712072](../tic144820018-fibre-archives-20261210/inventory.jsonl#L44), capped at 20 rows. Recovered one GIRAFFE MED OBJECT,OZPOZ and 19 UVES records including two FIBRE frames. This tests query sensitivity to both instrument names, not assignment to that control star.
+
+The exclusion applies to the indexed sky positions and selection above, not withheld, unindexed or mispointed data. Script (`query_144820018_rawflames.py`) with a fresh output directory retrieves only bounded metadata. Run with this directory and `--verify` to replay the [field audit](inventory.jsonl#L3) and FEROS separation offline; verified against the saved ADQL, receipts and counts. No outreach.

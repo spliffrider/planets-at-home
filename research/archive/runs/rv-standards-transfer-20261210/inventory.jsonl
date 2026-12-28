@@ -1,0 +1,61 @@
+{"file": "RESULTS.md", "bytes": 5094, "sha256": "febb24e2eaf4ee4db1c410d9e9647af6c206545451ce38f5cbc6e9f7a3a6e48d"}
+{"file": "epochs-hip013934.json", "bytes": 337, "sha256": "705b46615cb12075e1156518882bc0051ee8f27392d5e90fe30a7d7efd7d46eb", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:48.188058+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip019793.json", "bytes": 363, "sha256": "a54bca1ce6f4efd67577816a031705a96f5f54b3fcdff0117b2db98ac61500cf", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:46.506703+00:00", "outcome": "error"}
+{"file": "epochs-hip021571.json", "bytes": 363, "sha256": "46645188d778e7117c56413efa7f74e05cf2af6d5e48ad6bf758c29ca2057206", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:25.325156+00:00", "outcome": "error"}
+{"file": "epochs-hip024205.json", "bytes": 337, "sha256": "75a62f847bf509039b83084407e0c9adf0cd0380547e86beab3e0c33e416563b", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:41.344218+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip033212.json", "bytes": 337, "sha256": "7e0a563e44e1c90284af9da695c89716f51f25017f486d0859e414ff1dbf7283", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:26.797227+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip037971.json", "bytes": 337, "sha256": "939e29ef27eacee9703b82dbdf4801231d2a09797b412d977cdaa661e2be050a", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:43.249824+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip072336.json", "bytes": 337, "sha256": "e966171a1db50023feda48a2e940bb22ea0eecae225165e7a0edff4062e5f0f9", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:23.781675+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip079248.json", "bytes": 337, "sha256": "50786a0ea9cd72a5c802d583119563ef0c6640c6ecacb25e48a316c423521054", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:23.781983+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "epochs-hip083919.json", "bytes": 337, "sha256": "0f239b1f68dec6ec728516b0510e5bdf2bf1f4f4432dbba57f340c05feaa386c", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-10T16:15:44.009890+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "exact-names.adql", "bytes": 369, "sha256": "4c8013d8204ed52e7b002e6f53b658d5b7df72c2fa3865688fbd3ef8d998e408", "tables": ["basic", "ident"]}
+{"file": "exact-names.json", "bytes": 731, "sha256": "a2d72d92795b266db92380c74deb67e77f3da35b9ff9af1fa85a97b5dd4d7602", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-10T16:15:23.782071+00:00", "outcome": "error"}
+{"file": "hip013934-harps-cone-v2.adql", "bytes": 278, "sha256": "e5d350d0335d5745754cce9817a674e0c70d4dcb22c258caa5762fad784fdbe5", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip013934-harps-cone-v2.csv", "bytes": 110, "sha256": "7a86f501708365bb2c95dad7d6e9e69baf173877fb05f117d892d920ec6a1c71"}
+{"file": "hip013934-harps-cone-v2.json", "bytes": 636, "sha256": "3871eaf38b302c9d806f05751f5a02be8e11d66630660884d10d87fa7ee6c27a", "host": "archive.eso.org", "utc": "2026-12-10T16:16:43.056625+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip013934-harps-cone.adql", "bytes": 243, "sha256": "ca9a930624bc57bb29e3b62ed9497533f005e89c90595ce94b48a3675f90ce9b", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip013934-harps-cone.json", "bytes": 1019, "sha256": "3a97ec4439efd029296e7f7c01f05766e7ee322216deb5c79811778391d304f5", "host": "archive.eso.org", "utc": "2026-12-10T16:16:02.698678+00:00", "http": 400, "outcome": "error"}
+{"file": "hip013934-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip013934-planets.json", "bytes": 538, "sha256": "7873aa6b68d52061ba774e9e2e1746178d426f8670a237da3b8d26cbcc88be99", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:16:01.349613+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip019793-harps-cone-v2.adql", "bytes": 278, "sha256": "078450948da2220931c67d08322f5068e9a142e7954d5fb082b6d38c003aa12f", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip019793-harps-cone-v2.csv", "bytes": 271, "sha256": "01dc29f2ada6fcca98f929c2f65cb549e8c0b43ee31deec9bb74829ace50f1c8"}
+{"file": "hip019793-harps-cone-v2.json", "bytes": 636, "sha256": "b8f8f936a8b17c939db6bd9912c2a531750dba51ca2ad110c4fb5e2f01d09813", "host": "archive.eso.org", "utc": "2026-12-10T16:16:43.056681+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hip019793-harps-cone.adql", "bytes": 243, "sha256": "42f8d9240e8ac98b80f46f7e2e93a14998cb8f76ccbcec675f39acedb61c89d2", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip019793-harps-cone.json", "bytes": 1019, "sha256": "5fdad6692ffecc2b3cc62038bb1a0ebd8e9fd30479ff3da8a83bb4a872eae7e1", "host": "archive.eso.org", "utc": "2026-12-10T16:15:47.990380+00:00", "http": 400, "outcome": "error"}
+{"file": "hip019793-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip019793-planets.json", "bytes": 539, "sha256": "08060f4c2e3fbee71d98eb611c14a95c4e0d3df7c11d4e7625d73aa954efbd8c", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:46.803355+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip021571-planets.csv", "bytes": 139, "sha256": "4ee521278777858c74ad1c378bd39fd0c649485e4a38a4e86149ef6baaefc65f"}
+{"file": "hip021571-planets.json", "bytes": 538, "sha256": "fa94b10819411291c46aa1913e25a5785ecf4befa95bc3c9a191bfcfc83a7cef", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:25.333179+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hip024205-harps-cone-v2.adql", "bytes": 276, "sha256": "49aa18f2c266518d46544ce4ea89f551c7d82e11b1ba30a1dfcc062c749ec949", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip024205-harps-cone-v2.csv", "bytes": 110, "sha256": "7a86f501708365bb2c95dad7d6e9e69baf173877fb05f117d892d920ec6a1c71"}
+{"file": "hip024205-harps-cone-v2.json", "bytes": 634, "sha256": "3d0b17779c9a4d06e2250e110c1dfe109e81d09d28b9fdcc9c158d9a5a997179", "host": "archive.eso.org", "utc": "2026-12-10T16:16:43.056272+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip024205-harps-cone.adql", "bytes": 241, "sha256": "545ee0397da6314491a2214ef93a0894bc44cf458aaac78e47fb9c81e66520aa", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip024205-harps-cone.json", "bytes": 1017, "sha256": "941a5d3d09056d0c392cac03d9bb3a0123f05d1a1563b7868abbf9d5be61991b", "host": "archive.eso.org", "utc": "2026-12-10T16:15:42.778532+00:00", "http": 400, "outcome": "error"}
+{"file": "hip024205-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip024205-planets.json", "bytes": 535, "sha256": "ff81e82a81c114d1470e055d9945da42576acc9a96a7aade459bcb93318cd897", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:41.431793+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip033212-planets.csv", "bytes": 326, "sha256": "0f2a9f0197066c6a9e5a026cff8621cf14883d0b6c601d3af3de54d477b56667"}
+{"file": "hip033212-planets.json", "bytes": 540, "sha256": "1736d5abd98cac3a1228f94bbe093033cb7520ae100b2f1c10e8d1e95d17c157", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:40.117572+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "hip037971-harps-cone-v2.adql", "bytes": 279, "sha256": "c72e31c5671f1ea2a1e29a2707bc8bf6cc67bb52f98ea496f3f3a2f0840ce6b0", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip037971-harps-cone-v2.csv", "bytes": 110, "sha256": "7a86f501708365bb2c95dad7d6e9e69baf173877fb05f117d892d920ec6a1c71"}
+{"file": "hip037971-harps-cone-v2.json", "bytes": 637, "sha256": "98b1f05613610dba709d3d4de4086e37e47d84e9015bd52b8df34c2089918bf4", "host": "archive.eso.org", "utc": "2026-12-10T16:16:43.056472+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip037971-harps-cone.adql", "bytes": 244, "sha256": "4cf0417f66edc3a97e755f02a06a0cdf643adb51b3730aba42570b9a499cfca0", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip037971-harps-cone.json", "bytes": 1020, "sha256": "7a6a45fff547ecbafa13ffbb816bbc4ff2be0fc5cd667ae306cf0bdb0b8c232c", "host": "archive.eso.org", "utc": "2026-12-10T16:15:43.807887+00:00", "http": 400, "outcome": "error"}
+{"file": "hip037971-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip037971-planets.json", "bytes": 539, "sha256": "a2d8dae3a5714db7ad2edd2a4a58a490574cd6f1d8bfcc70c1e5cd4e24e646b2", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:43.807421+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip072336-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip072336-planets.json", "bytes": 541, "sha256": "2da30eb4b938b74cc14e9c9139b7c2714a408dad7d8bd06c4c99ffc43c7c0264", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:23.781890+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip079248-planets.csv", "bytes": 232, "sha256": "d4eeb45b509d39b40dc10b4f05f109b4e9c2ea83966cf193a894ce762bb870ad"}
+{"file": "hip079248-planets.json", "bytes": 541, "sha256": "2b2d75e1c04f7f5e5771586c4b3c11521436a04fd5296bbbb2ad30c18c3b9126", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:23.782133+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "hip083919-harps-cone-v2.adql", "bytes": 278, "sha256": "4f78717902f2dde4500856028f04b3da968eabc36138f30939297bd2558d92dd", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip083919-harps-cone-v2.csv", "bytes": 110, "sha256": "7a86f501708365bb2c95dad7d6e9e69baf173877fb05f117d892d920ec6a1c71"}
+{"file": "hip083919-harps-cone-v2.json", "bytes": 636, "sha256": "7ba07d0391efce93e17d4152ff1d9d010063cd7af9d60c6a02f1da537fe12ae2", "host": "archive.eso.org", "utc": "2026-12-10T16:16:43.056556+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hip083919-harps-cone.adql", "bytes": 243, "sha256": "e5ccc6f145b3cb6bcec10557de3cd3a9e5c79e440c56f9ce3aebcfaf46af4147", "tables": ["safcat.HARPS_RVCAT_V1"]}
+{"file": "hip083919-harps-cone.json", "bytes": 1019, "sha256": "50f38f0a4b6808b8d9153e5a8e78d61a0fd7ace72529e26702e61c4549e9ba00", "host": "archive.eso.org", "utc": "2026-12-10T16:15:46.304254+00:00", "http": 400, "outcome": "error"}
+{"file": "hip083919-planets.csv", "bytes": 46, "sha256": "7fdf57ce37cfe42f3b9f06749f587a307ab5768cdb8c697c71c0729334a2d6f0"}
+{"file": "hip083919-planets.json", "bytes": 538, "sha256": "ebc267fd6cf2bbf74a906cd5dd6554d8b908615a26bd912ec7fc3113708e52e0", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T16:15:45.044575+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "lookup-source-ids.json", "bytes": 341, "sha256": "eb7b5c6bde7484cf5b0c9625b6ca70f38142ecb814c8970c10082eda9cccaa3f"}
+{"file": "paulson-hyades.html", "bytes": 145352, "sha256": "c5399aaf8df9c46215c0ed676bab5aec1e8623109ce44424a0f3c0536bd877fb"}
+{"file": "paulson-hyades.json", "bytes": 264, "sha256": "5bbbfe5ab445566f25e57eed952f0a7035a235cd43d2439c75066cbdd9384e67", "host": "arxiv.org", "utc": "2026-12-10T16:16:43.330444+00:00", "http": 200, "outcome": "response"}
+{"file": "phase-stress-v2.json", "bytes": 4169, "sha256": "4ed1ae4b9ac855c46864e9384b314b1b0bd76cc9b9424f8c22e734301f78caf3"}
+{"file": "phase-stress.json", "bytes": 3644, "sha256": "a14bb6ed790d4d883e550003850c09da678f96e05b2589b2a1d6b0e603cf88a9"}
+{"file": "phase-transfer.json", "bytes": 369825, "sha256": "985dd037489a9d2729bbe49b59430c53544a23252f38c00fd41130961dd4cf0b"}

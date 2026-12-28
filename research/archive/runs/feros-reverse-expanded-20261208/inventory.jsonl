@@ -1,0 +1,13 @@
+{"file": "confirmed-000.adql", "bytes": 1338, "sha256": "218a49ab2354a8704f6d0e9484890bba07b68c7f899f0aefe60d336ff1e6559e", "tables": ["ps"]}
+{"file": "confirmed-000.csv", "bytes": 1282, "sha256": "90cf879857bc80a55774c12cd119ce4b504e34c70b1f9812976f70ce3c0bcf3d"}
+{"file": "confirmed-000.json", "bytes": 1714, "sha256": "9457af961d8229fbed75b1004ce314cdcdc0c00d554c50dbb9987975b582c55b", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:51.819102+00:00", "http": 200, "rows": 33, "outcome": "rows"}
+{"file": "confirmed-080.adql", "bytes": 930, "sha256": "edbc560991f974f1b53e15f9f7954f96378dc5fd57eac1531af9c27dd67c4f64", "tables": ["ps"]}
+{"file": "confirmed-080.csv", "bytes": 777, "sha256": "483e0433d9367d352f8722347974b1dc138e784668aaefcc87fa60fbc6c61010"}
+{"file": "confirmed-080.json", "bytes": 1305, "sha256": "7f5e6db1a02e90763af64e29460afce1687249013cb442bbaba4a41418f51a64", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:51.819266+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "matches.json", "bytes": 1788007, "sha256": "5437800af587ebf43a02a3cdda254f763c1b328bcf1eacf6e6b28525a95858f8"}
+{"file": "toi-000.adql", "bytes": 853, "sha256": "572a64d4058dc22cb7ef24adfd5193933bf02dab5c73d26ad561e86c55d19ea4", "tables": ["toi"]}
+{"file": "toi-000.csv", "bytes": 1854, "sha256": "ff58d281dc388dbc36547fd52364c8756a72b03c7cc89c0416c479bff9c1eac9"}
+{"file": "toi-000.json", "bytes": 1229, "sha256": "0caa5307a8bbf401343494787078d5caada4b6ea070cc351899524bd5b3e88b6", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:51.818967+00:00", "http": 200, "rows": 53, "outcome": "rows"}
+{"file": "toi-080.adql", "bytes": 589, "sha256": "1fb5ec1defdbb2a159e13b39b0a6fcc546c3c0b0b71cb37c76a0025b091dbbaa", "tables": ["toi"]}
+{"file": "toi-080.csv", "bytes": 1256, "sha256": "81763c0d8cf8dcede7aadbe83c53d0a8e0ded895a69edb7ce85434a016f66347"}
+{"file": "toi-080.json", "bytes": 965, "sha256": "9c6dcffab20afc97b32813e1da1697f42fa18034810199bffc0bdab2ee0b4dd0", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T22:16:51.819191+00:00", "http": 200, "rows": 36, "outcome": "rows"}

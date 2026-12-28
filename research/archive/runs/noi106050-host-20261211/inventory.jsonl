@@ -1,0 +1,25 @@
+{"file": "IMAGE-TEST.md", "bytes": 3030, "sha256": "a88ceb4a326eef6dae9fffda808a38b6c4bb1fa97de77b0b404a6cf43daff005"}
+{"file": "RESULTS.md", "bytes": 6082, "sha256": "17c13c064d33c2f109583014dbe9f8f437eb0b018251b552616cb3771567ba0e"}
+{"file": "controls.json", "bytes": 17562, "sha256": "e121e8c62ed42cf362f198add46132afbb8c0e787027475d62d403f5596d122e"}
+{"file": "double.json", "bytes": 28306, "sha256": "b17c53045371167c3291d4e6f123fd9dabfcd0758656efbbae13f9ec61660fe5"}
+{"file": "gaia-0-EPOCH_ASTROMETRY.download", "bytes": 43169, "sha256": "fe1cdc04cbc0a570608fe88b6635dbdcc652bdc7995b583c29e4ca7cacb32831"}
+{"file": "gaia-0-EPOCH_ASTROMETRY.json", "bytes": 422, "sha256": "2b3b28956b788ee3c69850aac45161148fe7c56ec19afad0917ca34d99abbb09", "host": "gea.esac.esa.int", "utc": "2026-12-11T22:02:27.941718+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-0-EPOCH_IMAGE.download", "bytes": 466259, "sha256": "1fb468342337f1466010eb5321acdb79036c2469ffb07b9b7be86c0873dc9a5c"}
+{"file": "gaia-0-EPOCH_IMAGE.json", "bytes": 418, "sha256": "24ec2d9e115159459e5c61454869888596f220740a963693a745e186cf142859", "host": "gea.esac.esa.int", "utc": "2026-12-11T22:02:27.941589+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-1-EPOCH_PHOTOMETRY.download", "bytes": 6822, "sha256": "ee55294a45b53dc8d658491db9d5c3c9e9bce68fe952cc5664b8859c4cc67898"}
+{"file": "gaia-1-EPOCH_PHOTOMETRY.json", "bytes": 421, "sha256": "9aa77411504ba66644cdd842d33775e6c4ee6548895786ffa350ed12335f9625", "host": "gea.esac.esa.int", "utc": "2026-12-11T22:02:27.941851+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-2-EPOCH_PHOTOMETRY.download", "bytes": 6732, "sha256": "a20b15ae09bf9ca1f3e3de54bb1499300536083355713c54397085a3db254414"}
+{"file": "gaia-2-EPOCH_PHOTOMETRY.json", "bytes": 421, "sha256": "d06fc0da50722facd9aef2450f5b1605ff2a11d220fb1fd447acae05996497a9", "host": "gea.esac.esa.int", "utc": "2026-12-11T22:02:40.768797+00:00", "http": 200, "outcome": "response"}
+{"file": "gaia-3-EPOCH_PHOTOMETRY.download", "bytes": 6930, "sha256": "d977e2477fa44039a826adbf004d9fbf6c0c9e336a846c96f884c91e56e3f11b"}
+{"file": "gaia-3-EPOCH_PHOTOMETRY.json", "bytes": 421, "sha256": "55080a2f3abc1c810b95fe946e9df4f7f2f854f9c9cdb781ed8e14f7f70dd717", "host": "gea.esac.esa.int", "utc": "2026-12-11T22:02:48.025600+00:00", "http": 200, "outcome": "response"}
+{"file": "host.json", "bytes": 58285, "sha256": "cb32bd3813bd8c91104327e52fe3e653c3e56953dead949710e27eb8979a8ecb"}
+{"file": "image-sensitivity.json", "bytes": 44686, "sha256": "220bae29033bd356759efe32b8cf82b72a316331a04d0aed0d88f3e12807c998"}
+{"file": "image-tests.json", "bytes": 12557, "sha256": "782db70f207cb67a5713828aba00b9fa7b5cd33acf1a70f6bfbe24527e78948a"}
+{"file": "profiles.json", "bytes": 2914064, "sha256": "57c9d590bd340fc2f9a331d6fa86cc6d469c895e00b0b1e3b6880a5775fadd5b"}
+{"file": "shape.json", "bytes": 37378, "sha256": "687b62dd9b73d49c64b375d79661935e63e27bd07b2a8c1c23c8200d7000bb62"}
+{"file": "ztf-1.data", "bytes": 309219, "sha256": "ba941344fffb728289f66706aeb416f38b2d4a64cddcc4a6cb6f3c10812a7196"}
+{"file": "ztf-1.json", "bytes": 356, "sha256": "8ed0ba2d3e986fd634c901ede9dbb1eee0956b73f13a16375c6d6348ced528af", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-11T22:02:27.941782+00:00", "http": 200, "outcome": "response"}
+{"file": "ztf-2.data", "bytes": 318319, "sha256": "e2e0007e010f49210ff19d950308c1f2ef89e805d54d7cc67ed5d90d4f6acd2b"}
+{"file": "ztf-2.json", "bytes": 355, "sha256": "af6c61283beb551c3f597be406a1cd4898f424fe06ebb16b5b280f80f5f593de", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-11T22:02:33.813291+00:00", "http": 200, "outcome": "response"}
+{"file": "ztf-3.data", "bytes": 194280, "sha256": "c8e499d51887eb6657b45436dba13fff1bd48b5a2d6cfbaa1b5fa252cce8438a"}
+{"file": "ztf-3.json", "bytes": 356, "sha256": "8bba9bba1de4c86a446e53a01109b695dbfbc9969cf3fcab15ee9a4528766ed0", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-11T22:02:40.876329+00:00", "http": 200, "outcome": "response"}

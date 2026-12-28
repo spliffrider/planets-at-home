@@ -1,0 +1,33 @@
+# Ross 196: the individual Gaia spectra disfavor some bright binaries, not all companions
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+10 December 2026. **Recovered 27 Gaia RVS spectra for Ross 196.** At the frozen 541.40-day astrometric period, several near-equal-light or otherwise bright stellar alternatives predict line-shape changes not seen in held-out visits. A faint companion still fits, and the spectra do not measure the expected planet-scale velocity. Ross 196 remains an astrometric lead; it does not displace TIC 144820018 as the best off-list lead or HIP 64443 as the strongest two-method case.
+
+## Archive and identity
+
+The normal ESA DataLink request reset on candidate and controls. The alternative [ESA Golden Sample](https://arxiv.org/html/2612.02808#A7.SS1) supplies exact-source flux and flux-error arrays. Search the source-ID region, then the ID ranges within Parquet row groups. All 19 Ross 196 partitions were checked without a range error. Join all 27 unique transit IDs to the independently fetched [Gaia epoch velocity table](../doppler-signal-first-20261208/inventory.jsonl#L22) and verify each timestamp to better than 10⁻⁸ day. Retain 26 non-contaminated spectra in 23 groups of dates separated by at most one day; a narrower cut retains 16 in 16 groups without any deblended CCD contributions. [Ross 196 payload and retrieval receipt](inventory.jsonl#L42) · [original astrometric holdouts](../doppler-signal-first-20261208/RESULTS.md) · [ESA RVS product definition](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_epoch_spectrum.html).
+
+## Test against stellar alternatives
+
+Fit the three calcium triplet absorption lines at their actual times and sampling. Both the single-line and two-line versions get a freely fitted common systemic velocity and orbital centroid amplitude, separate shared Voigt core/wing/depth terms by line, and local continuum level and slope per line and exposure. Use a 1% flux error floor and give back-to-back transits a combined visit weight. The orbital phase and physical relative velocity amplitude are frozen from the Gaia geometry and candidate stellar masses before the spectral fits. At each mass test both velocity signs and three specified combinations of relative line width and RVS-to-G contrast. The brighter-light branch separately changes the sign of the mass-to-light contrast used to match the same photocentre orbit. This is a fixed family of line-shape predictions, not a population-wide astrophysical fit. Test both ±105 and ±155 km/s intervals. Fit on two-thirds of visit groups and predict the shared line parameters on the other third, repeating for each group partition; each case uses the same local-continuum freedom in held data.
+
+| Trial secondary mass (solar) | Best held-out gain at ±105 km/s, all / un-deblended | Best held-out gain at ±155 km/s, all / un-deblended |
+| --- | ---: | ---: |
+| 0.075 | +1.0 / +3.8 | −0.1 / +2.1 |
+| 0.15 | −6.4 / −0.2 | −8.0 / −3.4 |
+| 0.25 | −19.0 / −7.5 | −23.2 / −14.6 |
+| 0.35 | −33.2 / −18.7 | −37.4 / −25.0 |
+| 0.44 | −46.4 / −30.5 | −48.6 / −34.7 |
+
+Gain is the single-star minus the specified two-star weighted held-out sum of squared residuals. The table shows the *best of six* fixed models per mass, not single-trial probabilities. The opposite light-fraction branch at ±105 km/s leads to the same qualitative ranking. Replaying a fixed brighter-pair profile in the real residuals yields mixed sensitivity depending on the exact trial and width: at 105 km/s the 0.44-solar-mass example above gives a linear response **0.074 observed versus 1 by construction for that insertion**, with ~93% conditional recovery at a 5% one-sided surrogate threshold, ~87% on the no-deblend subset. The analogous 0.075-solar-mass trial has only ~34%/31% recovery. The residual signs are flipped by visit and the linear test projects out the shared single-line nuisance gradients. The nonlinear insertion/refit is a separate check and is less robust for several wider-band examples. Neither is a calibrated probability of a binary: aliases, different primary masses, line strengths, astrometric orientation and flux ratios outside the grid remain possible. [Core tests](inventory.jsonl#L46) · [wider profiles](inventory.jsonl#L49) · [brighter-light branch](inventory.jsonl#L44).
+
+## Controls and what the velocities cannot say
+
+- Ross 196's common line-centre amplitude is **+69 ±579 m/s** (±105 km/s, jackknife over 23 visit groups); it changes to **−129 ±693 m/s** with the wider fit. The nominal dark orbit predicts **329 m/s**. The **+444 ±323 m/s** catalogue-value projection from the previous report uses the same mission and is not an independent spectrograph. There is no reliable Doppler detection of the dark model here.
+- The known [Gaia-4 b](https://ntrs.nasa.gov/citations/20250005463) planet yields **−467 ±984 m/s** from 63 spectra in 39 groups using the orbital phase calibrated on its independent velocities. That is not a recovery of its **315 m/s** signal. This directly demonstrates the weakness of the line-centre method on these data. [Control fit](inventory.jsonl#L25).
+- The known [2M0508−21 stellar binary](https://www.aanda.org/articles/aa/pdf/2026/07/aa59905-26.pdf#page=5) supplies 83 RVS spectra. Applying its resolved relative orbit and the same two-line template family gives only **+4.1** held-out gain at best (the full-data gain is negative, and the result does not transfer robustly to the no-deblend subset). It is not a successful line-shape recovery. No exact Golden Sample RVS spectra were found for the attempted additional controls 12 Boo and HD 343752 (the latter does have a separate published Gaia double-lined velocity table). This makes the candidate limits explicitly model-conditional, not a universal exclusion. [Resolved control test](inventory.jsonl#L14) · [12 Boo footprint](inventory.jsonl#L5) · [HD 343752 footprint](inventory.jsonl#L33).
+
+Next useful evidence would be velocities from an independent spectrograph at different orbital phases or resolved observations of the exact source. No emails or observing requests. Reproduce in a fresh directory using the byte-range retrieval script (`query_ross196_epoch_spectra.py`) and line-shape and visit-holdout test (`check_ross196_epoch_spectra.py`).

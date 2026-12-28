@@ -1,0 +1,159 @@
+{"file": "1457486023639239296-epoch-ecsv.json", "bytes": 450, "sha256": "425d33b387c24eb3d0433c8ea1a7f9c72c948d4bee4444eac8d14e966a05c56a", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.583530+00:00", "outcome": "error"}
+{"file": "1457486023639239296-gaia-rvs-epochs.csv", "bytes": 9609, "sha256": "0b0521c62945a157aa63c531002b8809f4637a78efbee284a9b4a56821779478"}
+{"file": "1457486023639239296-gaia-rvs-epochs.json", "bytes": 1272, "sha256": "c56405c21afac37628ca2ca582bf6fdba0bec8c7b3662da22b7a6ee6490a2a86"}
+{"file": "239732949773406976-epoch-ecsv.json", "bytes": 449, "sha256": "792c572de596e18c551f315ec3053fb90244f88b0a57fe1a75292d00ef8fec18", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.905016+00:00", "outcome": "error"}
+{"file": "239732949773406976-gaia-rvs-epochs.csv", "bytes": 3576, "sha256": "ea9daa1025bc54e9eb9422b416c7710cb0927b74a96d587a9d8e943acdd8f98d"}
+{"file": "239732949773406976-gaia-rvs-epochs.json", "bytes": 1708, "sha256": "246cbe4df41a3499b58983b6c5c430ae2625169818639eb5853b4d4b7272fdd3"}
+{"file": "3232591299792476672-epoch-ecsv.json", "bytes": 450, "sha256": "25857d623c5622da7500c0c1acb51a74e42a5cff316173d3b434803c968e587e", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.577977+00:00", "outcome": "error"}
+{"file": "3232591299792476672-gaia-rvs-epochs.csv", "bytes": 10447, "sha256": "3fc729bd68e8e10fadf6b7f41c7b4a125ead4d030019ca02be49f69599bd4c64"}
+{"file": "3232591299792476672-gaia-rvs-epochs.json", "bytes": 2664, "sha256": "f58a72eff7b809a01927b391e8ec9767d13a8c6e564df97978d86f86b60a1ac8"}
+{"file": "465997908605233280-gaia-rvs-epochs.csv", "bytes": 26802, "sha256": "bdc046532429aa5d51edf2c59aebe00b4a78b6defea308e0657bf785e8817816"}
+{"file": "465997908605233280-gaia-rvs-epochs.json", "bytes": 2956, "sha256": "5a13882dd46c6939deb2620648633ae70343ab59b8bd22a3e0c980c6350f0c76"}
+{"file": "515708925243187072-gaia-rvs-epochs.csv", "bytes": 8651, "sha256": "5fedb73cc23dec3130957503d16434f7aadad3a1ed6bee6508fe75c4f4e229ba"}
+{"file": "515708925243187072-gaia-rvs-epochs.json", "bytes": 1277, "sha256": "d91c81196520ed1030b237b34256db783687dfebd569fee0bad06707c49c1edc"}
+{"file": "RESULTS.md", "bytes": 7057, "sha256": "cafb764464672c13dbfe93f36ba709f846112aa0bbe8ca61278f9f552283b4fd"}
+{"file": "ari-datalink-hints.json", "bytes": 491, "sha256": "c937065d8ae99c6722296b6b4a8bbfa6152cbc126140f62ceb7de663a1762c5d", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:24:54.755389+00:00", "http": 200, "outcome": "response"}
+{"file": "ari-datalink-hints.xml", "bytes": 1663, "sha256": "0833edcb2b7a09a2a453e8a3768a0732c640f7c3172fca7c78e14e4c343d40d2"}
+{"file": "ari-links-1457486023639239296.json", "bytes": 854, "sha256": "cdc53193ab2a2b2048e867ed94c87ac84dc55c6fa5319b61395a86815763f199", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:25:44.542745+00:00", "http": 400, "outcome": "error"}
+{"file": "ari-links-239732949773406976.json", "bytes": 853, "sha256": "fa6e6af7b9aa402b1d5454672983957134eb1a0aabb837ecb66610fd00018fac", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:25:44.542583+00:00", "http": 400, "outcome": "error"}
+{"file": "ari-links-3232591299792476672.json", "bytes": 854, "sha256": "b2d5af1b13086fe9e08344b94bdebe9a5abea1e7bb55812ccfa5b5a322185cbe", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:25:44.542323+00:00", "http": 400, "outcome": "error"}
+{"file": "ari-links-dr4-1457486023639239296.json", "bytes": 801, "sha256": "b0ca09fc2056260df736350dd56e8a2914efadf6695d07e6ea1eb0499c9371bb", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:26:04.197113+00:00", "http": 500, "outcome": "error"}
+{"file": "ari-links-dr4-239732949773406976.json", "bytes": 800, "sha256": "47e2cc72d7eb0fa5c6764b7f58220a89580ef97158f855e4ecb0e8626d6d2142", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:26:04.196955+00:00", "http": 500, "outcome": "error"}
+{"file": "ari-links-dr4-3232591299792476672.json", "bytes": 801, "sha256": "6b6ecb7cde2920c19db96b149c6c2100b9b722ce77918ac012d095e3e0f6bd40", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:26:04.196639+00:00", "http": 500, "outcome": "error"}
+{"file": "carmenes-orbits-0-361-upload.xml", "bytes": 23536, "sha256": "bb1f03dd2bc4260c09c4d84ffdb5ec41b4d74b89da69784040e1b125da6ededa"}
+{"file": "carmenes-orbits-0-361.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "carmenes-orbits-0-361.csv", "bytes": 5425, "sha256": "b7d57966d32565bf27bfa9cf975f4487d36bd005e696531948d81039b6654337"}
+{"file": "carmenes-orbits-0-361.json", "bytes": 251, "sha256": "75a7f08202a45cb06ed7cb144ba4c43feaea131a97561c4294a22c918dd85695", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:28:28.610759+00:00", "http": 200, "rows": 15, "outcome": "rows"}
+{"file": "carmenes-targets.csv", "bytes": 33964, "sha256": "587b1cdaa7f8cdae797aecb3a8dcea27b6e2acd7338339f3434bc747b52679ee"}
+{"file": "carmenes-targets.json", "bytes": 400, "sha256": "7db62e4ea7eea6b49eb641c40e236d91142fda1b5b4bd4dbab17d7cc9acd6964", "host": "dc.g-vo.org", "utc": "2026-12-08T00:27:58.382328+00:00", "http": 200, "rows": 361, "outcome": "rows"}
+{"file": "cdn-rvs-folder.html", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "cdn-rvs-folder.json", "bytes": 308, "sha256": "e46d9dc9838c5adb8c043caeccf297fa83cfdbf36148105f2e544bc005520152", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:20:40.476305+00:00", "http": 200, "outcome": "response"}
+{"file": "cdn-rvs-list.json", "bytes": 351, "sha256": "f263e59a00bca988232145ce91bc9e7839b7b8b069cfdc93348bd7bbdce93454", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:20:40.476469+00:00", "http": 200, "outcome": "response"}
+{"file": "cdn-rvs-list.xml", "bytes": 6065, "sha256": "e9b4d4d80b6311f2251024f1292441413441378bc37b7a6fc8ca1f1deacf1889"}
+{"file": "esa-links-gaia4.json", "bytes": 279, "sha256": "6629a695bc4face5df32258a804a1b1eb9c46c43623f3a91b34e058d056b49de", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:54.755226+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "esa-links-gj3313.json", "bytes": 279, "sha256": "1672bf72fd3adac64bf2aa2a3a2fdc4bbfb13329bb02162da1a258091c71799e", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:54.754954+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "flags-aip.json", "bytes": 783, "sha256": "63f0686190824a989bd7ab10b23d1bd024e59b18587a55c9cd3f033b633dd46e", "host": "gaia.aip.de", "utc": "2026-12-08T00:20:03.290785+00:00", "http": 200, "outcome": "error"}
+{"file": "flags-ari.json", "bytes": 406, "sha256": "e284a4bc92dda7fa8366b3a3d6d011b703101f670bcf7a7831d9f17865d1a97f", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:20:03.290913+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "flags-esa.json", "bytes": 1044, "sha256": "60d517d79a536ff33b1af18f765047b4ea166e0ceb2461258dc22f9878ba5283", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.290612+00:00", "http": 400, "outcome": "error"}
+{"file": "gj3313-eso.json", "bytes": 597, "sha256": "d6b8d0263767b0b1b256a6a30d2b859f762c3515f3e7d0ffa3a48f7dcb706279", "host": "archive.eso.org", "utc": "2026-12-08T00:20:40.476005+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "hd109286-published.json", "bytes": 356, "sha256": "53198129ba074ce22b517e374ffd86b2b9085638b18da83d4b815a2728b201f2", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:29:25.434417+00:00", "http": 200, "outcome": "response"}
+{"file": "hd109286-published.tsv", "bytes": 7932, "sha256": "ebcab41dcab60a341eb768f1ab9811ab707a8cc3e68725a25c73b15cbc88c4e6"}
+{"file": "hd204426-alias.csv", "bytes": 127, "sha256": "dc6205394afc20b3366defd61746ac48e37db42d1abea116d8fbcebb11fc66c9"}
+{"file": "hd204426-alias.json", "bytes": 532, "sha256": "82c6bbe59bbb8df17fce365b3dfe5e811b6571cfc20b60588e4c337ab3c1c037", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T00:26:48.284933+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "hd204426-gaiadr3-nss_acceleration_astro.csv", "bytes": 358, "sha256": "5a112ba17c03623de52d7f3ad73dea7eefba9420d6163340b30d8e42b56d26d4"}
+{"file": "hd204426-gaiadr3-nss_acceleration_astro.json", "bytes": 447, "sha256": "97c83bdf0f1fad451ce9dd5afa9d80bb7e27d7e813ef7557b6d49223594a5e8c", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.322235+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-gaiadr3-nss_two_body_orbit.csv", "bytes": 1273, "sha256": "94624a15e17c05bdf5000d96375440e83eca594ad8fd6a175ca97630095c9aa2"}
+{"file": "hd204426-gaiadr3-nss_two_body_orbit.json", "bytes": 444, "sha256": "c15655bb6474db640401eebac246aed2b040b47fdf7b692a51fbc7842d320355", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:48.245632+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-gaiadr4-nss_acceleration_astro.csv", "bytes": 1107, "sha256": "58074165b768eac4d3db006ad1c7f67ac116c6a407105989bdd935f711261a9f"}
+{"file": "hd204426-gaiadr4-nss_acceleration_astro.json", "bytes": 448, "sha256": "70ab2ef18410e5531d4079928eb6eb464182203387e473aba972db62fdf3a75e", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.321339+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-gaiadr4-nss_acceleration_astro_supp.csv", "bytes": 1107, "sha256": "58074165b768eac4d3db006ad1c7f67ac116c6a407105989bdd935f711261a9f"}
+{"file": "hd204426-gaiadr4-nss_acceleration_astro_supp.json", "bytes": 453, "sha256": "589e3fe6c042a66e10cb8a7e2f438e2f08a176afffa190cd16732799f5652f0e", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.321626+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-gaiadr4-nss_masses.csv", "bytes": 357, "sha256": "3a5574c69929df7d8cff9bf942233109d4c953f5fb667465b9d16277ad91efcd"}
+{"file": "hd204426-gaiadr4-nss_masses.json", "bytes": 435, "sha256": "8683592c84a3e9ddf0e15dc0690230f35464d523be0b8cc45393f7d22b0491c0", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.321775+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hd204426-gaiadr4-nss_masses_supp.csv", "bytes": 208, "sha256": "9fb718eb236582c2a473599811c4c801556e7ba30fa6f96afc00986c2a4100f4"}
+{"file": "hd204426-gaiadr4-nss_masses_supp.json", "bytes": 440, "sha256": "cacf8fc97c616e790f934733e0efa9594c6512de43a0ff2da334f87224c6734c", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.321904+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-gaiadr4-rvs_two_body_orbit.csv", "bytes": 403, "sha256": "c8be18480e44fb79f80b9c2a4a49b8d876fb2eb6e20b2a80b24b45f98769c2d7"}
+{"file": "hd204426-gaiadr4-rvs_two_body_orbit.json", "bytes": 443, "sha256": "b32277d61bf8eee5e66e579b12fa4cc58dd4bd29825133c13f9236b359bc117d", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:26:46.322079+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-nasa.csv", "bytes": 39, "sha256": "ae129162e3d6e4461c08d145bb4e4a0fc6d5b1f89d82892640a4b2e190af5d0d"}
+{"file": "hd204426-nasa.json", "bytes": 540, "sha256": "d64b13e83d1908903fcc08eb52d9ce8f65f4b8e188f9c8af4b5d3ae174c65d2b", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T00:26:48.362345+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hd204426-template-reproduction.json", "bytes": 20709, "sha256": "fa0fccfca1adf7b8c025dda9d8a88cf7b3d75deb4b45656bae30538f41d679d4"}
+{"file": "hd204426-template-test.json", "bytes": 20709, "sha256": "fa0fccfca1adf7b8c025dda9d8a88cf7b3d75deb4b45656bae30538f41d679d4"}
+{"file": "hd83394-corrected.json", "bytes": 378, "sha256": "150b2b66b58603a1c5e3522b8d7935350b71588bcd36cee6f682804c13e7c96d", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:29:25.433812+00:00", "http": 200, "outcome": "response"}
+{"file": "hd83394-corrected.tsv", "bytes": 4068, "sha256": "a50d0753e5b68541fb25ba587a5a9dd886b657bf8a44dd183cd7e688abcd3249"}
+{"file": "hd83394-original.json", "bytes": 376, "sha256": "2c337e774f96f5819889e5f584c3a51a0ee204815fc015753e7c4961969389fe", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:29:25.434106+00:00", "http": 200, "outcome": "response"}
+{"file": "hd83394-original.tsv", "bytes": 3805, "sha256": "914f0a5f6256a5b2c80e3a49941f25f321d5174b5c54a9ec75b307e8e0b306e0"}
+{"file": "hd83394-reported.json", "bytes": 376, "sha256": "2f6e36df12cae38bc7f508b3cb3e94467fa7c3edfc833e65b3e3542500082533", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:29:25.434278+00:00", "http": 200, "outcome": "response"}
+{"file": "hd83394-reported.tsv", "bytes": 2810, "sha256": "b11312886a464357add08f3c999c1cb8bc1c8cce8db2b20d62b9c9b26dce608a"}
+{"file": "hires-lces.json", "bytes": 348, "sha256": "84d11d6367939e19abce70104eb8e5923e8165245f4365738c78691193c79d6b", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:27:58.382008+00:00", "http": 200, "outcome": "response"}
+{"file": "hires-lces.tsv", "bytes": 731600, "sha256": "9f70d898f7dc2e69202bb06d958b85d6312fd2bdde83a385e66aa6ace5af5b56"}
+{"file": "lces-orbits-0-1000-upload.xml", "bytes": 64814, "sha256": "485a7542609b7c3857d3aea3bd2454f6c4531c2f995d8f149168cf7de7888749"}
+{"file": "lces-orbits-0-1000.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "lces-orbits-0-1000.csv", "bytes": 62342, "sha256": "28601c3dd8db00dbbdad188106f5a9b6e44598a7fb40e58cd944e9dbca6123a9"}
+{"file": "lces-orbits-0-1000.json", "bytes": 253, "sha256": "31995a3686134ab4f157947a6d8dd844441f3a5cf30aee77524808bcd5ccd80c", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:28:28.616086+00:00", "http": 200, "rows": 185, "outcome": "rows"}
+{"file": "lces-orbits-1000-1638-upload.xml", "bytes": 42134, "sha256": "1ef45e61c61b42047677e882579e55ff5fa1ff0afaf1e09235960bb26e429104"}
+{"file": "lces-orbits-1000-1638.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "lces-orbits-1000-1638.csv", "bytes": 16516, "sha256": "ce28c977b8043eb51316d0cf6ca66fb10a838bc1a02af3a28fa3393d7a5804ba"}
+{"file": "lces-orbits-1000-1638.json", "bytes": 251, "sha256": "49411e4a8268e8a3ddc141eaa846b6f23b0b30ef695766c77f1d3da56ff4a819", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:28:28.615828+00:00", "http": 200, "rows": 48, "outcome": "rows"}
+{"file": "objects-0.json", "bytes": 354, "sha256": "df9245d59f47a7cd342035165b4b073e4030b853fae128a1e4e710505b5e7671", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:20:56.194544+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-0.xml", "bytes": 294, "sha256": "1bff29eaede5c47929d7389ba55b3f354abef136edfbf0851e5325424f02d2d6"}
+{"file": "objects-1.json", "bytes": 327, "sha256": "8064224a49a548627587d32f7790a35da8530e54bd6c3d84e6e365adbfe3b654", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:20:56.194864+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-1.xml", "bytes": 3645, "sha256": "a3f20151072d1aff9753a44858c11258128da303b8e29aea6b2d0127a9188e0c"}
+{"file": "objects-2.json", "bytes": 321, "sha256": "77869f290ff03a48b63664259a0a487c90e3a109d57904ede1429b867efc4cb1", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:20:56.195026+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-2.xml", "bytes": 622, "sha256": "ea9df3639919e8f6944decce6f49cd4c295aee83685539cdbda74a8a702f6373"}
+{"file": "objects-non-single_stars.json", "bytes": 344, "sha256": "d4197158ab398808a03319663839cbb6710bc80256fbec5d75405d70e3bb13c0", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:21:12.689155+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-non-single_stars.xml", "bytes": 1691, "sha256": "2e95254599773e28852276897c52f687fe6c731fc2398c3415b22b7889b30c44"}
+{"file": "objects-performance_verification.json", "bytes": 501, "sha256": "e3787576fe3d127775b6dd6847df21fbf9d2eb16cbc3444b3618ccc68b475dfc", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:21:12.689311+00:00", "http": 503, "outcome": "error"}
+{"file": "objects-rvs-single.json", "bytes": 365, "sha256": "b304503e36154aa6971f498d7950e01fb1087ab663135077a1931e99fd1fac24", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:21:18.800592+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-rvs-single.xml", "bytes": 1214, "sha256": "8043ed868832b1784ece10386cc25498cbe53a1dd9f50dd2309b249908a178f6"}
+{"file": "objects-spectroscopy.json", "bytes": 339, "sha256": "fcfc35eafbc8de21d9421096a9347989b8b4362a2d9a546f0d48416044057d8a", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:21:12.688877+00:00", "http": 200, "outcome": "response"}
+{"file": "objects-spectroscopy.xml", "bytes": 929, "sha256": "5e812a14cc26cd8cfd281f88e48aedb86440c77c450387cdb05af3e5cac7508a"}
+{"file": "ohp-elodie.json", "bytes": 3503, "sha256": "7fc325364ca8d66c086831b3e237e03442e238c9b75cf04a8eb439406e6237a7", "host": "atlas.obs-hp.fr", "utc": "2026-12-08T00:20:40.476743+00:00", "http": 403, "outcome": "error"}
+{"file": "ohp-sophie.json", "bytes": 3412, "sha256": "8e3cde5cc8d7eca3d87dc0cd4a81e429e6ba328f4ee12c9dd09d00a01cc0237b", "host": "atlas.obs-hp.fr", "utc": "2026-12-08T00:20:40.476606+00:00", "http": 403, "outcome": "error"}
+{"file": "other-ground-templates.json", "bytes": 42704, "sha256": "8456acedc107211da6d317ee618d2b3f24c52ca5cfa0461d9b76aa2c259dd264"}
+{"file": "rv-standards.json", "bytes": 350, "sha256": "e465ab84ce7fccea4747e51655fb388edfe78cc5568131ae05122e2c8739bb52", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:20:03.989576+00:00", "http": 200, "outcome": "response"}
+{"file": "rv-standards.tsv", "bytes": 2680881, "sha256": "6f6e6628c067a6dea118f300375274edcee4e934ed0e3a99508cbaa4a1c0d329"}
+{"file": "rvs-aip.json", "bytes": 795, "sha256": "d2b28f6e4bd61b6f7dbb3e7ff4c724123d8e5ded171b570a799465fb1480e96a", "host": "gaia.aip.de", "utc": "2026-12-08T00:20:03.290331+00:00", "http": 200, "outcome": "error"}
+{"file": "rvs-ari.json", "bytes": 1419, "sha256": "6738f61d12240460f22a22207227eb2dc4aadde0f0c6c8137a3dbcd31658522b", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:20:03.290481+00:00", "http": 400, "outcome": "error"}
+{"file": "rvs-epoch-tests-reproduction.json", "bytes": 290478, "sha256": "534550d60ed3752aa50b16d4ea7eadd459c25b1ab98c95f447325182b1e489ba"}
+{"file": "rvs-epoch-tests.json", "bytes": 290478, "sha256": "534550d60ed3752aa50b16d4ea7eadd459c25b1ab98c95f447325182b1e489ba"}
+{"file": "rvs-esa.json", "bytes": 1092, "sha256": "bab16411d25bb9e157a2105c8f45fc1f5156a22da3222d3f0e3e95a0bf404259", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.290037+00:00", "http": 400, "outcome": "error"}
+{"file": "rvs-parquet-sizes.json", "bytes": 321, "sha256": "88ac42409606c065ec80c17bb141d2d436afef6a81aa89ec336a17abf97b0845", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:21:26.760567+00:00", "http": 200, "outcome": "response"}
+{"file": "rvs-parquet-sizes.txt", "bytes": 190120, "sha256": "a652e0a4b0ea5fe3a5415b06289b6effcdabda0ee2b5a83ebb8bfc0a5eee2366"}
+{"file": "rvs-partitions.json", "bytes": 369, "sha256": "82de48b5d35dcb138bb968dc25e220523b453106716121c30b4a5eaf319cf006", "host": "gaia-dr4.eu-1.cdn77-storage.com", "utc": "2026-12-08T00:21:26.760858+00:00", "http": 200, "outcome": "response"}
+{"file": "rvs-partitions.xml", "bytes": 4423, "sha256": "0c296e8a1dcb61a70416bdb480e7fd781352b11e04f87c98b22b4d9994ce13c1"}
+{"file": "rvs-readme.json", "bytes": 272, "sha256": "9da9ef698e544070bedf3dd771f7c8969324795f3a0b576bc2d1d56f35e69887", "host": "cdn.gea.esac.esa.int", "utc": "2026-12-08T00:21:26.761018+00:00", "http": 200, "outcome": "response"}
+{"file": "rvs-readme.txt", "bytes": 1534, "sha256": "e848c5e899008bd62fc89a872d80e28c3942a0351d192b6e6156c43935b82e70"}
+{"file": "standards-hip040497.json", "bytes": 378, "sha256": "7d28e023c3066e05d20de505c6a733d9f0400ba9acb802cdf2cf4244909c7bdb", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:28:46.943751+00:00", "http": 200, "outcome": "response"}
+{"file": "standards-hip040497.tsv", "bytes": 3782, "sha256": "6577d927efec576295bdae71c9f6dbd4606317ba715c498d5aa95af7cf395bca"}
+{"file": "standards-hip061298.json", "bytes": 378, "sha256": "961eceded8749e35044ce22d18a382fa65375a3613ff277a1b52057aa298029f", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:28:46.943460+00:00", "http": 200, "outcome": "response"}
+{"file": "standards-hip061298.tsv", "bytes": 4410, "sha256": "2b3a08e36e62c61512991badb6119bc1e4fac3f24d21d9c18cda2b5c2f086c36"}
+{"file": "standards-hip075535.json", "bytes": 378, "sha256": "173f1cf58fbd9464236391d35f75a18392ad2efef382e9b77cc261155f3046c3", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:28:46.943903+00:00", "http": 200, "outcome": "response"}
+{"file": "standards-hip075535.tsv", "bytes": 3290, "sha256": "5c0c5a655302484d78cd5dc3df05397dfd7e253a834a6c508c79326e311af68d"}
+{"file": "standards-hip105557.json", "bytes": 378, "sha256": "938513354b8d027d3aea3f11a63060551b49102f002cc18ce92bda489e5fd93a", "host": "vizier.cfa.harvard.edu", "utc": "2026-12-08T00:25:44.542886+00:00", "http": 200, "outcome": "response"}
+{"file": "standards-hip105557.tsv", "bytes": 4218, "sha256": "9a0610768eab3c256925807e19f77099d659fe9017b055f4fe09a89389221161"}
+{"file": "standards-new-simbad.csv", "bytes": 104, "sha256": "36d11f7d8f221b835c114ccf07d19a3a8c75976f89d6c7d37d43acc31801495d"}
+{"file": "standards-new-simbad.json", "bytes": 492, "sha256": "d3bd68fbfda87ea4834c5e8df8ceea5ab65a1d3a5f29fce520f15d13d43db0b1", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T00:28:46.944060+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "standards-orbits-0-1000-upload.xml", "bytes": 56121, "sha256": "de57f55f91df1ce14480a60edc843157d53140e2e55fa5ee445373b71f8fc416"}
+{"file": "standards-orbits-0-1000.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-0-1000.csv", "bytes": 10215, "sha256": "bb4dd61d015c129c434c709a65c036addf73d811411dfe4b62f9685e6e5b48a5"}
+{"file": "standards-orbits-0-1000.json", "bytes": 252, "sha256": "f89b28d62a1fa6f0dbae632590af72a8e8d9b10240c24f7564e4cb45530fcfd8", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:16.824653+00:00", "http": 200, "rows": 29, "outcome": "rows"}
+{"file": "standards-orbits-1000-2000-upload.xml", "bytes": 57892, "sha256": "ee2108f22b8c8a1dec69f32d90b6af2326abcffbf1910225b310a2bd52d9d368"}
+{"file": "standards-orbits-1000-2000.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-1000-2000.csv", "bytes": 319, "sha256": "2c9012418f2cc4416286a113f7e66fb22c59e998e00865026a6784d812fa68eb"}
+{"file": "standards-orbits-1000-2000.json", "bytes": 251, "sha256": "13c4c6a8a3013ae2c064e090a44a938b9318fc5de5ad22711b23df26e0522633", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:16.831381+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "standards-orbits-2000-3000-upload.xml", "bytes": 58295, "sha256": "6041a9e743dd72eb151af531c359e37a720ed062e532318ee58ef609e53a0377"}
+{"file": "standards-orbits-2000-3000.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-2000-3000.csv", "bytes": 319, "sha256": "2c9012418f2cc4416286a113f7e66fb22c59e998e00865026a6784d812fa68eb"}
+{"file": "standards-orbits-2000-3000.json", "bytes": 251, "sha256": "6a20e2acfd0d957783b73ef15dc0bd57850ef3471c7e2c4bf78dbc4e0ce9020c", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:16.842358+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "standards-orbits-3000-4000-upload.xml", "bytes": 58283, "sha256": "cc86dfc641b449f3a9bebd7d25f5fc1a77a04a66354a25fbb6a967270e87310c"}
+{"file": "standards-orbits-3000-4000.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-3000-4000.csv", "bytes": 319, "sha256": "2c9012418f2cc4416286a113f7e66fb22c59e998e00865026a6784d812fa68eb"}
+{"file": "standards-orbits-3000-4000.json", "bytes": 251, "sha256": "d3582a31ee22736e688d4417c6ff05cde1f1df9a41699acc740ee3d4513b9ba9", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:16.824020+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "standards-orbits-4000-4813-upload.xml", "bytes": 47375, "sha256": "119b1fc26f0048ce2a03cbcc39c7a3e3013bb6e0de421d4ce636e17f46fec660"}
+{"file": "standards-orbits-4000-4813.adql", "bytes": 859, "sha256": "21390369fe8224504e7dc41a2fec62a0e5ad6d17545e1231d80b2c88e89c523f", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-4000-4813.csv", "bytes": 16333, "sha256": "eb142508c327905a0f3726bee0f16ff267d4b049896a5f843bada57ee8f32cd3"}
+{"file": "standards-orbits-4000-4813.json", "bytes": 251, "sha256": "baa220e848f5402ad236aed93ba709d678ea4e55f4d8f7b97cab7c475aa422f3", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:24:16.831516+00:00", "http": 200, "rows": 47, "outcome": "rows"}
+{"file": "standards-orbits-exact-0-1000-upload.xml", "bytes": 82732, "sha256": "b6b4e2e45395e501bcc2423e9dd93b880f0ce6ded323ae1835b5ed5f4b87d8eb"}
+{"file": "standards-orbits-exact-0-1000.adql", "bytes": 810, "sha256": "630399c7285cd1e2fd175a0c9677b4996031f99a95581fc2af122d24f15a3015", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-exact-0-1000.csv", "bytes": 8179, "sha256": "b9454806e100f1832769794b01b66b3d8ec6a963260abe162a32091f4c31cab2"}
+{"file": "standards-orbits-exact-0-1000.json", "bytes": 252, "sha256": "a8cb2b044b7c1d02d5834803eab449a8152cc2f369d0ab71310eada19351411a", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:27:41.391244+00:00", "http": 200, "rows": 23, "outcome": "rows"}
+{"file": "standards-orbits-exact-1000-2000-upload.xml", "bytes": 84975, "sha256": "396d99d699b01c42114c28fa1a1caf6b3423eb9e96228fced6a6abef1279834d"}
+{"file": "standards-orbits-exact-1000-2000.adql", "bytes": 810, "sha256": "630399c7285cd1e2fd175a0c9677b4996031f99a95581fc2af122d24f15a3015", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-exact-1000-2000.csv", "bytes": 9864, "sha256": "9ac3719ed9d05f14ef7197a67579fd020343a8d3a5bfd4c52f1e38c5dab1d0ee"}
+{"file": "standards-orbits-exact-1000-2000.json", "bytes": 252, "sha256": "f24fcaf5cd8189f5cddf9e6cb3b144baf5130e337abc59a5134081d70efbe04a", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:27:41.412529+00:00", "http": 200, "rows": 28, "outcome": "rows"}
+{"file": "standards-orbits-exact-2000-3000-upload.xml", "bytes": 85621, "sha256": "d0444a2eca030615a876e263c83c9cc4d2232883325b3e1daad1dbc4fac608db"}
+{"file": "standards-orbits-exact-2000-3000.adql", "bytes": 810, "sha256": "630399c7285cd1e2fd175a0c9677b4996031f99a95581fc2af122d24f15a3015", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-exact-2000-3000.csv", "bytes": 11307, "sha256": "ec5b475a7a894b8876620a591d37cd8e0ff27feca9e91538af6994975b5d8eca"}
+{"file": "standards-orbits-exact-2000-3000.json", "bytes": 252, "sha256": "3d59c2dc8c45f82787d55f9d2964ad0c8db5a4d8195d1eb74ced15f12c8e3def", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:27:41.391245+00:00", "http": 200, "rows": 32, "outcome": "rows"}
+{"file": "standards-orbits-exact-3000-4000-upload.xml", "bytes": 85627, "sha256": "521ff6c0446ef181e422f207ed49ec6a1f2ed0e2c2c47c5764c091b352b5ad1a"}
+{"file": "standards-orbits-exact-3000-4000.adql", "bytes": 810, "sha256": "630399c7285cd1e2fd175a0c9677b4996031f99a95581fc2af122d24f15a3015", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-exact-3000-4000.csv", "bytes": 12478, "sha256": "ecaf2b975d8436cba7e45a07553810d0272ec46160b8664430cca697a740bae3"}
+{"file": "standards-orbits-exact-3000-4000.json", "bytes": 252, "sha256": "e4e3cd9e32e4824ad9a2c89f1789580cf1270a87cc1b63dc4e5e81985241148f", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:27:41.396322+00:00", "http": 200, "rows": 35, "outcome": "rows"}
+{"file": "standards-orbits-exact-4000-4813-upload.xml", "bytes": 69375, "sha256": "1abb2fc85190f46259647e04d05638032eed22d5c830356ee4177817e383292b"}
+{"file": "standards-orbits-exact-4000-4813.adql", "bytes": 810, "sha256": "630399c7285cd1e2fd175a0c9677b4996031f99a95581fc2af122d24f15a3015", "tables": ["TAP_UPLOAD.rvdata", "gaiadr4.gaia_exoplanet_candidates", "gaiadr4.gaia_source", "gaiadr4.nss_two_body_orbit"]}
+{"file": "standards-orbits-exact-4000-4813.csv", "bytes": 11972, "sha256": "91dcfe3c18ca70950e0560a24f52ee67c923f022d41abfcc28cd4cbbbeed4def"}
+{"file": "standards-orbits-exact-4000-4813.json", "bytes": 251, "sha256": "b56ce3e1198d0b578c7029e13d45d229c66f5c1b52bc72174041f384a58393c9", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:27:41.397185+00:00", "http": 200, "rows": 34, "outcome": "rows"}
+{"file": "surroundings-aip.json", "bytes": 791, "sha256": "c85b9ff3fa7d1f30057497187d93c64333e4bf23d2be5641f6b6b149d308844e", "host": "gaia.aip.de", "utc": "2026-12-08T00:20:03.291229+00:00", "http": 200, "outcome": "error"}
+{"file": "surroundings-ari.json", "bytes": 1407, "sha256": "df74c8647d8b146fd7c339442fb7f6637b85ab0387626ab7831424530ecbffbc", "host": "gaia.ari.uni-heidelberg.de", "utc": "2026-12-08T00:20:03.571682+00:00", "http": 400, "outcome": "error"}
+{"file": "surroundings-esa.csv", "bytes": 396, "sha256": "9179da83e21a3b58468bc9fe8a2be9fa081f9568e85c6999c744482df0e46217"}
+{"file": "surroundings-esa.json", "bytes": 448, "sha256": "4ec1ce4000f167c9de12746f1e8b9194afa096886735cc4c4902f4a1dd94797d", "host": "gea.esac.esa.int", "utc": "2026-12-08T00:20:03.291074+00:00", "http": 200, "rows": 0, "outcome": "empty"}

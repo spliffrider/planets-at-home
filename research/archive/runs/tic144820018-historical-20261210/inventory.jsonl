@@ -1,0 +1,11 @@
+{"file": "asas-sn-phot.csv", "bytes": 6614, "sha256": "542928cef31200b762b14284a9a8e7a60e9e04fd5df956d69b8b64c119edb3df"}
+{"file": "asas-sn-phot.csv.json", "bytes": 380, "sha256": "5c6b02a3a45458f77f164ca6b513ee752d70724e3be013985ab56c283cd24291", "host": "asas-sn.osu.edu", "http": 200, "outcome": "response"}
+{"file": "asas-sn-source.data", "bytes": 340, "sha256": "2f8e6275fa571e00a3a2665da702848b9b19b14bf77916b50ed0ac138e551813"}
+{"file": "asas-sn-source.data.json", "bytes": 401, "sha256": "7f0028f7c8b83a13b73873519afe87cdfaa3707cc5c7c7415d1e2fefaccc2bc8", "host": "asas-sn.osu.edu", "http": 200, "outcome": "response"}
+{"file": "asas3-084518-4756.6.txt.json", "bytes": 347, "sha256": "6840395c0e954242305a211d69cd02d38806ab0a9fd96f24d8b3513c3821be52"}
+{"file": "asas3-084519-4756.7.txt.json", "bytes": 347, "sha256": "7617cc1ea5a1cd564d8f55c9ec8d318e6fa432628a35019a20dd4003cffa1a4b"}
+{"file": "asas3-084520-4756.9.txt.json", "bytes": 347, "sha256": "5ae1b6dff7ef67552c86f95958d3f505d78dfa17c914fe73294b9bafa0f3c7b9"}
+{"file": "asas3-cone.html", "bytes": 777, "sha256": "32a126bc9fe5729c495238f00e81ab48fc8d9c02632d342b0510473155411e39"}
+{"file": "asas3-cone.html.json", "bytes": 469, "sha256": "a384d2ac719ebbdc6221362c119b0c053f12846212b18c13c0e55cd3e5dad5ab", "host": "www.astrouw.edu.pl", "http": 200, "outcome": "response"}
+{"file": "tesscut-sectors.data", "bytes": 439, "sha256": "6a6237d5a3dcd1ceaf7b0da0d9ce13f677ea1291eb1ae4292c0da6f29898da6b"}
+{"file": "tesscut-sectors.data.json", "bytes": 382, "sha256": "d28de2266020fd8373dc03af23c3628dbd3e5084b8b9cbb14285f6e9b5b8ae34", "host": "mast.stsci.edu", "http": 200, "outcome": "response"}

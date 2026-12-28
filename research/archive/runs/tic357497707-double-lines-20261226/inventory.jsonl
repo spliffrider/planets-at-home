@@ -1,0 +1,63 @@
+{"file": "RESULTS.md", "bytes": 6658, "sha256": "d06d8dd6b6d33b415d4b959c17b06fc9ae929a5ac3bde2431c613363550b8122"}
+{"file": "mrs-826208004-archive.json", "bytes": 489, "sha256": "a167e73a06f4845019e941b023e0052bf5506acdb95ca8d045c5b1486ac0aa4a", "host": "www.lamost.org", "utc": "2026-12-26T03:42:20.853651+00:00", "outcome": "response"}
+{"file": "mrs-826208004.fits.gz", "bytes": 340148, "sha256": "a135c66f08416a5ddb441c16b6e61223584c468e49a49408f01224525a3755a6"}
+{"file": "mrs-826208030-archive.json", "bytes": 489, "sha256": "1aeace9d10665dbe3fa80fd9176fe99e4730c466f99e898ad87314fbe9da3551", "host": "www.lamost.org", "utc": "2026-12-26T03:42:20.853296+00:00", "outcome": "response"}
+{"file": "mrs-826208030.fits.gz", "bytes": 341578, "sha256": "ce3ca21a478e29fc6f2625894f833638c4d727f92c1fb43cf967e037b859bc04"}
+{"file": "mrs-826208037-archive.json", "bytes": 489, "sha256": "9e84fc6bff44a25f29b08bd0bad807ed754ad9db39e94c63c78574abb977f0b5", "host": "www.lamost.org", "utc": "2026-12-26T03:42:24.030533+00:00", "outcome": "response"}
+{"file": "mrs-826208037.fits.gz", "bytes": 341740, "sha256": "84ae8d49c3772b95418abfea86b863dbbba891d14f61bdfe0097b12f0b497f3f"}
+{"file": "mrs-826208063-archive.json", "bytes": 489, "sha256": "ef406d3707561407cfc834de4746c1b7de4b16c2bc7f76392710073f20cd731f", "host": "www.lamost.org", "utc": "2026-12-26T03:42:24.285661+00:00", "outcome": "response"}
+{"file": "mrs-826208063.fits.gz", "bytes": 341535, "sha256": "e03965a7f6e3734819e21b7f1bbe977f637c1b88ff73079123d7353483182672"}
+{"file": "mrs-826208071-archive.json", "bytes": 489, "sha256": "092de55257d125d79ff549339cb24d8e8b71ff142f23e75d02b25de1c3b24387", "host": "www.lamost.org", "utc": "2026-12-26T03:42:27.034422+00:00", "outcome": "response"}
+{"file": "mrs-826208071.fits.gz", "bytes": 339773, "sha256": "6d1ba5cae092ebca6292fb086034178d4cbedae6080ab4a5db85a6394b70708e"}
+{"file": "mrs-826208080-archive.json", "bytes": 489, "sha256": "78db228d5acd8e14e957d80186fa30382f6f98de234aa2f46fa523557e588291", "host": "www.lamost.org", "utc": "2026-12-26T03:42:27.466837+00:00", "outcome": "response"}
+{"file": "mrs-826208080.fits.gz", "bytes": 342104, "sha256": "b805e79ba443b7e33d73dfb0bb6e494d6687b727627439ce24f192fa46486ed1"}
+{"file": "mrs-826208082-archive.json", "bytes": 489, "sha256": "9bb7fa1e551f74fd18e4fc109f57b5c8e5280ccfa152f648d1266d9210cb2007", "host": "www.lamost.org", "utc": "2026-12-26T03:42:30.069293+00:00", "outcome": "response"}
+{"file": "mrs-826208082.fits.gz", "bytes": 339919, "sha256": "975ae425f73beb3e0ec7cf908350c7aeca827402aaab6c6545e8a2492db9c1d6"}
+{"file": "mrs-826208093-archive.json", "bytes": 489, "sha256": "447a10f89212f52a69b379d036823911e398c5a1511589914d81f2644b52cdd6", "host": "www.lamost.org", "utc": "2026-12-26T03:42:30.179786+00:00", "outcome": "response"}
+{"file": "mrs-826208093.fits.gz", "bytes": 341281, "sha256": "09b3a4153f2cc83ac6c9a54f564ccab08975d82715cbbe92e91a5d4f2ad6c574"}
+{"file": "mrs-826208116-archive.json", "bytes": 489, "sha256": "87f28a110d4dc00ec4e59b567cf478b1add6fb2ec79c9a09c753bb6dc6cf5a0f", "host": "www.lamost.org", "utc": "2026-12-26T03:42:32.653696+00:00", "outcome": "response"}
+{"file": "mrs-826208116.fits.gz", "bytes": 340220, "sha256": "5786c80d1e5ccd85cf876216d13132de5d71637bcfc0d378359ba56bb09d6263"}
+{"file": "mrs-826208129-archive.json", "bytes": 489, "sha256": "8867969a6e816f7a8ff2b32f13559ddfd2f62c23d2843bedab23fb7181c12d9f", "host": "www.lamost.org", "utc": "2026-12-26T03:42:33.645112+00:00", "outcome": "response"}
+{"file": "mrs-826208129.fits.gz", "bytes": 341796, "sha256": "edceaa574837556aa04e79ea43817e91aa9af004c281b35a02d1d72b829a94d7"}
+{"file": "mrs-826208131-archive.json", "bytes": 489, "sha256": "dd7a3605d5df838e8ed0c48d2e2b76d0a5531bf388096bcb3ae1cd3da2759bbb", "host": "www.lamost.org", "utc": "2026-12-26T03:42:35.953973+00:00", "outcome": "response"}
+{"file": "mrs-826208131.fits.gz", "bytes": 339777, "sha256": "49c87a550e94737045b16032f97a885448a0fb4816742a81680b161d4ca904f4"}
+{"file": "mrs-826208132-archive.json", "bytes": 489, "sha256": "ffbff3df807aa679d0129c45afc68b7d08cdb95367e755d5d30796eb4e0f5fa9", "host": "www.lamost.org", "utc": "2026-12-26T03:42:36.349070+00:00", "outcome": "response"}
+{"file": "mrs-826208132.fits.gz", "bytes": 340547, "sha256": "14753eb057a6855dacad2b5f1f9c8519d91b09bfe91fa5f73038595a23b9ab07"}
+{"file": "mrs-826208162-archive.json", "bytes": 489, "sha256": "b553aff6c778e4d189e8a03f685cd7a25bd1b7dd2a49498fd673ca4a704fed0d", "host": "www.lamost.org", "utc": "2026-12-26T03:42:38.726402+00:00", "outcome": "response"}
+{"file": "mrs-826208162.fits.gz", "bytes": 341797, "sha256": "54588ba9a3e70f22a0ef016a559081a2d39147cca22afff7b1e296f65da3706c"}
+{"file": "mrs-826208174-archive.json", "bytes": 489, "sha256": "e9752450b92b42833ec2e083028ef6b24c833198f17bdbe88aa88a55d7956844", "host": "www.lamost.org", "utc": "2026-12-26T03:42:39.043777+00:00", "outcome": "response"}
+{"file": "mrs-826208174.fits.gz", "bytes": 341219, "sha256": "dd001df126bb5123560c7f6afc4d87d58c2f32944d501e5371d7b0f5502196bb"}
+{"file": "mrs-826208179-archive.json", "bytes": 489, "sha256": "659fd651dc721da3e94aa5ba782040c92816f95a32ba4a6e5207372a28d4593b", "host": "www.lamost.org", "utc": "2026-12-26T03:42:41.562604+00:00", "outcome": "response"}
+{"file": "mrs-826208179.fits.gz", "bytes": 342312, "sha256": "e6099a8913712fb13bfa188307c80bb0f255b07c4d4146220e6b2a693a42458f"}
+{"file": "mrs-826208181-archive.json", "bytes": 489, "sha256": "fd5147431239f8a54c868dfb589236a40df73e21a9a16eb5060f761f56b1fcee", "host": "www.lamost.org", "utc": "2026-12-26T03:42:41.585982+00:00", "outcome": "response"}
+{"file": "mrs-826208181.fits.gz", "bytes": 341814, "sha256": "c2505f485f364217a2a087783dca799eaa4aef9a73ea6317a4a29c1eb8265641"}
+{"file": "mrs-826208186-archive.json", "bytes": 489, "sha256": "29917f764399d7115bedc82f13a6167306e5aa61a50309f10d099ad65a1f8ee3", "host": "www.lamost.org", "utc": "2026-12-26T03:42:44.608871+00:00", "outcome": "response"}
+{"file": "mrs-826208186.fits.gz", "bytes": 340831, "sha256": "6798599cf8110be139d8a4bb5967f974de3a9d493145c97c14c8727158162aad"}
+{"file": "mrs-826208189-archive.json", "bytes": 489, "sha256": "28be2fb58c00ba54e7ad20bf28327c06c9e735b7f29cfeb344b0ce42362dd6b1", "host": "www.lamost.org", "utc": "2026-12-26T03:42:44.946359+00:00", "outcome": "response"}
+{"file": "mrs-826208189.fits.gz", "bytes": 340101, "sha256": "7b86ea0d29f757f65e7a97ee5784a7e162992ea72d6d729bf7241e1c07e29d73"}
+{"file": "mrs-826208191-archive.json", "bytes": 489, "sha256": "50689cb0750c01bdd74f208e5a19fc8a277a87ac08fef495fbebdcd87a498ef7", "host": "www.lamost.org", "utc": "2026-12-26T03:42:47.704374+00:00", "outcome": "response"}
+{"file": "mrs-826208191.fits.gz", "bytes": 340101, "sha256": "f97338d4c8fcf3b9076159fb782eddb7b00b8fb58ba4b5e3260b9fe5572c3885"}
+{"file": "mrs-826208192-archive.json", "bytes": 489, "sha256": "a9ded3bc0c177bd907678908a8e0bb26d385a15babfd0c626aec96bb74fc5730", "host": "www.lamost.org", "utc": "2026-12-26T03:42:48.069711+00:00", "outcome": "response"}
+{"file": "mrs-826208192.fits.gz", "bytes": 340267, "sha256": "ddb76813e133c17e3a3de846ffc799f167fc64d186528ab3dfd30202bf757288"}
+{"file": "mrs-826208202-archive.json", "bytes": 489, "sha256": "e50441ca237f1943bb12e22fc614810987064516917d4f02c10351e968494920", "host": "www.lamost.org", "utc": "2026-12-26T03:42:51.055746+00:00", "outcome": "response"}
+{"file": "mrs-826208202.fits.gz", "bytes": 338987, "sha256": "96ed6b1123e4691c0cf2ecb0c3646f8951f383be6caa023637b757e954682521"}
+{"file": "mrs-826208204-archive.json", "bytes": 489, "sha256": "a941ce24f54c3ca1d884c9cb793709e40c3b77a8f87d52644263d1946e0793b6", "host": "www.lamost.org", "utc": "2026-12-26T03:42:51.058262+00:00", "outcome": "response"}
+{"file": "mrs-826208204.fits.gz", "bytes": 341066, "sha256": "df74ab8fecf02a0d43e26b1161ce6c6c210df0e8e1f5c01358efe696d4bbd467"}
+{"file": "mrs-826208214-archive.json", "bytes": 489, "sha256": "70fbacaa5026355dddbe26d869a8e37a6a4c82cf7341d04f41aa05eceecd164e", "host": "www.lamost.org", "utc": "2026-12-26T03:42:53.787223+00:00", "outcome": "response"}
+{"file": "mrs-826208214.fits.gz", "bytes": 340646, "sha256": "66c045e188583f63b77f79407192f663203e5ddb913981962e975dd47559cc30"}
+{"file": "mrs-826208219-archive.json", "bytes": 489, "sha256": "9b326aaa99d96475262b8b969313565ff936fa840586fc2fdda81aa5957bba12", "host": "www.lamost.org", "utc": "2026-12-26T03:42:54.442537+00:00", "outcome": "response"}
+{"file": "mrs-826208219.fits.gz", "bytes": 339664, "sha256": "91eb4c2be35c5152f52d452dd935496279b0a391df2f18921ae920e2ba2ec07f"}
+{"file": "mrs-826208236-archive.json", "bytes": 489, "sha256": "05b6816ed1337b2090a4a5265a0494be55696d63f77cd515951ca69b613ed995", "host": "www.lamost.org", "utc": "2026-12-26T03:42:57.045975+00:00", "outcome": "response"}
+{"file": "mrs-826208236.fits.gz", "bytes": 338293, "sha256": "f1bd132b65799c8adf5f432727f8a97be26967f80f533805146536bb5ffdb8f1"}
+{"file": "mrs-826208237-archive.json", "bytes": 489, "sha256": "0ea76978c983b072a9df444b649c88fbfae139a0c02955f608f0f4f488e5010c", "host": "www.lamost.org", "utc": "2026-12-26T03:42:57.453979+00:00", "outcome": "response"}
+{"file": "mrs-826208237.fits.gz", "bytes": 339629, "sha256": "7f48ebd2d7e0f0b1047f92e0554d95df76a44bab7c6f5ea2e3b59756f13a0b06"}
+{"file": "mrs-826208242-archive.json", "bytes": 489, "sha256": "7faae6aab482bcd7593c6b2f518cfe0193b74bcb50a55ec2a0aeda73ec6704fb", "host": "www.lamost.org", "utc": "2026-12-26T03:43:00.026693+00:00", "outcome": "response"}
+{"file": "mrs-826208242.fits.gz", "bytes": 339144, "sha256": "28619fdac17655ceefa3d8ce21a93bd37f500083c271a07bf015c22071dd2e32"}
+{"file": "orbits.json", "bytes": 259410, "sha256": "52bad459e9844bbe25a681ab30eb71efdb85408a3fa16a29c1bd8d02d8ff16ed"}
+{"file": "orbits.py", "bytes": 4664, "sha256": "cb5598348a696f80588894cd0c454d39abffa936e109914ad387f43e36ab25d6"}
+{"file": "profiles.json", "bytes": 483335, "sha256": "c7ba4bfc8fc2255f92fe0ebae31ea1abac70813b5c13820bdfd12af4ed77db23"}
+{"file": "profiles.py", "bytes": 4776, "sha256": "198a69c4b53161f5f38050fa7e33986ba4daefa2ea74322529ff5a8e72f60fb4"}
+{"file": "query.py", "bytes": 1271, "sha256": "b1a84017d660bd8919fe346c398012bfd51c3bd9d1815cdc3e2506790fe90f8e"}
+{"file": "revised.json", "bytes": 46570, "sha256": "2ecef4101e34829c148201162eaba02d02202bb6a6eef1ad778b45691bc4e0f2"}
+{"file": "revised.py", "bytes": 1197, "sha256": "43703503b3cb3bb8d44b46622ead7ba960c7408060e92ccf8ca37186540f4d4b"}
+{"file": "sample.json", "bytes": 8261, "sha256": "d789868b659bc8c653ab3fa2e5e26c1f80df907097a288aaffd101f3cb3d199f"}

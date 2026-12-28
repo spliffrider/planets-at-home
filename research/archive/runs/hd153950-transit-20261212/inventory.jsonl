@@ -1,0 +1,27 @@
+{"file": "RESULTS.md", "bytes": 8425, "sha256": "bc60ea1eb09aec26d69363cf3581273d61a39c9201e248a50cabe4cd320d7602"}
+{"file": "alternate-injections-256.json", "bytes": 1024205, "sha256": "a8203742a928c4946e39272834da1369dac6642165c98d5669048508fefb0a47"}
+{"file": "alternate-search.json", "bytes": 123299, "sha256": "c6ad6ad8d08020ddfa56e96726a5ec73a7c2119ba7844c77fa6ad6f6f3de6069"}
+{"file": "alternatives-target.json", "bytes": 2058, "sha256": "7d27f4eaf17b9aeb545f1cf7732d6b49f804315df7323135b58c74e16a195723"}
+{"file": "alternatives.json", "bytes": 5117, "sha256": "af3c3c338b9ef69e6cec66fbe8501b2be1caad4d9959ab3d2f5f8129d07663e0"}
+{"file": "cbv-results.json", "bytes": 282119, "sha256": "38a06e12269f798005b3510d3daf51b6d005ae316d0c0b6672e7a4501bffc70c"}
+{"file": "cbv.json", "bytes": 637, "sha256": "f57de78751ab35df8eae757b3de64b4bd7076b8fbede1b06905c435c5bb164b3"}
+{"file": "free-phase-null.json", "bytes": 21961, "sha256": "bae9abe5604ca92c1006f198ee08060fb19624a0132207ba39b1730ded0c2147"}
+{"file": "free-phase.json", "bytes": 260, "sha256": "7b50875f10364a22c9f59e8a48572de6608ec4fcd724b636568e38d58730976f"}
+{"file": "hlsp_qlp_tess_ffi_s0012-0000000124165580_tess_v01_llc.fits", "bytes": 83520, "sha256": "a4c999ba6ebdf130cdd0473fa378aaed3eb8ff2482099e0250d017f971561643"}
+{"file": "hlsp_qlp_tess_ffi_s0066-0000000124165580_tess_v01_llc.fits", "bytes": 740160, "sha256": "54a8af433650a10468ea5dd8225fef89d774fd9b9c3ccc689cdafb0a19f02815"}
+{"file": "hlsp_qlp_tess_ffi_s0093-0000000124165580_tess_v01_llc.fits", "bytes": 673920, "sha256": "cffe3ec8a2057a6807c79205f30c9e29c34abd25e6852e1bcc7584ea9eb68ed1"}
+{"file": "hlsp_tess-spoc_tess_phot_0000000124165580-s0012_tess_v1_lc.fits", "bytes": 164160, "sha256": "026178dec25c36269c89f66940a13695a57cd8bc728dc20e51fd80391d99f7a7"}
+{"file": "hlsp_tess-spoc_tess_phot_0000000124165580-s0066_tess_v1_lc.fits", "bytes": 1272960, "sha256": "596d392ddfe42e5e05774644fcf7a452b2d3dba523741514b5fd087e708201b3"}
+{"file": "hlsp_tess-spoc_tess_phot_1-1-s0066_tess_v1_cbv.fits", "bytes": 3248640, "sha256": "60c3861b5018ac55c31d85c7a0df95f958fdd865ab2ad020fd7b2e99c8b064f9"}
+{"file": "hlsp_tess-spoc_tess_phot_1-2-s0012_tess_v1_cbv.fits", "bytes": 388800, "sha256": "c4d052a3966c4a4c6274f6f3ab0bc788ed8cf01c74930a6fa244706100a5488e"}
+{"file": "injections-256.json", "bytes": 585668, "sha256": "71e0288ac21d1072124a7876ebb50a859433ff1947db40f421ba72376757ac21"}
+{"file": "inspection.json", "bytes": 503449, "sha256": "6f495f434a4a554cd0fe58a4d7270cc932d2b2b8bb967c4eeb003131cfa4cfc5"}
+{"file": "pipeline-depths.json", "bytes": 92583, "sha256": "ea45232b60175741aa6bc67e4eebaacec94116bb3e85adda00a9fd64007e742b"}
+{"file": "plan.json", "bytes": 2446, "sha256": "57eaeb41cfe409696e41581b888b3eedc347367a383085d502f3f2287be4a387"}
+{"file": "pointing.json", "bytes": 114138, "sha256": "2c908e63c9d122d527f7c41498981b7052a5d7ac53c3a6d669f49b1aa6a4528b"}
+{"file": "qlp103-mast.fits", "bytes": 668160, "sha256": "cee9aa74d93ddf9d6e9bd0f3a2f4c0c7e28ba6ec2b3b97646715bd44ea4bf071"}
+{"file": "qlp103-mast.json", "bytes": 383, "sha256": "ba0bcd231237e56dfe59a91a0d4594c1ea273f92d08019d9ec83fa3926d0438f", "host": "mast.stsci.edu", "utc": "2026-12-11T23:53:52.372830+00:00", "http": 200, "outcome": "response"}
+{"file": "rapeto-tglc-s0012.fits", "bytes": 57600, "sha256": "226d6a1795b9a636981d9b0fe746a98711f49c6c506c9ce127b0ad70ec8c452f"}
+{"file": "rv-test.json", "bytes": 9740, "sha256": "199c54a3cfa696028bcd1795e6e59234295966fd23beba070eb23862bb30d1b3"}
+{"file": "search.json", "bytes": 105989, "sha256": "c212431baafb9113561815d95d8fca1ce8d919b0f898420eeb0283c5a4170c1f"}
+{"file": "sector-replay.json", "bytes": 50956, "sha256": "b006f096c3b72a11d630edb4cfcfeab0b8f3561575b89f5bf783f9e277607553"}

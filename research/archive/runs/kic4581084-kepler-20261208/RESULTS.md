@@ -1,0 +1,36 @@
+# KIC 4581084 and two other Gaia leads — archive vetting
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+8 December 2026, CET. **No new planet verified. Ross 196 remains the most robust of these three astrometric leads.** KIC 4581084 still has a predictive Gaia wobble but the independent Kepler data do not establish its cause. Wolf 140 is more sensitive to scan selection than Ross 196.
+
+## Independent Kepler check: KIC 4581084
+
+- [MAST's public Kepler AWS archive](https://archive.stsci.edu/contents/newsletters/november-2019/kepler-mission-data-available-through-aws) lists three long-cadence products for KIC 4581084: **Q7, Q8 and Q9**. The spatial match is supported by SIMBAD's exact aliases and a 0.43″ residual between the FITS KIC coordinate and the Gaia position extrapolated to J2000 as a diagnostic; the FITS coordinate is not a measured Kepler-epoch centroid. All three SHA-256 values match the acquisition receipts, and each object's MD5 matches its S3 ETag. The distributed files have FITS extension CHECKSUM failures in both the light curve and aperture HDUs (no DATASUM); the primary HDU checksums pass. This validates delivery against the archived bytes, not the extension cards. The readable files pass HDU structure checks.
+- **11,017 usable quality-zero cadences** over a **275.73-day** baseline, with the three quarters contributing 3,854, 2,943 and 4,220 points. Median-filtered [PDCSAP](https://spacetelescope.github.io/mast_notebooks/notebooks/Kepler/plotting_lightcurves/plotting_lightcurves.html) scatter is **135–161 ppm** (scaled MAD per cadence). Q9 shows extra slow structure before detrending. There is no single secure rotation period recovered across quarters by this exploratory 0.5–30 d periodogram. Kepler's model estimates 99.42–99.83% target flux in the aperture (CROWDSAP); this is not a direct validation of where a weak dip originates.
+- Searched **0.5–50 d** periods and **1–8 h** durations after a running median per uninterrupted segment. Kept the eight strongest distinct box-search peaks in each training split (coarse grid and local refinement), testing the fixed times and durations on the other quarters. **None convincingly repeats in the holdout.** For example, the **20.10 d** Q7+Q8 peak was **152 ppm** in training but **39 ±31 ppm** in Q9; the independently selected **5.023 d** Q9 peak was **81 ppm** in training but **−8 ±13 ppm** on the first two quarters. The search rankings and depth errors assume independent samples, not calibrated false-alarm probabilities. The grid and detrending do not give a completeness limit; periods outside the search, weak signals and single events are not ruled out.
+- The [Gaia catalogue orbit](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_two_body_orbit.html) has **P=822.56 d** and **i=116.74° ±2.34°**. For the nominal dark-companion model (0.4114 solar-mass host, ~7.5 Jupiter masses), the sky-projected separation is bounded below by **0.481 AU**, orders of magnitude larger than the combined radii of an M dwarf and planet. Under this geometry neither conjunction can produce an occultation; an absence of dips is therefore expected and **does not reject the Gaia companion**. The inclination and masses are fit/model values and are not independent measurements. This is not a targeted transit non-detection.
+- The exact/coordinate APOGEE DR19 query returned no rows and the LAMOST DR12 low-resolution sky box returned zero. The medium-resolution LAMOST request timed out; no negative conclusion from that timeout. The earlier archival precision RV checks in [the shortlist report](../doppler-signal-first-20261208/RESULTS.md) still give no independent confirmation.
+
+## Gaia brightness and spectral flags
+
+Recovered Gaia epoch photometry directly from [ESA public bulk files](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_archive/sec_cu9arch_changes_compared_with_previous_version/ssec_cu9arch_bulk_download.html) after ordinary DataLink timed out. Matched exact transit IDs to the strict AF astrometry, verifying the mean timestamps fall within 60 seconds. In five disjoint groups of visits, compare a baseline containing standard astrometry and scan-angle harmonics, its extension by flux/colour terms, and each model's extension by an orbit refitted in training only. Linear brightness terms allow a fixed two-dimensional flux-dependent photocentre shift; the second pass adds BP−RP and chromaticity terms on a robustly screened simultaneous-colour subset.
+
+| Target and sample | Transits | Scan + photometry, no orbit (µas RMS) | Scan + orbit (µas RMS) | Scan + photometry + orbit (µas RMS) |
+|---|---:|---:|---:|---:|
+| Ross 196, G | 78 | 357 | 81 | 79 |
+| Ross 196, screened G/BP/RP | 61 | 353 | 97 | 115 |
+| KIC 4581084, G | 97 | 451 | 126 | 139 |
+| KIC 4581084, screened G/BP/RP | 86 | 514 | 122 | 125 |
+| Wolf 140, G | 60 | 138 | 86 | 108 |
+| Wolf 140, screened G/BP/RP | 53 | 148 | 138 | 437 |
+
+- No brightness/colour model predicts as well as an orbit for Ross 196 or KIC 4581084. This does not exclude other activity models or a nonvariable binary. Ross 196's brighter resolved neighbour shows no monotonic same-epoch brightness correlation (Spearman −0.015 for 102 nearest mutual matches), which is not an astrometric blend veto.
+- In the screened Wolf 140 sample, the **scan-only** model is **121 µas**, better than scan + orbit (138 µas), despite the broader G sample preferring the orbit. Sample selection and best-fit instability therefore matter for Wolf 140. This is not proof of colour contamination.
+- Exact-ID extraction of [Gaia's double-lined RVS table](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_epoch_parameters_double.html) yielded **zero rows for all three leads** and **14 for the known double-lined control HD 343752**. No Gaia epoch spectrum was obtained; the DataLink requests timed out. Zero double-lined rows are not a line-profile measurement or an exclusion of near-twin stars. The public mean-spectrum metadata report that **24 of the 70 CCD spectra included** for Ross 196 were deblended; spectra still need separate line-profile analysis.
+
+[Kepler checksum receipts](inventory.jsonl#L27) · [Kepler results and template checks](inventory.jsonl#L25) · [Same-transit analysis](inventory.jsonl#L23) · [Exact double-lined archive receipt](inventory.jsonl#L18) · [Photometry archive receipt](inventory.jsonl#L43).
+
+The analysis of these saved inputs used `check_kic4581084_kepler.py` and `check_lead_photocentres.py`, using NumPy 2.5.4, Astropy 8.0.2 and SciPy 1.18.1. Use a fresh output folder with the same input receipts, or a fresh named output for the latter script. The partition extractor (`extract_gaia_auxiliary.py`) validates HTTP byte range lengths and exact 64-bit source IDs. No outreach.

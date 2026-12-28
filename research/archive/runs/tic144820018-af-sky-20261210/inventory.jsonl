@@ -1,0 +1,27 @@
+{"file": "RESULTS.md", "bytes": 7531, "sha256": "9642c0a1fcbf4cb380de3b5f2ff1b0181def07e631248a9962089ddbb56ad2ff"}
+{"file": "af-grid-nonlinear-tic144820018.json", "bytes": 55234, "sha256": "7b8079c34b7791e4a7333b2e24557aa946cb45538cc2dfdf73e45aa2d7377bbb"}
+{"file": "af-grid-positive-pixel-control.json", "bytes": 52966, "sha256": "bebaf31827477d7ff5243b2c74d114a0cc40fd7c6b63147f6959865e3e180f3a"}
+{"file": "af-grid-tic144820018.json", "bytes": 49761, "sha256": "a93534c44335c128c6eee09cd40a41b1e97273e2a2a7083607a679196dec2362"}
+{"file": "fixed-clock-photocentre.json", "bytes": 39221, "sha256": "bbb9e636c563edc09386da97430a67a03533322339056304e6ae929a262cf8fd"}
+{"file": "lco-science.json", "bytes": 389, "sha256": "22cea551c94de90bd003d903949a0cb849fa5a4e5ac8361e7fce654ad103f310", "host": "archive-api.lco.global", "utc": "2026-12-10T17:29:03.513317+00:00", "http": 200, "outcome": "response"}
+{"file": "lco-science.payload", "bytes": 75, "sha256": "1a278c6be5a24e0ce063d9f1a0d5df1fff5358fd7aaa952be85ae3ab702a1666"}
+{"file": "nsa-all-cal.json", "bytes": 350, "sha256": "4a04e45fe43df058bbd8e869b8694cb21e2a9dd75ae8e4ce0d70caeabf84f969", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:29:03.513023+00:00", "http": 200, "outcome": "response"}
+{"file": "nsa-all-cal.payload", "bytes": 572, "sha256": "20a0999f0fe66dbd19c99105850e8a54855f50926fc2dccc4baf6ad0e5d11395"}
+{"file": "nsa-cal.json", "bytes": 350, "sha256": "c006b3efeaa5d3f758ea340e258457244ebd52232e97c73161e0f553f11f6d07", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:29:03.512729+00:00", "http": 200, "outcome": "response"}
+{"file": "nsa-cal.payload", "bytes": 572, "sha256": "a1f6cc85c84b36f5b97bb328c7b100cf076536773d4823ab7554b8b7f3fcd118"}
+{"file": "nsa-delve.json", "bytes": 345, "sha256": "28939faa3a5c4d72d5ca8fea8ed97c01f5ad70c46db1b6076bca54e150173e62", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:29:03.513188+00:00", "http": 200, "outcome": "response"}
+{"file": "nsa-delve.payload", "bytes": 567, "sha256": "98c6edb72a0b6538b424dda8409cd7cde8f396c0edadd0a56456a43f2c1973de"}
+{"file": "nsa-known-control.json", "bytes": 336, "sha256": "052fbc3310afeace5587d41e903884782cd6ebd13a1eca3806387daf01da25cf", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:29:03.513250+00:00", "http": 200, "outcome": "response"}
+{"file": "nsa-known-control.payload", "bytes": 558, "sha256": "5141ea0e614cc5778c9161918e727eeaf855f3434000fc99db16e7b6bf225c51"}
+{"file": "nsa-raw.json", "bytes": 343, "sha256": "18806c95399d60b24bc3bc7aad9a8ac6fc834a5905d46d8cb4ad16a0608c3a99", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:29:03.513113+00:00", "http": 200, "outcome": "response"}
+{"file": "nsa-raw.payload", "bytes": 565, "sha256": "7e8523de0eb658058fa8509d60bab6e4c6e6882992672b6f53877fb34f2d8eee"}
+{"file": "spitzer-known-microlens-control.data", "bytes": 8176, "sha256": "f499bee9075035d5c363bf97ca324b62952330a0ed70b6fc929b46c54d2693ea"}
+{"file": "spitzer-known-microlens-control.json", "bytes": 412, "sha256": "7a7d74e67e57a02a4dcfd5632be79fcc6a43ed28e05c9bea214f43f600073a9a", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:27:42.279771+00:00", "http": 200, "outcome": "response"}
+{"file": "target-gsaoi.data", "bytes": 561, "sha256": "f3e6891e71cbdf33e8a7e5c1ab5effdfde4b48d1e62bbdc0b29be80b9ab92a0a"}
+{"file": "target-gsaoi.json", "bytes": 335, "sha256": "89123ba8d257495738b890dcd1e48442a331e32a9a1cf6ee6a4a1c97412b3d18", "host": "datalab.noirlab.edu", "utc": "2026-12-10T17:27:42.279841+00:00", "http": 200, "outcome": "response"}
+{"file": "target-irsa-all.data", "bytes": 7653, "sha256": "8c491cbbc4bb3af7b1084af81f2d364f7a021baecde75ab98a5a0589fddcf7ff"}
+{"file": "target-irsa-all.json", "bytes": 404, "sha256": "d1290f2e03d0389f8feb3c32498304b0d8117eda4fcb2f30f3340a2dac271092", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:27:42.279897+00:00", "http": 200, "outcome": "response"}
+{"file": "target-other-ir.data", "bytes": 641, "sha256": "f199e99ee1d76d29bb1596173ddb2d15286a07da2e017ffa8ac4f2bb374ccdcd"}
+{"file": "target-other-ir.json", "bytes": 409, "sha256": "dc9730c7b50b40e1d0f4f2f0beb5f9cc08bf89086478c616982a7799254a2785", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:27:42.279700+00:00", "http": 200, "outcome": "response"}
+{"file": "target-spitzer.data", "bytes": 641, "sha256": "f199e99ee1d76d29bb1596173ddb2d15286a07da2e017ffa8ac4f2bb374ccdcd"}
+{"file": "target-spitzer.json", "bytes": 407, "sha256": "55f25486799af5dd0aa0ae597528a9fd0d848bf621992468840b7c236efcb788", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T17:27:42.279286+00:00", "http": 200, "outcome": "response"}

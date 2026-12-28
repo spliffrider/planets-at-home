@@ -1,0 +1,7 @@
+{"file": "RESULTS.md", "bytes": 6309, "sha256": "5955276fa5a12a5c5e49eb805eb5d3557fd6958a06f2bd297dc5a9a69ba9554c"}
+{"file": "predictive-replay.json", "bytes": 50317, "sha256": "e8cba04f57e80929da09a15dbc8e87cba955436de80a827f32625b9bc6a534f4"}
+{"file": "shape-1.45-alternate-ld.json", "bytes": 28612, "sha256": "a59f4ee34c2e15743d28563803e96f58433fdf4422cfd1d3497c81494089d859"}
+{"file": "shape-1.45.json", "bytes": 53209, "sha256": "236dfed55adf995785e6d89f160550e40449c30e83e362048994c5e15b5ae1df"}
+{"file": "shape-2.1.json", "bytes": 53216, "sha256": "a9eb7a292df23377e95603fa883843add1eb51a636c57868f1b02bfc7bc1c3be"}
+{"file": "shape-weighted.json", "bytes": 53190, "sha256": "12d2065c8f4986b68e0c722ff3cba8faaaf79096719d1165e8bd7b1b27d64870"}
+{"file": "ztf-fixed-shape.json", "bytes": 2020, "sha256": "d228a6421cd2398ef87f8c6c6403633b8ad09d638ec8450a3cf338e5b930a9ce"}

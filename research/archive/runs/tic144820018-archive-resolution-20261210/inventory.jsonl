@@ -1,0 +1,36 @@
+{"file": "RESULTS.md", "bytes": 6387, "sha256": "b8f3daef242654c20d2e073625800413fed19a9a68fd4f61720c324a9b547244"}
+{"file": "aat-control-aat.json", "bytes": 382, "sha256": "e02213fdbca698f59c44b510a5d085f77554af9445abeb59b940f17aa69f4f0f", "host": "datacentral.org.au", "utc": "2026-12-10T14:53:27.277781+00:00", "http": 200, "outcome": "response"}
+{"file": "aat-control-aat.xml", "bytes": 15702, "sha256": "d14a962dab9a8f00f58c84d5a48e96442f170f7f8fc6ff255bc9ad43d67d52cc"}
+{"file": "archive-match-audit.json", "bytes": 4495, "sha256": "4ef14844f0277529c565ebf53a9ebc3479a66a7522aa5f0eae3ead27b4c795b7"}
+{"file": "binary-control-allwise-epochs-gator.json", "bytes": 459, "sha256": "d58c1085a616a32582d90966ab88becfe6d406056b70053be94345100f3ee2d1", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:55:59.855999+00:00", "http": 200, "outcome": "response"}
+{"file": "binary-control-allwise-epochs-gator.tbl", "bytes": 25985, "sha256": "ba3678e69049dd7c72f340af9604f47d30bab5d89921a16245c1091459535a5f"}
+{"file": "binary-control-neowise-gator.json", "bytes": 461, "sha256": "dff49d36d79cddb8a82f0d1c307a44eb7803e61482f103f0d8b9631c9194f0db", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:55:57.083003+00:00", "http": 200, "outcome": "response"}
+{"file": "binary-control-neowise-gator.tbl", "bytes": 162681, "sha256": "ea27d5a68e96387a92b1d5ae5a14d5fba19749ab08cb8c255d76bda5cfe361af"}
+{"file": "eso-vlti.adql", "bytes": 283, "sha256": "41e6d438ca0362ed791b74e5f84f7000937eb095bffcff603a0d2a9044ef393f", "tables": ["ivoa.ObsCore"]}
+{"file": "eso-vlti.csv", "bytes": 68, "sha256": "35167c9d378ff72a8b8ff5df3381d48b71a18ee5bfd13e3adb2477d62ffe9b2a"}
+{"file": "eso-vlti.json", "bytes": 640, "sha256": "ffdefc1675e313c9579337daf9203e124fe800a9d64689d7faa2d33a3c72154c", "host": "archive.eso.org", "utc": "2026-12-10T14:53:29.762215+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "gemini-control-gemini.json", "bytes": 1129, "sha256": "f53a371d2e90e111b508a158bc1482c82c69300a3fae764a190aebd1fc5afb19", "host": "archive.gemini.edu", "utc": "2026-12-10T14:53:27.277638+00:00", "http": 403, "outcome": "error"}
+{"file": "hst-control-mast.json", "bytes": 630, "sha256": "126fd9bd1919ca6e254d7832336cd7e7513867ae7ce4117439102d3849fd6715", "host": "mast.stsci.edu", "utc": "2026-12-10T14:53:27.277486+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "hst-mast-positive-tight.json", "bytes": 397, "sha256": "4ec841a0be685c4871d17c993294c2aef1f61d51797c086bc15bed46238d6257", "host": "mast.stsci.edu", "utc": "2026-12-10T14:56:07.001576+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "mast-target-unfiltered.json", "bytes": 412, "sha256": "866bcff2af010c91c68ba037f2760ddff84b3c24ce0b49de9be4f4c487f7e41c", "host": "mast.stsci.edu", "utc": "2026-12-10T14:56:07.001931+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "soar-2008-2009-table4.json", "bytes": 343, "sha256": "8b612ebe7980c9f365f2be6eb84a287476143d8f6581840043aeb8df4fa2ab52", "host": "www.ctio.noirlab.edu", "utc": "2026-12-10T14:53:27.915177+00:00", "outcome": "error"}
+{"file": "soar-2008-2009-table5.json", "bytes": 343, "sha256": "3d66a583ba5bfa103d319e660b3ff064f2aeb4904a5a4fac0d80bb90d913e291", "host": "www.ctio.noirlab.edu", "utc": "2026-12-10T14:53:27.915376+00:00", "outcome": "error"}
+{"file": "target-aat.json", "bytes": 392, "sha256": "4aa1dc276cf62bd64090a84b9eb502d1a51161aee8dd6fdcd18e5563a79252d3", "host": "datacentral.org.au", "utc": "2026-12-10T14:53:27.277716+00:00", "http": 200, "outcome": "response"}
+{"file": "target-aat.xml", "bytes": 15702, "sha256": "650f1a286cb2241b8d36cb112efd3f59fd6386dc0abc76cc00e7d751c9b9cb21"}
+{"file": "target-alias.adql", "bytes": 225, "sha256": "d2490413cf1121cc828496c6e59d445664b5a142f71b09b7a1863cb7de8265bb", "tables": ["basic", "ident"]}
+{"file": "target-alias.csv", "bytes": 47, "sha256": "1d86a13d59f7cd026802171a76b9f43432b13b5925b38773d62d10461e14d7a9"}
+{"file": "target-alias.json", "bytes": 610, "sha256": "18205145165bdc5ed3233642ba8ef65754474de5fc18c6ace8d4f77bd1aeec9c", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-10T14:53:29.835334+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "target-allwise-epochs-gator.json", "bytes": 453, "sha256": "d5f69fa7e16b372afc98e11541892b853d5c4d0706c3335d4020d65f5fe65481", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:55:57.082911+00:00", "http": 200, "outcome": "response"}
+{"file": "target-allwise-epochs-gator.tbl", "bytes": 19085, "sha256": "9f6465f6c146d7a9837c2629775a7f69b737248ea02c204745824069205dcebc"}
+{"file": "target-gemini.json", "bytes": 1141, "sha256": "624be1e86158fd86eb567fd302cb091e0c2dc109efefe67ef035c3c8101581f8", "host": "archive.gemini.edu", "utc": "2026-12-10T14:53:27.277565+00:00", "http": 403, "outcome": "error"}
+{"file": "target-mast.data", "bytes": 516, "sha256": "61601e17ea0c68a9f4cd2278d65854febc8bf703a7f4f9803675e65596a8053e"}
+{"file": "target-mast.json", "bytes": 688, "sha256": "94d82693d0f5441d8251e7facaf175a5862e765a9c751d3dfb4f045d25894c40", "host": "mast.stsci.edu", "utc": "2026-12-10T14:53:27.277152+00:00", "http": 200, "outcome": "response"}
+{"file": "target-neowise-gator.json", "bytes": 455, "sha256": "5d83bebdd03bcb21dae12b55e384c0cafc1e58d45192358b728339c2a44c9912", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:55:57.082650+00:00", "http": 200, "outcome": "response"}
+{"file": "target-neowise-gator.tbl", "bytes": 256983, "sha256": "689e5c269d3afb0fd3027c1440b91b56b75f771b75c23272e7155c2c2ba3edc2"}
+{"file": "target-neowise.adql", "bytes": 251, "sha256": "3e5e68c99126c0ee5e13920cd9257abd149057abbb3cb080373128cbda45aebb", "tables": ["neowiser_p1bs_psd"]}
+{"file": "target-neowise.json", "bytes": 578, "sha256": "6af610b8458c02fab3a232635012300d2456dd891d547fd2cd2a397a2bcdb63c", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:53:28.510175+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "vista-native-blend-injections.json", "bytes": 768070, "sha256": "bd6aa4444b3252b35b500db895ee0fd26ad2541e7708d14507d4f0989ad09942"}
+{"file": "vista-native-blend-summary.json", "bytes": 13725, "sha256": "370a254c0fba4427b0e6eee90bd1dd123a9fe180bb2738976fa15d28c3cbb304"}
+{"file": "wide-infrared-clock.json", "bytes": 83766, "sha256": "4d4f056fb674c09e63448692528b0113886e723897961ba87053ff3c1a91a4da"}
+{"file": "wise-control-neowise.adql", "bytes": 257, "sha256": "6250c484a7d820316243c5692e72270891d1371384baec89641a00c447a307a3", "tables": ["neowiser_p1bs_psd"]}
+{"file": "wise-control-neowise.json", "bytes": 584, "sha256": "561d874f2953ad51d448b76fdd50cf53f1a2d047442a4d6e6edf1fc8a26cfb8f", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-10T14:53:28.524816+00:00", "reason": "timeout", "outcome": "error"}

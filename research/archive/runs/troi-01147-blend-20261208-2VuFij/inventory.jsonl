@@ -1,0 +1,101 @@
+{"file": "RESULTS.md", "bytes": 5856, "sha256": "ba02b297d04e6cd42ddaa110621f35ba1197ee32b4648a23146fc1af9b6c7a34"}
+{"file": "core-fields.adql", "bytes": 70, "sha256": "8e857b743343f7b1c23e3de1e8546c2c0cc34a771bfadf6dbd95ad93d18930e8", "tables": ["gaiadr4.gaia_source"]}
+{"file": "core-fields.csv", "bytes": 3346, "sha256": "cf04f80d430730fd9305c137ebdfacc8061d08a62560617a6a524f7858947016"}
+{"file": "core-fields.json", "bytes": 437, "sha256": "88a70d21d04f87ac625d070e835e51837e05be034a79efb5bdd2bdf839c9cf68", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:22:40.361541+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "decam-Y-dqmask.json", "bytes": 439, "sha256": "23181fc419831ba3fd939347daf346a4bf6e89fb3d49309916c217fbfec61f36", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:38.960750+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-Y-image.json", "bytes": 439, "sha256": "ce70232258ec030ca89bb4562204ce13c29b1688f6ca9780053666cb7c9e45b0", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:31.514679+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-Y-wtmap.json", "bytes": 439, "sha256": "150cbf7437004e3d650abba81980f6b91ff72ecd50f22519563a00d5ccaafee7", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:38.659303+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-i-blend-injections.json", "bytes": 74482, "sha256": "b20d8975151d8ab4ccb3a620d8d56f2a1a6e97e839906e51cc2a275d7bc3474e"}
+{"file": "decam-i-dqmask-v2.fits", "bytes": 33534720, "sha256": "2a68f44a28cd4316675e22a471c99a4120cdedf9d05703c6c648df85cb202895"}
+{"file": "decam-i-dqmask-v2.json", "bytes": 397, "sha256": "63839f15ec13c4c6cbe2efa2b5fa01b049038ef4cc2ac9679ba375d872f0c889", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:27:06.480792+00:00", "http": 200, "outcome": "response"}
+{"file": "decam-i-dqmask.json", "bytes": 439, "sha256": "003df591364449fc7212af47a82ca9ace4cd680c1b2623819e7e5d086d4c6038", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:39.118527+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-i-image-v2.fits", "bytes": 33534720, "sha256": "6a77ce72ab9814cd614f648f49bc28def2867f837b6bf235d9a535c1538c2e54"}
+{"file": "decam-i-image-v2.json", "bytes": 397, "sha256": "2d1c78721efaebed492086ed7398796af408cfca057512c7d68710d340616f37", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:27:05.901922+00:00", "http": 200, "outcome": "response"}
+{"file": "decam-i-image.json", "bytes": 439, "sha256": "bacdda15cf43edfd989434b8a4d391dd339a7c97ca77f11f1e471fdc63c48f59", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:39.018126+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-imaging.json", "bytes": 345, "sha256": "53b2fe7778dac7171b33e8afb2b633e0e8c4ac73301539a82fb052beff3ca478", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:25:45.158241+00:00", "http": 200, "outcome": "response"}
+{"file": "decam-imaging.xml", "bytes": 16424, "sha256": "814e8f47192fe35f00d3d73346608972329c3afa4dac09d9702c0f3bbb449ab2"}
+{"file": "decam-z-dqmask-v2.fits", "bytes": 33534720, "sha256": "10760bb706c29c6f319dacd0c871536bccf418446ce57617f4e2a2527ceaadf6"}
+{"file": "decam-z-dqmask-v2.json", "bytes": 397, "sha256": "65f13cc005b328ed5559debb1ed631b8f7bfa95f4fa9592d531e510a0bcf9434", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:57.819423+00:00", "http": 200, "outcome": "response"}
+{"file": "decam-z-dqmask.json", "bytes": 439, "sha256": "c27c2be1c75f4bb2d36b029e354daf971854439c943842fdb88cebd3b1ce6411", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:31.514481+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-z-image-v2.fits", "bytes": 33534720, "sha256": "18e90e59bf52875f65dd850b15c5ef845c17bf867bbff48a7059408e16b33370"}
+{"file": "decam-z-image-v2.json", "bytes": 397, "sha256": "5f68afef18872e302801b49ae02feda9da64d477febf6a7fa4b14c494f58f893", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:57.819198+00:00", "http": 200, "outcome": "response"}
+{"file": "decam-z-image.json", "bytes": 439, "sha256": "404ae6ed5bce8e976a7bd10c8a00b06b580a3feabd501dfcc36789f8ef601cdb", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:31.514271+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "decam-z-wtmap.json", "bytes": 439, "sha256": "49836b94e8bbd2561c2afd9d9504352977b47ac323f7854f5ab3ffea9539c985", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:26:31.514595+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "deep-box.adql", "bytes": 151, "sha256": "e44e78e80a4f207a3a997c9a854b4fca5c5a14b526ce57dd2e45d3d7ca6cd590", "tables": ["delve_dr3.coadd_objects"]}
+{"file": "deep-box.csv", "bytes": 143287, "sha256": "54bbc54be9b628c5bfcfeabd2d8cf444cf5f3fd47b040695c45281e3a3a8eb49"}
+{"file": "deep-box.json", "bytes": 529, "sha256": "b561b1fe5fd2dcf3e1fd1e414a5cea38b77d73f25d11ed2005b62934c06fc90b", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.334216+00:00", "http": 200, "rows": 42, "outcome": "rows"}
+{"file": "deep.adql", "bytes": 141, "sha256": "7f2ea326d8e963578f338ba726ed86e7c6c1a32c0b97ead93f605bef594e2cdf", "tables": ["delve_dr3.coadd_objects"]}
+{"file": "deep.json", "bytes": 863, "sha256": "cd30017bb4757eabc7b751eb81a421050662d119321818c09a1ca04542d5d21c", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:05.835228+00:00", "http": 200, "outcome": "error"}
+{"file": "delve_dr3-sia.json", "bytes": 339, "sha256": "d3384038a7cbc34666906aad4b237f91e6b4dd0fbe9a919b0dc5992c104253f0", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.924145+00:00", "http": 200, "outcome": "response"}
+{"file": "delve_dr3-sia.xml", "bytes": 7619, "sha256": "56c8ad0fcd43c3913c40262b6bdce97b9088fb5dc63261d8d89f34fad8c996ba"}
+{"file": "des-box.adql", "bytes": 140, "sha256": "233d16574c044361d2c357a72ed0bd6d39ae8ca9c3a084b97e11668a3962edf6", "tables": ["des_dr2.main"]}
+{"file": "des-box.csv", "bytes": 3275, "sha256": "0842b743ec5d88e363afa99de53acb689dbcc7839392d9c321c0f00a542fcbe0"}
+{"file": "des-box.json", "bytes": 515, "sha256": "6f1e96aa42fb7dd5b48ba8ed4cc0aa27054355c9a9b5d9e861a6139565f47ed8", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.334160+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "des.adql", "bytes": 130, "sha256": "98908dfe474206aaefaf8242f306a5a3f2873c3a9d68de7d47d2ca98a9c04b50", "tables": ["des_dr2.main"]}
+{"file": "des.json", "bytes": 852, "sha256": "f4ce119f3721a48b6da8b512740c432120ee4dd1dfdf3950936cf23cc0b3d1b3", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:05.835291+00:00", "http": 200, "outcome": "error"}
+{"file": "des_dr2-sia.json", "bytes": 337, "sha256": "2231d4d3c16ba6f95fd13715b05499bb069e212b15a4d6a747b18805d04bddeb", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.333749+00:00", "http": 200, "outcome": "response"}
+{"file": "des_dr2-sia.xml", "bytes": 7615, "sha256": "3f0351ced3fe4dde29a6785b415c32698fbcd6d70fbb6329a2b244124aab1ab4"}
+{"file": "exofop-files.json", "bytes": 323, "sha256": "135a43d7128afd93df4374abb591865c4fb4209be2f83ed1318992954a1ca4b0", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T03:22:42.829748+00:00", "http": 200, "outcome": "response"}
+{"file": "exofop-files.txt", "bytes": 64, "sha256": "9bf0887e919cfdae0cac7a6dfcbad8e972f4e4d046b2748d84e7edfa71c6007b"}
+{"file": "exofop-imaging.json", "bytes": 327, "sha256": "a1f7da84c16cd55c4dfbf069b279b9663058e3c455e428f2027fd9840659a3af", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T03:22:42.599620+00:00", "http": 200, "outcome": "response"}
+{"file": "exofop-imaging.txt", "bytes": 116, "sha256": "b7f1b35087df68be71c93c17242847c30a84b20d3381b190ac62378e33e1e79d"}
+{"file": "exofop-spectra.json", "bytes": 347, "sha256": "a0a93bd5d3ba35cbcf65b50ee89fb2a0310a6ccc42d4881eb7c69830a3ebef60", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T03:22:42.818403+00:00", "http": 404, "outcome": "error"}
+{"file": "exofop-target.html", "bytes": 86644, "sha256": "44832603dcf0c9bfaf29b1cafcff2c0892a6300183fb3f106a6d78ec70323efe"}
+{"file": "exofop-target.json", "bytes": 294, "sha256": "891d9458ed4e9af9171103be0c2a4e23853e164e363e9c838b289fbeb133daf9", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T03:23:43.542788+00:00", "http": 200, "outcome": "response"}
+{"file": "exofop-tic.json", "bytes": 298, "sha256": "c8d2015424ca36500a8cc6edccce7bd66e97696a37b0dc82803d9472b6d81af4", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T03:22:43.313845+00:00", "http": 200, "outcome": "response"}
+{"file": "exofop-tic.txt", "bytes": 10300, "sha256": "a5648ca2a9f014117848b0d1be0ac7cf492b750580d748e23d5882eb4488f8de"}
+{"file": "gaia-astrometry-plain.json", "bytes": 510, "sha256": "26daef65c658f9460a068dfac2e6b116aafb645fe66e9b4d1bdc695be8d5a5b6", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:25:12.319080+00:00", "outcome": "error"}
+{"file": "gaia-epoch-astrometry.json", "bytes": 458, "sha256": "8c63f482d4cef616ebeeea67d67ded4d42ef9d05ce866c0a527978dcf0d8def6", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:24:10.541812+00:00", "outcome": "error"}
+{"file": "gaia-epoch-image.json", "bytes": 453, "sha256": "06afd0e17a1df06002f94799918d4f856fb96bc011bee290cf8a897a4545719a", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:24:10.541590+00:00", "outcome": "error"}
+{"file": "gaia-flags.adql", "bytes": 75, "sha256": "6328f1bf4eac64c76279986f201dc91e30c463a5a132778ba4b29ee3ab85aee8", "tables": ["gaiadr4.all_source_flags"]}
+{"file": "gaia-flags.csv", "bytes": 772, "sha256": "44f7ce84164d73114c0190a06a89777329bdb640e70e033d0c68a755ba891f8a"}
+{"file": "gaia-flags.json", "bytes": 441, "sha256": "4d6b47cbbcbc186b4688d9468a11ee3d9d1aaba4447b0e2700eafdb59a5de5b4", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:22:40.361865+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "gaia-nss-k1.adql", "bytes": 108, "sha256": "45854b27e2080f794edba0da73e0a610055b26cbaf67839995f637193bc6efbf", "tables": ["gaiadr4.nss_orbital_alternative_validation_criteria_k1_a0"]}
+{"file": "gaia-nss-k1.csv", "bytes": 465, "sha256": "953761333f1d4769df90c4a611fe1e846b9333a77ac4e14f2fca09acafc08762"}
+{"file": "gaia-nss-k1.json", "bytes": 474, "sha256": "99f77b9209c1714f0b90b8af3294ed82e1ae47f294bedb0c3b05907acb124010", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:22:40.361827+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "gaia-spurious.adql", "bytes": 74, "sha256": "7c1f0ba041eccb39ad3c002aa618cfc7503943261bf10f7691917aaf73ee7a3a", "tables": ["gaiadr4.spurious_signal"]}
+{"file": "gaia-spurious.csv", "bytes": 1098, "sha256": "be2c8b4962093a3dc04a2e0907321f60b93e50a6421bf44571ae02f56aca35bf"}
+{"file": "gaia-spurious.json", "bytes": 441, "sha256": "db0ba54183f1b7d51357ddd8e535d15d85c8815e8a407b775a9bd89fb6bff7fb", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:22:40.361904+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "gemini-nearby.json", "bytes": 1127, "sha256": "d834c216bfe97465e97730d4ad729971d3901e5e567f37662ef7a80816b8ad67", "host": "archive.gemini.edu", "utc": "2026-12-08T03:25:45.157999+00:00", "http": 403, "outcome": "error"}
+{"file": "legacy-box.adql", "bytes": 143, "sha256": "a99f705591ba630b12921c4d58ad3def646488d8ab29fa2d41f35372b2965b58", "tables": ["ls_dr10.tractor"]}
+{"file": "legacy-box.csv", "bytes": 26482, "sha256": "237b98ebbd2336d561555586f6c5346d8af987727029bb294bbc477898541a74"}
+{"file": "legacy-box.json", "bytes": 520, "sha256": "3b3e8d921654ecbdbb755deb9eb264030d7e8f546ecdf73e5734ab697cf213d6", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.334066+00:00", "http": 200, "rows": 17, "outcome": "rows"}
+{"file": "legacy-image-g.fits", "bytes": 296640, "sha256": "4ec1a71ca3b795ddefd8f525a41a82d966480465e7e5ef7f4f8f87f7b9c8a0d3"}
+{"file": "legacy-image-g.json", "bytes": 383, "sha256": "59723b226aae16ba611ec38bf77042a020ec42ca1f0534e3c3931f10a3282aa8", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:24:31.379767+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-image-i.fits", "bytes": 296640, "sha256": "197cc821230d175104bb6859676433c6d5f1111d74d694df740b555824b0347a"}
+{"file": "legacy-image-i.json", "bytes": 383, "sha256": "8b3ba79afc61914f3a4542a3cf7dbf9b459d0b3eb3019fd15fa81b89d91a8957", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:08.401845+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-image-r.fits", "bytes": 296640, "sha256": "2f2d8716ba31d11a833e2154a7501a8ac1cad9b622fe9e7afdb56d75c5a349ae"}
+{"file": "legacy-image-r.json", "bytes": 383, "sha256": "d8339d293cf46a574e26dcaa218a549ca41261e5bdc3369e4358a4b6797fe1f0", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:05.835041+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-image-z.fits", "bytes": 296640, "sha256": "5816347cd08c482bea30ccf395fb485232143a858ab89e927a17ccfa00e6b75c"}
+{"file": "legacy-image-z.json", "bytes": 383, "sha256": "dd792557300010d5e2f04e931fa6e21ed8053529f5760f3f3b3e063c36964fda", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:09.521983+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-model-g.fits", "bytes": 296640, "sha256": "5bed1e5bfa98d783d89e46cf0462617df6da6db33701a7db1e6f01574bc7618c"}
+{"file": "legacy-model-g.json", "bytes": 389, "sha256": "69953ad94c2d815b6b5c26d70d10e56673027619ce09cfc37601aad61a15acdb", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:24:31.379971+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-model-i.fits", "bytes": 296640, "sha256": "197cc821230d175104bb6859676433c6d5f1111d74d694df740b555824b0347a"}
+{"file": "legacy-model-i.json", "bytes": 389, "sha256": "7cc3c98eae41b1a2c9a8654039980a2de011cb81d5f4ff9c240c9c7fdd7e171d", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:09.576638+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-model-r.json", "bytes": 589, "sha256": "0eee40989a474a472e82f04d5e3b4a64952172645a59fd3363adda3ec5a80767", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:09.571058+00:00", "http": 429, "outcome": "error"}
+{"file": "legacy-model-z.fits", "bytes": 296640, "sha256": "5816347cd08c482bea30ccf395fb485232143a858ab89e927a17ccfa00e6b75c"}
+{"file": "legacy-model-z.json", "bytes": 389, "sha256": "30d48434bc853d08dad7be3ccf6965da988e117d92c8a695a164797d9ceca828", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:09.680869+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-residual-g.json", "bytes": 592, "sha256": "f8e8f84ccaa6d021de2627dc14d23c33b5bbb3c810c635978462607a6e610e69", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:24:31.380093+00:00", "http": 429, "outcome": "error"}
+{"file": "legacy-residual-i.fits", "bytes": 296640, "sha256": "197cc821230d175104bb6859676433c6d5f1111d74d694df740b555824b0347a"}
+{"file": "legacy-residual-i.json", "bytes": 389, "sha256": "f9a2ff68a39e31791b1a2c7479a1b1e2fb4c2fe0ad6cd0d624f758657cb16724", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:10.087178+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy-residual-r.json", "bytes": 589, "sha256": "ce9585542ce704c402471bfd1d944234151fc5df401eee5f8baf0d4ab464ff7d", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:09.715917+00:00", "http": 429, "outcome": "error"}
+{"file": "legacy-residual-z.fits", "bytes": 296640, "sha256": "5816347cd08c482bea30ccf395fb485232143a858ab89e927a17ccfa00e6b75c"}
+{"file": "legacy-residual-z.json", "bytes": 389, "sha256": "fb81aab7a6d29f730be6dd167bb872259778b5d6cb9b6f0b9af79f0b86d414bb", "host": "www.legacysurvey.org", "utc": "2026-12-08T03:23:10.186453+00:00", "http": 200, "outcome": "response"}
+{"file": "legacy.adql", "bytes": 133, "sha256": "7812840c5eb34fc2faf798992c8f32a0965ad7361892588511f57b21a9d2fbd1", "tables": ["ls_dr10.tractor"]}
+{"file": "legacy.json", "bytes": 855, "sha256": "435db9529dc64420d17bba9f125c8d3914c33e65203090ec864baa108648d158", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:05.835407+00:00", "http": 200, "outcome": "error"}
+{"file": "noir-cp-images.json", "bytes": 339, "sha256": "e8c4f11087552db38b4d44178409b83c83f2bf0f94ec27dc4f7b8f98367967f2", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:24:10.541910+00:00", "http": 200, "outcome": "response"}
+{"file": "noir-cp-images.xml", "bytes": 7619, "sha256": "18b651a60d01314a5f74589431df2cb3476de7ea449968d15f4998bfa2af4402"}
+{"file": "noir-tables.adql", "bytes": 189, "sha256": "ab712723de7a6c8be2c45b0fca114bf54e03f5e0905ddf7a0a281cc9e9248be3", "tables": ["TAP_SCHEMA.tables"]}
+{"file": "noir-tables.csv", "bytes": 16188, "sha256": "db25373b83e655ce860ce37cc6c2bfa730b8292021db66c3a62d19788bf9d2dd"}
+{"file": "noir-tables.json", "bytes": 567, "sha256": "3397e8f2bd4c03249a57dfaa10d207ddc520a5ee54a33a049d469d62b3a80cd8", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:22:40.361730+00:00", "http": 200, "rows": 129, "outcome": "rows"}
+{"file": "nsc-box.adql", "bytes": 142, "sha256": "eb1e76bca66e4370b02f704a08af161e92ec6abc0c59f6a6d18807072e7a1c9c", "tables": ["nsc_dr2.object"]}
+{"file": "nsc-box.csv", "bytes": 33415, "sha256": "5df86fbb5941b877a5ec2849a188029d1bb144f5977894366fa5ae42b6759901"}
+{"file": "nsc-box.json", "bytes": 519, "sha256": "906c37a9bf5f9d7b45e15781cab553fb8f6763dc52a3e384c5b06184a34ab86f", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:42.334262+00:00", "http": 200, "rows": 47, "outcome": "rows"}
+{"file": "nsc.adql", "bytes": 132, "sha256": "8bacf1a81a90b004b554d60c3bd6ce6de41377a0cca070bed2f27c4cb1e4c290", "tables": ["nsc_dr2.object"]}
+{"file": "nsc.json", "bytes": 854, "sha256": "7cf8c3840c176cfaa45640c0673a8dc423d1f4201e80e4ca23fe4252bbfd3e56", "host": "datalab.noirlab.edu", "utc": "2026-12-08T03:23:05.835449+00:00", "http": 200, "outcome": "error"}
+{"file": "rvs-spectra.json", "bytes": 506, "sha256": "ffc360e404f92c8444902fa00b4b7698f67f87858aa79e87766c9005986cf1da", "host": "gea.esac.esa.int", "utc": "2026-12-08T03:25:12.318786+00:00", "outcome": "error"}
+{"file": "simbad-exact.adql", "bytes": 216, "sha256": "f3ca93f6884b1d95c16cf4c6f53a53c45b7096f3dbad9a6e250096dec869814e", "tables": ["basic", "ident"]}
+{"file": "simbad-exact.csv", "bytes": 26, "sha256": "26c2dce6393fc1455d2338f453118b3bec484fe0355e2ae6aa7e21ac0177ce32"}
+{"file": "simbad-exact.json", "bytes": 601, "sha256": "f64a519e956c82b3919e3325ba006c4ae6edd9b1a3b031b3081fccec9ec35084", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T03:22:42.350618+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "vhs-nearby.csv", "bytes": 11, "sha256": "9ee9d918dcf59f936ac26a4946b253bb509b1166ba603e0001f5e693d55ff4d4"}
+{"file": "vhs-nearby.json", "bytes": 428, "sha256": "dda1127f19763f42848e169018ee004d0515a992646db2aa0a7fc64676580685", "host": "archive.eso.org", "utc": "2026-12-08T03:24:31.380182+00:00", "http": 200, "rows": 0, "outcome": "empty"}

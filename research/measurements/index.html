@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Six dips in starlight · Planets at Home</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f2f6ff;--muted:#a9bad1;--rule:#29384b;--panel:#101d2d;--accent:#70e1c4;--mono:ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#09121f;color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1200px,93%);margin:0 auto;padding:24px 0}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:18px}
+.brand{font-weight:680;display:flex;gap:10px;align-items:center}
+.kicker,.stamp,dt{font:600 11px/1.5 var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+h1,h2,p,dl,dd{margin:0}
+h1{font-size:clamp(34px,4.35vw,56px);letter-spacing:-.05em;line-height:1.08;margin:30px 0 10px}
+.intro{color:#c3d1e4;max-width:760px;text-wrap:pretty}
+.layout{display:grid;grid-template-columns:255px 1fr;gap:22px;margin-top:28px}
+nav{display:grid;gap:8px;align-content:start}
+button{color:inherit;font:inherit;cursor:pointer;background:transparent;border:1px solid var(--rule);border-radius:11px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:3px}
+nav button{text-align:left;display:flex;align-items:center;justify-content:space-between;padding:15px 13px;gap:6px;min-height:77px}
+nav b{display:block;color:var(--tone);font:600 14px/1.4 var(--mono)}
+nav small{display:block;color:var(--muted);margin-top:5px;font-size:12px}
+button:hover{background:#19293d}
+nav [aria-pressed=true]{border-color:var(--tone);background:var(--panel);background:color-mix(in srgb,var(--tone) 9%,#101d2d)}
+nav svg{width:80px;flex-shrink:1;min-width:0}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:17px;padding:24px;min-width:0}
+h2{font-size:clamp(21px,2.4vw,27px);letter-spacing:-.03em}
+#status{color:var(--accent);margin-bottom:3px}
+#compare{font-weight:600;padding:9px 14px;font-size:14px}
+#compare[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:16px 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend span:before{content:'';background:var(--accent);height:3px;width:22px}
+.legend .dot:before{border-radius:50%;height:8px;width:8px}
+.legend .others:before{height:0;background:none;border-top:2px dashed #bda2fb}
+#chart{display:block;width:100%;height:290px;touch-action:pan-y;cursor:crosshair}
+input{display:block;margin:4px 0 12px;width:100%;accent-color:var(--accent);cursor:pointer}
+.read{background:#091522;border-radius:9px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:13px 15px}
+dd{font:600 15px/1.5 var(--mono);margin-top:4px}
+.read dd{color:var(--accent)}
+.details{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:21px}
+.details dd{font:600 17px/1.4 system-ui}
+#note{margin:16px 0 12px;line-height:1.55;font-size:15px;color:#d9e3f2}
+#meta,.fine{font:12px/1.65 var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.fine{font:14px/1.6 system-ui;margin-top:20px;max-width:880px}
+footer{padding:18px 0;margin-top:20px;border-top:1px solid var(--rule);font-size:14px}
+a{color:#a7d9ff;text-underline-offset:4px}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+.layout{grid-template-columns:1fr;gap:14px}nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+nav button{min-height:66px;padding:10px}nav svg{max-width:75px}
+}
+@media(max-width:730px){
+main{padding-top:15px}nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+nav svg{max-width:55px}nav b{font-size:13px}nav small{font-size:11px}
+.read,.details{grid-template-columns:1fr 1fr}.panel{padding:16px}.layout{margin-top:18px}
+h1{margin-top:20px}.stamp{font-size:10px}.intro{font-size:15px}
+#chart{height:240px}#compare{font-size:13px;padding:7px 10px}
+.legend{gap:7px 13px;font-size:12px}
+dt{font-size:10px}.details dd{font-size:15px}dd{font-size:14px}.row{gap:10px}
+}
+@media(max-width:420px){nav svg{display:none}header{gap:4px}.panel{padding:12px}.read{padding:11px}nav b{font-size:12px}nav button{min-height:60px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="35" height="27" viewBox="0 0 35 27" aria-hidden="true"><circle cx="18" cy="13" r="8" fill="#70e1c4"/><ellipse cx="18" cy="13" rx="17" ry="5" transform="rotate(-27 18 13)" fill="none" stroke="#edf4ff" stroke-width="1.5"/><circle cx="29" cy="4" r="2.6" fill="#ffe38d"/></svg>Planets at Home</div>
+<span class="stamp">TESS + Gaia &nbsp; / &nbsp; 28 Dec 2026</span>
+</header>
+<h1>Six dips in starlight</h1>
+<p class="intro">Five stars show repeating dips that could come from a planet. For the sixth, Gaia’s velocity measurements point to a stellar companion. Compare their shapes to see how similar the signals can look.</p>
+<noscript>Enable JavaScript to explore the curves, or use the CSV files linked below.</noscript>
+<div class="layout">
+<nav id="targets" aria-label="Select a star"></nav>
+<section class="panel" aria-labelledby="name">
+<div class="row"><div aria-live="polite"><div id="status" class="kicker"></div><h2 id="name"></h2></div>
+<button id="compare" aria-pressed="false">Compare fits</button></div>
+<div class="legend"><span class="dot">20-minute medians</span><span>Selected fit</span><span class="others" id="others" hidden>Other stars’ fits</span></div>
+<svg id="chart" role="img" aria-label="Flux change in percent across ten hours around the fitted eclipse midpoint"></svg>
+<input type="range" min="0" max="29" value="15" id="scrub" aria-label="Inspect a 20-minute bin">
+<dl class="read">
+<div><dt>From centre</dt><dd id="offset"></dd></div><div><dt>Flux change</dt><dd id="flux"></dd></div>
+<div><dt>Model</dt><dd id="model"></dd></div><div><dt>Samples</dt><dd id="count"></dd></div>
+</dl>
+<dl class="details">
+<div><dt>Report period</dt><dd id="period"></dd></div><div><dt>Duration</dt><dd id="duration"></dd></div>
+<div><dt>Radius if host</dt><dd id="radius"></dd></div><div><dt>Signed RV K</dt><dd id="rv"></dd></div>
+</dl>
+<p id="note"></p>
+<div id="meta"></div>
+</section>
+</div>
+<p class="fine">Each dot combines earlier TESS measurements at the same point in repeated eclipses. Zero marks normal brightness. Lines join binned circular model predictions. The radius range spans four fits in Jupiter radii (Rⱼ) and assumes the selected star faded. Negative radial velocity coefficients indicate the opposite sign from the expected phase. No planet is confirmed.</p>
+<footer><a href="README.md">Methods &amp; units</a><a href="summary.csv" download>Summary CSV ↓</a><a href="phase-bins.csv" download>20-minute bins CSV ↓</a><a href="../archive/runs/ep-later-20261228/RESULTS.md">Full report ↗</a><a href="../README.md">Research archive ↗</a></footer>
+</main>
+<script>
+'use strict';
+const data=[{"tic_id":"23350311","gaia_dr4_source_id":"5400854751187824896","assessment":"unconfirmed lead","report_period_d":"3.57799","fit_period_d":"3.5780038912529544","fit_midpoint_btjd":"1545.8739306659827","fit_duration_h":"2.758937","radius_min_rjup":"0.91","radius_max_rjup":"0.99","fit_events":"16","rv_valid":"16","rv_total":"59","rv_groups":"12","rv_signed_k_kms":"-0.46","rv_error_kms":"4.06","bins":[[-4.8459379,0.0932809,-0.0,15],[-4.4904139,-0.0151909,-0.0,19],[-4.1341495,0.1834219,-0.0,15],[-3.879682,0.0513398,-0.0,16],[-3.4904172,-0.079361,-0.0,21],[-3.134126,0.2331888,-0.0,17],[-2.8796698,0.0910794,-0.0,18],[-2.4904206,0.0228968,-0.0,21],[-2.1341027,0.1677451,-0.0,17],[-1.8796577,-0.1770371,-0.0,18],[-1.4904241,-0.018711,-0.0002874,21],[-1.1340794,-0.4596209,-0.6680254,17],[-0.8796457,-1.0753262,-1.0504214,18],[-0.4904277,-1.3658967,-1.1899452,21],[-0.1340561,-1.315504,-1.2299246,17],[0.1203662,-1.1383038,-1.2302815,18],[0.5095686,-1.4645456,-1.188205,21],[0.8659671,-0.5053192,-1.0683563,17],[1.120378,-0.6632608,-0.6709123,18],[1.5025954,-0.0784004,-0.0061841,20],[1.8659902,-0.3452118,-0.0,17],[2.1203898,0.1564293,-0.0,18],[2.5095609,-0.2734381,-0.0,21],[2.8660132,0.3164115,-0.0,17],[3.1204015,-0.0474515,-0.0,18],[3.5095569,0.0014235,-0.0,21],[3.8660362,-0.1434617,-0.0,17],[4.1204131,-0.1417834,-0.0,18],[4.5095528,0.077146,-0.0,21],[4.8660592,-0.0052679,-0.0,17]]},{"tic_id":"65035911","gaia_dr4_source_id":"2008402543859089920","assessment":"unconfirmed lead","report_period_d":"2.74789","fit_period_d":"2.7478931811335428","fit_midpoint_btjd":"1767.3338278323415","fit_duration_h":"2.893058","radius_min_rjup":"1.49","radius_max_rjup":"1.82","fit_events":"21","rv_valid":"26","rv_total":"26","rv_groups":"22","rv_signed_k_kms":"-1.71","rv_error_kms":"1.53","bins":[[-4.8644829,-0.0103707,-0.0,15],[-4.474548,0.0670665,-0.0,14],[-4.1728142,-0.0508721,-0.0,13],[-3.8644633,-0.0072711,-0.0,15],[-3.474548,-0.0663342,-0.0,14],[-3.1728077,-0.0158862,-0.0,13],[-2.8644436,0.058708,-0.0,15],[-2.474548,-0.0283811,-0.0,14],[-2.1728011,0.0971453,-0.0,13],[-1.8644238,0.0188062,-0.0,15],[-1.4745481,-0.1044744,-0.0394703,14],[-1.1727946,-0.2119611,-0.3234937,13],[-0.8644039,-0.9375489,-0.8032522,15],[-0.4745482,-1.2779115,-1.2460425,14],[-0.1727879,-1.314716,-1.3646157,13],[0.1356161,-1.3056806,-1.3693909,15],[0.5323428,-1.2395279,-1.2021219,15],[0.8478665,-0.9044076,-0.8276125,12],[1.1356362,-0.2481885,-0.378291,15],[1.5323564,-0.0211924,-0.0182268,15],[1.8478777,-0.0669789,-0.0,12],[2.1356564,-0.069421,-0.0,15],[2.5323701,-0.0984712,-0.0,15],[2.8478888,-0.0549274,-0.0,12],[3.1356767,0.0122336,-0.0,15],[3.5323839,-0.0316466,-0.0,15],[3.8479,0.0250524,-0.0,12],[4.1356972,-0.0045696,-0.0,15],[4.5323976,-0.0027317,-0.0,15],[4.8272459,0.0989991,-0.0,11]]},{"tic_id":"165891935","gaia_dr4_source_id":"716462602957144832","assessment":"unconfirmed lead","report_period_d":"7.60601","fit_period_d":"7.6059939167966535","fit_midpoint_btjd":"1876.262774162535","fit_duration_h":"4.417993","radius_min_rjup":"0.93","radius_max_rjup":"1.18","fit_events":"6","rv_valid":"0","rv_total":"33","rv_groups":"","rv_signed_k_kms":"","rv_error_kms":"","bins":[[-4.8385449,0.1926658,-0.0,9],[-4.4850038,-0.1872128,-0.0,10],[-4.1321822,-0.3755983,-0.0,9],[-3.8385145,-0.1114438,-0.0,9],[-3.4850228,0.1524062,-0.0,10],[-3.1321984,-0.0167384,-0.0,9],[-2.8384842,0.4172838,-0.0,9],[-2.4850419,-0.4847034,-0.0,10],[-2.1322147,0.1502754,-0.0718478,9],[-1.838454,-0.5532572,-0.6239726,9],[-1.4850612,-1.3932308,-0.9587367,10],[-1.1322312,-0.5576228,-1.0510426,9],[-0.8384239,-0.7628786,-1.094531,9],[-0.4850806,-1.2359594,-1.1243937,10],[-0.1519925,-0.8027323,-1.1367336,8],[0.1616062,-1.2140225,-1.1365858,9],[0.5148999,-1.0727866,-1.1219976,10],[0.8677353,-1.0258309,-1.0910825,9],[1.1616361,-0.727023,-1.0454061,9],[1.5148802,-1.0341851,-0.9433535,10],[1.8677183,-0.4646147,-0.563332,9],[2.161666,0.3714118,-0.0427716,9],[2.5148604,-0.7298908,-0.0,10],[2.8677012,-0.1409388,-0.0,9],[3.1616958,0.053969,-0.0,9],[3.5148405,0.1920982,-0.0,10],[3.8676838,0.1907907,-0.0,9],[4.1617255,0.2391282,-0.0,9],[4.5148205,0.0431447,-0.0,10],[4.8676663,-0.3807048,-0.0,9]]},{"tic_id":"264274109","gaia_dr4_source_id":"5960686356578363520","assessment":"unconfirmed lead","report_period_d":"3.41102","fit_period_d":"3.4110220571160927","fit_midpoint_btjd":"1631.1438336054277","fit_duration_h":"3.340649","radius_min_rjup":"1.24","radius_max_rjup":"1.33","fit_events":"13","rv_valid":"22","rv_total":"23","rv_groups":"12","rv_signed_k_kms":"0.50","rv_error_kms":"2.36","bins":[[-4.8192726,0.0484664,-0.0,18],[-4.5006525,0.1519912,-0.0,17],[-4.1525916,0.0142814,-0.0,18],[-3.8339727,-0.0999834,-0.0,17],[-3.4859107,-0.0674884,-0.0,18],[-3.1525702,-0.3092973,-0.0,18],[-2.8192297,-0.1305091,-0.0,18],[-2.4858893,0.1024167,-0.0,18],[-2.1525488,-0.2006216,-0.0,18],[-1.8192083,-0.08238,-0.0,18],[-1.4858679,-0.1211234,-0.261293,18],[-1.1525274,-0.6028033,-0.7210488,18],[-0.819187,-0.7631615,-0.8152799,18],[-0.4858466,-1.1053617,-0.8589848,18],[-0.1377784,-0.8139192,-0.8773388,17],[0.1808343,-0.7218644,-0.8761837,18],[0.5141747,-0.7063617,-0.8559623,18],[0.8475151,-0.7473451,-0.8098827,18],[1.1808556,-0.6819938,-0.7054337,18],[1.514196,-0.2001324,-0.1993844,18],[1.8622674,0.1399728,-0.0,17],[2.1661452,0.1154337,-0.0,17],[2.5289493,0.0613243,-0.0,17],[2.8475576,0.2479302,-0.0,14],[3.180898,0.1773357,-0.0,16],[3.5142384,-0.0621012,-0.0,16],[3.8623131,-0.0269863,-0.0,15],[4.1809191,-0.0598114,-0.0,16],[4.528995,0.2258903,-0.0,15],[4.8475999,0.0389081,-0.0,16]]},{"tic_id":"242373782","gaia_dr4_source_id":"6097368708527044352","assessment":"unconfirmed lead","report_period_d":"3.65059","fit_period_d":"3.6505816472229897","fit_midpoint_btjd":"1604.9317800893925","fit_duration_h":"4.001538","radius_min_rjup":"1.49","radius_max_rjup":"1.66","fit_events":"10","rv_valid":"3","rv_total":"33","rv_groups":"","rv_signed_k_kms":"","rv_error_kms":"","bins":[[-4.8405634,-0.038927,-0.0,14],[-4.4896645,0.0511962,-0.0,16],[-4.1222491,-0.0144417,-0.0,14],[-3.840573,0.1406027,-0.0,14],[-3.4896538,-0.4692493,-0.0,16],[-3.1222639,0.14477,-0.0,14],[-2.8405827,0.1680809,-0.0,14],[-2.4896431,-0.263259,-0.0,16],[-2.1222788,0.2206717,-0.0,14],[-1.8405924,-0.162582,-0.1541843,14],[-1.4896324,-0.935506,-0.7310126,16],[-1.1222938,-1.0846172,-1.0204684,14],[-0.8406021,-0.9231618,-1.0857624,14],[-0.4896218,-1.2086912,-1.129383,16],[-0.1223088,-0.8383603,-1.1486251,14],[0.1593881,-0.8585082,-1.1484481,14],[0.5103887,-1.2682227,-1.1277434,16],[0.877676,-1.0984966,-1.0790405,14],[1.1593782,-1.0016663,-1.0087565,14],[1.5103992,-0.5600723,-0.7030056,16],[1.8776607,-0.0413412,-0.1190427,14],[2.1593683,-0.1363559,-0.0,14],[2.4984928,-0.0346703,-0.0,15],[2.8905839,-0.077359,-0.0,12],[3.1593583,0.0852216,-0.0,14],[3.51042,-0.0906503,-0.0,16],[3.8776298,-0.2283217,-0.0,14],[4.1593483,0.1121911,-0.0,14],[4.5104304,-0.1475652,-0.0,16],[4.8776142,0.1421159,-0.0,14]]},{"tic_id":"229377753","gaia_dr4_source_id":"3132127719776087424","assessment":"likely stellar companion","report_period_d":"10.14670","fit_period_d":"10.14670489529343","fit_midpoint_btjd":"1475.2785620880627","fit_duration_h":"4.26236","radius_min_rjup":"1.79","radius_max_rjup":"2.06","fit_events":"5","rv_valid":"39","rv_total":"46","rv_groups":"22","rv_signed_k_kms":"16.8","rv_error_kms":"3.3","bins":[[-4.8168906,0.1194925,-0.0,8],[-4.5042741,-0.0085415,-0.0,6],[-4.23699,-0.0133677,-0.0,8],[-3.8168966,0.0848394,-0.0,8],[-3.5042953,-0.0003651,-0.0,6],[-3.2370018,0.2163841,-0.0,8],[-2.8169028,0.1761573,-0.0,8],[-2.5043167,0.1487568,-0.0,6],[-2.2370137,0.0634266,-0.00267,8],[-1.8169091,-0.2238471,-0.3819506,8],[-1.5043382,-0.7191932,-0.9828419,6],[-1.2370257,-1.6949063,-1.4727247,8],[-0.8169154,-1.9929671,-1.9062995,8],[-0.5043599,-1.7454413,-1.9997766,6],[-0.2370379,-2.1306422,-2.035009,8],[0.1830781,-2.0380882,-2.0398903,8],[0.4956183,-2.0626734,-2.0014446,6],[0.7629499,-2.0102204,-1.9277879,8],[1.1830714,-1.7052347,-1.564713,8],[1.4955964,-1.0594411,-1.0003286,6],[1.7629375,-0.5406607,-0.4806896,8],[2.1830647,0.1240658,-0.012162,8],[2.4955744,0.0032686,-0.0,6],[2.762925,-0.0930061,-0.0,8],[3.1830579,-0.0041526,-0.0,8],[3.4955523,-0.5089549,-0.0,6],[3.7629124,0.1170077,-0.0,8],[4.1830509,-0.2867904,-0.0,8],[4.49553,0.0683955,-0.0,6],[4.7628997,-0.30824,-0.0,8]]}];
+const colours=['#70e1c4','#9ebcff','#e2a8ff','#f2d074','#73d9ff','#ff9974'];
+const notes=[
+'All 30 later events across five TESS sectors showed dips. Gaia saw the target fade while a brighter star 14.87″ away stayed near its baseline. A closer source could still mimic the signal, and the velocities cannot distinguish a planet from a brown dwarf.',
+'ZTF measured fading over 44 cycles and ASAS-SN over 26. At two Gaia crossings near the midpoint the target faded more than the nearby variable star. A grazing eclipse could change the inferred size. Gaia velocities show no positive detection.',
+'ZTF recorded the signal over 18 cycles in two filters. Gaia saw this star fade while a neighbour brightened. The two available TESS sectors contain six events, and the pixel check uses those same events.',
+'All 13 later TESS events showed dips. This exploratory lead missed the stricter aperture cut. Faint stars within a quarter of a pixel can change the measured depth, and the velocity data leave the mass uncertain.',
+'All five covered dips in TESS sector 65 were positive, with noisy backgrounds. Gaia saw three clear dimmings. The inferred companion is large and only three usable velocities remain, leaving the mass uncertain.',
+'Gaia’s velocity signal favours an eclipsing star. A circular, edge-on orbit with a primary of 1.32 solar masses gives a companion of about 0.23 solar masses if Gaia measured the primary. A blended spectrum could change that estimate.'
+];
+const el=id=>document.getElementById(id);
+const chart=el('chart'), scrub=el('scrub');
+const set=(id,value)=>{el(id).textContent=value};
+const signed=(value,n)=>(value<0?'−':value>0?'+':'')+Math.abs(value).toFixed(n);
+const line=(bins,x,y)=>bins.map(b=>x(b[0])+','+y(b[2])).join(' ');
+let chosen=0, compare=false, x, y;
+data.forEach((star,i)=>{
+ const b=document.createElement('button');
+ b.style.setProperty('--tone',colours[i]);
+ b.innerHTML='<span><b>TIC '+star.tic_id+'</b><small>'+(i===5?'Likely stellar':star.report_period_d+' days')+'</small></span><svg aria-hidden="true" viewBox="0 0 84 38"><path d="M1 4H83" stroke="#475c70"/><polyline points="'+line(star.bins,t=>42+t*8,z=>4-z*14)+'" fill="none" stroke="'+colours[i]+'" stroke-width="2.5"/></svg>';
+ b.addEventListener('click',()=>select(i));
+ el('targets').append(b);
+});
+function select(i){
+ chosen=i;
+ const d=data[i];
+ document.documentElement.style.setProperty('--accent',colours[i]);
+ Array.from(el('targets').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ set('status',d.assessment);set('name','TIC '+d.tic_id);
+ set('period',d.report_period_d+' d');set('duration',Number(d.fit_duration_h).toFixed(2)+' h');
+ set('radius',d.radius_min_rjup+'–'+d.radius_max_rjup+' Rⱼ');
+ set('rv',d.rv_signed_k_kms?(+d.rv_signed_k_kms>0?'+':'')+d.rv_signed_k_kms.replace('-','−')+' ± '+d.rv_error_kms+' km/s':'Too few visits');
+ set('note',notes[i]);set('meta','Gaia DR4 '+d.gaia_dr4_source_id+' · '+d.rv_valid+'/'+d.rv_total+' usable velocities');
+ el('meta').append(document.createElement('br'),'TESS fit · '+d.fit_events+' events · '+Number(d.fit_period_d).toFixed(8)+' d · midpoint BTJD '+Number(d.fit_midpoint_btjd).toFixed(6));
+ draw();
+}
+function draw(){
+ const w=chart.clientWidth,h=chart.clientHeight;
+ const l=40,r=w-14,t=24,b=h-48;
+ x=v=>l+(r-l)*(v+5)/10;
+ y=v=>t+(b-t)*(.6-v)/3;
+ const grid='#304257',ink='#b7c8dc';
+ let svg='<g font-family="system-ui,sans-serif" fill="'+ink+'" font-size="12"><text x="'+l+'" y="14">Flux change (%)</text>';
+ for(let v of [0,-1,-2]){
+  svg+='<path d="M'+l+' '+y(v)+' H'+r+'" stroke="'+(v===0?'#687c94':grid)+'"/><text x="'+(l-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+String(v).replace('-','−')+'</text>';
+ }
+ for(let v of [-4,-2,0,2,4]){
+  svg+='<path d="M'+x(v)+' '+t+' V'+b+'" stroke="'+grid+'" stroke-dasharray="3 4"/><text x="'+x(v)+'" y="'+(b+16)+'" text-anchor="middle">'+String(v).replace('-','−')+'</text>';
+ }
+ svg+='<text x="'+x(0)+'" y="'+(h-5)+'" text-anchor="middle">Hours from midpoint</text></g>';
+ if(compare)data.forEach((d,i)=>{if(i!==chosen)svg+='<polyline fill="none" points="'+line(d.bins,x,y)+'" stroke="'+colours[i]+'" stroke-width="1.8" stroke-dasharray="5 4" opacity=".8"/>'});
+ const bins=data[chosen].bins;
+ svg+='<polyline fill="none" points="'+line(bins,x,y)+'" stroke="var(--accent)" stroke-linejoin="round" stroke-width="3"/>';
+ bins.forEach(([time,value])=>{svg+='<circle cx="'+x(time)+'" cy="'+y(value)+'" r="'+(w<450?3.5:4.7)+'" fill="var(--accent)" stroke="#101d2d" stroke-width="1.5"/>'});
+ chart.innerHTML=svg+'<path id="cursor" stroke="white" opacity=".6" stroke-dasharray="2 3" d="M0 '+t+' V'+b+'"/><circle id="point" r="7" stroke="white" stroke-width="2" fill="none"/>';
+ inspect();
+}
+function inspect(){
+ const [time,value,model,count]=data[chosen].bins[+scrub.value];
+ el('cursor').setAttribute('transform','translate('+x(time)+' 0)');
+ el('point').setAttribute('cx',x(time));el('point').setAttribute('cy',y(value));
+ const offset=signed(time*60,1)+' min',flux=signed(value,3)+'%',fit=signed(model,3)+'%';
+ set('offset',offset);set('flux',flux);set('model',fit);set('count',count);
+ scrub.setAttribute('aria-valuetext',offset+', flux '+flux+', model '+fit+', '+count+' samples');
+}
+function track(event){
+ const dx=event.clientX-chart.getBoundingClientRect().left;
+ const offsets=data[chosen].bins.map(row=>Math.abs(x(row[0])-dx));
+ scrub.value=offsets.indexOf(Math.min(...offsets));
+ inspect();
+}
+chart.addEventListener('pointermove',track);
+chart.addEventListener('pointerdown',track);
+scrub.addEventListener('input',inspect);
+el('compare').addEventListener('click',()=>{
+ compare=!compare;el('others').hidden=!compare;
+ el('compare').setAttribute('aria-pressed',compare);
+ set('compare',compare?'Selected fit only':'Compare fits');draw();
+});
+window.addEventListener('resize',draw);
+select(0);
+</script>
+</body>
+</html>

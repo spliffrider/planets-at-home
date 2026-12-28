@@ -1,0 +1,38 @@
+{"file": "2100959501393904640-phot-g-minimal.csv", "bytes": 4284, "sha256": "cc6366825a7f97b0f3096e73ea94255afbe4079380baf0b4a4dc48c9a385a5e5"}
+{"file": "2100959501399885696-phot-g-minimal.csv", "bytes": 7364, "sha256": "870c5a21508067bc697299f826eabf7ae6fd66c9f56b06925afba48c344848b4"}
+{"file": "RESULTS.md", "bytes": 3210, "sha256": "c43024771c16484ae0facce98899efd5356289f65d3a87ab406f00cc8882b4b0"}
+{"file": "epoch-phot-index.txt", "bytes": 2661706, "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"}
+{"file": "gaia-epoch-g.adql", "bytes": 108, "sha256": "4ec64d2c95d904fea5591f6f130f650c3d69292d3b6ef9f1ee596b5926c92dcf", "tables": ["gaiadr4.epoch_photometry"]}
+{"file": "gaia-epoch-g.json", "bytes": 1375, "sha256": "f1cce17049903743f9d861c5ff2963376127284da8cb10e1c4eb31772118165c", "host": "gea.esac.esa.int", "utc": "2026-12-08T05:25:11.335648+00:00", "http": 400, "outcome": "error"}
+{"file": "gaia-local-neighbours.adql", "bytes": 244, "sha256": "1b0b9b0ca142db05939951e80bab70d9b21460244e1f3cb81cb592b587a71503", "tables": ["gaiadr4.gaia_source"]}
+{"file": "gaia-local-neighbours.csv", "bytes": 1361, "sha256": "9c2c2eb4c125ac74741f1f850f4a2fef4d6303b11c8845df0710d46ae1e13a69"}
+{"file": "gaia-local-neighbours.json", "bytes": 611, "sha256": "fba139d54771a27a84669d133ebc6b5153e91d1bd5fe6d44dac64541a146fb7c", "host": "gea.esac.esa.int", "utc": "2026-12-08T05:25:11.335586+00:00", "http": 200, "rows": 9, "outcome": "rows"}
+{"file": "gaia-summaries.adql", "bytes": 81, "sha256": "76f0dcd0799d575a2a0c29a9335185565488ffcecf4a01bc18913b062eaecef8", "tables": ["gaiadr4.vari_planetary_transit"]}
+{"file": "gaia-summaries.csv", "bytes": 207, "sha256": "463dd9a1046497b8d187bc56271ef7e8da675bb0ac70cbd3193c6f72c8fbf18c"}
+{"file": "gaia-summaries.json", "bytes": 447, "sha256": "099179452d798aeaf5fc78680b8b427a9d99981aecfe8d1b9a9dad9f78f328fd", "host": "gea.esac.esa.int", "utc": "2026-12-08T05:25:11.335393+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "kepler-listing.xml", "bytes": 5510, "sha256": "3462e9f4dcf83b4d184d9612bc01695f98ec655e7fc07401e291db3e93127d32"}
+{"file": "kepler-receipt.json", "bytes": 5959, "sha256": "58df3dc7def52c85efad96f96790af0518a07d5f7365e9e10578f9aa73fce7c4"}
+{"file": "kepler-transit-test-v2.json", "bytes": 76826, "sha256": "a3b8a52172d7f37cbe4c9d4ebecf9ea8b9ca81bcf3d2bde5bb1aefcbd9988645"}
+{"file": "kepler-transit-test-v3.json", "bytes": 79761, "sha256": "dc325a3cbfd6e76481b79680e3939b6f1bcc5f1718d1ebc5ad7b43a12a80913e"}
+{"file": "kepler-transit-test.json", "bytes": 72429, "sha256": "1d40c06fbafc2ac4717ef4ed0fc4ac0d20b8b6ace29872653e50202b95b83e6e"}
+{"file": "kplr004150804-2009131105131_llc.fits", "bytes": 77760, "sha256": "a2135b00f385af606121ec8945dd6a9eaec5555d108dc5dc9872a532bc2a50ea"}
+{"file": "kplr004150804-2009166043257_llc.fits", "bytes": 192960, "sha256": "503a2bee1e417e73900e13f1ad360f75c1ec700595047e27a1ba16d098e46f65"}
+{"file": "kplr004150804-2009259160929_llc.fits", "bytes": 466560, "sha256": "a068cacebfb58ea5c410e5d742abf74bb03b11e9904fb5890246cdf32e35add5"}
+{"file": "kplr004150804-2009350155506_llc.fits", "bytes": 466560, "sha256": "abb79b0881a43c6466077a9ee3fdebd79bdddd1ccdf24db0a7ae961eff6c50b2"}
+{"file": "kplr004150804-2010078095331_llc.fits", "bytes": 469440, "sha256": "32781b94624728c8a502648ecfb426a4346337189812e72a8f649e63f23ed3a1"}
+{"file": "kplr004150804-2010174085026_llc.fits", "bytes": 492480, "sha256": "5049706a7afbda0945ca9e72483386b51ac86102f005f2072ff75ee3cb645a73"}
+{"file": "kplr004150804-2010265121752_llc.fits", "bytes": 469440, "sha256": "0ce1d7f10f786f8b2aed2cb3707dac846de22e994bf570f387bbe48d9d894b31"}
+{"file": "kplr004150804-2010355172524_llc.fits", "bytes": 466560, "sha256": "2bf724ec580302c04569aeeecb4ad07f0502c4e834d7a3c6ddbe6a539a70c433"}
+{"file": "kplr004150804-2011073133259_llc.fits", "bytes": 357120, "sha256": "75db8da9dd66fb947ddea6a01b0ddec200aae8dab0dcca025c9aad712129b6dd"}
+{"file": "kplr004150804-2011177032512_llc.fits", "bytes": 506880, "sha256": "6df99c069f01f7ac4892a52b2268208b39c35118f85dcd6796e6d0b8f96f17d4"}
+{"file": "kplr004150804-2011271113734_llc.fits", "bytes": 486720, "sha256": "99a5b5a30473fa2f2ac30b6904106976f95615d0c8ee2db857e0e92faaff8ef8"}
+{"file": "kplr004150804-2012004120508_llc.fits", "bytes": 506880, "sha256": "058019b6bb4bb7edb5d9ba20b2728b089b19d6507f9a9ec6918adad8434c4037"}
+{"file": "kplr004150804-2012088054726_llc.fits", "bytes": 434880, "sha256": "0564ff0f037e0063bcc417ffada361a254f5d2f0aa53a78d46cc94710778f3c5"}
+{"file": "kplr004150804-2012179063303_llc.fits", "bytes": 472320, "sha256": "f0d9fda35e70b0c5a3efaf193a56c3336372d46342bcac4b7c309a3845a795a9"}
+{"file": "kplr004150804-2012277125453_llc.fits", "bytes": 506880, "sha256": "12d63617179d5294b77918108f957e5cd2e994de64e8cfcc1430c7449f651629"}
+{"file": "kplr004150804-2013011073258_llc.fits", "bytes": 506880, "sha256": "29c56319db3d65c8cc3bd35e9c05cca241c3ff59eed3f29753163e4daa0353f3"}
+{"file": "kplr004150804-2013098041711_llc.fits", "bytes": 449280, "sha256": "ab10e245afa35bd1d9426cde0d77d697ab37975906082383f2ab87d78642dcf4"}
+{"file": "kplr004150804-2013131215648_llc.fits", "bytes": 187200, "sha256": "fbe990b3a65d2f9a2b6e268579ccca42c0593335cb1fbda13396268ee52734f1"}
+{"file": "mast-api-check.json", "bytes": 925, "sha256": "cf831220ffb9afe8bd6f3396f557a6791898470571e302d6bdf223a3ea89a5ac"}
+{"file": "mast-mirror-check.json", "bytes": 583, "sha256": "6d1fb76bee0fbc2023c89f9527b0ac6a8ec1d2fad118c1c3370044a62f0aef30"}
+{"file": "phot-g-minimal-partition-receipt.json", "bytes": 12785, "sha256": "9cc5731a56e850436c4c33327b209a3ced801506179ac632fcfb7611209f65d5"}

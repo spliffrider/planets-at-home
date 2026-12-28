@@ -1,0 +1,66 @@
+{"file": "RESULTS.md", "bytes": 3920, "sha256": "fceda09245eab7cededfbe44bafbdc22d1c8c1f1ec7a88a50e75c4cbc6de8bcf"}
+{"file": "audit.json", "bytes": 3351, "sha256": "365fc54a4732bb9c29f9b243475082b8b5e34ea532c8801850d6c3892f4b52d7"}
+{"file": "exofop.html", "bytes": 86569, "sha256": "2726184f338b8b872502bb492accbed35e183b17b88cfa36bf89b53f536f5850"}
+{"file": "exofop.json", "bytes": 294, "sha256": "36afeb410d47266f1bf6f3e37c33482b708a909e2b612589d03a9bc26dfa75a4", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-12T00:48:48.619972+00:00", "http": 200, "outcome": "response"}
+{"file": "exomast.data", "bytes": 10, "sha256": "7a25e31c170fc23257f1c8fbd25001573814c95e32f864ffc365856b6f9d15a4"}
+{"file": "exomast.json", "bytes": 274, "sha256": "bf49b8b8526271cab1659bcece1d552e7df4ac76e3aacd9af6ddd6546d23d646", "host": "exo.mast.stsci.edu", "utc": "2026-12-12T00:48:48.619861+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0020.json", "bytes": 359, "sha256": "6a300ff877b0e53272dc593cb6080cbf4c76e0e6e5bb0ea4cef4c64026f26ae7", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:12.323508+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0020.xml", "bytes": 291, "sha256": "0d125022ff5a1b0a9a739262f045a0aeb041beb656a8c09857457739f9f7e374"}
+{"file": "ffi-0026.json", "bytes": 359, "sha256": "758fbf5ecfb3c2df041e02358173e93ac5e5716708cefc80cbfb5c2db9ae5437", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:13.022648+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0026.xml", "bytes": 291, "sha256": "fce5a71040ada225d5490ff430edf71d09a96548d8ebad8fba40abf94d101662"}
+{"file": "ffi-0040.json", "bytes": 359, "sha256": "371f02a229f8fb493dfa5bf26e49b728e7d11ac0f06ad352b94611039bbe463e", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:13.600837+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0040.xml", "bytes": 291, "sha256": "63c5cab01da57c13820c843a8ff8517c045153fe15032fd88a43e5a4ed9c220c"}
+{"file": "ffi-0047.json", "bytes": 359, "sha256": "dd5ab1d8c55a9ddc15b5ed40a26dd0ff2f3d9a6244e73bf3238cf1f01cdd6741", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:14.336460+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0047.xml", "bytes": 291, "sha256": "c7b856be2ecf6353a266f4e5e82aa535f72a8e5eb20d46983cd33a504cc8874f"}
+{"file": "ffi-0053.json", "bytes": 359, "sha256": "4dac7c282dc3d78f73b320721fe7f3eb352817dfa4ad7c2f6a51dd607f93ae10", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:14.897917+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0053.xml", "bytes": 291, "sha256": "0b09e72d4d4f0e2f520f58229640d731fe7966d1ee24f592b69219c9d51710e4"}
+{"file": "ffi-0060.json", "bytes": 359, "sha256": "7cde4ee3f045890936a9f5a3e38a00759113b652d37ab782446436e04d87a710", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:15.590421+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0060.xml", "bytes": 291, "sha256": "28024f888c03705cdc7329954ee7e43ec1db7dc9a9f8d47ce28e59ed4f7a228b"}
+{"file": "ffi-0073.json", "bytes": 359, "sha256": "af3c2568a07c04c4cb010006827bd1df67904044cb5d9bea76c4c3e084dbfb22", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:16.161528+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0073.xml", "bytes": 291, "sha256": "d0b0d5791796ab13744c133398e348ed164157619e9c1129dfbfd76e6ff3b0fe"}
+{"file": "ffi-0074.json", "bytes": 359, "sha256": "fbecccd0976723dac05175174177fec2e31e51816c47636365c9f90b7823d54d", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:16.866232+00:00", "http": 200, "outcome": "response"}
+{"file": "ffi-0074.xml", "bytes": 291, "sha256": "d9cd8f9b2ab1a15aa46b456cb2da8602d38a6552e01caf122e169371a81cfb83"}
+{"file": "neighbors-retry.data", "bytes": 1550, "sha256": "58d869fb83c91b9b038e9210e65bff799770c6e0c4fee4fea7e766df098bf8ca"}
+{"file": "neighbors-retry.json", "bytes": 709, "sha256": "c46abe49dabb06b8ffd5e8d3badbb1a7d1bd1fadb5731406c1e2914a21ab8b39", "host": "mast.stsci.edu", "utc": "2026-12-12T00:50:12.356907+00:00", "http": 200, "outcome": "response"}
+{"file": "neighbors.json", "bytes": 665, "sha256": "92288a2dabe82f0b49c1efd4b64f6db1762fcd825d99de09cc05bf0238c1bdb3", "host": "mast.stsci.edu", "utc": "2026-12-12T00:49:48.534845+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "observations.data", "bytes": 2512, "sha256": "0a7bce53594e9288a3e1adac895e792a2ff0f44939ac4416e25e91c7309957bf"}
+{"file": "observations.json", "bytes": 600, "sha256": "1fe3744415db5323deea7a4d248e69dbdf265e245d2d3a532e05b94a3725d4b8", "host": "mast.stsci.edu", "utc": "2026-12-12T00:48:48.619441+00:00", "http": 200, "outcome": "response"}
+{"file": "products-retry.data", "bytes": 2406, "sha256": "e0978515359e374513aece8275a08dc0e7bd30699c5d5b5e753840322ec1ce0a"}
+{"file": "products-retry.json", "bytes": 416, "sha256": "6be22d6d568594ef75ca4facfca9ad2c6ab8ddafc13fdfa189961a3122d8412a", "host": "mast.stsci.edu", "utc": "2026-12-12T00:49:48.534702+00:00", "http": 200, "outcome": "response"}
+{"file": "products.json", "bytes": 372, "sha256": "2b321c36fa86df6b45d30d8637debe4d879361818f585b55df7f2ea47786ab95", "host": "mast.stsci.edu", "utc": "2026-12-12T00:49:11.822493+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "qlp-0020.json", "bytes": 346, "sha256": "45703594164dffa5869af1b7c5a7eca62721895f70e9e546b46865869bc1a849", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:12.577574+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0020.xml", "bytes": 278, "sha256": "3f9caae52aded601d3b82d2dbf0446a6be68d850ebf3cbbbc4d558246f055734"}
+{"file": "qlp-0026.json", "bytes": 346, "sha256": "71ccda32643499f7c2afb085b1ebd9b8b7558a01c2ef6302df2512937ebe9652", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:13.178534+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0026.xml", "bytes": 278, "sha256": "876804d01b9578fed9d20dac52dd5df16be372679f73136dabf97ccd4b4b2726"}
+{"file": "qlp-0040.json", "bytes": 346, "sha256": "db953392dc87a12268cafbea5353f75569bca5ce1300be25e5bbfa7142dabc64", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:13.903555+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0040.xml", "bytes": 278, "sha256": "611acd22392606ec0e94d3d60b87d26d221c0f5b35abc5af0763073048da3f3f"}
+{"file": "qlp-0047.json", "bytes": 346, "sha256": "ea860d09a649682b5729b2d95ac2da0c50e35b1a633a0be87b4dab111f671656", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:14.460544+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0047.xml", "bytes": 278, "sha256": "de44dcce78f2a75ce1657ff5a30e42320eeae92311105036c90d3d9382015045"}
+{"file": "qlp-0053.json", "bytes": 346, "sha256": "c7c023576a08a15197199c29df1a7c5fe96e87e280a199067ee6caae48928a2a", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:15.171922+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0053.xml", "bytes": 278, "sha256": "9281a3bf871fd7b26dc228faabbd6ba1f73955b6e0dfdc66ef1e39672df714cb"}
+{"file": "qlp-0060.json", "bytes": 346, "sha256": "942ecb99849183d38900e19cfc3762438da1373774e03651ee4ae84a1e63f3f4", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:15.738445+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0060.xml", "bytes": 278, "sha256": "c82ec3519adc236a4478d266f96066bb21ee6d446b7b453499cd2df29ec82ff2"}
+{"file": "qlp-0073.json", "bytes": 346, "sha256": "39e061a6b21ac99a737ec742e7b1079a84b4fee69542ba68565bb39c96953dbf", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:16.437076+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0073.xml", "bytes": 278, "sha256": "2550d6fae78ed4806f984a96904a7186dab53c444d9e9c3abb5bc51978f75a73"}
+{"file": "qlp-0074.json", "bytes": 346, "sha256": "78abb7ed911a5bc830032541175ded966b320920357deb448ed5d7470b262b57", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:17.057224+00:00", "http": 200, "outcome": "response"}
+{"file": "qlp-0074.xml", "bytes": 278, "sha256": "31f52b4243d19a1881378d11a6818fec0f75550ec90423e9ba200c13e3ba5b52"}
+{"file": "spoc-0020.json", "bytes": 348, "sha256": "0e33295b2f3b331bd34d3eb2959138934a15b1c967249e5632f4d8d93c73e568", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:11.822915+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0020.xml", "bytes": 280, "sha256": "6baaeb968917d2fb65c5c9141179b49ad51f45cf04a54ae28f3fc9407ca195b0"}
+{"file": "spoc-0026.json", "bytes": 348, "sha256": "9a410baae4a4e9a7b53fe6231c1e3533e4cd78c543495bf3811be639222bb2a7", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:12.762234+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0026.xml", "bytes": 280, "sha256": "877c90567491d60f94554fcab94c5426f61e5183602ea9c906341c297e40827c"}
+{"file": "spoc-0040.json", "bytes": 348, "sha256": "5944f9bb3fb77b0dcbf1b47a97b66451214cdf5a2d61c8d23a266b336647b4b6", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:13.463782+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0040.xml", "bytes": 280, "sha256": "16db2463a50ddd91157b0b637e4531eb7206f90c3111540f31ea51f76f51f5fd"}
+{"file": "spoc-0047.json", "bytes": 348, "sha256": "20d13dd099c5d72c3459c330cc92770aa72023e1ecd21513260c0e91378e23dc", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:14.016542+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0047.xml", "bytes": 280, "sha256": "3852608c1eacd5a3554a7e0ae361d873728321a67732f31e59c3b1548f9a602b"}
+{"file": "spoc-0053.json", "bytes": 348, "sha256": "7e4cbd0422391d65beb5457e5a4d81846dc71dc98ef0d06fdc07225bc6bf60f0", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:14.744894+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0053.xml", "bytes": 280, "sha256": "00489d05e2d11f01ee4b5e709494d75adad60370ae08797ce4903b7ffa570f63"}
+{"file": "spoc-0060.json", "bytes": 348, "sha256": "baf0b27ba479293c83c7c904661a8a199641eec3c9cbcdbe61b8161957d5e320", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:15.316770+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0060.xml", "bytes": 280, "sha256": "c8999a940528d9b1a336f133d688624840a1060afe83ba65c46729bb7aaea94f"}
+{"file": "spoc-0073.json", "bytes": 348, "sha256": "815e752814c591a5024d6b8a3aaf09bbbf27d2bd5ace7bbd3332ad9446d27f47", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:16.013596+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0073.xml", "bytes": 280, "sha256": "02f3d222801fef7d67b43cbc56d25f0f8289449832d85474e0f44a2189908497"}
+{"file": "spoc-0074.json", "bytes": 348, "sha256": "de9e8465a49604aa03c805764da04e307489f35697c21071b2ae1abb00e80241", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:16.569384+00:00", "http": 200, "outcome": "response"}
+{"file": "spoc-0074.xml", "bytes": 280, "sha256": "5b7b4b61fd8b47ddf81504987ffa83bcf0a9a0f3ed9c81eaf072943eaab556d3"}
+{"file": "tasoc.json", "bytes": 354, "sha256": "8b616f3e4b58b14df9aff0829817c7c09a2fc584c46b8ec7590b252ec01bcde4", "host": "stpubdata.s3.amazonaws.com", "utc": "2026-12-12T00:49:48.534371+00:00", "http": 200, "outcome": "response"}
+{"file": "tasoc.xml", "bytes": 286, "sha256": "4960405a015e28f5edf1b82615c67a73468785501cba3b232f844bbf555777f9"}
+{"file": "villanova.html", "bytes": 972, "sha256": "94f928f78c286bce42750a33b9599c836c6d13a7e70be49915f7f3d9b4082211"}
+{"file": "villanova.json", "bytes": 260, "sha256": "a4fb181fd343684d8f787babf27ffe3e0d3353d8b0ed40faf68ecb9044a36c11", "host": "tessebs.villanova.edu", "utc": "2026-12-12T00:49:11.822793+00:00", "http": 200, "outcome": "response"}

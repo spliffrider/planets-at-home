@@ -1,0 +1,37 @@
+{"file": "I-V-difference-flux.json", "bytes": 6695, "sha256": "b10597693baf64dd4270b02dcff8b9f699cfdc9aa50e757edd601b980f764126"}
+{"file": "KMT-2016-BLG-0526-KMTA02_I-diapl.data", "bytes": 114894, "sha256": "582ff3a55260191f7f89166fea11fec0fe0f7bacadbf7cbe30ea66debdd32412"}
+{"file": "KMT-2016-BLG-0526-KMTA02_I-diapl.json", "bytes": 301, "sha256": "d01e36ca271a8111766a32340bf42803f44b564675d244283ed5953df9a5f197", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675379+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTA42_I-diapl.data", "bytes": 109122, "sha256": "fc8d82ce0d0dc856eabe2dcf0fbe51b5d640a2f21f9f9c4c869ca81cd67131da"}
+{"file": "KMT-2016-BLG-0526-KMTA42_I-diapl.json", "bytes": 301, "sha256": "701d12c25be1c92a00b1ae3dd532d6eb1844148e36c18db745e26e5c9db2badd", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675593+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTC02_I-diapl.data", "bytes": 129246, "sha256": "e74f9594513b0eb1b6d16fc6018dc7eeb818097147c060b4741f043bdc1ea201"}
+{"file": "KMT-2016-BLG-0526-KMTC02_I-diapl.json", "bytes": 301, "sha256": "9c97417a16da06b737180c4fa8a9a31bb58f625419f4224321d1c326a51617b4", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675672+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTC02_V.data", "bytes": 9009, "sha256": "15ff530ac6da76450ad467d14481a3e19c1fa2e3ac10c39c8fc34cd6e9062ab8"}
+{"file": "KMT-2016-BLG-0526-KMTC02_V.json", "bytes": 299, "sha256": "9720b0189f16aad25bb50388e92f4bdd7bcf907a52ddbad39114e1a64557684d", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:50:35.293577+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTC42_I-diapl.data", "bytes": 126048, "sha256": "8fc71ca994d5bdd3d443b5f23525006e4dd1cab8805f6bfff3719bf121c887c2"}
+{"file": "KMT-2016-BLG-0526-KMTC42_I-diapl.json", "bytes": 301, "sha256": "b6f6ee905d1618c75ca6ed6864fd3bbca00cb75d17a90201bc536d59b973c901", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675747+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTC42_V.data", "bytes": 9009, "sha256": "11ef79bbaf0d74db902b764cd6fdf7463805d3d4159aa83d5b91ad5b22f8c019"}
+{"file": "KMT-2016-BLG-0526-KMTC42_V.json", "bytes": 299, "sha256": "6248d5a34a3501a705b24ba3f9a2c6b07db5903831cbc77274b22666416a2730", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:50:35.293794+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTS02_I-diapl.data", "bytes": 152178, "sha256": "2ef958f4a104361d59f6638cb1554eaa365882e1c80ba5fbe3f4ed7aacf1a076"}
+{"file": "KMT-2016-BLG-0526-KMTS02_I-diapl.json", "bytes": 301, "sha256": "ae811e76e40f2d575c2eb6e01f7f6a6e9793447de7771e692418d1d0b7c6e27b", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675808+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTS02_V.data", "bytes": 4959, "sha256": "3429964fc42905f7cd820485a41af482cf3e3a779f26db8ae8666520b7493cc6"}
+{"file": "KMT-2016-BLG-0526-KMTS02_V.json", "bytes": 299, "sha256": "b89fa07a3b52aea74693a64fab9d83db1f53f60f5272f0984a6975a1a528dbe1", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:50:35.293895+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTS42_I-diapl.data", "bytes": 146640, "sha256": "c69afcd7946886936c3e8ead3c256f8f56820dd0fa24a3e2f0eb8ca49aa9ec42"}
+{"file": "KMT-2016-BLG-0526-KMTS42_I-diapl.json", "bytes": 301, "sha256": "ac1a6d0901bc9c5b76e0314f1e6947eab6d0cc0915e262f424999cb51cf8493a", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:44:52.675872+00:00", "http": 200, "outcome": "response"}
+{"file": "KMT-2016-BLG-0526-KMTS42_V.data", "bytes": 5013, "sha256": "0fb457dcb272f23a9ebdceed6240bef6a4aa19b13f77e4ab917ff066d8a81249"}
+{"file": "KMT-2016-BLG-0526-KMTS42_V.json", "bytes": 299, "sha256": "b2dea706ecc2d9d724e78dfdc122e54705f262f7c910f4e0c325cf37bcfd4120", "host": "kmtnet.kasi.re.kr", "utc": "2026-12-10T23:50:35.293956+00:00", "http": 200, "outcome": "response"}
+{"file": "RESULTS.md", "bytes": 7161, "sha256": "74f48c1f03f920a493aa713c09a2a02e9652110e55aa4095b48e9cdcee7d0343"}
+{"file": "double-peak-australia-omit-spike.json", "bytes": 38077, "sha256": "dfc5e2d11c030afc500518c58b3af28b046115d60af86121afccff814c2972c4"}
+{"file": "double-peak-chile.json", "bytes": 38005, "sha256": "593cddbdf64f8bad391fdd0364b7be1a4e31d89daa6f84c4db3f1bbbb7fb0442"}
+{"file": "geocentric-source-holdouts.json", "bytes": 75256, "sha256": "9ee4dd24135d9a32f6e387a792f7ead6b36ae7bec8ddeb19fa866a4675f6bec8"}
+{"file": "input.json", "bytes": 1361, "sha256": "af9a83cdf5c7bab66269dfdde425ef499675f902ce86ba47e456125e248e62b8"}
+{"file": "lco-cover.json", "bytes": 461, "sha256": "c8be447cb2ceca1a17d4558a3ed79731ded80c5bd378018b72b8dc37a551c134", "host": "archive-api.lco.global", "utc": "2026-12-10T23:44:55.626491+00:00", "http": 200, "outcome": "response"}
+{"file": "lco-cover.payload", "bytes": 75, "sha256": "1a278c6be5a24e0ce063d9f1a0d5df1fff5358fd7aaa952be85ae3ab702a1666"}
+{"file": "lco-name.json", "bytes": 448, "sha256": "250839ded3e1d836c85ee522e1c3af1baee7fd3dcf11d6449341397073b8b235", "host": "archive-api.lco.global", "utc": "2026-12-10T23:44:55.642797+00:00", "http": 200, "outcome": "response"}
+{"file": "lco-name.payload", "bytes": 76, "sha256": "ee6ee51eb43fac2ad809da3f38f5c230b0b18f44b19a180c55d6332206da89b4"}
+{"file": "moa-legacy.json", "bytes": 279, "sha256": "7a4426c53e478e8b3f6f2f87ec61203b7d6aa2b420e86739cc80455216e25117", "host": "it019909.massey.ac.nz", "utc": "2026-12-10T23:44:55.904083+00:00", "outcome": "error"}
+{"file": "moa-modern.json", "bytes": 221, "sha256": "b259a9c4c53eaa738475997d8df3142bae016448b6af7f5e59027f3daf798d4a", "host": "moaprime.massey.ac.nz", "utc": "2026-12-10T23:44:55.777361+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "same-image-audit.json", "bytes": 58810, "sha256": "984dcf9b60e8e774d429dfcd2606a5c4a0f386295811fc07c9d8e4be9aceb1c6"}
+{"file": "ukirt-control.csv", "bytes": 71, "sha256": "c2a5a625db5418404382bc6f00cb8baefa93e840b1ae39df51e8c4acfa7249d4"}
+{"file": "ukirt-control.json", "bytes": 515, "sha256": "cddbce22025bd3b5302d671edf858d76f00da3e031a48df9ffee9f4b85fba90c", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T23:44:52.676032+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ukirt-target.csv", "bytes": 9332, "sha256": "9315262009b6c6e8d58bdd225b7b6917def6e5d1649cc017de0dde33ba81ae04"}
+{"file": "ukirt-target.json", "bytes": 572, "sha256": "8b73b1c678fb8085969c42836ef612e15cd6e04854302fa62ad649d0f53e2c80", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T23:44:52.675972+00:00", "http": 200, "rows": 107, "outcome": "rows"}

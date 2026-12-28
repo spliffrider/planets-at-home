@@ -1,0 +1,41 @@
+# TIC 441636652 — test for stellar motion in Gaia spectra
+
+[Run log](../../RUNS.md) · [File inventory](inventory.jsonl) · [Reading the evidence](../../COVERAGE.md#reading-the-evidence) · [Dates and hashes](../../PROVENANCE.md)
+
+> This historical report describes the original workflow. [Inventory links](inventory.jsonl) identify files by name and hash. Scripts and raw observations are outside this archive.
+
+12 December 2026. Reuse the [TESS-only PSF host solution](../gaia-ep-subthreshold-20261212/inventory.jsonl#L714) and [57 spectra](../tic441636652-spectra-20261212/RESULTS.md). The [57 velocity rows](../tic441636652-star-20261212/RESULTS.md) were not measured velocities. These are the **same observations** used for the combined pipeline velocity and no new nights. Ledger compared against TIC, DR3 and DR4 IDs and aliases, live work and the [earlier spectral method for a different star](../tic144820018-full-rvs-20261211/RESULTS.md). Use its cached 6000 K log g 4.5 solar PHOENIX model, not its target data.
+
+Question: do the individual flux arrays collectively show shifts at the fixed 3.97196 d transit period? Can they rule out a stellar-mass body on a circular orbit around the dominant star? Positive K corresponds to −sin(2π phase), zero at transit. Fit all visits with a shared systemic speed, one line depth and one line width. Use one scale for the noise per transit and explore deblending, line masks and sensitivity by visit resampling. Lack of a velocity fit cannot by itself reject a stellar companion, and a stationary spectrum could be blended. No outreach.
+
+### Reuse and follow-up question
+
+Motion code (`check_441636652_motion.py`) · [profile and transit IDs](inventory.jsonl#L5) · injection code (`check_441636652_inject.py`) · [recovery](inventory.jsonl#L7). The fixed circular test prefers a stationary bright star over the 9 km/s orbit. Is that conclusion robust to eccentricity, including the phase gaps? Using the **same** archived spectra and TESS photometry, next compare representative eccentric orbits after insisting that a central eclipse can last at least 3.40 h; compare the nominal DR4 and DR3 host parameters. This is post-selection exploration, not additional data. Do not equate models surviving a duration screen with fits to the full light curve.
+
+The most permissive spectral cells occur at high eccentricity. To ask **whether those examples can actually mimic the dip**, not to reconfirm the transit, reuse TESS S20,26,40,47 PSF and S53,73,74 core (same [40 events](../gaia-ep-subthreshold-20261212/inventory.jsonl#L714)). Test primary morphology including orbital acceleration and a secondary away from phase 0.5. Try e=0.75, ω=225° and e=0.65, ω=210° at 80 and 100 Jupiter masses; also the best e=0.35 and 0.50 orientations for 80, circular 80, and 1 Jupiter mass circular benchmark. These are exploratory **examples** with freely adjusted radii and per-star limb darkening held fixed. No trials-corrected detection or false-positive probabilities.
+
+One **post-hoc** e=0.75 example at phase 0.1295, found by spectroscopy/orbit exploration, gives a small apparent secondary dip in the same TESS fluxes. Next, compare this fixed secondary template with (a) variant aperture vs PSF on those same images, (b) nonprimary phase controls with same cadence and (c) the separate ZTF instrument at the timing fixed from the TESS/velocity calculation. Can the feature distinguish that example from unrelated fluctuations? The controls are not independent and the orbital grid was searched. No new observations.
+
+## Results — no positive velocity detection
+
+[Profile](inventory.jsonl#L5) · code (`check_441636652_motion.py`). Match all transit IDs. Use the [ESA RVS barycentric wavelength grid](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_epoch_spectrum.html) and convert observation TCB times to TDB. Jointly fit at the fixed transit phase, after projecting away local levels and slopes. Scan systemic velocity −65 to +2, signed K −45 to +45 in 1 km/s steps, Gaussian line widths σ 11 to 50 km/s. Positive score differences denote smaller weighted squared residuals. Noise correlations, interpolation, imperfect template and line blending make these diagnostics, not calibrated likelihoods.
+
+- The stationary model gives −31 km/s, consistent with the Gaia combined −30.90 on shared data. Allowing signed circular motion buys just 1.08 score units at K = **−4 km/s**, the wrong sign. Best width at the narrow boundary. Removing each of the 45 groups in turn gives −5 to −2; excluding deblended spectra −5; equal and robust noise scales −3. Sparse single-region subsets give unstable answers. No planetary motion measured. For scale, edge-on circular K ≈ 0.117, 1.52, 9.00 km/s for 1, 13, 80 Jupiter masses, respectively, given the DR4 stellar mass.
+- [Sensitivity](inventory.jsonl#L7) · code (`check_441636652_inject.py`). Subtract a fitted stationary spectrum. Randomize residual signs by visit (>0.8-day gaps), 2,999 patterns plus their negatives, then inject known shifts. Compare **that exact K** with 0, refitting velocity zero point, line scale and width. Fraction exceeding the simulated null 95th percentile:
+
+| Injected σ (km/s) | K=2 | 5 | 9 | 16 | 30 |
+|---|---:|---:|---:|---:|---:|
+| 11 | 13% | 35% | 66% | 94% | 100% |
+| 20 | 9% | 18% | 36% | 71% | 99% |
+
+At +9 km/s the actual score difference is −11.8 (−10.6 excluding deblended spectra), disfavouring that specific circular motion. With calcium alone it is only −1.3, and 11–14% of injected trials do at least this poorly. Tests with different fitted nuisance parameters do not add. Sign symmetry, actual profile width, one dominant luminous spectrum and the orbit matter. **No hard mass exclusion.**
+
+## What survives an eccentric-orbit check?
+
+[Eccentric grid](inventory.jsonl#L2) · code (`check_441636652_eccentric.py`). Compare 80, 100, 150 and 200 Jupiter masses using two stellar estimates. Of 581 trial geometries passing a rough maximum-duration screen, none beats a stationary spectrum, **but the best is only 0.30 score units worse**. This 15° grid is not a posterior.
+
+[Examples](inventory.jsonl#L3) · code (`check_441636652_examples.py`). Refit the primary with exposure integration, then recalculate the spectroscopic score at the resulting phase and inclination. For DR4 stellar parameters the circular 80 Jupiter mass example loses 11.82 spectroscopic units. An 80 Jupiter mass example at e=0.75, ω=225° loses only 0.38, with primary-fit cost **1.56 lower** than the circular one-Jupiter benchmark; at e=0.65, ω=210° the corresponding numbers are 2.18 and 0.80. Different objectives, do not add. The first requires a radius of 0.141 solar radii and a 3.92 h event. These are geometric counterexamples, not evolutionary mass–radius or tidal-survival fits. They require a separate check for physical consistency.
+
+[Secondary tests](inventory.jsonl#L6) · code (`check_441636652_secondary.py`). Fit local level, slope and exposure-integrated occultation at predicted times. The e=0.75 case puts its 1.51 h event near phase 0.1295, roughly 12 h after transit. Early PSF 0.88 ± 1.00 and later core 2.01 ± 0.74 parts per thousand; pooled 1.55 ± 0.60 over 40 windows. Alternative apertures on those same images give **0.78 ± 0.75**. Of 92 comparison phase centres from 0.10–0.90 excluding ±0.04 around the prediction, two give a deeper dip and one a higher depth/error. These windows overlap, and we inspected several orbits. This is not a false-alarm probability. ZTF gives 0.70 ± 2.10 mmag (42 measurements with overlap >0.1; per-object offsets, six-sigma clip, larger of formal or night-cluster error). Not sensitive enough to decide. At e=0.65 the TESS result is 0.47 ± 0.50 parts per thousand and ZTF 0.81 ± 2.23 mmag.
+
+**Decision:** keep TIC 441636652 as a transit candidate; no secondary established, no mass measured. See [position and colour](../tic441636652-blend-20261212/RESULTS.md), [prior lists](../tic441636652-priors-20261212/RESULTS.md) and [infrared coverage](../tic441636652-infrared-20261212/RESULTS.md). Metadata coverage does not measure eclipse depth. Reproduce in a fresh output directory in order: motion, inject, eccentric, examples, secondary. Output writes are exclusive.

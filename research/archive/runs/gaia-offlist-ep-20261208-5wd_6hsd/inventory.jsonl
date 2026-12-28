@@ -1,0 +1,256 @@
+{"file": "1111275341338365312-tess-pointing.json", "bytes": 323, "sha256": "35161064c3136b03f2c83912692ea4fc1dd9ff8382930147d93373da48bb5dea", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.037565+00:00", "http": 200, "outcome": "response"}
+{"file": "1111275341338365312-tess-pointing.txt", "bytes": 581, "sha256": "a6ab589bd2cb9aed807af7f0b8ca08622ac061b1ebeafb6ae06f8db1c174f1e2"}
+{"file": "1111275341338365312-tglc-s0020.fits", "bytes": 51840, "sha256": "95ae3a3025ab7af1f556218f4df879ef8c12fe5addf0a02a3bf70dbeb239277f"}
+{"file": "1111275341338365312-tglc-s0026.fits", "bytes": 51840, "sha256": "f81a5f121e91a2bcb910745cdbbca61ceeb613221849a1d6ef441bc259b63fad"}
+{"file": "1111275341338365312-tglc-s0040.fits", "bytes": 152640, "sha256": "beda301502a4bd120bd4453be5c4be6eec7a78cc518e4fe8574e0a6d9ec9b05b"}
+{"file": "1111275341338365312-tglc-s0047.fits", "bytes": 146880, "sha256": "aefc3c7ba81856ffadbc353b9df753e365ad873135d92d0a81d112cd38b4ea38"}
+{"file": "1136863485176914432-tess-pointing.json", "bytes": 323, "sha256": "6f1494639a989a6422f95bcbe0ba914c6c7eb79f94f758b30204fe97dcb264d3", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.600080+00:00", "http": 200, "outcome": "response"}
+{"file": "1136863485176914432-tess-pointing.txt", "bytes": 581, "sha256": "3686a36f62291a0d49f7817bd37640ecc9ee836b22e4086a71bfb8e41985ec52"}
+{"file": "1136863485176914432-tglc-s0020.fits", "bytes": 51840, "sha256": "758ccb0ef3a1defa0be3dc3f75a970ee98af36cf0964bcf12c851f691e09d90b"}
+{"file": "1136863485176914432-tglc-s0026.fits", "bytes": 51840, "sha256": "9a8ec02aae5abf6fab7b9476e4bd14fab4cab9b56eed24ddd69c03c8b517fe45"}
+{"file": "1136863485176914432-tglc-s0040.fits", "bytes": 152640, "sha256": "ea302a5cb1126bb03e5e684c5ef3186cb405f0f5a85b92439bee29ec6a110595"}
+{"file": "1136863485176914432-tglc-s0047.fits", "bytes": 146880, "sha256": "99d2afa09d25bceade690c21c06df17caf32b6e3fc04c72b2a08b39a75b2ae65"}
+{"file": "1218624475488870016-tess-pointing.json", "bytes": 325, "sha256": "ef765ed7279af5206fd4e543b92b129b973c00a5e979e79e79f8a71dde834c38", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:24.249738+00:00", "http": 200, "outcome": "response"}
+{"file": "1218624475488870016-tess-pointing.txt", "bytes": 297, "sha256": "fb1dca9bef3756c3aeba930c035699e8793058f6b0b809651665d07753240177"}
+{"file": "1218624475488870016-tglc-s0024.fits", "bytes": 54720, "sha256": "4a89825139250a544a9b386fb5b28144fb4626549527c5f4ec0286fd2c626097"}
+{"file": "1218624475488870016-tglc-s0025.fits", "bytes": 51840, "sha256": "3c594b57eaf4cfb7a99147092128bee33388981681da98fbd62983f78b709ba0"}
+{"file": "1218624475488870016-tglc-s0051.fits", "bytes": 132480, "sha256": "e0c942bd5e57e3177a814cf344f730548ab42546b88c838fec1ba2c2cd86ca8e"}
+{"file": "1331222192817467136-tess-pointing.json", "bytes": 324, "sha256": "b8168bd0a1a80d2380712534c42e40af47cb236056b5058b943613aa4b47f30a", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.286330+00:00", "http": 200, "outcome": "response"}
+{"file": "1331222192817467136-tess-pointing.txt", "bytes": 439, "sha256": "a79cd670e6e3ebb0e17165f0c623daab10a1314a3d2a0f236f06897efe38b198"}
+{"file": "1331222192817467136-tglc-s0024.fits", "bytes": 54720, "sha256": "52ef7fc31f4e0caf6698b15d176c009e4bbdbda27f3b10827401dcf61f8f03af"}
+{"file": "1331222192817467136-tglc-s0025.fits", "bytes": 51840, "sha256": "5e27f02dad0850ae6c7e939a65edf79d2d59c1d702f552932a0acd1d527c5b51"}
+{"file": "1331222192817467136-tglc-s0051.fits", "bytes": 132480, "sha256": "51fbd036b213bd3aaed5f9c662bd7060643668e550d48728b7b69650d6b121f6"}
+{"file": "1331222192817467136-tglc-s0052.fits", "bytes": 129600, "sha256": "03728ae2a58e8405a78f5a08ea68436ffcf82e4ead834129be094cca751cbadc"}
+{"file": "1331267242731049600-tess-pointing.json", "bytes": 325, "sha256": "45b4b180b0d6f98deaa194513609d3a6e985af6f4854e9578f89d375998f41b9", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.710657+00:00", "http": 200, "outcome": "response"}
+{"file": "1331267242731049600-tess-pointing.txt", "bytes": 439, "sha256": "a79cd670e6e3ebb0e17165f0c623daab10a1314a3d2a0f236f06897efe38b198"}
+{"file": "1331267242731049600-tglc-s0024.fits", "bytes": 54720, "sha256": "148d36cf2db3fe2439e5d5e1e0d436dcb80222f5800ed5085916ca1478af756d"}
+{"file": "1331267242731049600-tglc-s0025.fits", "bytes": 51840, "sha256": "7be7fc8cf862a8226ceb4901efb75cc280d8080f659afbb7994092f78320257d"}
+{"file": "1331267242731049600-tglc-s0051.fits", "bytes": 132480, "sha256": "2754c41b4b4a2b3032e9a0a9769027a6b47b76f629d22712c3960739678adb6e"}
+{"file": "1331267242731049600-tglc-s0052.fits", "bytes": 129600, "sha256": "bb81dad2abe0c5259bf587582bc6f62f70fbc39e57d74258f10f2a9b4171aa1a"}
+{"file": "1928981039407224448-tess-pointing.json", "bytes": 323, "sha256": "af28a8a656724550f226e18cc70bde89570c472a6a9bf78bdf3103f753c6f2c1", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.313372+00:00", "http": 200, "outcome": "response"}
+{"file": "1928981039407224448-tess-pointing.txt", "bytes": 226, "sha256": "dd764bdef2328b5ccac90afdf38aa54c4d7752f2694b59162d224dd74283c151"}
+{"file": "2068502639698781312-tess-pointing.json", "bytes": 325, "sha256": "fd3c2198a40302327c956901eea6d8c97f4ee7c5f652d6a64c2a0d2247cf8130", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.988052+00:00", "http": 200, "outcome": "response"}
+{"file": "2068502639698781312-tess-pointing.txt", "bytes": 510, "sha256": "b4539bd24ef86bdcdc3245c5e809424f28f7ba576160734297f8be7ffaf5796b"}
+{"file": "2068502639698781312-tglc-s0014.fits", "bytes": 54720, "sha256": "2436257f26ce28139ae125559a4879cb1da2e557ab4dc4f8390e297e3e4e1bb2"}
+{"file": "2068502639698781312-tglc-s0015.fits", "bytes": 51840, "sha256": "49047cf34860e576dbc24d2e34b3ffc08a353b1982eb69d1612a898eee5df279"}
+{"file": "2068502639698781312-tglc-s0041.fits", "bytes": 141120, "sha256": "2a410bbd5aa83a8b75b1c69cbe31da827fe9852223f18100692c7d6159d68569"}
+{"file": "2106171358312085632-tess-pointing.json", "bytes": 323, "sha256": "c255491cf6ecd05ea97852ad6106a878977d2e91cecc14d30cdf19ffd10b1318", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.979102+00:00", "http": 200, "outcome": "response"}
+{"file": "2106171358312085632-tess-pointing.txt", "bytes": 865, "sha256": "2f79a336af276b611445715080e1c17b01380aa41ab691030f27734bc8f6a536"}
+{"file": "2106171358312085632-tglc-s0014.fits", "bytes": 54720, "sha256": "6c36f9d063164ffe11899ff4746877ecd73543d6fc64fccb4d5aaf4ecfc1ea92"}
+{"file": "2106171358312085632-tglc-s0026.fits", "bytes": 51840, "sha256": "664dde857d028fcbf3eb780451d377e125765dd219e7d100f08f076eb2a38ce7"}
+{"file": "2106171358312085632-tglc-s0040.fits", "bytes": 152640, "sha256": "ffd519aa8b045c992255766a2af1c3146bbc7fc2d2dbcbe31a26cd13bd059d4a"}
+{"file": "2106268458933289600-phot-g-minimal.csv", "bytes": 7123, "sha256": "11243acd59fe5d52e5ee2a6e9e1c89423665a2d1ac8b7a5ef4cd1da6727a4bd3"}
+{"file": "2106268458933289600-tess-pointing.json", "bytes": 323, "sha256": "7b0a5eb6cdde1b32dfb9aef808e98507d6679e597030f35f2ffa9045213ba1c4", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.314742+00:00", "http": 200, "outcome": "response"}
+{"file": "2106268458933289600-tess-pointing.txt", "bytes": 865, "sha256": "2f79a336af276b611445715080e1c17b01380aa41ab691030f27734bc8f6a536"}
+{"file": "2106268458933289600-tglc-s0014.fits", "bytes": 54720, "sha256": "07d5ab083a82e24d1c73a8fbd40aa1261a692800e8161dd60dcf0e101881a3d1"}
+{"file": "2106268458933289600-tglc-s0026.fits", "bytes": 51840, "sha256": "cd1c029078d3563c5bccae3dbb1a7f71c4434e02bd3959ede5d0ef8731ec7527"}
+{"file": "2106268458933289600-tglc-s0040.fits", "bytes": 152640, "sha256": "f090c11f1b57cc7fe46b55ef5da6b78314ed84b37e9854dd159c005bafa42b16"}
+{"file": "2236488740610539136-tess-pointing.json", "bytes": 323, "sha256": "09ae1258c230a4638d09b65cdebb883fa6a09c167fe23ad6db5cd8b15b7b0c74", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.795480+00:00", "http": 200, "outcome": "response"}
+{"file": "2236488740610539136-tess-pointing.txt", "bytes": 1078, "sha256": "b00178e2184bf5a866ba32754fcd78d7f18f28f0cf8d3d167b1540c22077feb1"}
+{"file": "2236488740610539136-tglc-s0014.fits", "bytes": 54720, "sha256": "718155009e290588be9614f4389eb66a6fe8c819598e7286062b932e60247070"}
+{"file": "2236488740610539136-tglc-s0015.fits", "bytes": 51840, "sha256": "5bc29abb604f52ecf32481c7d67cb1308147b26a484f79f103d0ad3548d186b8"}
+{"file": "2236488740610539136-tglc-s0016.fits", "bytes": 51840, "sha256": "c2f3ad2848a2a59930d12e122eb6a345a4f02eb782e1676bfe03525c1c623727"}
+{"file": "3204481907070745728-tess-pointing.json", "bytes": 325, "sha256": "0d4b3bc1bad6561db1630253302b8bae6ac84b868eb6a76b557806d69bb0a7cb", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:24.249844+00:00", "http": 200, "outcome": "response"}
+{"file": "3204481907070745728-tess-pointing.txt", "bytes": 297, "sha256": "2d2473780e642b9c6269b6130d06a6ec4ab9efc6ed0c079a834301a32ca6998f"}
+{"file": "3204481907070745728-tglc-s0032.fits", "bytes": 138240, "sha256": "2f6a0fb26284fdb0e7a54c9b3628325aa526c67eaa65cef9cb420c870131daf7"}
+{"file": "3273843498597340416-phot-g-minimal.csv", "bytes": 5549, "sha256": "76c66163fddfef35dbb51cd13f5688d002b8354d490044d1c332266b28666bb4"}
+{"file": "3273843498597340416-tess-pointing.json", "bytes": 323, "sha256": "92e2f211102945f65d352125a4f7872fec9daba483f84033b4c4958e0dbd92bc", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:24.249681+00:00", "http": 200, "outcome": "response"}
+{"file": "3273843498597340416-tess-pointing.txt", "bytes": 84, "sha256": "f33603fd519b798c51858594c1f8ebe9f8a94622533a305d058a1390505bdf58"}
+{"file": "3273843498597340416-tglc-s0005.fits", "bytes": 51840, "sha256": "44908b320ae16b824007db2d7ad4f1ebfc8c3868a358f8217333745502f2765f"}
+{"file": "340552634121027456-tess-pointing.json", "bytes": 323, "sha256": "dbce89a3d4a1c07292ab6e531807c5d2f193402c8c1b0869eb0c0621e5c8f0d1", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.775206+00:00", "http": 200, "outcome": "response"}
+{"file": "340552634121027456-tess-pointing.txt", "bytes": 226, "sha256": "17d79b290d05420729094f4fbd1a69fbf43b2e87129b2b0f62bf754e09040856"}
+{"file": "340552634121027456-tglc-s0018.fits", "bytes": 48960, "sha256": "b9181e23c58420fe45098ee12d97b5a0e96d3eef8c51c6dd897a3e2aad2c730f"}
+{"file": "3482866706351693184-tess-pointing.json", "bytes": 325, "sha256": "eb20a3119fe216ff56e96871c24ab86867e7147a2c80e8294cbcba2324307e61", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:29.120740+00:00", "http": 200, "outcome": "response"}
+{"file": "3482866706351693184-tess-pointing.txt", "bytes": 439, "sha256": "89f933fc924d417d79717c4e102c93fc582f86b4be7ece14ac7e19ccb2a6abb4"}
+{"file": "3482866706351693184-tglc-s0009.fits", "bytes": 51840, "sha256": "1af31af947317390c11f43c3c99358b80ca69baa8bdacd164bd83532dbf4d2e5"}
+{"file": "3482866706351693184-tglc-s0036.fits", "bytes": 135360, "sha256": "f86bb151d2e0c8eea2f522ddda2855e2ad84157137939ec9604953e117c8d4c0"}
+{"file": "3495797749072024960-tess-pointing.json", "bytes": 326, "sha256": "6f50c15ecb1fcc1c47f4d6ae9368d23612c4d5af8b1f396953a0c81326787304", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.466334+00:00", "http": 200, "outcome": "response"}
+{"file": "3495797749072024960-tess-pointing.txt", "bytes": 226, "sha256": "aa0191943e86ef890ce8100f9a20bc5861e8fc3fdc80c3eb359c24fc5daa1974"}
+{"file": "3495797749072024960-tglc-s0010.fits", "bytes": 54720, "sha256": "b290ed5d36c7f39239ab6266bb2a63c57d1ebb50c096d2c073d75760e40691cb"}
+{"file": "3495797749072024960-tglc-s0037.fits", "bytes": 135360, "sha256": "aecc017c2c73cf65c3ba02508f4676bcf14ffab3742bc19a96406eddcb9e3f10"}
+{"file": "368509808904752640-tess-pointing.json", "bytes": 323, "sha256": "2262c8e0c733f09d291d79fc24da1d29a23a0885a1f4fa28c63ff1a69e3b8373", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.703393+00:00", "http": 200, "outcome": "response"}
+{"file": "368509808904752640-tess-pointing.txt", "bytes": 226, "sha256": "cc1794356265c4985a7e537747903adf62749b37b7dc68f77a454e52ffed583f"}
+{"file": "368509808904752640-tglc-s0017.fits", "bytes": 51840, "sha256": "d7f6a638164ccb782b3e97ee3c2bfb793cdcc92ca77a16a62779a6b93fb1afd7"}
+{"file": "389848378960624768-tess-pointing.json", "bytes": 323, "sha256": "08dc472c475a24f0f1a0e6a199442a877f397f6f37af731b19235635c39a889f", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:24.249900+00:00", "http": 200, "outcome": "response"}
+{"file": "389848378960624768-tess-pointing.txt", "bytes": 297, "sha256": "4a69679671ad2f3a4110914fb1e79ca97c09b51157eb7b3913fe54eccf79303a"}
+{"file": "389848378960624768-tglc-s0017.fits", "bytes": 51840, "sha256": "cd2722621db6dc48bef7b83a4635a6ea590e0410ba164503dd8f51042b526b30"}
+{"file": "4691399752449405312-tess-pointing.json", "bytes": 325, "sha256": "ec2f809e4f454982e2607603ff645a10d91c9d93b276b39991c6fa07f6001d00", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.010248+00:00", "http": 200, "outcome": "response"}
+{"file": "4691399752449405312-tess-pointing.txt", "bytes": 794, "sha256": "5afa7314825f1010c0edfe0cf92fb4f8432bc21e61bff62340a49b0ac7f2e4d5"}
+{"file": "4691399752449405312-tglc-s0001.fits", "bytes": 57600, "sha256": "b491eb39152559bfde78b2ec197959ce2fe6919c6ef48ed3ea16c13b4d051d2e"}
+{"file": "4691399752449405312-tglc-s0002.fits", "bytes": 54720, "sha256": "312ee1fa8ab68b64d586edfa40464078f738439ddb34765cb0d7ddec47008df9"}
+{"file": "4691399752449405312-tglc-s0027.fits", "bytes": 129600, "sha256": "46e5081aade14df907b37f3e8e624e156bd3b3bcc4fc0ac3254a8a1ffd76be80"}
+{"file": "4691399752449405312-tglc-s0028.fits", "bytes": 135360, "sha256": "48e9499298d5ba1b67911b929753ed834486d612240ad002ba4817c5e07c80ed"}
+{"file": "4711298340226041088-tess-pointing.json", "bytes": 326, "sha256": "b0cc9f546d6c7b8b02ee8718b23b358018410eaa63f16a6d4ce888163f1bda61", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.370047+00:00", "http": 200, "outcome": "response"}
+{"file": "4711298340226041088-tess-pointing.txt", "bytes": 581, "sha256": "cac2a0c84de86104dadf6a7121c6fae03b12c06b4eb25036e84b07dfc2664fea"}
+{"file": "4711298340226041088-tglc-s0001.fits", "bytes": 57600, "sha256": "4b98d24ce417153f4154f4f55ceddbca1a4ff078f6c5259362728261c6426a66"}
+{"file": "4711298340226041088-tglc-s0002.fits", "bytes": 54720, "sha256": "f0bf75c4de6b6df9365139b59c3844dabd51c39bfbcde565544b54144444a217"}
+{"file": "4711298340226041088-tglc-s0028.fits", "bytes": 135360, "sha256": "04d51c3025932c47acbb041ed8bf6ad2c660fd8e3ce6696bd5ee3b54aeb4a6c9"}
+{"file": "4711298340226041088-tglc-s0029.fits", "bytes": 141120, "sha256": "21480dc1768167c01fad6f424ba2623597ca2fa393f4d7dfefdd11b50aae3120"}
+{"file": "5201851259756722560-tess-pointing.json", "bytes": 325, "sha256": "2eae5a74bc03e4b35fa19f044b482ae375261777b149c54e34cb58d9166b11ff", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.289996+00:00", "http": 200, "outcome": "response"}
+{"file": "5201851259756722560-tess-pointing.txt", "bytes": 581, "sha256": "184ce12c1abfbc9c9abed62396a07ab095664acf376ac655f83411099f61616b"}
+{"file": "5201851259756722560-tglc-s0011.fits", "bytes": 54720, "sha256": "d8e52051498526123d9a50e27bb64d7e7abb19c7c042578140352d038ea7385a"}
+{"file": "5201851259756722560-tglc-s0012.fits", "bytes": 57600, "sha256": "0bb74e8df2d5357535d351f07c2075ab401ba15bf00218b0bc724b23462a9d58"}
+{"file": "5201851259756722560-tglc-s0038.fits", "bytes": 144000, "sha256": "c54443006dd706f009a06740edf5cbd1d21cf41d62617b3dc031de29d3970636"}
+{"file": "5255-b-lightcurve-subset.dat", "bytes": 31145, "sha256": "d0a825c58c5952310fba28d3f745b4b1fa34f8dd4dbb5544fe0882a05e8c2da3"}
+{"file": "5255-b-lightcurve-subset.json", "bytes": 291, "sha256": "abb88922337ed6367b58d34eb0a5706977222be22de2fa6be063edbadd895dc7", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:33:45.723685+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-eso-position.csv", "bytes": 65, "sha256": "f4cc70809f7e04c0173ab93c16dd04fb6143f0f5299eae22815887838ed5ede7"}
+{"file": "5255-eso-position.json", "bytes": 669, "sha256": "0e33ef5afb22aea1dc340c1b800ef670470dd6a834cbd45c58dc6c5d214c026d", "host": "archive.eso.org", "utc": "2026-12-08T20:31:24.313102+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "5255-evidence.json", "bytes": 51404, "sha256": "11be759a446e9cb09158f87457d474b987220ee9bd1b749eadba286ce9b1a00f"}
+{"file": "5255-exofop-files.json", "bytes": 323, "sha256": "3f1c1f165cedf516c39d4f698a74c3f60d87948667fa4fd8368cd2135c774a43", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:32:09.460840+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-exofop-files.txt", "bytes": 4072, "sha256": "8ce502995590c3ff92eb760031c954f34dccfbcd4b9616f2b987faffdb742491"}
+{"file": "5255-exofop-target.html", "bytes": 97603, "sha256": "cfc4049e7e837c63d4b04bdab7fd1799f2219ab17fce2eb6b9ba0d1dcff522d1"}
+{"file": "5255-exofop-target.json", "bytes": 292, "sha256": "910374e751bf315843960fac1c01c80c1f2e653357f4ee4d85d41d020be26732", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:32:09.461126+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-ground-b-v2.json", "bytes": 336, "sha256": "02c4382bdda8479144e0dbd5ccf21e46665be92128b1a7d6b5e74d24eaa7bbb6", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:33:29.853065+00:00", "http": 200, "reason": "size limit", "outcome": "error"}
+{"file": "5255-ground-b-v3.json", "bytes": 293, "sha256": "7a55be012ef06cd6434864199e0c7138f8a58f44787df5b45e2898add0aabc40", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:33:45.723455+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-ground-b-v3.tbl", "bytes": 8399653, "sha256": "f6511a8a909ae42f6b2654437f664407abe0de08bf393416e2a133e5b22fb66a"}
+{"file": "5255-ground-b.json", "bytes": 309, "sha256": "06ff657bc7ff87ad956a36ee6eeb4a113b2ff0fad3db03d9c7115dd902c74ddb", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:32:42.346206+00:00", "http": 404, "outcome": "error"}
+{"file": "5255-ground-i-v2.json", "bytes": 293, "sha256": "3cfcedfbb12ce99900f6ae80a6864012cb30d9676af1a68897a3366d42ec2704", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:33:29.853515+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-ground-i-v2.tbl", "bytes": 4146222, "sha256": "8e6d3620db7f5087950ae7fb882f665fe0c768a428570af3528ea1892a865974"}
+{"file": "5255-ground-i.json", "bytes": 309, "sha256": "be982ecc1efd743d073e72ba70392c4a02c765b9975e935fdbb176f4546e8761", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:32:42.346552+00:00", "http": 404, "outcome": "error"}
+{"file": "5255-keck-alias-v2.csv", "bytes": 376, "sha256": "ec60a4fabbef929cb200343d129ca2c3f8c729ee6ff947db10175fcfe6933555"}
+{"file": "5255-keck-alias-v2.json", "bytes": 530, "sha256": "9335c12d4f872c8247033b1ada492dbf68c351ab6fe426e49df203ddc16078f7", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:33:45.723805+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "5255-keck-alias.json", "bytes": 759, "sha256": "e4fb2b84e8c209ee37b4ff26db68f926f1bcc59b235cf77dd7a5372c9ffc50ca", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:33:29.853717+00:00", "http": 400, "outcome": "error"}
+{"file": "5255-keck-exact.csv", "bytes": 9328, "sha256": "2b7d1e15745b972044d454d23b51676c5e3d35ef59c9bc0a35de4de1c8bbb555"}
+{"file": "5255-keck-exact.json", "bytes": 478, "sha256": "be9b95360b39de7e23816e997bedc0c95b6b05d500ebcf651787f3dcad8d7fcd", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:32:09.461049+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "5255-keck-extended-search.json", "bytes": 763, "sha256": "3fa5fceb835fc3cb8b650af4a9a702acefd9f70d696cb0dca7bd6d87e2ec520e", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:32:58.864722+00:00", "http": 400, "outcome": "error"}
+{"file": "5255-keck.csv", "bytes": 178, "sha256": "82032d2578c5a4cc154811fdf497375e985c71f7d0bbade85d1de567e93b11ce"}
+{"file": "5255-keck.json", "bytes": 549, "sha256": "f1c37532e6be9c4fb367b32b8a00e5785326395249033756fb4eca13f65d0c45", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:31:24.313339+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "5255-koahandles.json", "bytes": 741, "sha256": "fee23dc43e4c3fc9da4816d4d49221fde9d20742784d20ba768d57c2a16314d5", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:32:58.864465+00:00", "http": 400, "outcome": "error"}
+{"file": "5255-simbad.csv", "bytes": 116, "sha256": "6e1ee4a7a21711ffd5de4b6f042a2f3fb3abcc034e45201548d3ca8cef4b3111"}
+{"file": "5255-simbad.json", "bytes": 548, "sha256": "c3fee4096f0c2f4caee7635e1e2552d2baf25356d0da01c65af8a5187a6901f9", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T20:31:24.313422+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "5255-sp-curve.json", "bytes": 291, "sha256": "2fd9a8b8fe137537d0637a605ec068eff9e2359c7106be63b398def70f0f8a81", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:33:29.853620+00:00", "http": 200, "outcome": "response"}
+{"file": "5255-sp-curve.png", "bytes": 43868, "sha256": "5a043574ca4cddd7f8b424c1c2b38ad208ea50709e69361d465887c37b8115c0"}
+{"file": "5255-speckle.json", "bytes": 309, "sha256": "9cc211003c1e673f90fab6e5a67c6cf867b9eec435faefda593b1a99ae57ad06", "host": "exofop.ipac.caltech.edu", "utc": "2026-12-08T20:32:42.346641+00:00", "http": 404, "outcome": "error"}
+{"file": "5316098214469750400-tess-pointing.json", "bytes": 325, "sha256": "ce92e700f80ed7d84722fb90e954921d71ddfa602da034e674d979dbd5922e0c", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.069134+00:00", "http": 200, "outcome": "response"}
+{"file": "5316098214469750400-tess-pointing.txt", "bytes": 794, "sha256": "f1c3d776860ef74398a8c159f693109a2a1b1a036a70b448fdebb73488a44b0c"}
+{"file": "5316098214469750400-tglc-s0008.fits", "bytes": 46080, "sha256": "bcb713ba2f80c91496fcbf637c685c3224b9a99878a0ca78fddbfce36682eaaa"}
+{"file": "5316098214469750400-tglc-s0009.fits", "bytes": 51840, "sha256": "230fa12776f7504ce653c2ebb4e9cb9b1c2b2534b56037a0d8be9960c7c50dcd"}
+{"file": "5316098214469750400-tglc-s0010.fits", "bytes": 54720, "sha256": "2e4c5c8c6ed279076c8263ba4f94edea79a1265f21f9881eeac6811b9ed41d96"}
+{"file": "5316098214469750400-tglc-s0035.fits", "bytes": 129600, "sha256": "39b72698bd78ebd0dc1a31acf5b8546f68bbbdadf6bf9dd3eb4a78954fa9dfb0"}
+{"file": "5321140845371574656-tess-pointing.json", "bytes": 325, "sha256": "4d0edef2dd62f9e5635e48718cd7f049633f4cdd668951d81c47c477eed90876", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.196252+00:00", "http": 200, "outcome": "response"}
+{"file": "5321140845371574656-tess-pointing.txt", "bytes": 723, "sha256": "cb2497bf644331a48afe29c713c600ce273c5aa918805b7444f504ee78594b03"}
+{"file": "5321140845371574656-tglc-s0008.fits", "bytes": 46080, "sha256": "fb52b997df776c1a1296712cadb54e2e067bba4218a8c571a2d31d50eb2a746f"}
+{"file": "5321140845371574656-tglc-s0009.fits", "bytes": 51840, "sha256": "5f11d262cd6f5700131853c6efee27224e2095bda978a373204af446db61477d"}
+{"file": "5321140845371574656-tglc-s0035.fits", "bytes": 129600, "sha256": "a37e222751190f1d411e746b49c37d32fa440e6f9c9d45cc12600dbc5d7ee89d"}
+{"file": "5321140845371574656-tglc-s0036.fits", "bytes": 135360, "sha256": "d2ff1f305d106c65d60a07bfd79f793b3306be816d330c2883f539d52f9e11d5"}
+{"file": "5420530481706772096-tess-pointing.json", "bytes": 325, "sha256": "508921a8585200e1df556cafad8b37dae045d3f5af27d3bdfd33765039a281bd", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:27.274343+00:00", "http": 200, "outcome": "response"}
+{"file": "5420530481706772096-tess-pointing.txt", "bytes": 581, "sha256": "76cffbd2169e37208f707902d0c5d4f8c7503223bc8240556c69886107f540ae"}
+{"file": "5420530481706772096-tglc-s0009.fits", "bytes": 51840, "sha256": "1d2715f83cc2955f5556f2b7c7817ba4883232e7bec493ff91702c2a1801317b"}
+{"file": "5420530481706772096-tglc-s0036.fits", "bytes": 135360, "sha256": "b3b5203523ce981970b33c76e148b6289c3835730c83a1b803cb3d9983d43ce8"}
+{"file": "5570212252336028928-tess-pointing.json", "bytes": 521, "sha256": "e4c34609a74a3ef355f56b5503de424ff293d4c843af528e96844a5184d9f76a", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.570221+00:00", "http": 429, "outcome": "error"}
+{"file": "558168319087725056-tess-pointing.json", "bytes": 323, "sha256": "7bae073258db7af54ea52975f8897edc20e6c7d08b13f33899883c8b56b161d1", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.381779+00:00", "http": 200, "outcome": "response"}
+{"file": "558168319087725056-tess-pointing.txt", "bytes": 794, "sha256": "8bac063e3b8c7f3bc75439495aa496e8d78ea1ac2403dcf62f5134e90ec41c3d"}
+{"file": "558168319087725056-tglc-s0019.fits", "bytes": 51840, "sha256": "268532d37e4b9e37bcd0b8184e66be4af1021e72c472f65065d01685bdb1e722"}
+{"file": "558168319087725056-tglc-s0020.fits", "bytes": 51840, "sha256": "958097dd6ddda5d418afef2414574f2a3ea9a5e6dad86e795eea504c798f5ce6"}
+{"file": "558168319087725056-tglc-s0025.fits", "bytes": 51840, "sha256": "68bab88d082feb6cd3c26933b994f799bfea2a1729fa59df5d7a2997932d579e"}
+{"file": "558168319087725056-tglc-s0040.fits", "bytes": 152640, "sha256": "87897042b86aa7769ba36e1e7b1a4bf5811e75aec51c165fb917cbf491b95b6f"}
+{"file": "5687050588446947456-tess-pointing.json", "bytes": 326, "sha256": "4fb3be6f781b8c0d5dbf2c5db5cd2a57ed71f4035bab6c965796bff7bafef608", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.528937+00:00", "http": 200, "outcome": "response"}
+{"file": "5687050588446947456-tess-pointing.txt", "bytes": 439, "sha256": "1e67a5e7861beb69fa87fbde9167159c6d0ea5c551515e55903a95280ff9f752"}
+{"file": "5687050588446947456-tglc-s0008.fits", "bytes": 46080, "sha256": "f0d519d1050f257b7222ff56c5870b058774339c396dd70fe82f47cd9642cde8"}
+{"file": "5687050588446947456-tglc-s0035.fits", "bytes": 129600, "sha256": "c13c92104742b7e053b2da9228058865d2ca5af6cc275d21d24a659bbdb80bbe"}
+{"file": "5688931749762890112-tess-pointing.json", "bytes": 523, "sha256": "d141ef14dcb0f013bc218ae2231e53056f85488cb6fe4d36b49a4ba35bc1f30f", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.192398+00:00", "http": 429, "outcome": "error"}
+{"file": "5904036661271992576-tess-pointing.json", "bytes": 325, "sha256": "3bbe7c320180e3837f792a3d2eb055d814ffca773d6588e00ae5e4f38ba289ad", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.201862+00:00", "http": 200, "outcome": "response"}
+{"file": "5904036661271992576-tess-pointing.txt", "bytes": 297, "sha256": "3eebd3185337372326e73d18361230bf0cc33455242f82857adf58483e6f55a0"}
+{"file": "5904036661271992576-tglc-s0011.fits", "bytes": 54720, "sha256": "18588a7c66a4a7ec4c0151a73eddc383300e067b3d621a33ddf2ea8b5f78f7db"}
+{"file": "5904036661271992576-tglc-s0038.fits", "bytes": 144000, "sha256": "92ac93032594d7bf5499a1e4e2a2dde5915084fdc4d2233c3037797f9ed6abac"}
+{"file": "6422313221036295936-tess-pointing.json", "bytes": 323, "sha256": "ce636142ff7ce31727ceae4d281c0bd40813d9be992887181c6f4a6d2ca8918c", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:25.362523+00:00", "http": 200, "outcome": "response"}
+{"file": "6422313221036295936-tess-pointing.txt", "bytes": 510, "sha256": "dc998253a6ca38a715b47fc84bc9b26d014ce7a97a6fbc1d0357cec257692e48"}
+{"file": "6422313221036295936-tglc-s0013.fits", "bytes": 57600, "sha256": "a2330c697ca0f0040b990761008f565ce701a6eab955025a8d74ee632c101036"}
+{"file": "6422313221036295936-tglc-s0027.fits", "bytes": 129600, "sha256": "6f15818ae3474705b77f99f7c621da1f0c39526deb8fc9bb3dc5f612c37c1e4a"}
+{"file": "6550834448009961472-tess-pointing.json", "bytes": 324, "sha256": "7866a2c97cebaae976fbd3e75fbc7b37e63feb57a57e795092ce35966167204a", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:24.249794+00:00", "http": 200, "outcome": "response"}
+{"file": "6550834448009961472-tess-pointing.txt", "bytes": 368, "sha256": "0f98ac07b7bd9a3118e096a551cec1d662562a90e556f42781cf85831103ff08"}
+{"file": "6550834448009961472-tglc-s0002.fits", "bytes": 54720, "sha256": "04667fa3326f1f96d9b3a3401c5cf9e5ad13e3c6ecb682c7a8be35d96f1fa155"}
+{"file": "6550834448009961472-tglc-s0029.fits", "bytes": 141120, "sha256": "c713e35a56475ba69be24418a1a0f62d4d17b91538fea525c0ba99a019e2cec8"}
+{"file": "6641131183310690432-tess-pointing.json", "bytes": 325, "sha256": "5034b2add806cc547764e1e94286a51446aaef7698f2eb0a1cfb32dc67a836d0", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.143929+00:00", "http": 200, "outcome": "response"}
+{"file": "6641131183310690432-tess-pointing.txt", "bytes": 368, "sha256": "ab74b6f50a87f1a657067dafeb94ab231d2adaa483787024d3d863ab6bcc1e78"}
+{"file": "6641131183310690432-tglc-s0013.fits", "bytes": 57600, "sha256": "47e52cf9219ccd68265a9b08adfc3056c72f84638797e7ebe95a7fc191ddc06f"}
+{"file": "6641131183310690432-tglc-s0027.fits", "bytes": 129600, "sha256": "884600965fc5b5c7abf8196262ba13a0fcc873eeb00efaee11c7f9639078cb82"}
+{"file": "6685609284809526144-tess-pointing.json", "bytes": 326, "sha256": "51621a8cd2af177058b4ea68d9d4593aa1ae4ed17bdce2e716fccf8b81c7e4c5", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:26.165867+00:00", "http": 200, "outcome": "response"}
+{"file": "6685609284809526144-tess-pointing.txt", "bytes": 368, "sha256": "698c28d92e8360bc6a69914cfa2802e302e44dc83d31340ed7b4931a0c29fc16"}
+{"file": "6685609284809526144-tglc-s0013.fits", "bytes": 57600, "sha256": "7530b78fe530d97dd279f033bd88e6fbbcfbc99318c5ed7ad306960c4a375e7f"}
+{"file": "6685609284809526144-tglc-s0027.fits", "bytes": 129600, "sha256": "5f7037a1c284e81356620706c64ba1000ff4920523cba3301b75e50867aa769a"}
+{"file": "6844252040848705664-tess-pointing.json", "bytes": 325, "sha256": "1c203ebe41e6b53e1ef3a174098682c1f09dd7822bb04cc5818756c9ccee049f", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:29.088904+00:00", "http": 200, "outcome": "response"}
+{"file": "6844252040848705664-tess-pointing.txt", "bytes": 155, "sha256": "fe369ea1b48ee3065d68a9eac200d91b7943523bc6b5038809cd9198925aa489"}
+{"file": "6844252040848705664-tglc-s0042.fits", "bytes": 138240, "sha256": "451d7f7f85b45546edf6f762e87b7431c2b23e31a2cb79115f74e0ba1de23f6d"}
+{"file": "6846683816972674560-tess-pointing.json", "bytes": 326, "sha256": "fc06bdce2b4264c3ee0119cbef87fc9e3325a45be7189092e4cc72360fe9f6ee", "host": "mast.stsci.edu", "utc": "2026-12-08T20:29:28.604427+00:00", "http": 200, "outcome": "response"}
+{"file": "6846683816972674560-tess-pointing.txt", "bytes": 297, "sha256": "53341f45ef8b0e7bd27ec6424a70084121441d87adabafbe6666b4c7c0cc8a64"}
+{"file": "6846683816972674560-tglc-s0027.fits", "bytes": 129600, "sha256": "e60102edcc4eb8d67e31945f49bc4f8572cc9aa1c4a38745ba2b48ad85ec70db"}
+{"file": "RESULTS.md", "bytes": 5545, "sha256": "82c114b8be7678b3117ce1d8345b6c96f7ac0d6a778f98208689d7d335c2949c"}
+{"file": "ep-binary-0.csv", "bytes": 35, "sha256": "d02542ddd1857c9a6b5e62a53fe6ead8dc4d512396e9252c4d872a172ae416c3"}
+{"file": "ep-binary-0.json", "bytes": 1341, "sha256": "ea47b38f38d71a2116f6a00c630a08f7574a0d632a887f155beec010b8383894", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040666+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-binary-135.csv", "bytes": 35, "sha256": "d02542ddd1857c9a6b5e62a53fe6ead8dc4d512396e9252c4d872a172ae416c3"}
+{"file": "ep-binary-135.json", "bytes": 1362, "sha256": "e03eb9ef218abaaefe74f506d1146f853204ae0ee490c16786fa2f2605d2fa89", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:48.251694+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-binary-180.csv", "bytes": 35, "sha256": "d02542ddd1857c9a6b5e62a53fe6ead8dc4d512396e9252c4d872a172ae416c3"}
+{"file": "ep-binary-180.json", "bytes": 922, "sha256": "421e1a24deab04e96d34be84f29e265475bc960ddd4013960230110eb7d7509f", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:48.639253+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-binary-45.csv", "bytes": 35, "sha256": "d02542ddd1857c9a6b5e62a53fe6ead8dc4d512396e9252c4d872a172ae416c3"}
+{"file": "ep-binary-45.json", "bytes": 1362, "sha256": "fc4642fd22e6e6709d75676a62032b865ece9daa3ba1ec61c84ae542b11bd9e6", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040879+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-binary-90.csv", "bytes": 35, "sha256": "d02542ddd1857c9a6b5e62a53fe6ead8dc4d512396e9252c4d872a172ae416c3"}
+{"file": "ep-binary-90.json", "bytes": 1362, "sha256": "97865132ba79128ebaeb37c0c3d0ed3e5b5bfd98359cf933a9f29ec70abcacb3", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:47.270645+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-class-AIP.json", "bytes": 902, "sha256": "2ddf66611c3d250a07e52227eb51269ec40b1ae6caaed9002c806687f328be89", "host": "gaia.aip.de", "utc": "2026-12-08T20:28:16.913751+00:00", "http": 200, "outcome": "error"}
+{"file": "ep-class-ESA.csv", "bytes": 33527, "sha256": "e87403e9d65252b8caca32b6372bc0061e68ca2b7a9bdf806d584b93e9bbd714"}
+{"file": "ep-class-ESA.json", "bytes": 563, "sha256": "65162ae052fbfd9908955f51e6cdd1e24a82554de3b50d283ba601c0e2a0f919", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:16.914020+00:00", "http": 200, "rows": 700, "outcome": "rows"}
+{"file": "ep-columns.csv", "bytes": 917, "sha256": "196b94ab5f78170d4b3c91544308bf1035f6c8a48e1beb5128d8cd0894d0ac1b"}
+{"file": "ep-columns.json", "bytes": 468, "sha256": "65f8e7b399fd3347a660986495e9f313838263749a131880b0737bbb832e4db3", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:44.540239+00:00", "http": 200, "rows": 54, "outcome": "rows"}
+{"file": "ep-core-bright-AIP.json", "bytes": 975, "sha256": "931f67188f27c92051bedc9854b6669864778ababa110f8116d79675783b0d13", "host": "gaia.aip.de", "utc": "2026-12-08T20:28:16.914122+00:00", "http": 200, "outcome": "error"}
+{"file": "ep-core-bright.json", "bytes": 599, "sha256": "c2ea0bb9f33f1c01869373a7440a628d00b70cfff435d2453252b5c08682bd8d", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:44.540495+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "ep-listed-0.csv", "bytes": 68, "sha256": "3adc2886f345f1b532e4707aaba7568e157ef112d2db841ff1ae55f318e95677"}
+{"file": "ep-listed-0.json", "bytes": 1378, "sha256": "2f80de6f70f1f79481ef688eb43e6a96f99372dacf18e70942b78b724bad7881", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040553+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "ep-listed-135.csv", "bytes": 253, "sha256": "468f24f623bdb38f364efebcdd52f419854cfbcd44a8fa68d440c16206c63f0a"}
+{"file": "ep-listed-135.json", "bytes": 1400, "sha256": "f36eb64974cb1330faaaddb9740f03e75f27d5572c18727645116f095d4b239c", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:47.529500+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "ep-listed-180.csv", "bytes": 207, "sha256": "d514f5d0ab0374173c01c651a4eee0604119be56a7c035d02c686c0601b2d495"}
+{"file": "ep-listed-180.json", "bytes": 960, "sha256": "c8dbc62765110ae97f713163cacfc8d3e680d2b957a1f3b92ff7a6b547899242", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:48.508059+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "ep-listed-45.csv", "bytes": 208, "sha256": "047d2d8bb76ff84ef8691950cd2987810e41c4a92e4d1685460c68f64f2a6878"}
+{"file": "ep-listed-45.json", "bytes": 1400, "sha256": "d0ee0db88d82acc3bbee3fdde351109914a12d397f8e81328b264cd41ea43257", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040806+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "ep-listed-90.csv", "bytes": 254, "sha256": "98047d744f428d3fd13f035b5139619bbe35a546b5120f302e4910749b5eac62"}
+{"file": "ep-listed-90.json", "bytes": 1400, "sha256": "528e18ee708de3a760aa034c9cab43911ef87811c0120c0370a9220d64b26810", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:47.233940+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "ep-low-ruwe.json", "bytes": 629, "sha256": "82501f61f815d9128687edadf75a11fb72e44ebdc780864758800f69cf37a08a", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:44.540575+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "ep-sources-0.csv", "bytes": 6804, "sha256": "55e47b165b72b6bcf0571c85bcd9ca7370b25049fac15c43b3e99e92f3d56ec7"}
+{"file": "ep-sources-0.json", "bytes": 1437, "sha256": "c8affbb23a9a1b82b0034bb358490918caa13e409b4361e42cf2471950b5bc9e", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040255+00:00", "http": 200, "rows": 45, "outcome": "rows"}
+{"file": "ep-sources-135.csv", "bytes": 6740, "sha256": "209afbc992aec87e51c4c0b741a81912827be1800d88a6ef6a1d674c0aadea11"}
+{"file": "ep-sources-135.json", "bytes": 1458, "sha256": "c2a325da9685fea10570167db93bc5d2a5f56c152dbe3b1c9085a0b122044a95", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:47.469862+00:00", "http": 200, "rows": 45, "outcome": "rows"}
+{"file": "ep-sources-180.csv", "bytes": 3600, "sha256": "81a89114f30a0ce89c5a3a14dc15f7939563b875464a9a1d4e1f62651b40a750"}
+{"file": "ep-sources-180.json", "bytes": 1018, "sha256": "414d2f133d32daccc02fa994e5407ae319f21193d682ca091cb9ab495bd953bf", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:48.392961+00:00", "http": 200, "rows": 23, "outcome": "rows"}
+{"file": "ep-sources-45.csv", "bytes": 6825, "sha256": "7eded32b4556f9387121702a5b73ded074a3d5f1d02e8473054c5ce5cc7c8163"}
+{"file": "ep-sources-45.json", "bytes": 1458, "sha256": "a2d9bc4fccf56470e338628058e28c152bb5fee077d746da396422a8e40050c4", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040740+00:00", "http": 200, "rows": 45, "outcome": "rows"}
+{"file": "ep-sources-90.csv", "bytes": 6694, "sha256": "631ac13d1022eefd2876085db49a84aca7c292e1a56b3b1d3b0d0cb25fd4dde5"}
+{"file": "ep-sources-90.json", "bytes": 1458, "sha256": "0c4020200fc8bfecc0ce7f5b8664e32171edd9af20afe6922e6b37fad7bb3cdc", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:28:46.040949+00:00", "http": 200, "rows": 45, "outcome": "rows"}
+{"file": "epoch-phot-index.txt", "bytes": 2661706, "sha256": "9697a731c08230438002fe866668db235da8f2f8f1111e976c485f2b59552bcb"}
+{"file": "hats745-candidate.csv", "bytes": 89, "sha256": "b69c818d2bdd584f952eea0afe1ac82e074954242c75f6529230ad8872fc9286"}
+{"file": "hats745-candidate.json", "bytes": 448, "sha256": "fed0b4a8f8467780eb2ac2f5a47ed8ff668ba7c124dc8268cb32d74e28700802", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:46.462297+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "hats745-era-revised.json", "bytes": 1455, "sha256": "9ab5ef6050cf257f841b04ebf72d03640fc16d2b8e344ca34f16ee7a3d5b2415", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:29:56.975050+00:00", "http": 400, "outcome": "error"}
+{"file": "hats745-era.json", "bytes": 1455, "sha256": "f784db4848a7bc98217242bd838d8bef20bb7d2ea820d8daf77f56e47cf518e2", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:44.540695+00:00", "http": 400, "outcome": "error"}
+{"file": "hats745-harps-all.csv", "bytes": 887, "sha256": "e292e24764210ab0d1c7b52191b0612f77d7f2c6357f41c792744a016a375252"}
+{"file": "hats745-harps-all.json", "bytes": 585, "sha256": "b98aa05e4b6a7c29d4fa9f2ea4619289aee0163fbe72c3f2cb180b83801f7171", "host": "archive.eso.org", "utc": "2026-12-08T20:29:56.975125+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "hats745-orbit.csv", "bytes": 3463, "sha256": "8fa82fc47fb8d33b2e51c7b65e1b71aaf98057cd0c0f6e8e0c0c8c56430ae72b"}
+{"file": "hats745-orbit.json", "bytes": 443, "sha256": "e7a3b0c121d722fd01ca4ec029f6c2ed81465b9a30dee5dedfb2f944e816feab", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:44.540638+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hats745-validation.csv", "bytes": 465, "sha256": "953761333f1d4769df90c4a611fe1e846b9333a77ac4e14f2fca09acafc08762"}
+{"file": "hats745-validation.json", "bytes": 473, "sha256": "b8519fc456679cbbcc369b215f0f91796ad581aa1d71fb2a63f033ef040d620f", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:27:45.535684+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "j0353-eso-position.csv", "bytes": 3709, "sha256": "c53ff4916f6dabf494bd911fd685297e9f5d934337339f77b83d1c884ea1a4c7"}
+{"file": "j0353-eso-position.json", "bytes": 670, "sha256": "7aedb8d5328dae06281f24ac78cc518633d89b0f408bea2c6f57042d416c27e9", "host": "archive.eso.org", "utc": "2026-12-08T20:31:24.313487+00:00", "http": 200, "rows": 33, "outcome": "rows"}
+{"file": "j0353-harps.csv", "bytes": 6480, "sha256": "a68ff9c1e1f886f54d87c1e0d8053e74f330c54114408baa332e900c56ca1560"}
+{"file": "j0353-harps.json", "bytes": 547, "sha256": "becb35c996a2a037a886ac6f7d07ba42fd0e536826f84d7a7c2db6360e647928", "host": "archive.eso.org", "utc": "2026-12-08T20:29:56.974689+00:00", "http": 200, "rows": 33, "outcome": "rows"}
+{"file": "j0353-keck.csv", "bytes": 29, "sha256": "8002858c20884bf9012ca2ac38b773e3e8ab88708ea0773bb2e1d9aeedd4768a"}
+{"file": "j0353-keck.json", "bytes": 546, "sha256": "1727098e0fee9b3ba5a643b37b663d30b36ead8efe66a9a540386ffe7ab6194d", "host": "koa.ipac.caltech.edu", "utc": "2026-12-08T20:31:24.313559+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "j0353-nss.csv", "bytes": 80, "sha256": "cd0aff7909d0e6e773dc3e46769da33e153a238ef7d548942e798a7c4ff9995c"}
+{"file": "j0353-nss.json", "bytes": 519, "sha256": "9d6f0147638632d2a2e63af0d9c454973c96b0b95c35643546e1783aeb5e69af", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:29:56.974954+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "j0353-simbad.csv", "bytes": 108, "sha256": "b95cab1912bb5f597b5ea80d8c47a8f9e9923753d7fbd14cac38166b399ff69d"}
+{"file": "j0353-simbad.json", "bytes": 548, "sha256": "d0bc1006fec7fb9f90dfac6cfe5dc278806eeb5475006e03ec83b214d3c2a22f", "host": "simbad.cfa.harvard.edu", "utc": "2026-12-08T20:31:24.525536+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "nearby-tois-0.csv", "bytes": 459, "sha256": "f27d44941637c6b375fb53f4bbec120e47bf41708b9fe06d40073ff303c904e8"}
+{"file": "nearby-tois-0.json", "bytes": 1114, "sha256": "90b59afce42970428c25e36eadb5da4b40fda98ad40b6dc6905ebbe9c5ba8d63", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T20:30:15.144887+00:00", "http": 200, "rows": 4, "outcome": "rows"}
+{"file": "nearby-tois-16.csv", "bytes": 169, "sha256": "08ae248ce705aa92ed0dc100f94ed0eaf2838c5cfd98f73beab8fa1da85d24a2"}
+{"file": "nearby-tois-16.json", "bytes": 1122, "sha256": "cc15baac7e1d743da69f5b72d6d6dfa5f57dd4cb2f85ab3a3f10b4b627fd8957", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T20:30:15.145260+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "nearby-tois-24.csv", "bytes": 267, "sha256": "6ff7c2057b90e79debaa43ec22c04ad709e86b4171f687cc764412745ae772f7"}
+{"file": "nearby-tois-24.json", "bytes": 1120, "sha256": "6a6173f073875e70647dbcfd575ddcc770a66669cefe8861ca5b015058f99a36", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T20:30:15.145343+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "nearby-tois-32.csv", "bytes": 166, "sha256": "cb6a829ec40c0a8af27ff0586dfda3276e8a6241704062a3c395ed2027a85a68"}
+{"file": "nearby-tois-32.json", "bytes": 582, "sha256": "3c3287d169bb3ca01e2e5cc89b5ab567af99b4f6351a204dcd0cc0dc65642792", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T20:30:15.145411+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "nearby-tois-8.csv", "bytes": 169, "sha256": "488e5b0352249cc97cdb52ff83aab5c32498c3ec2cc2ed4fbfc338ed6f07b873"}
+{"file": "nearby-tois-8.json", "bytes": 1126, "sha256": "84279bcacd26b6f50f8af7b56e8f86d820558b0abfaf8377204e687b48d64c28", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-08T20:30:15.145156+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "off-transit-input-ids.txt", "bytes": 4039, "sha256": "bbaced234a9232bd931876f3b961bcdfa79c015c7ebdf6b46909e817cf7cab9b"}
+{"file": "offlist-selection.json", "bytes": 120612, "sha256": "fd6e317d0f57e724ed0fec70b4aec18b72983deaf2a230862e9de24e6bd4a3a3"}
+{"file": "offlist-tess-download.json", "bytes": 122944, "sha256": "782bf7d30221206111e4ec92f05eb24441af6f6aa50c198d2865f32d9ac4ee00"}
+{"file": "offlist-tess-screen.json", "bytes": 2006612, "sha256": "2e012839a81ef57eac463b84e640d59016f8c1120709d8d917781dc045c46a43"}
+{"file": "phase-bridge-0.csv", "bytes": 1218, "sha256": "a7e94d30c8e565cedeb479f425fa4a0764a5a68654df4cd470ee22afa7a4689c"}
+{"file": "phase-bridge-0.json", "bytes": 879, "sha256": "6e29e42f5d8335638445a03a66479f7ab53eb6f05cfac3ebeeb66f5e1cbed4d6", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:29:24.249455+00:00", "http": 200, "rows": 21, "outcome": "rows"}
+{"file": "phase-bridge-20.csv", "bytes": 836, "sha256": "15e024cc44c0b9a7034ad80c1bdd8d1fe150d64c309d14ccb65f3370344be548"}
+{"file": "phase-bridge-20.json", "bytes": 760, "sha256": "74a04a9042d4b02e4967d148d2b91dbdde3637a674d59ef4d75ff600f8c852e3", "host": "gea.esac.esa.int", "utc": "2026-12-08T20:29:24.249608+00:00", "http": 200, "rows": 14, "outcome": "rows"}
+{"file": "phot-g-minimal-partition-receipt.json", "bytes": 17371, "sha256": "fdf9c61139f2b51059c6c6f6eeeb8985721c1c759f31a9f80a9e7555f1d1f6b6"}

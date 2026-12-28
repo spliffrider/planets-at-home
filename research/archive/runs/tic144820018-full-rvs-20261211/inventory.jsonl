@@ -1,0 +1,12 @@
+{"file": "RESULTS.md", "bytes": 4965, "sha256": "1302a9a99b40c8f421932bac50aebfe3566c20cc895bad0f6c292b5e5f3ee10e"}
+{"file": "folds.json", "bytes": 31837, "sha256": "431a024a1eff4da99e4ee87d3b193b423688974ca483cdfa3530e4725fc2c907"}
+{"file": "injections.json", "bytes": 38337, "sha256": "2c6fcce377884e96e7f85dad2d3f57a3fe3c20d7bfa2866d0cea5fc6ebcf9588"}
+{"file": "phoenix-6000-4.50.fits", "bytes": 6287040, "sha256": "72d4f4b5026fce87620d6d567ec8445d85e31d06056e0028562a064c95760aee"}
+{"file": "phoenix-6000-4.50.json", "bytes": 335, "sha256": "755ef04831618b49ad9775314bab2faa0d34a4264ae8737ddf5db997bbef1b8d", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:25:55.517746+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-6200-4.00.fits", "bytes": 6287040, "sha256": "e3e63e7c729bae8fc5571cc0979a24c5fd8fdba104df23c54405fce849194cd8"}
+{"file": "phoenix-6200-4.00.json", "bytes": 335, "sha256": "f3bbae3b1a4fe2821fa6c8cc91dc30c864d8913e3f642d3e111380fd17d11a5f", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:25:54.672596+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-6200-4.50.fits", "bytes": 6287040, "sha256": "32f07f1186ac74c315a6fc732227a218e4c9c703ddc441971d18921eda3b559c"}
+{"file": "phoenix-6200-4.50.json", "bytes": 335, "sha256": "6bc8cb43cf6c9642e26d40420b6b647762ac9cf5bb4be444241aade43ce17887", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:25:53.966096+00:00", "http": 200, "outcome": "response"}
+{"file": "phoenix-6400-4.50.fits", "bytes": 6287040, "sha256": "1ae026bb6d6cf263ea2a100d429fa3d5a6f550672ca9da205a7890061a73b553"}
+{"file": "phoenix-6400-4.50.json", "bytes": 335, "sha256": "09e090201fd5b61014b4aff7f351e5155caee0adf38eee8070a1456f37e95959", "host": "phoenix.astro.physik.uni-goettingen.de", "utc": "2026-12-11T22:25:56.285430+00:00", "http": 200, "outcome": "response"}
+{"file": "stellar.json", "bytes": 275272, "sha256": "ccdc7a83a2a4a4f4a813dc3ffa2935c5872eb7409294de00ec9f30c06b5863b7"}

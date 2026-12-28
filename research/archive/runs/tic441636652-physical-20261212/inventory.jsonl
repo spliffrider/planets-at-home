@@ -1,0 +1,9 @@
+{"file": "BHAC15_iso.2mass", "bytes": 64951, "sha256": "e86198b15e0f28437f7ee83bcebe93cbbf2b02ee2ab6097295eee3155a28bcf2"}
+{"file": "RESULTS.md", "bytes": 10170, "sha256": "cbef6ca69ae7e10ba165d8db8b04d9bd28fb6a37115c7188375f82f0a37b9508"}
+{"file": "alternative.json", "bytes": 28881, "sha256": "b697c562c9e3b5be3dcbf63237378150d5b78a84c83be8718b1b300f3ea8d3d7"}
+{"file": "evolution.json", "bytes": 217, "sha256": "f612181eca16d93938654e8ab65a15e113831500b5ba4cf3da72f7e738d8c0d0"}
+{"file": "examples.json", "bytes": 41067, "sha256": "c4ef6454f2cd0cfb8eef19648a1bd87ce076b9882eb4360c5e18bd40f96bd021"}
+{"file": "fixed.json", "bytes": 422221, "sha256": "6911b28fd57e35102fe0d4abc756a705fd7b7646140e1b7fc24b58f170d7c260"}
+{"file": "grid.json", "bytes": 959072, "sha256": "5892458147fa4b2ebf7dbafe2bc886beed220231b8378d6e9e4d251d83b1dee6"}
+{"file": "leverage.json", "bytes": 63410, "sha256": "2a51c5f47a90f5f1d4275f784e836fca5feec3f999a11f0f8cb08f461e4b56c6"}
+{"file": "transfer.json", "bytes": 33481, "sha256": "ba09b2ad364c3b0836c6b66227a6bb98f9b3cc3be8da295c7a300fa2b9b807d7"}

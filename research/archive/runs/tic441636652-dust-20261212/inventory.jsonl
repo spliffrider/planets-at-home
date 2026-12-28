@@ -1,0 +1,53 @@
+{"file": "RESULTS.md", "bytes": 5562, "sha256": "43e12efe3e57df59ff2472ba9d5e1310a30901799ab2c060de13bb0563c55296"}
+{"file": "bayestar-http.json", "bytes": 385, "sha256": "029b8c2aa3a2dacd1f5652070434104aff19eb1452dbcb5eace1f74603942eda"}
+{"file": "bayestar-retry.json", "bytes": 836, "sha256": "078a41aa0d55b54b47ca9c61379f54d73510680ed1675cb5b497bc279bf2753e"}
+{"file": "bayestar.json", "bytes": 881, "sha256": "758c99d4fda6d1f34186433150381ba022b8ad09dba00039b33be8aea47c772c"}
+{"file": "comparison.json", "bytes": 22094, "sha256": "acf7a25f53f41f6a874f3c6876d6d83c6bb932ef1285a20335ec997613da5102"}
+{"file": "e2-head.bin", "bytes": 5760, "sha256": "977eb0766c1d0e6b0a0c523d80f30e8a25c720ede8313da1544784c0950071de"}
+{"file": "e2-head.json", "bytes": 398, "sha256": "52abe7cf175f5f43d7fdee762060dd6487711ed8d0afcf1684875c0a234353b2", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "e2-hp.bin", "bytes": 8640, "sha256": "287d6ae3363355f358653ed7ea940cf554066db5df854cd309024e4d6e0c0350"}
+{"file": "e2-hp.json", "bytes": 401, "sha256": "285e16a7bbbd52b5c882be8484b4e38457e595ec615e43b3b9ef7c4990e3dd50", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "e2-los.bin", "bytes": 138240, "sha256": "b56ca0a567e5dfbb02a5c6c41fba73bc9891f668601935b54acdccf6875b4fbe"}
+{"file": "e2-los.json", "bytes": 435, "sha256": "3dc0dab407fb84c977f936848b11c3dcfbd9698319e9199b20b48cad64b07c9b", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "e2-stellar-rest.bin", "bytes": 7488, "sha256": "f7886007ca2926630b4bf2b74fffa7bdf517d3f9d3d875ef62198b1a808d9bb0"}
+{"file": "e2-stellar-rest.json", "bytes": 415, "sha256": "27944f2c80af9d50a09a7cbe2a03fb8a02b3054daed7ddcd257d33cb41d70650", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "e2-stellar.bin", "bytes": 8640, "sha256": "26199d8e32e235c34dd5ab84ae9d29ee1077d7eba0dfeefbe354a23d30a3f1a0"}
+{"file": "e2-stellar.json", "bytes": 407, "sha256": "2ba265ce3cf6275a095a5790c791803318a99fd9fd22d5a2e26415747ff7a33e", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-14833553.bin", "bytes": 576, "sha256": "d146dece7834db87ed44c16ba3319177f46c4cdc80b545fe1fecad96d4881d41"}
+{"file": "idx-14833553.json", "bytes": 436, "sha256": "7a2dcb83f671ef7a1d98e300650be05e655a2c96d48e0c8b6fac284218e1c695", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-29667107.bin", "bytes": 576, "sha256": "298e5e9952af95f94d6962c0e18d3a9d951c88ee58c2e9131bd9e365447020bc"}
+{"file": "idx-29667107.json", "bytes": 436, "sha256": "cd85cb9496ed1d09a0ca03dabf8d59f876538ba1e4b3563615eec8561ea2759e", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-3708388.bin", "bytes": 576, "sha256": "ef5654750dd3d88163b2094823496d45ab95777b046748af9b3cb0bc0cdf5287"}
+{"file": "idx-3708388.json", "bytes": 432, "sha256": "f97d79416cf3bd5238affe39e06643deec399dc306cb37098fd134c54a17f3dd", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-4635485.bin", "bytes": 576, "sha256": "8df8f1478a08881224e84d8695f2a2668a3b8a1e4ea2cda3f382d91dde19ed9b"}
+{"file": "idx-4635485.json", "bytes": 432, "sha256": "c02e1da98758b93b3ca2a1c294351813ca302df0014c5a608a654eb5ad3b1b75", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-4867259.bin", "bytes": 576, "sha256": "03a27a329e6f4ddeb7975dca752ade20b58c04e9ed22ef07ab431fb06c365bf4"}
+{"file": "idx-4867259.json", "bytes": 432, "sha256": "368ec1bc5f27f2098a4cfb1d7a118f0f66f88037e0b5dfb8fbc99eda32ab9190", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-4983146.bin", "bytes": 576, "sha256": "86b46ba31f5cea6579ea100e4da14ad648872f6824c3f8cb48c9b3a8ad7c85ec"}
+{"file": "idx-4983146.json", "bytes": 432, "sha256": "642234809221776d151bba949568fc939d9604a96c4c8dab31332bf5da3a6d52", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5012117.bin", "bytes": 576, "sha256": "a29ffaa6e78e67edcc482b9e2efd749cbcf2de6d566981bb4188a81e70ad2422"}
+{"file": "idx-5012117.json", "bytes": 432, "sha256": "52b572831b0f5cfaef153e73446573d80a0b7ef8331a6d45fa1339a9be3d02a0", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5012569.bin", "bytes": 576, "sha256": "6a2c03ecb209e6fdf737a2e5ea3fe0ccc248e248514c7ca71405e5bffda3620e"}
+{"file": "idx-5012569.json", "bytes": 432, "sha256": "0b8c1745b6206a0054647b51f03153614976e5c5e4ed6342f16f4c1b42549746", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5013022.bin", "bytes": 576, "sha256": "4d4e860d2ebfc4570d908a9c2fd1ba78fa86e3c4b54b549a9bffe5b0938cb688"}
+{"file": "idx-5013022.json", "bytes": 432, "sha256": "6215f8f37528f46266d48416fb1457bcee9a4ebc3f22b9e1e3e60aab94d8283e", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5013927.bin", "bytes": 576, "sha256": "3f71f31967b255c4f881371e96aef4fa58d8c1725e243f06d7c01a5448630392"}
+{"file": "idx-5013927.json", "bytes": 432, "sha256": "0459681a1f3deddaf9851b04c2655150aa224034c42e86cbdd0744735dc37a72", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5015738.bin", "bytes": 576, "sha256": "587b0e981027a0c52e36decb70e766bf699052923117e1c1d31bdcf40727727d"}
+{"file": "idx-5015738.json", "bytes": 432, "sha256": "421e394d711c175187455cb3ef3af0d12e8943bcbabe908a8c5a50c502ed8cf3", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5019360.bin", "bytes": 576, "sha256": "7c0105bccd8254ad26733d84da51b8daa5f5873612d32d9d238a72b166d846fb"}
+{"file": "idx-5019360.json", "bytes": 432, "sha256": "e05d88f99423e3c45cc0e53324be86371be969f8dbafa40775139e9b273494df", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5026603.bin", "bytes": 576, "sha256": "eb8fad5e10c7ab479623716362fc18e2deab03f05ac0b7bc421473144f8fc545"}
+{"file": "idx-5026603.json", "bytes": 432, "sha256": "fe9c5091e8b95d79a385da0cce2f19eb52dee6200f70665ee9e02a7c0ef09edf", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5041089.bin", "bytes": 576, "sha256": "86df341eb066fec76432f9e146405601d5a792e38db00dc1e01fbd0c82305830"}
+{"file": "idx-5041089.json", "bytes": 432, "sha256": "ec02853b603eb150a3387a2a7c6d3c915ca73a7a4da1853b9f35e0ac03e6f780", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5099033.bin", "bytes": 576, "sha256": "2436ac3070def74c36aec140e1ff9ec1a2c04a71bd9e1e17bfa51701d378b6b2"}
+{"file": "idx-5099033.json", "bytes": 432, "sha256": "21918f5680ae1f323d0ecba9371f108e8c4691208c1c453bec1992c76885e4eb", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-5562582.bin", "bytes": 576, "sha256": "923ba64934c0ede09aa23bda63ea216fd2595613862e266c16555ddd6893fdb0"}
+{"file": "idx-5562582.json", "bytes": 432, "sha256": "d2a44d5a65700e7315ea119118b6288ffc46cbde8e303b714c378b1a9bc9c071", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "idx-7416776.bin", "bytes": 576, "sha256": "9c2197442091c338b0b4c24e051696c84387ed02731ecaf762321ae4074c1515"}
+{"file": "idx-7416776.json", "bytes": 436, "sha256": "3f317235538cbcd0e187f25e40d8c662ed4029c52ac6601549e5f33678216333", "host": "zenodo.org", "http": 206, "outcome": "response"}
+{"file": "irsa-retry.data", "bytes": 2731, "sha256": "83f8f709d99c2a0aa572de491e886a8e10ec19d3e06806db43f57b9e16c8e2f8"}
+{"file": "irsa-retry.json", "bytes": 341, "sha256": "b2317202c75362f0ad4d64ebb22b9622cbcc50a1943e424d9f94b20c35deb189", "host": "irsa.ipac.caltech.edu", "http": 200, "outcome": "response"}
+{"file": "irsa.json", "bytes": 362, "sha256": "840073d029b2ec7b9486f237670645ee11735d1674aea0de3f6fb50560790446"}
+{"file": "stilism.json", "bytes": 385, "sha256": "a9796b28b4bea015a488b08784e1a244ca167d0cdd5906507b38e3eed200ad1a"}

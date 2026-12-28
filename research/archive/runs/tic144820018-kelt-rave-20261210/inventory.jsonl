@@ -1,0 +1,72 @@
+{"file": "00891-flame.adql", "bytes": 142, "sha256": "3a488760f0b9b5ff86cf41c11e4ccd4877ad95cb42d0b31df9a82fc53e253551", "tables": ["gaiadr4.ap_xp"]}
+{"file": "00891-flame.csv", "bytes": 144, "sha256": "98629d1a2eae3d5ac67da7a90d0ed19e9d9e3dc492a5d15f764a91195951f2fb"}
+{"file": "00891-flame.json", "bytes": 508, "sha256": "8c84cb8687bcb535695d722b4ffb309aa732ae54f8ac97560e5a2f7a38375ea6", "host": "gea.esac.esa.int", "utc": "2026-12-10T11:51:15.330689+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "RESULTS.md", "bytes": 3851, "sha256": "e8e3991711afe9dbd2afa9e03b94dae2888de4beb19b156d19845ed22b964792"}
+{"file": "apJoker-metadata.fits", "bytes": 108604800, "sha256": "1bf3e797a8d34694233d3f02ee0a15de7bd459db61166c3384aad02417777593"}
+{"file": "apJoker-metadata.json", "bytes": 364, "sha256": "8c91cca01e30a10558f6db74409ffca413e296054fe54af4ad10fee21ac7bf6a", "host": "data.sdss.org", "utc": "2026-12-10T11:51:15.330444+00:00", "outcome": "response"}
+{"file": "apogee_vac_apogee-thejoker_v1.2.sha1sum", "bytes": 64, "sha256": "8e652650be53df67b7bd78f6cf26b3fcd66d1e897a848fc268b16a3af6ff62bf"}
+{"file": "dr3-bridge.adql", "bytes": 76, "sha256": "277336508aa9ff4957ba2c0a5f1b0f8e1a3c44be060b21e07fb4e9ce66aa2f29", "tables": ["gaiadr4.dr3_neighbourhood"]}
+{"file": "dr3-bridge.csv", "bytes": 177, "sha256": "9db73c176406846f8363a68ca069a1410b70a96fc35cdfc0cdc6dcae147ef7ff"}
+{"file": "dr3-bridge.json", "bytes": 442, "sha256": "12edf785aaa8d43d4f4cc2ab9f1633870d6575c3d5cf6f7b9c5e0faf6376543c", "host": "gea.esac.esa.int", "utc": "2026-12-10T11:46:54.674901+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "joker-and-rave-index-v2.json", "bytes": 79931, "sha256": "552ae6ad4cdc3faf173ada3423c4f4a597650724d4ffb1204931a9c223425672"}
+{"file": "joker-and-rave-index.json", "bytes": 79891, "sha256": "a78a7b8d22252d5a63c101795ddb7318076eeef9b5ab288902cd39e2f592be14"}
+{"file": "kelt-exact-box.adql", "bytes": 250, "sha256": "b9cd0a175c6d44321158224e22d96bb6b7f882a153e23606c89d4e61c1bc010a", "tables": ["kelttimeseries"]}
+{"file": "kelt-exact-box.csv", "bytes": 134, "sha256": "69909a144f7173cd9537ff020af65aee316aa19219f1237c214c65b88428f369"}
+{"file": "kelt-exact-box.json", "bytes": 624, "sha256": "8049f82bb55a11c4ba752bb3f66c5efc831c98d15f87f873997a36a444a5babf", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:47:28.060119+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "kelt-field-control.adql", "bytes": 115, "sha256": "6ef33f6594b9b10021c8220c5094e0587bb881efd6050991d991d0ccb959e21b", "tables": ["kelttimeseries"]}
+{"file": "kelt-field-control.json", "bytes": 757, "sha256": "23b03df48d66a0ff9b67fef323e2aa36fdc8887398e4f04d6489370b1b6771df", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:46:52.944443+00:00", "http": 400, "outcome": "error"}
+{"file": "kelt-local-box.adql", "bytes": 259, "sha256": "e4ab35683f27424a6e38369340a4c0b4bc307d5b8d9414fe26da2c77560331af", "tables": ["kelttimeseries"]}
+{"file": "kelt-local-box.csv", "bytes": 21192, "sha256": "ddb7d226fe75a1cf97868e3aca2017944512d17c4fcb23acd0c66c68cd8dfbeb"}
+{"file": "kelt-local-box.json", "bytes": 637, "sha256": "077e7341ab3d81ae0c65f31b0af71aaa85fef41bc9eb382b6debc1844824a2bc", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:47:28.060068+00:00", "http": 200, "rows": 156, "outcome": "rows"}
+{"file": "kelt-s34-control.adql", "bytes": 249, "sha256": "e045c5ba13071a2669e52b44ed6b84f3dd1c0b7c0b64f84aacd112158f16c65b", "tables": ["kelttimeseries"]}
+{"file": "kelt-s34-control.csv", "bytes": 10930, "sha256": "3341efd36f0c64f838b7025c1500cf035fffd2eb47536364043f307fb7a14b85"}
+{"file": "kelt-s34-control.json", "bytes": 626, "sha256": "1a390bf20baa85a21ddf0c696647460a487cebe9c163114b6a3a0ee2767dd3f6", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:47:28.060214+00:00", "http": 200, "rows": 80, "outcome": "rows"}
+{"file": "kelt-schema.adql", "bytes": 94, "sha256": "5560490e2cbf5ab2aaf2887f2f7187c5e4132bedda75aaa50472b14edc92806b", "tables": ["TAP_SCHEMA.columns"]}
+{"file": "kelt-schema.csv", "bytes": 1329, "sha256": "1400099647ce929f90081f9e90b7587e67e5d8fc6d137d6ce472ce7d08771d21"}
+{"file": "kelt-schema.json", "bytes": 470, "sha256": "a16787ca1e1636b9a413a4c891b3b7e194c803936d63aa360f5ab8b47fd80838", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:46:52.944031+00:00", "http": 200, "rows": 28, "outcome": "rows"}
+{"file": "kelt-target.adql", "bytes": 117, "sha256": "b51763b9e931a7b064b77f804f9b3fef22ae67d73c75faac4929c6358cc563e2", "tables": ["kelttimeseries"]}
+{"file": "kelt-target.json", "bytes": 759, "sha256": "b961603004f25fd41152372bf8755b8db185a340c83b621b3c6f8ec05441ba62", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:46:52.944384+00:00", "http": 400, "outcome": "error"}
+{"file": "kelt-transit-control.adql", "bytes": 117, "sha256": "d172a3b2ffe6b282b690040cd5e8b20a68175e0827243c2095ee2ba8f551146f", "tables": ["kelttimeseries"]}
+{"file": "kelt-transit-control.json", "bytes": 759, "sha256": "3e7306c89191c51cc61c47461acdc4df02c724ad1b9d617f786e371f5ea1c961", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:46:52.944487+00:00", "http": 400, "outcome": "error"}
+{"file": "nasa-confirmed.adql", "bytes": 156, "sha256": "fc74cc219c7d3286bedf117b6fd7d0ea1338629c386afedb14d71cf1d87c8d79", "tables": ["ps"]}
+{"file": "nasa-confirmed.csv", "bytes": 34, "sha256": "c882785ce5b1c68e56faed1df7c0a99ac9705051408fd4eb79fc931a4c670e8d"}
+{"file": "nasa-confirmed.json", "bytes": 529, "sha256": "ab9e68125a5227565bffd771ce7e5747ddf33e34976b8e19fa90b9a1cf8caa0b", "host": "exoplanetarchive.ipac.caltech.edu", "utc": "2026-12-10T11:46:54.675287+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "rave-batch-0.adql", "bytes": 3552, "sha256": "01a4a8b651947d2ee8269b675c46a7ca5f76e3fc4948c7a66d59bec4ae6e5333", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-0.json", "bytes": 3908, "sha256": "8f269ad1420b8509d59c5c4fcc7dd68963cb014b39fa63bf9ea5672c736e20ad", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:33.159172+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-0.xml", "bytes": 5844, "sha256": "239de31b0f0f78082d24edae44e2d57b64fbd70e8c66a05d14bdd37e852a82fe"}
+{"file": "rave-batch-160.adql", "bytes": 3554, "sha256": "4e612590e157225be295be60640c545f31ab1ccc1848ed92e122d87e7d16b3c2", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-160.json", "bytes": 3910, "sha256": "416a0e331187e003f0a25487a261a4bef8f35e096b24ee304f49b53774a5b072", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:33.159452+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-160.xml", "bytes": 7213, "sha256": "5478fd43ed671604291aa60bc78698f6cc154b2f4ffb7fcdbc2c657ef6353957"}
+{"file": "rave-batch-320.adql", "bytes": 3532, "sha256": "d2fbe579ea5de167c80bc66861bf36554352bcbe22c0705f12994993d87d46df", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-320.json", "bytes": 3888, "sha256": "8210461a5b76bc75bb33d9e4c5fb9787d09e78ce6648a4e67fee125de786616c", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:33.159614+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-320.xml", "bytes": 7849, "sha256": "4f1b425f1e05e19d70b4bbad722829b64adee1e02fb0fe4009d79bf1646cc562"}
+{"file": "rave-batch-480.adql", "bytes": 3534, "sha256": "2733a99318ab2e5811495ef33e08df16aa41ecdf0fcbf955e874e76bc848e396", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-480.json", "bytes": 3890, "sha256": "c8c9b1cabd4d0a933acc883c302ca213249f603d60f4bf5ac8a9073d58116ba4", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:34.347612+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-480.xml", "bytes": 8473, "sha256": "6885c89f272883e5807435b879b45bddaf7eecbcad577398affd199912fbcd8e"}
+{"file": "rave-batch-640.adql", "bytes": 3557, "sha256": "32177521784e72f601186f4667faece90b5f689d78c7cf078200b2c4dae3973f", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-640.json", "bytes": 3913, "sha256": "7316b08408b73e1e616deed8cc552d70d5685a145e4ccb8b005c29d3c12b7069", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:41.877944+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-640.xml", "bytes": 7870, "sha256": "5c05daf154c95f3e266b40492261c6737c8e9a60fe97768a2153a1b76f71733e"}
+{"file": "rave-batch-800.adql", "bytes": 3554, "sha256": "d67b78cc295f7a52718a4a5d91257f6bd2198a17cddac1c46c0066a8329c5904", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-800.json", "bytes": 3910, "sha256": "11dfdc65e274a99d815188a2b78e6f96f8d2384724a4fd893fb2cbfbc177511d", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:49.317623+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-800.xml", "bytes": 9136, "sha256": "598a5cf9d1925c21337ece27858ad0ef389210f9743d8ad73cda4ee966313dbc"}
+{"file": "rave-batch-960.adql", "bytes": 1117, "sha256": "c6b7fd7f5db478c87c8b0654e9d09a93c4e73428b5fe781adc38c2858a459b88", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-batch-960.json", "bytes": 1473, "sha256": "c1d3a2d66575612087cae71a590f2469188f667f1c3a099ab36f53bd3892834b", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:56.592321+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-batch-960.xml", "bytes": 5310, "sha256": "a10a3d06db3a53267f742b99cfe5421b5c8b6866a2b83c286dd677ef0ff166cf"}
+{"file": "rave-exact-xml.adql", "bytes": 380, "sha256": "4867f1aaa07b47c56525ce7b041f0c088b214a4b199fe1993b78743078b0c993", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-exact-xml.json", "bytes": 736, "sha256": "c2713e20f555ef829674f1fd899bc1d4d68345154a89cdda0b2abc7a6eab6f71", "host": "www.rave-survey.org", "utc": "2026-12-10T11:47:29.226531+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-exact-xml.xml", "bytes": 2515, "sha256": "59318f124920077d632dca17a7717263f87fb8db66e5475c0c331b333d68539b"}
+{"file": "rave-exact.adql", "bytes": 380, "sha256": "4867f1aaa07b47c56525ce7b041f0c088b214a4b199fe1993b78743078b0c993", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv", "ravedr6.dr6_x_gaiaedr3"]}
+{"file": "rave-exact.json", "bytes": 1095, "sha256": "3253a756cd293742b7cf805a2f552a0e9dbb158ffd115c97856b07720f0c2a6f", "host": "www.rave-survey.org", "utc": "2026-12-10T11:46:54.650355+00:00", "http": 200, "outcome": "error"}
+{"file": "rave-field-control-xml.adql", "bytes": 350, "sha256": "3195d9d56e4b99eb06c184246053bb6ed773874c9571a385e72b69b5d0b500f6", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv"]}
+{"file": "rave-field-control-xml.json", "bytes": 706, "sha256": "c481f9a879e1d9f13a3f9755aedc82282b291c75fca813107914497cae38f3f1", "host": "www.rave-survey.org", "utc": "2026-12-10T11:47:28.060006+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-field-control-xml.xml", "bytes": 2358, "sha256": "a8bbfb1714fe299acda7bcc0c20f94e06f582368368133195d38cd009e8d40f9"}
+{"file": "rave-field-control.adql", "bytes": 350, "sha256": "3195d9d56e4b99eb06c184246053bb6ed773874c9571a385e72b69b5d0b500f6", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv"]}
+{"file": "rave-field-control.json", "bytes": 1065, "sha256": "4b1d37b22126f466352575ed3390adeb0bb0ded7c2632bf5b78931e361fe7a6d", "host": "www.rave-survey.org", "utc": "2026-12-10T11:46:54.205477+00:00", "http": 200, "outcome": "error"}
+{"file": "rave-target-xml.adql", "bytes": 355, "sha256": "c02dc839463757f4b3ed59db203da4144c1c6c26e955a377f74a4bd750646a23", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv"]}
+{"file": "rave-target-xml.json", "bytes": 711, "sha256": "d8815058cf3437e418e231359b141f3d4b2cea00cf56a1a6e4da7203b4ff8e59", "host": "www.rave-survey.org", "utc": "2026-12-10T11:47:28.059689+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-target-xml.xml", "bytes": 2361, "sha256": "85e4d940f1bebd2fe97d99f2148ad864b1ddfe950970ed8cdd836937bf58bd67"}
+{"file": "rave-target.adql", "bytes": 355, "sha256": "c02dc839463757f4b3ed59db203da4144c1c6c26e955a377f74a4bd750646a23", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv"]}
+{"file": "rave-target.json", "bytes": 1070, "sha256": "627be1dcf97280b68de016a720bc43be31cdc55c60e8b15ac6ca1283b5efa88f", "host": "www.rave-survey.org", "utc": "2026-12-10T11:46:52.944565+00:00", "http": 200, "outcome": "error"}
+{"file": "rave-wide-control.adql", "bytes": 295, "sha256": "ab37ee26f15dad15d8b08090b9208d980dfc5cc6d318ee68b6e96f707d78e2b4", "tables": ["ravedr6.dr6_obsdata", "ravedr6.dr6_sparv"]}
+{"file": "rave-wide-control.json", "bytes": 651, "sha256": "95a125dc7324672a951b601268157038e9c9e2fcc7fb21db72da750fbc77f2ac", "host": "www.rave-survey.org", "utc": "2026-12-10T11:48:33.158772+00:00", "http": 200, "outcome": "response"}
+{"file": "rave-wide-control.xml", "bytes": 6643, "sha256": "c2f9e07b7bea413e4cd61f0fb72c40e700c950ebcd17dde7c55852b7b93f4adb"}

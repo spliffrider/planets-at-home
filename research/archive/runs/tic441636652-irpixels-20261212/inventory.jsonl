@@ -1,0 +1,86 @@
+{"file": "RESULTS.md", "bytes": 4842, "sha256": "3eb473f590c9e174ea5b48965ef40ce04ceb90e013b8db411a813e2fb382a1ea"}
+{"file": "cutouts/dr1-d1-265.fits", "bytes": 3954240, "sha256": "deec60de79f08a42847cc691b7fd44726a18954c9bd859d698212ddb49a771b8"}
+{"file": "cutouts/dr1-d1-265.json", "bytes": 433, "sha256": "9c332529d081c8c3d8984944d040f36b728f34dd4582428048f893c93e5e199b", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:50.168374+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-056.fits", "bytes": 3954240, "sha256": "e99c8f71699581a4c5afdafa89d0f31aa5b795806d731796005058d19aba954a"}
+{"file": "cutouts/dr1-d2-056.json", "bytes": 421, "sha256": "b4832f4a3ab8bbbd48ecb352130459f93cea54f47f3be67c7c8bde2a7b7e87a2", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:03.856839+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-058.fits", "bytes": 3954240, "sha256": "27412e028e864c12c2a0eb5942dd406781030411b91edd98da6036e0510e9d07"}
+{"file": "cutouts/dr1-d2-058.json", "bytes": 421, "sha256": "c71a6b70c912754952bedb4362270ea48648347c462223c196c5e075fd7e4dc7", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:07.680454+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-060.fits", "bytes": 3954240, "sha256": "5cd6a9a049a9bd709ff1a42d21b5d9835828e84aafe2ed8f159319c432fd2c0e"}
+{"file": "cutouts/dr1-d2-060.json", "bytes": 421, "sha256": "4e5768f9931352d38b60c44ec13e65dd373bcdb34a57621677277ed167a19869", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:19.113045+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-063.fits", "bytes": 3954240, "sha256": "a0cd6c3fb6f4b403c21b0148c6877859b587b9e47926f2b889f19051118d6160"}
+{"file": "cutouts/dr1-d2-063.json", "bytes": 421, "sha256": "7fd7a1cc5a1c15290b630eaadcaf612140b909ed04e9ad486b6ceae3fea84f18", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:26.542623+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-176.fits", "bytes": 3954240, "sha256": "38f02a6029096d1ed9bb439f9d37fd4016f414c6dabc4f2605e317e9ee9c3233"}
+{"file": "cutouts/dr1-d2-176.json", "bytes": 421, "sha256": "ba9be8959b3c44575d6c86be518889b315e4e6c65e2f446a2b0a674f97457e50", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:32.010382+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-179.fits", "bytes": 3954240, "sha256": "2298c3fb07465f89059d9beae91eb3219759733be1a4de2e12d91077af2131f4"}
+{"file": "cutouts/dr1-d2-179.json", "bytes": 421, "sha256": "07dcb31dc2bff53a9f887558e417f8660d6a74f2a69523e2127efd2938192923", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:39.103791+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-181.fits", "bytes": 3954240, "sha256": "29cd218003fc66ab35f4954f52bf4534a19791dec72669c1ac989943d2c97802"}
+{"file": "cutouts/dr1-d2-181.json", "bytes": 421, "sha256": "411c9891487fc3d1c4d6eb49806b6a4478bdfc9ca028f6d0c0dfaf07993b6988", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:50.029122+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d2-182.fits", "bytes": 3954240, "sha256": "5416cf5b63439cec26fe6cb3d2f3cac595d1cae402a4457c005b5a32a14ea69c"}
+{"file": "cutouts/dr1-d2-182.json", "bytes": 421, "sha256": "ee0fb86ae16d946bbe590319b8e451df2eff093955c58e029a4fb2cbe282f9d5", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:50.892868+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-114.fits", "bytes": 4037760, "sha256": "c1e95c6f2a929af6421470d28ab295e4b33471bfe83b5ba82443d0e96ac723d4"}
+{"file": "cutouts/dr1-d3-114.json", "bytes": 421, "sha256": "5a6706643ed7600d0ea58306c24e9d4aa179f044b79429d1e9e1b02870f9342e", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:12.609427+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-117.fits", "bytes": 4037760, "sha256": "540f3e35d5a048ef3696a9dcb41598fa9c0aef3fcf21c3d182d25004aedc6bd6"}
+{"file": "cutouts/dr1-d3-117.json", "bytes": 421, "sha256": "c899ef25f2c936107ebe2d8afb2995cc5b583b8eedf803593074984945b148b7", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:12.609575+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-148.fits", "bytes": 4037760, "sha256": "5bb60448ab58349763ae60bf5df7e6db711c8b2be6dab736343424531c1e242b"}
+{"file": "cutouts/dr1-d3-148.json", "bytes": 421, "sha256": "3f38cf5fa8e6da10e85e27809fa33175aaee0949ff4ab6727177bdb8b3d20843", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:24.745545+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-151.fits", "bytes": 4037760, "sha256": "f85f5b256e3c3d2f57d7de67adb081d8ba1b769e3f05677fba04ad4f93354a3a"}
+{"file": "cutouts/dr1-d3-151.json", "bytes": 421, "sha256": "1379d8503d9ba28e6448ebb8e41a11499e90d0bb20606522366b6b6151ebb247", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:25.106813+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-153.fits", "bytes": 4037760, "sha256": "4ba77ead0ca06547cb99ff862de4d4ef5836317315ef327772dcb287e1a98b3b"}
+{"file": "cutouts/dr1-d3-153.json", "bytes": 421, "sha256": "6b7f3ec5c207b55f579e06846bcae8352fd5ee929b4d0452981a7bd8fbf750c6", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:37.390336+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d3-155.fits", "bytes": 4037760, "sha256": "11939066e2f3ffa7857b33f2a976045e520555ce0f39a947725183210e812941"}
+{"file": "cutouts/dr1-d3-155.json", "bytes": 421, "sha256": "86e1565c4a436920b6bacaefea20986362f04ad6a3a8096407e2c738f4c4d423", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:38.186000+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d4-266.fits", "bytes": 3951360, "sha256": "2f94b54c75165f8bc09a0213191f605f406bbea5b7b3e93ebec8576cfd14cbc5"}
+{"file": "cutouts/dr1-d4-266.json", "bytes": 421, "sha256": "2e8b2431d95a9c814b037257df942f91dc45067a55c8a9e4aa6ee6996b6c2cd7", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:50.405338+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-057.fits", "bytes": 3951360, "sha256": "a661ac5a2e3e14fac55c29bf783d93294378bdae321888497ec7551af1e8532b"}
+{"file": "cutouts/dr1-d5-057.json", "bytes": 421, "sha256": "4246144cca6ff09d8193a9f743c9c47acf706dab42df5b6d61d2f2097a14d5e0", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:07.571327+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-059.fits", "bytes": 3951360, "sha256": "0d0048d365eed83fc37f2df2578fa22898866b059be601d3026322a039e432ae"}
+{"file": "cutouts/dr1-d5-059.json", "bytes": 421, "sha256": "fd96886f34d76721ff68316ae98ccc3c69a568b044165833a3134eb41dd48edb", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:16.260583+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-061.fits", "bytes": 3951360, "sha256": "102b1f48180286f7acb24023b2ad0b7796d98ca15cbd8ccf7f5a79acb142764e"}
+{"file": "cutouts/dr1-d5-061.json", "bytes": 421, "sha256": "4cc103dd378a74343eda958baede227c0e06e1e4976dcb2f24f11fb72f7c060c", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:21.146527+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-062.fits", "bytes": 3951360, "sha256": "357e83ebda4f021c209f2cfbf769e416469d924565bb8b03aa1b0c73ab755bd6"}
+{"file": "cutouts/dr1-d5-062.json", "bytes": 421, "sha256": "d988fecf1bee5f9f9310ebf881e562c689d9ae0ba57cf26df895c98008439357", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:21.175353+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-177.fits", "bytes": 3951360, "sha256": "5db2369602f92a38daedc1b372bf57b24c7b094ec687e278db1cd9a3b08cf024"}
+{"file": "cutouts/dr1-d5-177.json", "bytes": 421, "sha256": "fd7c2981a280ae61e1ff12426d3ae53c760152647249bba5d33074bf932f13e1", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:36.054131+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-178.fits", "bytes": 3951360, "sha256": "4ab24f999902dae212e4cfc56340a355400afce915401a98ead89591652ab30f"}
+{"file": "cutouts/dr1-d5-178.json", "bytes": 421, "sha256": "cd87507ac544b9f4f26a29e39b3a60e384c66079649dba8ed0c8f497ecce9c5a", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:36.280937+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-180.fits", "bytes": 3951360, "sha256": "b8b7aa901799c402b65ad84fdb4a4bd0d1e0ae4dc9630235c5f58fa0ab2eb23f"}
+{"file": "cutouts/dr1-d5-180.json", "bytes": 421, "sha256": "ce0e3bbccbc42abb2f072a7f8e6f982dfaa742cd030b53408927ad7462c76a68", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:44.380783+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d5-183.fits", "bytes": 3951360, "sha256": "a4ae4bcd4b3baa8e6c6bf1aeef5a9378e5dc16322187106b39a0d68306d70b8b"}
+{"file": "cutouts/dr1-d5-183.json", "bytes": 421, "sha256": "e77c41fc88326408683fba425e7e6ae12b59804218192f6d9f0005be03c60c85", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:51.169574+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-115.fits", "bytes": 3951360, "sha256": "ba893f67fde9a8dbc5f2203bc9d62f682e85eb23e2f5be9a9237b0fab41d26d3"}
+{"file": "cutouts/dr1-d6-115.json", "bytes": 421, "sha256": "026ff862e6c3df3301de82b8fa9b6b7f2498f0acaac8a91eafe7d288ed0c1cfa", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:12.609326+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-116.fits", "bytes": 3951360, "sha256": "fe5b01925141b798a5a8c36999d755dcadc5b7f5eedd9e074f156fa602e238af"}
+{"file": "cutouts/dr1-d6-116.json", "bytes": 421, "sha256": "bd372777af1ed9fa5a0f8fd8a051674aefeec87b7a3bb988c227592581488ee6", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:12.609497+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-149.fits", "bytes": 3951360, "sha256": "4b21d6319c84a9a7f92519bd28ecc4606b64341a63ce272ebb91d9c840cf1814"}
+{"file": "cutouts/dr1-d6-149.json", "bytes": 421, "sha256": "e4d18c86e861a4ca4258e2f4bc89a89a86f9168932d8ef22b22606f0abb24b57", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:24.944008+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-150.fits", "bytes": 3951360, "sha256": "3e37eb597d76eee424fb7e95b0887ee5d13d9b0286b2bb6bf43551dc7b78f221"}
+{"file": "cutouts/dr1-d6-150.json", "bytes": 421, "sha256": "e9aad7a75a823114812d1b60bdab6b636069b017dc7ccdb8d08a5e61830ca4b2", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:25.060141+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-152.fits", "bytes": 3951360, "sha256": "159a49b5e3b0bfdb282bb3ec68731bb3d0ab3bc69719bdabce2b806163151198"}
+{"file": "cutouts/dr1-d6-152.json", "bytes": 421, "sha256": "e88fdad98513862f3cb400041bb721b7fe8c2c4b9b1b35d6d9734a186435c371", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:37.197291+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/dr1-d6-154.fits", "bytes": 3951360, "sha256": "a4d28616a059a7015bda96feba8de716ee62ee33c500888f88c20361fe9d8e41"}
+{"file": "cutouts/dr1-d6-154.json", "bytes": 421, "sha256": "468086b04e7599a93dab89eb39148f2c8ed1a69bd78e09e27bc5c7dbf834159b", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:37.663178+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d1-300.fits", "bytes": 3954240, "sha256": "a66b259e49c6f6076188e66a65990649550c9972358abb1990c74d8d7e1a4fbe"}
+{"file": "cutouts/qr3-d1-300.json", "bytes": 421, "sha256": "00c2bcfc14047f7b6758565fa7b77d352a099b310cb9c8aa965e606b6f6a531e", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:50.477843+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d1-302.fits", "bytes": 3954240, "sha256": "adf740c80660563bbc0631fcb28b0c1b51fc915010d9377815920bb68afa8bd5"}
+{"file": "cutouts/qr3-d1-302.json", "bytes": 421, "sha256": "93c5ad259343e5cda5fdf940e7e50d6197b4fb79a6af59c01237f9efb606e37b", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:03.726496+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d2-342.fits", "bytes": 3954240, "sha256": "5c16476e0c663c06b1c0750d00ce489a53149acddf1472239a83fc254522660e"}
+{"file": "cutouts/qr3-d2-342.json", "bytes": 421, "sha256": "beb6e8ef8f413e4ba9840eab8cf5a77b9f319175b75a782a78db08034587675c", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:01.865345+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d2-344.fits", "bytes": 3954240, "sha256": "e3b1c181330e622faa198a9f7977b0f47c7ad64a2a4c25ab7013c8a51ab8fc3a"}
+{"file": "cutouts/qr3-d2-344.json", "bytes": 421, "sha256": "90e2eb95375e3eae8b0e5aa7b05dad5fd861ee8838480a781e083d6237d25b4f", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:02.155256+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d2-345.fits", "bytes": 3954240, "sha256": "ad71eda7300696f913ed6834cf26682e0c4d52edf11ea1266f3842a027daff96"}
+{"file": "cutouts/qr3-d2-345.json", "bytes": 421, "sha256": "a5a8b2774cc1b2d095f50fc1e661d4c1b3383a52718f8db6e126f5f86df39993", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:04.123127+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d2-347.fits", "bytes": 3954240, "sha256": "cbd37cb90c3f48443b4be917d8ec7a439a2ddffd0508a5d2842df6dc69bcea54"}
+{"file": "cutouts/qr3-d2-347.json", "bytes": 421, "sha256": "4e2b3b3d9c7871ccddb080e808ecc2758b21f48a88d42f5d0e8427eaaae7243e", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:16.065115+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d4-301.fits", "bytes": 3951360, "sha256": "88760fc2ae8c5f873530dbebbeb00d7b47d21c6e2ed6a7dc2b929f9c9768080c"}
+{"file": "cutouts/qr3-d4-301.json", "bytes": 421, "sha256": "8f8a0838c9ba07d9f630c49e24790d71f8a1c397752a9337fc2134f888dc8772", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:08:50.773564+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d5-341.fits", "bytes": 3951360, "sha256": "39177a66570a78706ea4fd3810c9029ff6a1e973b44a08fcce0015ee6ec4769f"}
+{"file": "cutouts/qr3-d5-341.json", "bytes": 421, "sha256": "1bfa39018c3c7d5111e8ca50eed057a423975a1ed5178d3dfc7759fc0aeb0a64", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:09:55.514489+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d5-343.fits", "bytes": 3951360, "sha256": "35b0a602ff927fe70932864d3aa800b26a775261cb4b6316ef05267ad470f41b"}
+{"file": "cutouts/qr3-d5-343.json", "bytes": 421, "sha256": "8feaa080c87ed28fd5360868875768da9cf89c1b3c7207902f5d5db84f836604", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:01.974648+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d5-346.fits", "bytes": 3951360, "sha256": "b9337224a9fd1e6f804f398f2564143ce99969da01ef06f7293455d929695060"}
+{"file": "cutouts/qr3-d5-346.json", "bytes": 421, "sha256": "c9f4a902a0d8c68cef91c6fe3ba02a53a2c3e78052a0ddb3e511a21f2368bbdb", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:14.989238+00:00", "http": 200, "outcome": "response"}
+{"file": "cutouts/qr3-d5-348.fits", "bytes": 3951360, "sha256": "00f3f528bf62964c19bbed3a125d881214f4216ccf7489e021bdc658159de305"}
+{"file": "cutouts/qr3-d5-348.json", "bytes": 421, "sha256": "5b3f175595416d0f49f5fd9b01d11239174dba7b235f1c6285d47c8ab78d6240", "host": "irsa.ipac.caltech.edu", "utc": "2026-12-12T01:10:17.047159+00:00", "http": 200, "outcome": "response"}
+{"file": "plan.json", "bytes": 20803, "sha256": "d81df132983cd1615376fd826305d41362af73160fba060476d5e0f342e9b935"}
+{"file": "scene.json", "bytes": 1122, "sha256": "adf19ff1ac7d04c751867f853c4eba216fac942ba10c5db7a4466383fef5e647"}
+{"file": "sensitivity.json", "bytes": 121791, "sha256": "2bdbd51aaabfaced4c8d186b7ee009dfe66a142c29e9c27a141804abe76064f4"}

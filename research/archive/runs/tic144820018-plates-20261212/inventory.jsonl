@@ -1,0 +1,88 @@
+{"file": "RESULTS.md", "bytes": 7078, "sha256": "ae8c34cb54ee4ba01cedba9faa076095e5d62e8858f66663e61e61d60ef236af"}
+{"file": "asassn-binary-control-apass.data", "bytes": 182, "sha256": "baae6934f307d9e6ce25d9636f724ae3588af9bb5da175840b40d9c31595aed6"}
+{"file": "asassn-binary-control-apass.json", "bytes": 429, "sha256": "53ec0385906f81887ecbb6605a47db89a218a9d617e3ba26b5b781c746828dc3", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:08.334210+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "asassn-binary-control-atlas.data", "bytes": 182, "sha256": "baae6934f307d9e6ce25d9636f724ae3588af9bb5da175840b40d9c31595aed6"}
+{"file": "asassn-binary-control-atlas.json", "bytes": 429, "sha256": "ee1407c6aa0772f739c295eecba61649fe34297dd06eae5e85bd60e297929253", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:08.311655+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "astep-home.json", "bytes": 205, "sha256": "e45187f8c45c48b342e34a2d8e48fca88eb78a48db17b05a3e8c677b14fea158", "host": "astep-vo.oca.eu", "utc": "2026-12-11T21:42:29.226461+00:00", "reason": "timeout", "outcome": "error"}
+{"file": "dasch-associations.json", "bytes": 24606, "sha256": "86e9f5a95f5f0f7b3fb094854fa17e3de72e9fe84e43e1fae5e87e92d9cf75c7"}
+{"file": "dasch-frozen-ephemerides.json", "bytes": 65373, "sha256": "037d6c7afc6b0d45c18db705a6061ec48e02f75a4c5bdc6c53001cf8372ff29f"}
+{"file": "hats755-013-ap1.data", "bytes": 6127, "sha256": "408a157f5a82241417c4b0037a9f16885ea4109c58622d3d2ce0c4276c35ad51"}
+{"file": "hats755-013-ap1.json", "bytes": 429, "sha256": "e393981e2c69c36bb39a36cd81585d185e6e80b817b5ea7364a14ccde389a9e2", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-11T21:47:21.571949+00:00", "http": 200, "outcome": "response"}
+{"file": "hats755-013-apass-lightcurve.data", "bytes": 473860, "sha256": "3fa55ea1029b4a5e61e7f3535a092c53c705504dda702c9f051c17c0c529ce2e"}
+{"file": "hats755-013-apass-lightcurve.json", "bytes": 427, "sha256": "b6deeab825ae7e36ba9232a9a1add7018a7b2b751e7d57ded9bb5cd07b207188", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:36.384865+00:00", "http": 200, "rows": 2909, "outcome": "rows"}
+{"file": "hats755-013-apass.data", "bytes": 342, "sha256": "1cbf000b8ae8f4ff2c23d95f83d6e86903a0258f221a3233897cbacb208714a6"}
+{"file": "hats755-013-apass.json", "bytes": 440, "sha256": "cfc7fa5aced08e5944a1667f2ad0e9d64ded4ebf84957b28620fae737363a707", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:06.804177+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hats755-013-atlas-lightcurve.data", "bytes": 466785, "sha256": "e3eec5d0b23007a5f6099507c374a096f3b9b222a799dabcc18e913f114d32cd"}
+{"file": "hats755-013-atlas-lightcurve.json", "bytes": 422, "sha256": "5934cc1cc9703fffa9040762b73d40f6519323001bab71c3d9c6eb1f0d30365f", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:35.058491+00:00", "http": 200, "rows": 2907, "outcome": "rows"}
+{"file": "hats755-013-atlas.data", "bytes": 330, "sha256": "1723497d1ed7ddaed86895c71867b2ae0720737f76639eef24a2129827d97a5b"}
+{"file": "hats755-013-atlas.json", "bytes": 440, "sha256": "572aaada56518dc578fbb4a531c25b2523a94480686bc01f34a75119d8581129", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:06.804120+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "hats755-013-default.data", "bytes": 1549803, "sha256": "815c70262b3052e84915ac4225b0a08ae7dd2dfc109f23baf81f3856b7df336b"}
+{"file": "hats755-013-default.json", "bytes": 438, "sha256": "8d2e3a035548d1a7291b25be374e4688e9329bb99b4694ba93abf0eb0e8c6fa1", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-11T21:46:26.749529+00:00", "http": 200, "outcome": "response"}
+{"file": "hats755-013-dr3-identity.data", "bytes": 545, "sha256": "96f3a3171a638b79ab9ec16e69c01bcb4b991b820d2ca713fcae06f87c42b815"}
+{"file": "hats755-013-dr3-identity.json", "bytes": 297, "sha256": "09727f3d92a65187cc1a7320008614c4989bd214c22f68cb6f34474e0e745dbb", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-11T21:46:24.858518+00:00", "http": 200, "outcome": "response"}
+{"file": "hats755-013-identity.data", "bytes": 545, "sha256": "60e6cd30726089bce437dfcf3d8786c097c914e4ca70cb198d67c5e9b1eef744"}
+{"file": "hats755-013-identity.json", "bytes": 297, "sha256": "f4eb91fb6969f30bef21b2e087f061ea8f23765ca4f7b2d05cccf8f66dc3bc0c", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-11T21:46:24.858273+00:00", "http": 200, "outcome": "response"}
+{"file": "hats755-013-nsc-epochs.adql", "bytes": 138, "sha256": "d52512908d6c97cb7fe241b6e57e25ea9a0d2558f8583d120b8aa6775adc6539", "tables": ["nsc_dr2.meas"]}
+{"file": "hats755-013-nsc-epochs.csv", "bytes": 988, "sha256": "a8af6e11f8f3dac63842c30ffc03e2c899cdae12fa144760292bc7b956ed4014"}
+{"file": "hats755-013-nsc-epochs.json", "bytes": 512, "sha256": "c9dd3cc393888a5eead40b5cc42afcf9a6d69109814bff0251c6890a3d1d7f9c", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:43:47.401260+00:00", "http": 200, "rows": 8, "outcome": "rows"}
+{"file": "hats755-013-nsc.adql", "bytes": 156, "sha256": "481f53aa1d56c5c2bfb4f718a8066639e6d2a44adaa102514eb1ef13fd2c9d45", "tables": ["nsc_dr2.object"]}
+{"file": "hats755-013-nsc.csv", "bytes": 119, "sha256": "a8bb2c0c80da453f60c7ce64a7d9851d52d5082dafc788a8cc029d7cbf2feec5"}
+{"file": "hats755-013-nsc.json", "bytes": 530, "sha256": "43afc7eb3c0555d312ea336524d338734aa25226321c3f39f1e40e16c6e66bec", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:09.268100+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "hats755-013-sky-patrol-subtraction.json", "bytes": 8656, "sha256": "19bb43784b9e211842e562eb33c04b040ec9d875dfd78b0821047faec19c0179"}
+{"file": "hats755-013-sky-patrol.json", "bytes": 15180, "sha256": "dfd4d4324462772692990be07f93c8abe2e296dbae090540c3dc874d98b12088"}
+{"file": "hats755-013-splus-dr4.json", "bytes": 1154, "sha256": "38cc718b77d9a41e023eb9a19c8eb2486f3ca4768cc3de97e9caf29ee8dc165f", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:28.743380+00:00", "http": 404, "outcome": "error"}
+{"file": "hats755-013-subref.data", "bytes": 1063671, "sha256": "9f30f462328d4bf9511033a14af4efcf1dd4106484679da3d84b06945627bec7"}
+{"file": "hats755-013-subref.json", "bytes": 486, "sha256": "bd6b84a56e45f7f5794c05e88d52b194425b002610c612016d76d4d4dc03a1a3", "host": "asassn-v3.ifa.hawaii.edu", "utc": "2026-12-11T21:47:21.572184+00:00", "http": 200, "outcome": "response"}
+{"file": "nsc-frozen-clock.json", "bytes": 8077, "sha256": "bc2738d4d7211b7c2bb35ca40b3e02cf735684d81d164c3757009faaf09a19b9"}
+{"file": "nsc_dr2-measurement-schema.adql", "bytes": 99, "sha256": "d3e51b6b0a6f6270d323c26491c24daedae5d76964d213403dc49ea36a6b79e9", "tables": ["tap_schema.columns"]}
+{"file": "nsc_dr2-measurement-schema.csv", "bytes": 29, "sha256": "52fd4e892b9dbe3c212e3b61a06249a37856967d0a0d547e215a84cafd86846c"}
+{"file": "nsc_dr2-measurement-schema.json", "bytes": 472, "sha256": "b95fcbcda8396b34259f4af7e1755b230b42b0a57582d3bb68001929bac097ff", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:08.707826+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "nsc_dr2-object-schema.adql", "bytes": 94, "sha256": "807a431193798555dc2440a049590c78a27a3ffb1517103afb7fc0e321eebb26", "tables": ["tap_schema.columns"]}
+{"file": "nsc_dr2-object-schema.csv", "bytes": 5661, "sha256": "4f06a125ff9c38086d0c87531c9f77c858e60b609ad53b1fa465667b4c3c5e4d"}
+{"file": "nsc_dr2-object-schema.json", "bytes": 470, "sha256": "2cc711dcb99d2f3891b4f395b53f6086d6860a0e1793fd6b9c9589bee4d0b8bf", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:08.719508+00:00", "http": 200, "rows": 99, "outcome": "rows"}
+{"file": "nx-vel-binary-control-apass.data", "bytes": 182, "sha256": "baae6934f307d9e6ce25d9636f724ae3588af9bb5da175840b40d9c31595aed6"}
+{"file": "nx-vel-binary-control-apass.json", "bytes": 431, "sha256": "25a846f1eea2fd870589bdcceb0b2d2ada64523538d69eff0b3f366737a29037", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:08.302068+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "nx-vel-binary-control-atlas.data", "bytes": 1164, "sha256": "485005e4fdfbb3090d632e255ab76f1cef687465248106b039f37abe7268ba8c"}
+{"file": "nx-vel-binary-control-atlas.json", "bytes": 432, "sha256": "d384c2aaf438efc5e22a1631db6fbba4ae06fd69e28f503f578e31ae72232524", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:08.284075+00:00", "http": 200, "rows": 7, "outcome": "rows"}
+{"file": "ry-cnc-control-apass-exact-lightcurve.data", "bytes": 714460, "sha256": "3ff5456536c9d382fd48aa9c3115fc824da03e7629b79f82274e52ffaf22cf6c"}
+{"file": "ry-cnc-control-apass-exact-lightcurve.json", "bytes": 428, "sha256": "13a1e1f5c73398e251d5ae8f10ab783c195959b3b50b259197ba9fe94fe58ea9", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:44:06.514317+00:00", "http": 200, "rows": 3653, "outcome": "rows"}
+{"file": "ry-cnc-control-apass-exact.data", "bytes": 347, "sha256": "8d9f62678a7c708f9bb4a54b2113095c4e8424c17001a82a13dc865bfe89838a"}
+{"file": "ry-cnc-control-apass-exact.json", "bytes": 429, "sha256": "f227a7792429a32ede36cdaeef01cff5998ddacb936bf265b52e0d9e805a91e7", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:43:46.863154+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "ry-cnc-control-atlas-exact-lightcurve.data", "bytes": 771167, "sha256": "c3da19a58c6c06e5c37db49be887b67c9afa6d257bf82f5eda64505dd98843c3"}
+{"file": "ry-cnc-control-atlas-exact-lightcurve.json", "bytes": 423, "sha256": "44391f8df96027f33c79d3458793e9445516f912f15eb74ac766fc539390facf", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:44:05.061721+00:00", "http": 200, "rows": 4187, "outcome": "rows"}
+{"file": "ry-cnc-control-atlas-exact.data", "bytes": 330, "sha256": "83de1e3ecf59008dd756eb507c55e802f272d32c97b5d8558379a6406edc0dd9"}
+{"file": "ry-cnc-control-atlas-exact.json", "bytes": 429, "sha256": "20f9ee8956b582f232d225390b37f40ee97ed8b18d3a4c9aae183310465ab18a", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:43:46.862711+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "splus_dr4-dual-schema.adql", "bytes": 94, "sha256": "30120b9ac44e95b43d665b70f4f26d6f2430ea31179e65a37f8aa7ebd42a9286", "tables": ["tap_schema.columns"]}
+{"file": "splus_dr4-dual-schema.csv", "bytes": 23834, "sha256": "9f4b59b37b5a11799e18791210223aae9c8ffaac5cea224c115faa23cdf2fbb1"}
+{"file": "splus_dr4-dual-schema.json", "bytes": 472, "sha256": "a07f2604dcddce56be58e214be1dea3c814a5ef23250aae35b783505a09a0b6e", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:08.740966+00:00", "http": 200, "rows": 373, "outcome": "rows"}
+{"file": "tic144820018-apass-lightcurve.data", "bytes": 401240, "sha256": "e0a19ab9c3cb41941667e49be5ad06cdecd5a840e8d99bbb635ac66e89457dda"}
+{"file": "tic144820018-apass-lightcurve.json", "bytes": 427, "sha256": "ea5ad17f2be28f1bad3f22f3eba02f7dd1db62a486a720428b94d8fb69dfa4fa", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:35.058397+00:00", "http": 200, "rows": 2144, "outcome": "rows"}
+{"file": "tic144820018-apass.data", "bytes": 884, "sha256": "b2e386da02226174de9672684dea8dcef9875974f5916329ba3f9dc64b8cc6d0"}
+{"file": "tic144820018-apass.json", "bytes": 441, "sha256": "27d1c01cca45c64ab06a84337d8a6906d5ad66e2fbc5ef1c13261a7538633cb8", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:06.804043+00:00", "http": 200, "rows": 5, "outcome": "rows"}
+{"file": "tic144820018-atlas-lightcurve.data", "bytes": 412860, "sha256": "b2e8ec6c20cd986180082c6a5673061b38fca71057322277e19d0862e2fc0f4a"}
+{"file": "tic144820018-atlas-lightcurve.json", "bytes": 422, "sha256": "4566069e5252393df5e5eb052e0318d6013955c0ec8b61060c18ad657bddbc0e", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:35.058018+00:00", "http": 200, "rows": 2170, "outcome": "rows"}
+{"file": "tic144820018-atlas.data", "bytes": 2987, "sha256": "0637d47f715d2808e44606fc9b9fb21af9dee82bb0af21b0d657e3a3e17367ab"}
+{"file": "tic144820018-atlas.json", "bytes": 443, "sha256": "7347f431f5e8ffe05bcba6b55b96f72dcc104dd3d59ba93ff1e2a8e63e25c462", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:06.803453+00:00", "http": 200, "rows": 20, "outcome": "rows"}
+{"file": "tic144820018-nsc-epochs.adql", "bytes": 140, "sha256": "39e44633067feb894145b241824594c8a13bae90adfa2660c83ae037857a892b", "tables": ["nsc_dr2.meas"]}
+{"file": "tic144820018-nsc-epochs.csv", "bytes": 1223, "sha256": "0de13b472694486218e6d5529fc7d721533328a9804fa1787c16e4d16e37b80b"}
+{"file": "tic144820018-nsc-epochs.json", "bytes": 516, "sha256": "060df7fb277f321eb351c561cb7d36cf6660fc84b12e20a2f4e9e4959cf54335", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:43:47.385522+00:00", "http": 200, "rows": 10, "outcome": "rows"}
+{"file": "tic144820018-nsc.adql", "bytes": 158, "sha256": "23a8775198cb8ca47fe7c1c00325019209c4d01883b13052721a8dc60c3dfc7a", "tables": ["nsc_dr2.object"]}
+{"file": "tic144820018-nsc.csv", "bytes": 121, "sha256": "4185f44f208a82648b33c4b23930a1a99e43fcebc4fcab053cfaab462842a18c"}
+{"file": "tic144820018-nsc.json", "bytes": 532, "sha256": "b0855cbfaa56ea50a9c72c387e0f34787a4545500ff3ec0f77c524da4a3358b1", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:08.752756+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "tic144820018-splus-dr4.json", "bytes": 1155, "sha256": "9d61c36f4da9a32ebcdf74805f40ced5dcb25cd42886fc0d0a40c56e894c13e5", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:08.782734+00:00", "http": 404, "outcome": "error"}
+{"file": "wasp8-apass-exact-lightcurve.data", "bytes": 844575, "sha256": "97d22cb15edcb38236e76ee22c5ebe26079d3cd19d1149876c1a6d61b8da62e4"}
+{"file": "wasp8-apass-exact-lightcurve.json", "bytes": 427, "sha256": "ab464c280fb8f7cd09ec9cc0fa8f0ae64350b7f77d97bcf81fb535de5171e9ac", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:44:09.303643+00:00", "http": 200, "rows": 2067, "outcome": "rows"}
+{"file": "wasp8-apass-exact.data", "bytes": 301, "sha256": "dd7e3436c5e2d4f2279f99387a6ae8078f3ff7e39a2bc006d7c7f26294422025"}
+{"file": "wasp8-apass-exact.json", "bytes": 431, "sha256": "10335117d2040588570b7073b252d0f9c0193fbc446978eb05ba1fc7b99c28d8", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:43:46.863236+00:00", "http": 200, "rows": 1, "outcome": "rows"}
+{"file": "wasp8-apass.data", "bytes": 464, "sha256": "d16008af3145b196dfbec1764be662bcc39bc6b86fa55b95bfd0b0aa20f15b63"}
+{"file": "wasp8-apass.json", "bytes": 430, "sha256": "232f646fefc850c9fe93942c087bec73426ddbde45d1fcda0377f3c367d5a2d6", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:08.264345+00:00", "http": 200, "rows": 2, "outcome": "rows"}
+{"file": "wasp8-atlas-exact-lightcurve.data", "bytes": 847401, "sha256": "be669eb2b1f68135df9d5f87cfc1801157064ba52c4e42ff90c87d3a4181b868"}
+{"file": "wasp8-atlas-exact-lightcurve.json", "bytes": 422, "sha256": "34146e56a0d564dc31ac578b7332d129ae887265decca3575699ff85ea5a2ecf", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:44:07.935958+00:00", "http": 200, "rows": 2081, "outcome": "rows"}
+{"file": "wasp8-atlas-exact.data", "bytes": 618, "sha256": "74f259961c90f5a041970caea8456161c3a5a4e9706a23d6c97583452b6a8577"}
+{"file": "wasp8-atlas-exact.json", "bytes": 431, "sha256": "2214bd538d777258cb0068b83017a75caffaece2f2da0fd3522872fc3198bc31", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:43:46.863039+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "wasp8-atlas.data", "bytes": 612, "sha256": "112d1d99ce6f73b0118e27fa4f7ac21374e597363b758b6e601c1e34b5098c6b"}
+{"file": "wasp8-atlas.json", "bytes": 430, "sha256": "595442a8233d3d971c9b0410962197d37e86b5a343984af25274731fcffbbe47", "host": "api.starglass.cfa.harvard.edu", "utc": "2026-12-11T21:42:06.804222+00:00", "http": 200, "rows": 3, "outcome": "rows"}
+{"file": "wasp8-nsc.adql", "bytes": 132, "sha256": "e1e28bb4eed61dbe428061963e175c694cc9881e373af00bd3e40a77b05b41ed", "tables": ["nsc_dr2.object"]}
+{"file": "wasp8-nsc.csv", "bytes": 15, "sha256": "131dc0a8e38dc4e5a606368789c095e8cdcd99626e1486b5303ebf77faa70cd7"}
+{"file": "wasp8-nsc.json", "bytes": 505, "sha256": "d36a90f0ef6c1f5af44f21e00f6684f9a169bd684afba94426f2d9c6ad893dfb", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:29.004876+00:00", "http": 200, "rows": 0, "outcome": "empty"}
+{"file": "wasp8-splus-dr4.json", "bytes": 1144, "sha256": "873920c64796cc275a1c1dd460ccb06e37efc92e12f29a7898013fb3d78f0afa", "host": "datalab.noirlab.edu", "utc": "2026-12-11T21:42:29.222367+00:00", "http": 404, "outcome": "error"}
