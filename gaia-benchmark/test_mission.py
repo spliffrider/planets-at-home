@@ -138,6 +138,22 @@ class MissionTests(unittest.TestCase):
         self.assertEqual(self.calls[0]["key"], self.calls[1]["key"])
         self.assertFalse(self.out.exists())
 
+    def test_dropped_release_preserves_esa_retry_after(self):
+        def drop_release(request, timeout):
+            if json.loads(request.data)["action"] == "release":
+                raise TimeoutError()
+            return self.respond(request, timeout)
+
+        self.open.side_effect = drop_release
+        self.archive.side_effect = HTTPError("https://example.invalid", 429, "busy",
+                                             {"Retry-After": "7200"}, None)
+        with redirect_stdout(io.StringIO()), self.assertRaises(HTTPError) as caught:
+            mission.join(self.out, hunt.measure_source)
+        self.assertEqual(caught.exception.headers["Retry-After"], "7200")
+        self.assertTrue(self.state()["releasing"])
+        self.archive.assert_called_once()
+        self.assertFalse(self.out.exists())
+
     @unittest.skipUnless(os.name == "posix", "POSIX directory modes")
     def test_unsafe_state_directory_is_rejected_before_claim(self):
         self.private.mkdir()

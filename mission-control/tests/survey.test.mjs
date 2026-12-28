@@ -44,6 +44,10 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const post=body=>survey(store,{method:"POST",body});
   const old=body=>dispatch(store,{method:"POST",body});
   const reserve=()=>first("planets_at_home.reserve_page_v2()");
+  const nextTick=async()=>{
+    await db.exec("update planets_at_home.ingestion set last_attempt=now()-interval '31 minutes'");
+    return reserve();
+  };
   await db.exec("create role anon; create role authenticated; create role service_role;");
   await db.exec(readFileSync(new URL("../supabase.sql",import.meta.url),"utf8"));
   await db.exec("select set_config('request.headers',jsonb_build_object('x-planets-token',planets_at_home.issue_token())::text,false)");
@@ -88,6 +92,9 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const cell=await get({log:"all",cell:"0"});
   assert.equal(cell.count,2);
   assert.equal(cell.events[0].state,"open");
+  assert.equal(current.coverage.lastOutcome,"complete");
+  assert.ok(current.coverage.lastAttempt.endsWith("Z"));
+  assert.equal(await reserve(),null,"a manual call cannot bypass the 30-minute guard");
   const a=claim(),b=claim();
   const response=await post(a);
   assert.equal(response.source_id,items[0].source);
@@ -109,8 +116,26 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   // Changes to the selection filters or a duplicate during an import must never
   // create a second target or turn catalogue work into a measurement.
   await db.exec("update planets_at_home.tiles set pages=2 where cell<>0");
-  ticket=await reserve();
+  ticket=await nextTick();
+  const waitingJob="private_ESA-job";
   assert.equal(await refill(store,ticket,async page=>{
+    assert.equal(page.after,items[1].source);
+    return {job:waitingJob,delay:7200};
+  }),202);
+  assert.equal(await refill(store,ticket,never),403);
+  const queued=await get();
+  assert.equal(queued.coverage.lastOutcome,"queued");
+  assert.equal(queued.coverage.queried,1);
+  assert.equal(queued.total,1141);
+  assert.ok(!JSON.stringify(queued).includes(waitingJob));
+  assert.ok(Date.parse(queued.coverage.retryAfter)-Date.parse(queued.coverage.lastAttempt)>=7200000);
+  assert.equal(await nextTick(),null,"honour a service delay beyond the minimum interval");
+  await db.exec("update planets_at_home.ingestion set cooldown=null");
+  ticket=await nextTick();
+  assert.equal(await refill(store,ticket,async page=>{
+    assert.deepEqual(page,{cell:0,job:waitingJob,after:items[1].source,limit:64});
+    assert.equal((await store.ingest("defer",ticket,{job:"changed"})).error,400);
+    assert.equal((await store.ingest("defer",ticket,{job:"../login"})).error,400);
     assert.equal(page.after,items[1].source);
     return {targets:items,exhausted:false}; // out-of-order page
   }),503);
@@ -118,17 +143,17 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal((await get()).total,1141);
   assert.equal(await reserve(),null);
   await db.exec("update planets_at_home.ingestion set cooldown=null; update planets_at_home.tiles set retry_at=null");
-  ticket=await reserve();
+  ticket=await nextTick();
   assert.equal(await refill(store,ticket,async()=>({targets:[],exhausted:true})),204);
   assert.equal((await get()).coverage.exhausted,1);
   assert.equal((await get()).coverage.sampled,1);
-  ticket=await reserve();
+  ticket=await nextTick();
   assert.equal(await refill(store,ticket,async()=>{throw new Error("archive down")}),503);
   assert.equal((await get()).coverage.queried,1);
   await db.exec("update planets_at_home.ingestion set cooldown=null");
   const seed=ids[0],seedCell=Number(BigInt(seed)>>51n);
   await db.query("update planets_at_home.tiles set pages=0, retry_at=null where cell=$1",[seedCell]);
-  ticket=await reserve();
+  ticket=await nextTick();
   assert.equal(await refill(store,ticket,async()=>({targets:[{source:seed,ra:2,dec:3}],exhausted:false})),204);
   assert.equal((await get()).total,1141);
   assert.deepEqual(await get({receipt:slot.id}),receipt);
@@ -164,9 +189,24 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
     insert into planets_at_home.targets(source,ra,dec)
       select (2000000000+i)::text,45,1 from generate_series(1,2050) i;
   `);
-  assert.equal(await reserve(),null);
+  assert.equal(await nextTick(),null);
   await db.exec("update planets_at_home.tiles set pages=0,queried_at=null,retry_at=null where cell=1637");
-  ticket=await reserve();
+  for(let i=0;i<6;i++){
+    ticket=await nextTick();
+    assert.equal(await refill(store,ticket,async task=>{
+      assert.equal(task.job,i?waitingJob:undefined);
+      return {job:waitingJob};
+    }),i<5?202:503);
+  }
+  assert.equal((await get()).coverage.lastOutcome,"failed");
+  assert.equal(await nextTick(),null);
+  await db.exec("update planets_at_home.ingestion set cooldown=null;update planets_at_home.tiles set retry_at=null");
+  ticket=await nextTick();
+  assert.equal(await refill(store,ticket,async()=>({blocked:true})),503);
+  assert.equal((await get()).coverage.lastOutcome,"paused");
+  assert.equal(await nextTick(),null);
+  await db.exec("update planets_at_home.ingestion set last_outcome=null;update planets_at_home.tiles set retry_at=null");
+  ticket=await nextTick();
   const sparse=await store.ingest("begin",ticket);
   assert.equal(sparse.limit,8);
   assert.equal(sparse.cell,1637);
@@ -191,6 +231,15 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal((await get({log:"recent",offset:"32"})).events.length,8);
   const addedRegion=after.coverage.cells.some(c=>c[0]===0 && c[3]>0)?0:1;
   assert.equal((await get()).coverage.sampled,after.coverage.sampled+addedRegion);
+
+  // New assignments are rate limited even when several computers join.
+  // Recovery and delivery of a previous assignment stay available.
+  await db.exec("update planets_at_home.missions set started=1 where started>1");
+  const limitRequest=claim(),leased=await post(limitRequest);
+  for(let i=0;i<9;i++)await post(claim());
+  await assert.rejects(post(claim()),refused(429));
+  assert.deepEqual(await post(limitRequest),leased);
+  assert.equal((await post(submit(limitRequest,leased))).state,"submitted");
 
   // No direct table access or RPC without the additional mission token.
   await db.exec("set role anon");

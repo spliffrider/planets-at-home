@@ -162,8 +162,9 @@ function transition(log,input,now){
     }else{
       const current=log.filter(t=>active(t,now));
       requireThat(!current.some(t=>t.client===client),409,"This installation has an active claim");
-      requireThat(current.length<150 && log.filter(t=>t.started>now-5*minute).length<250 &&
-        log.filter(t=>t.client===client && t.started>now-10*minute).length<12,429,"Queue busy. Try again later.");
+      requireThat(current.length<150 && log.filter(t=>t.started>now-minute).length<10 &&
+        log.filter(t=>t.started>now-5*minute).length<30 &&
+        log.filter(t=>t.client===client && t.started>now-5*minute).length<2,429,"Queue busy. Try again later.");
       const reserved=new Set(current.map(t=>t.source));
       const first=new Set(),second=new Set();
       for(const row of log)if(row.submitted)(row.purpose==="first"?first:second).add(row.source);

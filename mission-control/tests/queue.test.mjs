@@ -71,6 +71,30 @@ test("racing volunteers get distinct sources and a retry observes the winning cl
   assert.equal(overview.available, ids.length - 3);
 });
 
+test("limit bursts across volunteers without blocking receipts or claim recovery", async () => {
+  const {post, advance} = fixture();
+  const agent = randomUUID();
+  for(let i=0;i<2;i++) {
+    const req = claim(agent);
+    await post(req);
+    await post(release(req.key));
+  }
+  await assert.rejects(post(claim(agent)), status(429));
+  const pending = claim(), slot = await post(pending);
+  for(let i=0;i<7;i++) await post(claim());
+  await assert.rejects(post(claim()), status(429));
+  assert.deepEqual(await post(pending), slot);
+  assert.equal((await post(submit(pending.key, report(slot)))).state, "submitted");
+  for(let batch=0;batch<2;batch++){
+    advance(minute);
+    for(let i=0;i<10;i++) await post(claim());
+  }
+  advance(minute);
+  await assert.rejects(post(claim()), status(429));
+  advance(2 * minute);
+  assert.equal((await post(claim(agent))).state, "assigned");
+});
+
 test("two agents racing for the very last star get one lease and one empty response", async () => {
   const { store, post, get } = fixture();
   const started = Date.UTC(2026, 10, 1);

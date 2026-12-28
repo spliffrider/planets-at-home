@@ -22,6 +22,8 @@ begin
   return request;
 end $$;
 revoke all on function planets_at_home.pull_sky_page() from public, anon, authenticated, service_role;
-select cron.schedule('planets-at-home-gaia-dr4','*/10 * * * *',
+-- Stagger requests away from the top of the hour. The database enforces
+-- a separate minimum interval, including on manual dispatches.
+select cron.schedule('planets-at-home-gaia-dr4','13,43 * * * *',
                      'select planets_at_home.pull_sky_page()');
 commit;

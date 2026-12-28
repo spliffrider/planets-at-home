@@ -1,7 +1,10 @@
 // ESA Gaia DR4 source IDs encode the nested level-12 cell above bit 35.
 // Removing another 2*(12-4) bits groups them into 3,072 level-4 cells.
 // https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html
-const TAP = "https://gea.esac.esa.int/tap-server/tap/sync";
+import { setTimeout as sleep } from "node:timers/promises";
+
+const TAP = "https://gea.esac.esa.int/tap-server/tap/async";
+const JOB = /^[a-zA-Z0-9_-]{1,100}$/;
 const CELL_WIDTH = 1n << 51n;
 const ID = /^[1-9][0-9]{0,18}$/;
 const DECIMAL = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/;
@@ -47,7 +50,67 @@ function fields(line) {
   return values.map(value => value.replace(/^"([^"]*)"$/, "$1"));
 }
 
-export async function fetchPage({ cell, after = null, limit = 8, signal }) {
+// Respect explicit service delays in either HTTP form. An access refusal
+// stops the schedule until an operator has reviewed it.
+function servicePause(response, job) {
+  if ([401, 403].includes(response.status)) return { blocked: true };
+  const retry = response.headers.get("retry-after");
+  if (response.status !== 429 && response.status < 500 && !retry) return null;
+  const seconds = /^\d+$/.test(retry) ? Number(retry) :
+    Math.ceil((Date.parse(retry) - Date.now()) / 1000);
+  if (seconds > 315360000) return { blocked: true };
+  const delay = Math.max(3600, seconds || 0);
+  return job ? { job, delay } : { delay };
+}
+
+// Submit once. Check the phase only once per scheduler tick. Retain the
+// opaque job ID between ticks, never a remote URL or an ESA login.
+async function archiveJob(params, job, signal, pause) {
+  const options = { cache: "no-store", redirect: "error", signal,
+    credentials: "omit", headers: { "User-Agent": "PlanetsAtHome/1.0 (+https://planets-at-home.vercel.app)" } };
+  if (job === undefined) {
+    params.set("PHASE", "RUN");
+    const start = await fetch(TAP, {
+      ...options, method: "POST", body: params, redirect: "manual",
+    });
+    const location = start.headers.get("location") ?? "";
+    await start.body?.cancel();
+    if (start.status !== 303) {
+      const hold = servicePause(start);
+      if (hold) return hold;
+      throw new Error("Gaia TAP job unavailable");
+    }
+    check(location.startsWith(TAP + "/"));
+    job = location.slice(TAP.length + 1);
+    check(JOB.test(job));
+    const hold = servicePause(start, job);
+    if (hold) return hold;
+    await pause(12000, undefined, { signal });
+  }
+  check(typeof job === "string" && JOB.test(job));
+  const path = TAP + "/" + job;
+  const phase = await fetch(path + "/phase", options);
+  const hold = servicePause(phase, job);
+  if (hold) {
+    await phase.body?.cancel();
+    return hold;
+  }
+  check(phase.status === 200 && !phase.redirected);
+  const state = (await phase.text()).trim();
+  if (["PENDING", "QUEUED", "EXECUTING"].includes(state)) return { job };
+  check(state === "COMPLETED");
+  const response = await fetch(path + "/results/result", {
+    ...options, headers: { ...options.headers, Accept: "text/csv", "Accept-Encoding": "identity" },
+  });
+  const wait = servicePause(response, job);
+  if (wait) {
+    await response.body?.cancel();
+    return wait;
+  }
+  return { lines: await csv(response) };
+}
+
+export async function fetchPage({ cell, after = null, limit = 8, signal, job }, pause = sleep) {
   if (!Number.isInteger(cell) || cell < 0 || cell >= 3072 ||
       !Number.isInteger(limit) || limit < 1 || limit > 256) {
     throw new RangeError("Invalid Gaia cell or page size");
@@ -71,11 +134,9 @@ export async function fetchPage({ cell, after = null, limit = 8, signal }) {
   const timeout = AbortSignal.timeout(45_000);
   const deadline = signal ? AbortSignal.any([signal, timeout]) : timeout;
   deadline.throwIfAborted();
-  const response = await fetch(TAP + "?" + params, {
-    headers: { Accept: "text/csv", "Accept-Encoding": "identity" },
-    cache: "no-store", redirect: "error", signal: deadline,
-  });
-  const lines = await csv(response);
+  const page = await archiveJob(params, job, deadline, pause);
+  if (!page.lines) return page;
+  const { lines } = page;
   deadline.throwIfAborted();
   check(lines.length <= limit);
   let previous = after === null ? low - 1n : BigInt(after);

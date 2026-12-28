@@ -7,8 +7,17 @@ export async function refill(store, nonce, fetcher=fetchPage){
   const task=await store.ingest("begin",nonce);
   if(task?.error===409)return 403;
   if(!Number.isInteger(task?.cell))throw new Error("Missing archive task");
+  let failure=null;
   try{
     const page=await fetcher(task);
+    if(page.blocked)failure={blocked:true};
+    else if(page.delay)failure={delay:page.delay};
+    if(page.job){
+      const deferred=await store.ingest("defer",nonce,{job:page.job,...failure});
+      if(deferred?.ok!==true)throw new Error("Cannot resume job");
+      return 202;
+    }
+    if(failure)throw new Error("Archive requests suspended");
     if(!Array.isArray(page.targets) || page.exhausted!==(page.targets.length===0))
       throw new Error("Incomplete page");
     const result=await store.ingest("finish",nonce,page.targets);
@@ -17,7 +26,7 @@ export async function refill(store, nonce, fetcher=fetchPage){
   }catch{
     // A lost response after a commit cannot undo that commit. If unreachable,
     // a later scheduler tick retires the stale ticket without advancing the cursor.
-    await store.ingest("fail",nonce).catch(()=>{});
+    await store.ingest("fail",nonce,failure).catch(()=>{});
     return 503;
   }
 }

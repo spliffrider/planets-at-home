@@ -5,14 +5,18 @@
 """Explicit opt-in for continuing public Gaia searches on one computer."""
 import argparse
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 import json
+import math
 import os
 from pathlib import Path
 import signal
 import tempfile
 import time
+from urllib.error import HTTPError
 
 import mission
+from seed_queue import UnexpectedProductPage
 
 INTERVAL = 300
 IDLE = 3600
@@ -49,6 +53,30 @@ def expired(*_):
     raise TimeBudgetExceeded("Worker exceeded its time budget")
 
 
+def archive_deadline(error, now):
+    """Return the earliest next check for an ESA rate limit, in Unix seconds."""
+    if not isinstance(error, HTTPError):
+        return 0
+    header = (error.headers or {}).get("Retry-After")
+    if error.code != 429 and error.code < 500 and header is None:
+        return 0
+    value = (header or "").strip()
+    earliest = now + IDLE
+    if value.isascii() and value.isdecimal():
+        # Bound untrusted input to the last representable UTC date.
+        digits = value.lstrip("0") or "0"
+        if len(digits) > 12:
+            return 253402300799
+        return max(earliest, min(253402300799, now + int(digits)))
+    try:
+        date = parsedate_to_datetime(value)
+        if date.tzinfo is None:
+            date = date.replace(tzinfo=timezone.utc)
+        return max(earliest, math.ceil(date.timestamp()))
+    except (ValueError, TypeError, OverflowError, OSError):
+        return earliest
+
+
 def tick(base):
     """Run at most one assignment, preserving the client's existing lock and retry key."""
     base.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -57,12 +85,13 @@ def tick(base):
     old = read_status(base)
     started = int(time.time())
     wait = old.get("next_check", 0) - started
-    if 0 < wait <= IDLE:
-        return wait
+    if wait > 0:
+        return min(wait, IDLE)
     # A supervisor restart must not immediately start another search.
     status = {"state": "running", "started": started, "next_check": started + INTERVAL,
               "last_receipt": old.get("last_receipt"), "failures": old.get("failures", 0)}
     save_status(base, status)
+    earliest = 0
     try:
         # Keep a generous margin on the server's 30-minute reservation.
         if hasattr(signal, "SIGALRM"):
@@ -87,13 +116,25 @@ def tick(base):
         status["state"] = "retry"
         status["error"] = type(error).__name__
         delay = min(IDLE, INTERVAL * 2 ** min(status["failures"] - 1, 4))
-        print(f"Search incomplete ({type(error).__name__}). Will retry with saved state.", flush=True)
+        earliest = archive_deadline(error, math.ceil(time.time()))
+        if (isinstance(error, UnexpectedProductPage) or
+                isinstance(error, HTTPError) and (error.code in (401, 403) or 300 <= error.code < 400)):
+            (base / PAUSE).touch(mode=0o600, exist_ok=True)
+            status.update(state="paused", error="Gaia public access unavailable")
+            print("Paused. Verify public Gaia access before resuming. No login attempted.", flush=True)
+        elif earliest:
+            status.update(state="waiting", error="Gaia archive requested a delay")
+            print("Waiting for the Gaia archive before requesting more work.", flush=True)
+        else:
+            print(f"Search incomplete ({type(error).__name__}). Will retry with saved state.", flush=True)
     now = int(time.time())
     status["finished"] = now
-    status["next_check"] = max(started + delay, now + 30)
+    status["next_check"] = max(started + delay, now + 30, earliest)
     save_status(base, status)
+    if status["state"] == "paused":
+        return IDLE
     print(f"Next check at {utc(status['next_check'])}", flush=True)
-    return status["next_check"] - now
+    return min(IDLE, status["next_check"] - now)
 
 
 def main(argv=None):
@@ -107,7 +148,7 @@ def main(argv=None):
     try:
         while True:
             delay = tick(base)
-            if args.tick:
+            if args.tick or (base / PAUSE).exists():
                 return 0
             time.sleep(delay)
     except KeyboardInterrupt:

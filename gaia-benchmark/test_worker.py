@@ -1,5 +1,6 @@
 """Offline checks for continuous volunteering. No live jobs or network calls."""
 from contextlib import redirect_stdout, redirect_stderr
+from email.utils import formatdate
 import io
 import os
 from pathlib import Path
@@ -7,6 +8,7 @@ import plistlib
 import tempfile
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError
 from uuid import uuid4
 
 import macos
@@ -80,6 +82,49 @@ class WorkerTests(unittest.TestCase):
         self.clock.return_value += 7200
         worker.tick(self.base)
         self.job.assert_called_once_with(self.base)
+
+    def test_archive_cooldown_starts_after_response_and_survives_restarts(self):
+        for code, header, delay in [(429, None, 3600), (429, "1", 3600),
+                                    (429, "invalid", 3600), (429, "8040", 8040),
+                                    (503, None, 3600),
+                                    (503, formatdate(20100, usegmt=True), 10000)]:
+            with self.subTest(code=code, header=header):
+                def slow_refusal(_):
+                    self.clock.return_value += 100
+                    raise HTTPError("https://example.invalid", code, "private reason",
+                                    {"Retry-After": header} if header else {}, None)
+
+                base = self.base / str(uuid4())
+                self.clock.return_value = 10000
+                self.job.side_effect = slow_refusal
+                worker.tick(base)
+                status = worker.read_status(base)
+                self.assertEqual(status["state"], "waiting")
+                self.assertEqual(status["next_check"], 10100 + delay)
+                self.assertNotIn("private reason", str(status) + self.output.getvalue())
+                self.job.reset_mock()
+                self.clock.return_value += 60
+                worker.tick(base)
+                self.clock.return_value = 10100 + delay - 1
+                self.assertEqual(worker.tick(base), 1)
+                self.job.assert_not_called()
+                self.clock.return_value += 1
+                self.job.side_effect = [submitted()]
+                self.assertEqual(worker.tick(base), 300)
+                self.job.assert_called_once_with(base)
+
+    def test_archive_access_denial_pauses_indefinitely(self):
+        for code in (401, 403, 302):
+            with self.subTest(code=code):
+                self.job.reset_mock()
+                base = self.base / str(code)
+                self.job.side_effect = HTTPError("https://example.invalid", code, "private", {}, None)
+                worker.tick(base)
+                self.assertTrue((base / worker.PAUSE).exists())
+                self.assertEqual(worker.read_status(base)["state"], "paused")
+                self.clock.return_value += 86400
+                worker.tick(base)
+                self.job.assert_called_once_with(base)
 
     def test_time_budget_cannot_be_swallowed_as_a_network_retry(self):
         self.job.side_effect = worker.expired

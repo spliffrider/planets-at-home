@@ -229,8 +229,13 @@ def join(base, measure):
                         state["report"] = measure(source)
                     _check_report(state["report"], source)
                     save()  # Save the exact report before the first submit attempt.
-                except Exception:
-                    _release(state, save)
+                except Exception as failure:
+                    try:
+                        _release(state, save)
+                    except (OSError, ValueError) as release_error:
+                        # The saved release will resume later. Preserve ESA's
+                        # original throttling or refusal for the worker.
+                        raise failure from release_error
                     raise
                 reply = _request({"action": "submit", "key": key, "report": state["report"]})
         except _Expired:

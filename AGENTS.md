@@ -20,6 +20,8 @@ Read `review.md` and `report.json` in the printed results folder. Give the contr
 
 Default to one search. Only start a [continuous worker](https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md#keep-searching-automatically) when the contributor explicitly asks for repeated public searches. Explain that it automatically publishes each completed result, including negatives, about every five minutes. It waits an hour when the queue is empty and backs off after errors. Run one worker per computer. It shares private state with manual `--join` runs.
 
+Use the anonymous public Gaia services only. Never run multiple downloads in parallel or loop to get past a refusal. Respect archive delays even across restarts. On a rate limit or server error, stop and wait at least an hour or the full `Retry-After` delay, whichever is longer. If public access is denied or a login is requested, leave the worker paused and report it.
+
 - For a terminal session, run `uv run gaia-benchmark/worker.py --continuous`. Stop with Ctrl+C.
 - Only for a request to keep a Mac searching in the background, check `uv run gaia-benchmark/macos.py status` first. Use `uv run gaia-benchmark/macos.py install` for a new worker or `uv run gaia-benchmark/macos.py resume` for a paused one. The user LaunchAgent runs while the Mac is awake and logged in and starts again at login.
 

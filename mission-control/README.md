@@ -21,7 +21,9 @@ A region with one usable search may have thousands of untested stars. The percen
 
 ### Selecting and replenishing targets
 
-[Supabase Cron](https://supabase.com/docs/guides/cron/quickstart) checks every ten minutes. [The scheduler](schedule.sql) reserves at most one page and dispatches a short-lived, single-use ticket through [pg_net](https://supabase.com/docs/guides/database/extensions/pg_net). The [importer](api/refill.js) requests IDs and coordinates from [ESA’s archive](https://gea.esac.esa.int/archive/) with a [fixed ADQL query](lib/gaia.mjs). No volunteer computer needs to be running for this step.
+[Supabase Cron](https://supabase.com/docs/guides/cron/quickstart) checks at minutes 13 and 43 of each hour. The database enforces at least 30 minutes between dispatches, including manual triggers. [The scheduler](schedule.sql) reserves at most one page and dispatches a short-lived, single-use ticket through [pg_net](https://supabase.com/docs/guides/database/extensions/pg_net). The [importer](api/refill.js) requests IDs and coordinates from [ESA’s archive](https://gea.esac.esa.int/archive/) with a [fixed ADQL query](lib/gaia.mjs). No volunteer computer needs to be running for this step.
+
+The importer uses ESA’s public asynchronous service without an ESA account or cookies. For a new page it submits one query, waits 12 seconds, checks its status once and retrieves the result only when ready. A busy job keeps its private identifier, region and page size. Later checks resume it, with at most five deferrals. The importer honours `Retry-After` on service errors, waits at least an hour after throttling or a failed attempt and extends the wait to six hours after three consecutive failures. An access refusal pauses imports until reviewed. Open **Gaia archive** under the map to see the last attempt and most recent successful query.
 
 The current selection from `gaiadr4.gaia_source` uses mean G magnitude 10–15, at least 600 G observations and no winning variability class (`phot_variable_best_class IS NULL`). These are the field-search cuts. They favour brighter, well-observed targets and omit classified variables, including some real transits. Multiple CCD observations can belong to the same visit. Volunteers still check whether the resulting time series supports a test. Sky coverage can grow across every direction, while the selection remains a subset of Gaia.
 
@@ -34,6 +36,10 @@ The database visits new regions first and spreads successive requests across the
 | 2,048 or more | 8 for a region that has never been queried |
 
 Once all regions have been queried, imports wait until fewer than 2,048 first results remain outstanding. The queue prioritises the first new source from each region and independent rechecks. Catalogue downloads stop at 400 MB of database usage to leave room for receipts. This guard does not limit all hosting costs or reserve space for unlimited growth. Monitor storage, compute and egress as participation grows.
+
+### Sharing archive capacity
+
+Each volunteer requests the observations for one assigned source. To spread those requests out, the queue allows at most 10 new assignments per minute and 30 per five minutes across the project. Each installation can start at most two in five minutes. These limits apply to fresh claims. A contributor can still recover an existing assignment or deliver a result. Independent downloads outside Mission Control are beyond these limits. Please use one worker per computer and avoid parallel downloads.
 
 ## How a report gets here
 
@@ -94,6 +100,8 @@ from planets_at_home.ingestion;
 ```
 
 The scheduler records whether it dispatched work. Confirm the outcome in the ingestion table and the dashboard. To pause imports, run `select cron.unschedule('planets-at-home-gaia-dr4');` as the owner. Reapply the schedule to resume. These operations preserve recorded progress and volunteer receipts.
+
+If `last_outcome` is `paused`, investigate the archive’s refusal and confirm access is permitted before resuming. The scheduler alone cannot restart a refused import. Once resolved, the owner can clear the pause with `update planets_at_home.ingestion set last_outcome=null where singleton and last_outcome='paused';`. Keep the job identifier and ticket private.
 
 ## Data and assets
 

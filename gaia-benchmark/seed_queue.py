@@ -9,6 +9,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
+from urllib.error import HTTPError
 
 from epochs import decode_epochs, ENDPOINT, PARAMETERS
 
@@ -17,9 +18,39 @@ TAP = "https://gea.esac.esa.int/tap-server/tap/sync"
 PAGE_SIZE = 8
 
 
+class UnexpectedProductPage(ValueError):
+    """The public data service returned a web page instead of epoch data."""
+
+
+class _ProductRedirect(urllib.request.HTTPRedirectHandler):
+    """Allow a single public download handoff, never a login or another origin."""
+    max_redirections = 1
+    max_repeats = 1
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        target = urllib.parse.urlsplit(newurl)
+        path = urllib.parse.unquote(target.path).lower()
+        if (newurl == req.full_url or headers.get("Retry-After") is not None
+                or target.scheme != "https" or target.netloc != urllib.parse.urlsplit(ENDPOINT).netloc
+                or not path.startswith("/data-server/") or ".." in path.split("/")
+                or any(word in path for word in ("login", "signin", "auth", "sso"))
+                or "login" in urllib.parse.unquote_plus(target.query).lower()):
+            return None
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def fetch(endpoint, params):
-    with urllib.request.urlopen(endpoint+"?"+urllib.parse.urlencode(params), timeout=300) as response:
-        body = response.read(8_000_001)
+    url = endpoint + "?" + urllib.parse.urlencode(params)
+    open_url = (urllib.request.build_opener(_ProductRedirect()).open
+                if endpoint == ENDPOINT else urllib.request.urlopen)
+    try:
+        with open_url(url, timeout=300) as response:
+            if endpoint == ENDPOINT and response.headers.get_content_type() == "text/html":
+                raise UnexpectedProductPage("Expected public Gaia data, received HTML")
+            body = response.read(8_000_001)
+    except HTTPError as exc:
+        exc.close()
+        raise
     if len(body) > 8_000_000:
         raise ValueError("Unexpected archive response size")
     return body

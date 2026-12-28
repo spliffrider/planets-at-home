@@ -176,7 +176,11 @@ begin
         'order', 4, 'total', s.all_cells, 'queried', s.queried, 'exhausted', s.exhausted,
         'represented', s.represented, 'sampled', s.sampled, 'screened', s.screened,
         'archiveTargets', s.loaded - s.seeds, 'seedTargets', s.seeds,
-        'lastImport', s.latest, 'cells', s.cells, 'markers', coalesce((
+        'lastImport', s.latest,
+        'lastAttempt', planets_at_home.iso_v2(floor(extract(epoch from i.last_attempt)*1000)::bigint),
+        'lastOutcome', i.last_outcome,
+        'retryAfter', planets_at_home.iso_v2(floor(extract(epoch from i.cooldown)*1000)::bigint),
+        'cells', s.cells, 'markers', coalesce((
           select jsonb_agg(jsonb_build_array(p.source,p.ra,p.dec,
                      case p.priority when 1 then 'active' when 2 then 'flag'
                                      when 3 then 'done' else 'open' end)
@@ -186,7 +190,8 @@ begin
     from totals s cross join (
       select count(submitted) as returned, count(*) filter (where submitted is null) as active,
              count(distinct client) as agents from activity
-    ) a
+    ) a cross join planets_at_home.ingestion i
+    where i.singleton
   );
 end;
 $$;

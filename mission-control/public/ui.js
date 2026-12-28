@@ -73,10 +73,20 @@ $("mapinfo").onclick=()=>{
 };
 $("archive-feed").onclick=()=>{
  const c=feed?.coverage;if(!c)return;
+ const state={
+  queued:"Waiting for a queued page",pending:"Waiting for the archive",
+  paused:"Imports paused for review",
+  failed:"Query failed · automatic retry pending",
+  "storage limit":"Imports paused at the storage limit",
+  complete:"Last page processed"
+ }[c.lastOutcome]||"Waiting for the first query";
+ const activity=[["Import status",state]];
+ if(c.lastAttempt)activity.push(["Last attempt",date(c.lastAttempt)]);
+ if(c.retryAfter)activity.push(["Retry eligible after",date(c.retryAfter)]);
  show("Gaia archive imports",
   '<p>Mission Control requests new targets from ESA across the sky, one region at a time. Importing a star only puts it in the queue. A volunteer still needs to search its brightness measurements.</p>'+
-  dl([["Original targets",int(c.seedTargets)],["New targets",int(c.archiveTargets)],["Ready for a first search",int(feed.available)],
-  ["Regions queried",int(c.queried)+" / "+int(c.total)],["Regions exhausted",int(c.exhausted)],["Last successful query",c.lastImport?date(c.lastImport):"Pending"]])+
+  dl([...activity,["Original targets",int(c.seedTargets)],["New targets",int(c.archiveTargets)],["Ready for a first search",int(feed.available)],
+  ["Regions queried",int(c.queried)+" / "+int(c.total)],["Regions exhausted",int(c.exhausted)],["Last successful query",c.lastImport?date(c.lastImport):"None yet"]])+
   '<p>New targets have a mean G magnitude of 10–15, at least 600 G observations and no winning variability class in the Gaia DR4 source table. Several observations may come from the same visit.</p>'+
   '<p>A region is exhausted when the archive has no more matches for this selection. Search coverage is tracked separately.</p>'+
   '<a href="'+repo+'/tree/main/mission-control" target="_blank" rel="noopener">Survey details ↗</a>');

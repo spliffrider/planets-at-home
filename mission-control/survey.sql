@@ -46,7 +46,13 @@ create table if not exists planets_at_home.ingestion (
   last_attempt timestamptz, last_outcome text, last_count integer,
   request_id bigint, consecutive_failures int not null default 0, cooldown timestamptz
 );
+alter table planets_at_home.ingestion
+  add column if not exists archive_job text,
+  add column if not exists job_waits integer not null default 0;
 insert into planets_at_home.ingestion(singleton) values(true) on conflict do nothing;
+-- Apply the longer quiet period to a recent failure during the upgrade too.
+update planets_at_home.ingestion set cooldown=greatest(cooldown,last_attempt+interval '1 hour')
+  where last_outcome='failed' and last_attempt>now()-interval '1 hour';
 alter table planets_at_home.tiles enable row level security;
 alter table planets_at_home.targets enable row level security;
 alter table planets_at_home.ingestion enable row level security;
@@ -107,8 +113,9 @@ begin
       if exists(select from planets_at_home.missions where client=device and submitted is null
                 and released is null and expires>ms) then return '{"error":409}'; end if;
       if (select count(*) from planets_at_home.missions where submitted is null and released is null and expires>ms)>=150
-        or (select count(*) from planets_at_home.missions where started>ms-300000)>=250
-        or (select count(*) from planets_at_home.missions where client=device and started>ms-600000)>=12 then
+        or (select count(*) from planets_at_home.missions where started>ms-60000)>=10
+        or (select count(*) from planets_at_home.missions where started>ms-300000)>=30
+        or (select count(*) from planets_at_home.missions where client=device and started>ms-300000)>=2 then
         return '{"error":429}';
       end if;
       -- A deliberate replay is only offered to a different installation.
@@ -162,8 +169,8 @@ begin
     retry_at=now()+least(t.failures+1,12)*interval '30 minutes'
     from planets_at_home.ingestion i where t.cell=i.cell;
   update planets_at_home.ingestion set ticket=null,until_time=null,taken=false,last_outcome='failed',
-    consecutive_failures=consecutive_failures+1,
-    cooldown=now()+case when consecutive_failures>=2 then interval '1 hour' else interval '5 minutes' end
+    archive_job=null,job_waits=0,consecutive_failures=consecutive_failures+1,
+    cooldown=now()+case when consecutive_failures>=2 then interval '6 hours' else interval '1 hour' end
     where singleton;
 end $$;
 
@@ -176,6 +183,7 @@ declare
   last_id bigint;
   n integer;
   inserted integer;
+  wait_until timestamptz;
 begin
   perform planets_at_home.authorize_request();
   select * into job from planets_at_home.ingestion
@@ -184,11 +192,37 @@ begin
   select * into tile from planets_at_home.tiles where cell=job.cell for update;
   if op='begin' and not job.taken then
     update planets_at_home.ingestion set taken=true where singleton;
-    return jsonb_build_object('cell',job.cell,'after',tile.cursor_id,'limit',job.page_size);
+    return jsonb_build_object('cell',job.cell,'after',tile.cursor_id,'limit',job.page_size)
+      || case when job.archive_job is null then '{}'::jsonb
+              else jsonb_build_object('job',job.archive_job) end;
   end if;
   if op='begin' or not job.taken then return '{"error":409}'; end if;
+  if op in ('defer','fail') and items ? 'delay' then
+    if jsonb_typeof(items->'delay') is distinct from 'number'
+       or (items->>'delay') !~ '^[0-9]{1,9}$' then return '{"error":400}'; end if;
+    wait_until:=now()+greatest(3600,(items->>'delay')::integer)*interval '1 second';
+  end if;
+  if op='defer' then
+    -- Retain the page and cursor, but require a new ticket for every poll.
+    -- A rejected deferral leaves this ticket available for the failure path.
+    if job.job_waits>=5 or jsonb_typeof(items->'job') is distinct from 'string'
+       or items-'delay' is distinct from jsonb_build_object('job',items->'job')
+       or (items->>'job') !~ '^[A-Za-z0-9_-]{1,100}$'
+       or (job.archive_job is not null and job.archive_job<>(items->>'job')) then
+      return '{"error":400}';
+    end if;
+    update planets_at_home.ingestion set ticket=null,until_time=null,taken=false,
+      archive_job=items->>'job',job_waits=job_waits+1,last_outcome='queued',
+      cooldown=wait_until where singleton;
+    return '{"ok":true}';
+  end if;
   if op='fail' then
     perform planets_at_home.failed_page_v2();
+    if items->'blocked'='true'::jsonb then
+      update planets_at_home.ingestion set last_outcome='paused',cooldown=null where singleton;
+    elsif wait_until is not null then
+      update planets_at_home.ingestion set cooldown=greatest(cooldown,wait_until) where singleton;
+    end if;
     return '{"ok":true}';
   end if;
   if op is distinct from 'finish' or jsonb_typeof(items) is distinct from 'array'
@@ -211,7 +245,7 @@ begin
   update planets_at_home.tiles set queried_at=now(), pages=pages+1, seen=seen+n,
     cursor_id=case when n>0 then last_id::text else cursor_id end,
     exhausted=(n=0),failures=0,retry_at=null where cell=job.cell;
-  update planets_at_home.ingestion set ticket=null,until_time=null,taken=false,
+  update planets_at_home.ingestion set ticket=null,until_time=null,taken=false,archive_job=null,job_waits=0,
     last_count=inserted,last_outcome='complete',consecutive_failures=0,cooldown=null where singleton;
   return jsonb_build_object('ok',true,'inserted',inserted);
 end $$;
@@ -222,31 +256,35 @@ create or replace function planets_at_home.reserve_page_v2()
 returns uuid language plpgsql set search_path=pg_catalog as $$
 declare
   job planets_at_home.ingestion;
-  tile planets_at_home.tiles;
   waiting integer;
   secret uuid;
 begin
   select * into job from planets_at_home.ingestion where singleton for update;
   if job.ticket is not null then
-    if job.until_time<clock_timestamp() then perform planets_at_home.failed_page_v2(); end if;
+    if job.until_time<=clock_timestamp() then perform planets_at_home.failed_page_v2(); end if;
     return null;
   end if;
-  if job.cooldown>now() then return null; end if;
+  if job.last_outcome='paused' or job.cooldown>now()
+    or job.last_attempt>now()-interval '30 minutes' then return null; end if;
   -- Leave space for outstanding receipts and for normal database overhead.
   if pg_database_size(current_database()) >= 400000000 then
     update planets_at_home.ingestion set last_outcome='storage limit' where singleton;
     return null;
   end if;
-  select count(*) into waiting from (select 1 from planets_at_home.targets where not done limit 2048) t;
-  select * into tile from planets_at_home.tiles
-    where not exhausted and (retry_at is null or retry_at<=now()) and (pages=0 or waiting<2048)
-    order by pages, (cell*1901)%3072 limit 1;
-  if not found then return null; end if;
+  -- The outstanding archive job already has a query bound to its exact page.
+  -- Only new queries can switch regions or adjust their size to the backlog.
+  if job.archive_job is null then
+    select count(*) into waiting from (select 1 from planets_at_home.targets where not done limit 2048) t;
+    select cell into job.cell from planets_at_home.tiles
+      where not exhausted and (retry_at is null or retry_at<=now()) and (pages=0 or waiting<2048)
+      order by pages, (cell*1901)%3072 limit 1;
+    if not found then return null; end if;
+    job.page_size:=case when waiting<512 then 256 when waiting<2048 then 64 else 8 end;
+  end if;
   secret:=gen_random_uuid();
-  update planets_at_home.ingestion set ticket=secret,cell=tile.cell,
-    page_size=case when waiting<512 then 256 when waiting<2048 then 64 else 8 end,
+  update planets_at_home.ingestion set ticket=secret,cell=job.cell,page_size=job.page_size,
     until_time=clock_timestamp()+interval '2 minutes',taken=false,last_attempt=now(),
-    last_outcome='pending',last_count=null where singleton;
+    last_outcome='pending',last_count=null,cooldown=null where singleton;
   return secret;
 end $$;
 

@@ -32,6 +32,8 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 
 **Choose this only if you want to publish results repeatedly.** Each worker uses the same [public reporting and privacy rules](#join-mission-control) as `hunt.py --join`. It claims one star at a time, checks Gaia data and verifies each receipt. It aims for one search every five minutes, checks hourly if the queue is empty and waits longer between attempts after errors.
 
+**Public ESA access only.** Each search makes one attempt to retrieve the public epoch product and never signs in. After an HTTP 429, server error or `Retry-After` response, the worker waits at least one hour and honours longer delays, including after a restart. HTTP 401 or 403, a blocked redirect or an HTML page in place of data pauses the worker until you intervene. Check that public access has returned before resuming. For a terminal worker, remove `results/PAUSED` and restart the command. For a Mac background worker, use the resume command below.
+
 Choose one mode per computer. The worker and manual `--join` share the private installation ID and pending work in `~/.planets-at-home/`. Let the worker finish before starting a manual claim. Run the commands below from the repository root with [uv](https://docs.astral.sh/uv/) installed.
 
 ### Run in a terminal
@@ -50,7 +52,7 @@ uv run gaia-benchmark/macos.py install
 
 This installs and starts a macOS LaunchAgent for your user account. It runs while you’re logged in and the Mac is awake. You can close the terminal. The worker starts again at login and leaves sleep settings unchanged. It uses a local copy of the client that stays at the installed version. To update it, pause the worker, let the current search finish, then uninstall and install again from the updated checkout.
 
-The LaunchAgent checks a local timestamp every minute. It contacts Mission Control only when another search or retry is due. Missed intervals never generate a burst of claims. After an error it waits 5, 10, 20, 40 and then 60 minutes between retries. The status command shows the last attempt and most recent verified receipt.
+The LaunchAgent checks a local timestamp every minute. It contacts Mission Control only when another search or retry is due. Missed intervals never generate a burst of claims. For other errors it waits 5, 10, 20, 40 and then 60 minutes between attempts. The status command shows the last attempt and most recent verified receipt.
 
 | Command | Effect |
 | --- | --- |
