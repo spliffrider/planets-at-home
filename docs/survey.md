@@ -1,6 +1,8 @@
 # How to organize a search
 
-This document covers the [local dashboard](local-pilot.md). The [public PH1 batch](../starter-kit/README.md) uses GitHub issue titles for coordination and has no central task reservations.
+For the live Gaia search, [join Mission Control](../gaia-benchmark/README.md#join-mission-control). It reserves one source for 30 minutes and accepts reports from the Gaia command.
+
+The design notes below cover the separate [local simulation](local-pilot.md). Its packets, keys and receipts stay local. The [TESS PH1 batch](../starter-kit/README.md) uses GitHub issue titles for coordination and has no central task reservations.
 
 A star can be searched many times for good reasons. A short-period brightness search and an orbital-motion search answer different questions. Keep scope, activity and scientific conclusions separate.
 

@@ -1,7 +1,8 @@
 [![Planets@Home. Finding planets together in Gaia data. Five paired Gaia DR4 visits show TIC 23350311 dimming more than its brighter neighbour.](docs/planets-at-home.png)](research/measurements/gaia-pairs.md)
 
 <p align="center">
-  <a href="research/archive/README.md"><strong>Open leads</strong></a> &nbsp; · &nbsp;
+  <a href="https://planets-at-home.vercel.app"><strong>Mission Control</strong></a> &nbsp; · &nbsp;
+  <a href="research/archive/README.md">Open leads</a> &nbsp; · &nbsp;
   <a href="research/README.md">Research log</a> &nbsp; · &nbsp;
   <a href="gaia-benchmark/README.md">Search Gaia</a> &nbsp; · &nbsp;
   <a href="CONTRIBUTING.md">Join the group</a> &nbsp; · &nbsp;
@@ -12,7 +13,7 @@
 
 **We’re a group of people searching ESA’s Gaia data for planets around other stars.** We look for stars that dim repeatedly, wobble on the sky or change speed along our line of sight. We share the evidence so someone else can check the result, challenge the explanation or take the search further.
 
-Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. You can join with a laptop, with an AI agent or by working through an open question below.
+Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. [Join the search](#join-the-search) with a laptop or an AI agent. [Mission Control](https://planets-at-home.vercel.app) shows which stars people are checking and what they’ve found.
 
 ## What are we trying to find out?
 
@@ -26,18 +27,20 @@ Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Ne
 
 ## Join the search
 
+**One star at a time.** Mission Control reserves a Gaia source for 30 minutes. Your computer looks for repeated dips in real measurements from ESA, publishes a short result automatically and checks the receipt. Even a search with too few observations helps the next person know where to start.
+
 | You can help by… | Where to start |
 | --- | --- |
 | Searching Gaia brightness measurements for a new signal | [Run a search](gaia-benchmark/README.md) using the group’s index, your own Gaia DR4 source ID or a patch of sky |
 | Challenging an open lead | [TIC 357497707](research/archive/runs/tic357497707-six-20261226/RESULTS.md) still allows a close pair of stars or [an inflated brown dwarf](research/archive/runs/tic357497707-host-age-20261226/RESULTS.md) |
 | Testing a prediction against another survey | [Compare a Gaia-selected star with TESS](starter-kit/README.md) or [explore six measured light curves](research/measurements/README.md) |
-| Checking someone else’s work | [Browse group reports](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue) and [compare the evidence](CONTRIBUTING.md) |
+| Checking someone else’s work | [Browse the search log](https://planets-at-home.vercel.app/#log) and [compare the evidence](CONTRIBUTING.md) |
 
 ### Ask your agent
 
-> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me what you find in Gaia.
+> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and join one Gaia search. You may send the anonymous result to Mission Control. Show me the receipt.
 
-In this checkout or with the [agent skill](skills/planets-at-home/SKILL.md) installed, just say **“Help Sensi find some planets on PlanetsAtHome.”**
+In this checkout or with the [agent skill](skills/planets-at-home/SKILL.md) installed, just say **“Help Sensi find some planets on PlanetsAtHome. Join the public search.”**
 
 <details>
 <summary>Use the short request in future sessions</summary>
@@ -53,19 +56,19 @@ With Git and [uv](https://docs.astral.sh/uv/) installed, run
 ```sh
 git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
 cd planets-at-home
-uv run gaia-benchmark/hunt.py
+uv run gaia-benchmark/hunt.py --join
 ```
 
-This downloads a star’s brightness measurements directly from ESA. The search uses the early visits to predict dips and the later visits to check them. You get a local report and a link to share your result with the group. You decide whether to post. [See the method, limits and offline example](gaia-benchmark/README.md).
+The search uses early visits to predict dips and later visits to test them. **`--join` makes your result public** with the Gaia ID, method, timing, visit counts and input hash. Raw measurements stay on your computer. No account or GitHub post is needed. Omit `--join` to keep your result local. [See the method, privacy details and offline example](gaia-benchmark/README.md).
 
 ## Research and tools
 
 - [Research diary](research/archive/DIARY.md) · [Data already checked](research/archive/COVERAGE.md) · [All runs](research/archive/RUNS.md) · [Dates and hashes](research/archive/PROVENANCE.md)
-- [How to contribute](CONTRIBUTING.md) · [TESS starter kit](starter-kit/README.md) · [Local dashboard](docs/local-pilot.md)
+- [How to contribute](CONTRIBUTING.md) · [Mission Control and public results](mission-control/README.md) · [TESS starter kit](starter-kit/README.md) · [Local simulation](docs/local-pilot.md)
 
 ## Tests
 
-Run `uv run --with numpy python -B -m unittest discover -s gaia-benchmark` for the Gaia tools and `uv run --project starter-kit python -B -m unittest discover -s starter-kit/tests` for the TESS kit. The [dashboard tests](docs/local-pilot.md#tests) use a separate local database.
+Run `uv run --with numpy python -B -m unittest discover -s gaia-benchmark` for the Gaia tools and `uv run --project starter-kit python -B -m unittest discover -s starter-kit/tests` for the TESS kit. For Mission Control, run `cd mission-control && npm ci && npm test` with Node.js 22 or later. The [local simulation tests](docs/local-pilot.md#tests) use a separate database.
 
 ## Credits and reuse
 

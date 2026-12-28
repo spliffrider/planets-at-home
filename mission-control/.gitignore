@@ -1,0 +1,5 @@
+.vercel/
+.dev-state/
+.env*
+node_modules/
+supabase/.temp/

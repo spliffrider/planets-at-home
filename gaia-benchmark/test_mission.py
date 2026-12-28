@@ -1,0 +1,247 @@
+"""Use a fake service and a temporary home. No ESA, GitHub or mission traffic."""
+from contextlib import redirect_stderr, redirect_stdout
+from copy import deepcopy
+from datetime import datetime, timedelta, timezone
+import io
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
+from uuid import UUID, uuid4
+
+import hunt
+import mission
+
+
+SOURCE = "9007199254740993"
+
+
+class MissionTests(unittest.TestCase):
+    def setUp(self):
+        self.home = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.enterContext(patch.object(Path, "home", return_value=self.home))
+        self.private = self.home / ".planets-at-home"
+        self.out = self.home / "results"
+        self.assignment = dict(state="assigned", source_id=SOURCE, id=str(uuid4()),
+                               release="Gaia DR4", method="gaia-g-v1", purpose="first",
+                               expires=(datetime.now(timezone.utc) + timedelta(hours=1)).isoformat())
+        self.dest = self.out / "mission" / self.assignment["id"]
+        visits = {i: (1500. + i, 12.123456, 1.) for i in range(61)}
+        self.archive = self.enterContext(patch.object(
+            hunt, "read_visits", return_value=("private-archive-metadata", {SOURCE: visits})))
+        self.network = self.enterContext(patch("urllib.request.urlopen"))
+        self.opener = self.enterContext(patch.object(mission, "build_opener"))
+        self.open = self.opener.return_value.open
+        self.open.side_effect = self.respond
+        self.enterContext(patch.object(mission.time, "sleep"))
+        self.calls = []
+        self.saved = None
+
+    def respond(self, request, timeout):
+        endpoint = mission.ORIGIN + "/api/mission"
+        self.assertTrue(endpoint.startswith("https://"))
+        self.assertGreater(timeout, 0)
+        if request.data is None:
+            self.assertEqual(request.full_url, endpoint + "?receipt=" + self.assignment["id"])
+            self.assertEqual(request.get_method(), "GET")
+            self.calls.append({"action": "receipt"})
+            return self.response(self.saved)
+        self.assertEqual(request.full_url, endpoint)
+        self.assertEqual(request.get_method(), "POST")
+        payload = json.loads(request.data)
+        self.calls.append(payload)
+        action = payload["action"]
+        if action == "claim":
+            self.assertEqual(set(payload), {"action", "key", "agent"})
+            return self.response(self.saved or self.assignment)
+        if action == "release":
+            self.assertEqual(set(payload), {"action", "key"})
+            return self.response({"state": "released"})
+        self.assertEqual(action, "submit")
+        self.assertEqual(set(payload), {"action", "key", "report"})
+        self.saved = dict(state="submitted", id=self.assignment["id"],
+                          report=payload["report"], other="untrusted response text")
+        return self.response(self.saved)
+
+    @staticmethod
+    def response(data):
+        return io.BytesIO(json.dumps(data).encode())
+
+    def invoke(self, expected=0):
+        log = io.StringIO()
+        with redirect_stdout(log), redirect_stderr(log):
+            status = hunt.main(["--join", "--out", str(self.out)])
+        self.assertEqual(status, expected, log.getvalue())
+        self.network.assert_not_called()
+        return log.getvalue()
+
+    def state(self):
+        return json.loads((self.private / "state.json").read_bytes())
+
+    def test_one_anonymous_report_verified_against_public_get(self):
+        log = self.invoke()
+        self.assertEqual([x["action"] for x in self.calls], ["claim", "submit", "receipt"])
+        claim, submission, _ = self.calls
+        self.assertEqual(claim["key"], submission["key"])
+        self.assertNotEqual(claim["agent"], claim["key"])
+        self.assertEqual(self.state(), {"agent": claim["agent"]})
+        report = json.loads((self.dest / "report.json").read_bytes())
+        self.assertEqual(report, submission["report"])
+        self.assertEqual(set(report), {"input_sha256", "first_g_obs_time", "method",
+                                       "release", "source_id", "result"})
+        self.assertEqual(report["result"]["verdict"], "No convincing signal")
+        self.assertIn(mission.ORIGIN + "/?receipt=" + self.assignment["id"], log)
+        public = log + "".join(path.read_text() for path in self.dest.iterdir())
+        for field in ("key", "agent"):
+            self.assertEqual(UUID(claim[field]).version, 4)
+            self.assertNotIn(claim[field], public)
+        for text in ("github.com", "private-archive-metadata", "untrusted response text"):
+            self.assertNotIn(text, public)
+        if os.name == "posix":
+            self.assertEqual(self.private.stat().st_mode & 0o777, 0o700)
+            self.assertEqual((self.private / "state.json").stat().st_mode & 0o777, 0o600)
+
+    def test_empty_uses_same_installation_but_fresh_key_without_looping(self):
+        self.assignment = {"state": "empty"}
+        self.invoke()
+        self.assertEqual(len(self.calls), 1)
+        self.invoke()
+        self.assertEqual(self.calls[0]["agent"], self.calls[1]["agent"])
+        self.assertNotEqual(self.calls[0]["key"], self.calls[1]["key"])
+        self.archive.assert_not_called()
+        self.assertFalse(self.out.exists())
+
+    def test_esa_failure_releases_without_publishing(self):
+        self.archive.side_effect = TimeoutError("ESA offline")
+        self.invoke(2)
+        claim, release = self.calls
+        self.assertEqual(release, {"action": "release", "key": claim["key"]})
+        self.assertEqual(self.state(), {"agent": claim["agent"]})
+        self.assertFalse(self.out.exists())
+
+    def test_interrupted_release_finishes_before_another_claim(self):
+        def drop_release(request, timeout):
+            if json.loads(request.data)["action"] == "release":
+                raise TimeoutError()
+            return self.respond(request, timeout)
+
+        self.archive.return_value = ("unused", {SOURCE: {}})
+        self.open.side_effect = drop_release
+        self.invoke(2)
+        self.assertTrue(self.state()["releasing"])
+        self.open.side_effect = self.respond
+        self.invoke()
+        self.assertEqual([x["action"] for x in self.calls], ["claim", "release"])
+        self.assertEqual(self.calls[0]["key"], self.calls[1]["key"])
+        self.assertFalse(self.out.exists())
+
+    @unittest.skipUnless(os.name == "posix", "POSIX directory modes")
+    def test_unsafe_state_directory_is_rejected_before_claim(self):
+        self.private.mkdir()
+        self.private.chmod(0o755)
+        self.invoke(2)
+        self.open.assert_not_called()
+        self.archive.assert_not_called()
+
+    def test_invalid_assignment_never_reaches_archive(self):
+        self.assignment["source_id"] = "42&extra=1"
+        self.invoke(2)
+        self.assertEqual([x["action"] for x in self.calls], ["claim", "release"])
+        self.archive.assert_not_called()
+
+    def test_claim_timeout_persists_key_across_commands(self):
+        self.open.side_effect = TimeoutError()
+        self.invoke(2)
+        self.assertEqual(self.open.call_count, 3)
+        key = self.state()["key"]
+        self.open.side_effect = self.respond
+        self.invoke()
+        self.assertEqual(self.calls[0]["key"], key)
+        self.archive.assert_called_once_with([SOURCE])
+
+    def test_lost_submit_ack_rechecks_identical_saved_report_without_new_job(self):
+        def drop_ack(request, timeout):
+            response = self.respond(request, timeout)
+            if self.calls[-1]["action"] == "submit":
+                raise TimeoutError()
+            return response
+
+        self.open.side_effect = drop_ack
+        self.invoke(2)
+        pending = self.state()
+        self.assertEqual(pending["report"], self.saved["report"])
+        self.assertEqual(self.calls[1:], [self.calls[1]] * 3)
+        self.open.side_effect = self.respond
+        self.invoke()
+        self.assertEqual(self.calls[-2], self.calls[0])
+        self.assertEqual(self.calls[-1]["action"], "receipt")
+        self.archive.assert_called_once_with([SOURCE])
+        self.assertNotIn("key", self.state())
+
+    def test_unreceived_submission_is_retried_without_recomputing(self):
+        def drop_submit(request, timeout):
+            if json.loads(request.data)["action"] == "submit":
+                raise TimeoutError()
+            return self.respond(request, timeout)
+
+        # A later independent repeat exercises the optional trial diagnostics.
+        visits = {i: (1500. + i / 2, 12.02 if i % 7 == 1 else 12., 1.) for i in range(90)}
+        self.archive.return_value = ("unused", {SOURCE: visits})
+        self.assignment["purpose"] = "followup"
+        self.open.side_effect = drop_submit
+        self.invoke(2)
+        pending = self.state()
+        self.assertEqual(pending["report"]["result"]["verdict"], "Repeat for review")
+        self.open.side_effect = self.respond
+        self.invoke()
+        self.assertEqual(self.calls[0], self.calls[1])
+        self.assertEqual(self.calls[2]["report"], pending["report"])
+        self.archive.assert_called_once_with([SOURCE])
+
+    def test_modified_public_receipt_stays_unverified_until_correct_readback(self):
+        def corrupt(request, timeout):
+            response = self.respond(request, timeout)
+            if request.data is None:
+                wrong = deepcopy(self.saved)
+                wrong["report"]["source_id"] = "43"
+                return self.response(wrong)
+            return response
+
+        self.open.side_effect = corrupt
+        self.invoke(2)
+        self.assertFalse(self.dest.exists())
+        self.assertEqual(self.state()["report"], self.saved["report"])
+        self.open.side_effect = self.respond
+        self.invoke()
+        self.archive.assert_called_once_with([SOURCE])
+
+    def test_arbitrary_text_never_enters_submission(self):
+        original = hunt.measure_source
+
+        def extra(sid):
+            report = original(sid)
+            report["result"]["notes"] = "local text"
+            return report
+
+        with patch.object(hunt, "measure_source", side_effect=extra):
+            self.invoke(2)
+        self.assertEqual([x["action"] for x in self.calls], ["claim", "release"])
+
+    def test_redirect_is_refused_and_credentials_are_not_in_error(self):
+        self.open.side_effect = HTTPError(mission.ORIGIN, 307, "private text", {}, None)
+        log = self.invoke(2)
+        self.assertEqual(self.open.call_count, 1)
+        self.assertNotIn("private text", log)
+        self.assertNotIn(self.state()["key"], log)
+        handler = self.opener.call_args.args[0]
+        self.assertIsNone(handler.redirect_request(None, None, 307, "", {}, "https://example.org"))
+
+    def test_join_requires_full_explicit_option_and_excludes_other_modes(self):
+        for args in (["--jo"], ["--join", "--example"], ["--source", SOURCE, "--join"]):
+            with self.subTest(args=args), redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+                hunt.main(args)
+        self.open.assert_not_called()
+        self.archive.assert_not_called()

@@ -1,0 +1,9 @@
+.env*
+.dev-state/
+node_modules/
+tests/
+dev.mjs
+supabase.sql
+README.md
+.git/
+.DS_Store

@@ -1,0 +1,157 @@
+import { createHash, randomInt, randomUUID } from "node:crypto";
+import { isDeepStrictEqual } from "node:util";
+import { readFileSync } from "node:fs";
+
+const catalog = JSON.parse(readFileSync(new URL("../public/sky.json",import.meta.url)));
+export const ids = catalog.map(([id])=>id);
+const minute = 60_000;
+const method = "gaia-g-v1", release = "Gaia DR4";
+const uuid = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-)4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
+const iso = t => new Date(t).toISOString();
+const hash = (scope,key) => createHash("sha256").update(scope+":"+key).digest("hex");
+export class Invalid extends Error {
+  constructor(status,reason){super(reason);this.status=status}
+}
+function requireThat(ok, code=400, reason="Invalid mission fields"){
+  if (!ok) throw new Invalid(code,reason);
+}
+const fields = (o,names) => o && typeof o==="object" && !Array.isArray(o) &&
+  isDeepStrictEqual(Object.keys(o).sort(),names.split(" ").sort());
+const number = (v,lo,hi) => Number.isFinite(v) && v>=lo && v<=hi;
+export function validate(report,source){
+  requireThat(fields(report,"release source_id method input_sha256 first_g_obs_time result"));
+  const r=report.result;
+  requireThat(report.release===release && report.method===method && report.source_id===source &&
+    typeof report.input_sha256==="string" && /^[0-9a-f]{64}$/.test(report.input_sha256) &&
+    number(report.first_g_obs_time,-10000,50000) && r && typeof r==="object");
+  let keys="verdict period_days epoch_day duration_days early_visits late_visits early_cycles late_cycles score";
+  const trial=r.period_days!==null;
+  if(trial) keys+=" early_depth_mmag late_covered_cycles"+(r.late_covered_cycles>=2?" late_depth_mmag":"");
+  requireThat(fields(r,keys));
+  for (const k of ["early","late"]) {
+    const n=r[k+"_visits"], hit=r[k+"_cycles"];
+    requireThat(Number.isInteger(n) && number(n,0,2048) && Number.isInteger(hit) && number(hit,0,n));
+  }
+  const total=r.early_visits+r.late_visits;
+  requireThat(number(total,1,2048));
+  const enough=total>=50 && r.early_visits>=30 && r.late_visits>=12;
+  if(!trial){
+    requireThat(r.score===null && r.epoch_day===null && r.duration_days===null &&
+      r.early_cycles===0 && r.late_cycles===0 &&
+      r.verdict===(enough?"No convincing signal":"Insufficient coverage"));
+  }else{
+    requireThat(enough && number(r.period_days,1,8) && number(r.epoch_day,0,r.period_days) &&
+      Number.isFinite(r.duration_days) && Math.abs(r.duration_days-r.period_days*.04)<1e-8 &&
+      r.early_cycles>=3 && number(r.score,0,r.early_cycles) && number(r.early_depth_mmag,4,50000) &&
+      Number.isInteger(r.late_covered_cycles) && number(r.late_covered_cycles,r.late_cycles,r.late_visits));
+    if(r.late_covered_cycles<2) requireThat(r.verdict==="Insufficient coverage");
+    else {
+      requireThat(number(r.late_depth_mmag,-50000,50000));
+      if(r.verdict==="Repeat for review") requireThat(r.late_cycles>=2 &&
+        r.late_cycles>=3*(r.late_covered_cycles-r.late_cycles) &&
+        number(r.late_depth_mmag/r.early_depth_mmag,.5,2));
+      else requireThat(r.verdict==="No reliable repeat");
+    }
+  }
+}
+
+const needsReview = a => a.purpose==="first" && a.report?.result.verdict==="Repeat for review";
+const active = (a,now) => !a.submitted && !a.released && a.expires>now;
+function publicSlot(a){
+  return {id:a.id,source_id:a.source,started:iso(a.started),purpose:a.purpose};
+}
+function receipt(a){
+  return {...publicSlot(a),state:"submitted",submitted:iso(a.submitted),report:a.report};
+}
+export function lookup(log,id){
+  const found=log.find(a=>a.id===id && a.submitted);
+  requireThat(found,404,"Receipt not found");
+  return receipt(found);
+}
+export function overview(log,now){
+  const rows=log.filter(a=>a.submitted||active(a,now));
+  const used=new Set(rows.map(a=>a.source));
+  const confirmed=rows.filter(a=>a.submitted);
+  const completed=new Set(confirmed.map(a=>a.source));
+  const review=new Set(confirmed.filter(a=>a.report.result.verdict==="Repeat for review").map(a=>a.source));
+  return {project:"Planets@Home",release,method,asOf:iso(now),total:ids.length,
+    available:ids.length-used.size,returned:confirmed.length,covered:completed.size,
+    active:rows.length-confirmed.length,review:review.size,
+    agents:new Set(rows.map(a=>a.client)).size,
+    events:rows.map(a=>a.submitted?{...publicSlot(a),state:"submitted",submitted:iso(a.submitted),
+       verdict:a.report.result.verdict,period:a.report.result.period_days,
+       visits:a.report.result.early_visits+a.report.result.late_visits}:
+       {...publicSlot(a),state:"assigned",expires:iso(a.expires)})
+       .sort((a,b)=>(b.submitted||b.started).localeCompare(a.submitted||a.started))};
+}
+
+// The storage adapter atomically replaces a versioned ledger. On conflict, re-evaluate
+// the request against the winning version, including ownership and expiration.
+function transition(log,input,now){
+  const {key,action,agent,report}=input||{};
+  requireThat(typeof key==="string" && uuid.test(key));
+  const signature=hash("lease",key);
+  let a=log.find(t=>t.signature===signature);
+  if(action==="claim"){
+    requireThat(fields(input,"action agent key") && typeof agent==="string" && uuid.test(agent) && agent!==key);
+    const client=hash("installation",agent);
+    if(a){
+      requireThat(a.client===client,409,"Claim conflict");
+      if(a.submitted)return [receipt(a)];
+      requireThat(active(a,now),410,"Claim has ended");
+    }else{
+      const current=log.filter(t=>active(t,now));
+      requireThat(!current.some(t=>t.client===client),409,"This installation has an active claim");
+      requireThat(current.length<150 && log.filter(t=>t.started>now-5*minute).length<250 &&
+        log.filter(t=>t.client===client && t.started>now-10*minute).length<12,429,"Queue busy. Try again later.");
+      const reserved=new Set(current.map(t=>t.source));
+      const first=new Set(),second=new Set();
+      for(const row of log)if(row.submitted)(row.purpose==="first"?first:second).add(row.source);
+      const verify=log.find(t=>needsReview(t) && t.client!==client && !reserved.has(t.source) && !second.has(t.source));
+      const available=ids.filter(id=>!reserved.has(id)&&!first.has(id));
+      if(!verify && !available.length)return [{state:"empty"}];
+      a={signature,client,id:randomUUID(),source:verify?.source??available[randomInt(available.length)],
+        purpose:verify?"followup":"first",started:now,expires:now+30*minute};
+      log.push(a);
+      return [{...publicSlot(a),release,method,state:"assigned",expires:iso(a.expires)},true];
+    }
+    return [{...publicSlot(a),release,method,state:"assigned",expires:iso(a.expires)}];
+  }
+  requireThat(action==="release"||action==="submit");
+  requireThat(a,410,"No such assignment");
+  if(action==="release"){
+    requireThat(fields(input,"action key") && !a.submitted,409,"Cannot release this assignment");
+    if(a.released)return [{state:"released"}];
+    a.released=now;
+    return [{state:"released"},true];
+  }
+  requireThat(fields(input,"action key report"));
+  if(a.submitted){
+    requireThat(isDeepStrictEqual(a.report,report),409,"Report already frozen");
+    return [receipt(a)];
+  }
+  requireThat(active(a,now),410,"Claim expired");
+  validate(report,a.source);
+  a.report=report;a.submitted=now;
+  return [receipt(a),true];
+}
+
+export async function dispatch(store,{method:verb,query={},body},clock=Date.now){
+  for(let i=0;i<8;i++){
+    const {version,rows}=await store.read();
+    const now=clock();
+    if(verb==="GET"){
+      if(query.receipt)return lookup(rows,query.receipt);
+      if(query.export==="json")return {method,release,asOf:iso(now),reports:rows.filter(r=>r.submitted).map(receipt)};
+      return overview(rows,now);
+    }
+    requireThat(verb==="POST",405,"Use GET or POST");
+    const [answer,changed]=transition(rows,body,now);
+    if(!changed)return answer;
+    // Keep an expiration tombstone for a day. Completed receipts never expire.
+    const retain=rows.filter(t=>t.submitted || t.expires+24*60*minute>now);
+    if(await store.replace(version,retain))return answer;
+    await new Promise(resolve=>setTimeout(resolve,25+randomInt(40*(i+1))));
+  }
+  throw new Invalid(503,"Busy. Retry using the same key.");
+}

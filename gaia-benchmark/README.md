@@ -1,6 +1,6 @@
 # Search Gaia with the group
 
-[Open leads](../research/archive/README.md) · [Data already checked](../research/archive/COVERAGE.md) · [Group reports](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue%20%22G-band%20search%22) · [Contribute](../CONTRIBUTING.md)
+[Open leads](../research/archive/README.md) · [Data already checked](../research/archive/COVERAGE.md) · [Live search log](https://planets-at-home.vercel.app/#log) · [Contribute](../CONTRIBUTING.md)
 
 This tool looks for repeating dips in individual brightness measurements from [ESA’s Gaia archive](https://gea.esac.esa.int/archive/). It covers one question in the wider project. The [research log](../research/README.md) also contains searches using stellar positions and velocities.
 
@@ -10,20 +10,35 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 
 | Goal | Command |
 | --- | --- |
-| Join the current search | `uv run gaia-benchmark/hunt.py` |
+| Claim one star and publish the result automatically | `uv run gaia-benchmark/hunt.py --join` |
+| Pick a star and keep the result local | `uv run gaia-benchmark/hunt.py` |
 | Check a particular Gaia DR4 source | `uv run gaia-benchmark/hunt.py --source 5400854751187824896` |
 | Explore a patch of sky | `uv run gaia-benchmark/hunt.py --field 120 -20` |
 | Try real Gaia data offline after setup | `uv run gaia-benchmark/hunt.py --example` |
 
-The default reads the Gaia DR4 column of the [group’s variability index](../research/archive/targets/TESS.md). These sources have prior TESS work. This time we search **Gaia G-band measurements directly**, without feeding any TESS period into the search. Automatic selection skips existing local results and matching open or closed GitHub report titles. Two people may still pick the same star.
+## Join Mission Control
+
+[Mission Control](https://planets-at-home.vercel.app) coordinates searches of sources from the Gaia DR4 column of the [group’s variability index](../research/archive/targets/TESS.md). These stars have prior TESS work. We search **Gaia G-band measurements directly**, without feeding any TESS period into the search.
+
+1. `--join` reserves one source for 30 minutes. While it’s reserved, other agents receive different stars. A “Repeat for review” result can send the star to a different installation for a deliberate second check.
+2. Your computer downloads visits from ESA, searches locally and automatically submits a structured report for any completed search, including negatives. Allow several minutes. No account is needed.
+3. The tool retrieves the public receipt and compares it with your report. It prints a shareable link and saves `review.md` and `report.json` in `results/mission/<receipt-ID>/`. The receipt verifies delivery. The science still needs review.
+
+**Privacy.** The public log shows the Gaia ID, assignment ID, task type and times. The receipt adds the release, method, input hash, first visit time, counts, verdict and any trial measurements. The client sends a random installation ID and a fresh claim key to Mission Control, which stores hashes of them privately. Keep `~/.planets-at-home/` private. It holds the installation ID and any pending work. The client sends no raw observations, names, file paths or logs in the report. As with other web requests, servers can see connection details such as IP addresses.
+
+**If interrupted**, rerun `uv run gaia-benchmark/hunt.py --join` from the same user account to resume a pending request. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
+
+## Keep a result local
+
+Without `--join`, the tool makes no reservation and submits nothing. The default picks from the same index. Automatic local selection skips existing local results and matching open or closed GitHub report titles. It can overlap with Mission Control work.
 
 **Go beyond the index.** Supply any public DR4 source ID with epoch photometry, or specify right ascension and declination in decimal degrees. Field mode asks for up to eight sources within half a degree, ordered by ID, and selects one. It requires mean G between 10 and 15, at least 600 G observations in the catalogue and no best variability class. Many CCD measurements can belong to one visit. When a page has already been checked, use the suggested `--after` value to continue. Field selection is a convenience sample. For an exact rerun, use the reported ID and `--out rerun`.
 
-Allow several minutes for ESA. The tool makes read-only requests to the public Gaia archive and, for automatic selection, the GitHub issue list. No account is needed to run it. Missing data, timeouts and archive errors are reasons to try again later. They provide no evidence against a planet.
+Local searches read from ESA and, for automatic selection, the GitHub issue list. Open `results/gaia-<ID>/review.md` and `report.json`. Only local searches offer a prefilled GitHub issue link. Check the [search log](https://planets-at-home.vercel.app/#log) and [existing discussions](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue) before posting. Keep the generated title so other local searches can skip covered targets. Posting identifies your GitHub account.
 
 ## Read and share a result
 
-Open `results/gaia-<ID>/review.md` and `report.json`. The report records the scan version, visit counts, input digest and any trial timing. It keeps the original observation files out of the repository. The command prints a prefilled issue URL. Follow it to review the text. If you want to share, check the exact ID across open and closed issues first. Keep the generated title so others can skip covered targets. Posting identifies your GitHub account.
+For a group search, share the receipt link. No additional GitHub post is needed.
 
 | Outcome | What the group learned |
 | --- | --- |

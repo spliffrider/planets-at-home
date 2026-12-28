@@ -90,11 +90,9 @@ def display(res):
     return text
 
 
-def run(sid, base):
+def measure_source(sid):
+    """Build the same structured result for a local screen or an opted-in job."""
     sid = valid_id(sid)
-    dest = base / f"gaia-{sid}"
-    if dest.exists():
-        raise FileExistsError("Local report exists. Use --out with a new directory to reproduce it.")
     print(f"Reading G-band visits for Gaia DR4 {sid} from ESA…", flush=True)
     _, stars = read_visits([sid])
     visits = sorted(stars[sid].values())
@@ -106,8 +104,18 @@ def run(sid, base):
     # Digest the actual search inputs, independent of ZIP compression or file dates.
     payload = json.dumps(rows, separators=(",", ":"), allow_nan=False).encode("ascii")
     digest = hashlib.sha256(payload).hexdigest()
-    report = dict(release="Gaia DR4", source_id=sid, method="gaia-g-v1",
-                  input_sha256=digest, first_g_obs_time=t0, result=result)
+    return dict(release="Gaia DR4", source_id=sid, method="gaia-g-v1",
+                input_sha256=digest, first_g_obs_time=t0, result=result)
+
+
+def run(sid, base):
+    sid = valid_id(sid)
+    dest = base / f"gaia-{sid}"
+    if dest.exists():
+        raise FileExistsError("Local report exists. Use --out with a new directory to reproduce it.")
+    report = measure_source(sid)
+    result = report["result"]
+    t0, digest = report["first_g_obs_time"], report["input_sha256"]
     title = f"[Gaia DR4 {sid}] G-band search"
     message = [f"**{result['verdict']}** {display(result)}", "",
                "Gaia DR4 epoch photometry · gaia-g-v1 · 1–8 days · 4% trial duration",
@@ -129,8 +137,10 @@ def run(sid, base):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--join", action="store_true",
+                      help="Opt in to one automatic public anonymous report at Planets@Home")
     mode.add_argument("--source", metavar="DR4_ID", help="Check any specified Gaia DR4 ID directly")
     mode.add_argument("--field", type=float, nargs=2, metavar=("RA", "DEC"),
                       help="Pick a source in a new field using ICRS degrees")
@@ -141,6 +151,10 @@ def main(argv=None):
     if args.after is not None and not args.field:
         parser.error("--after requires --field")
     try:
+        if args.join:
+            from mission import join
+            join(args.out, measure_source)
+            return 0
         if args.example:
             example()
             return 0

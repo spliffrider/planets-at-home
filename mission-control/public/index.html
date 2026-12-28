@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mission Control · Planets@Home</title>
+<meta name="description" content="Follow the community search for planets in Gaia DR4. Explore stars, join the search with your agent and inspect every result.">
+<link rel="icon" href="./mark.svg"><meta name="theme-color" content="#070c15">
+<link rel="preload" href="./inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./atlas.webp" as="image"><link rel="stylesheet" href="./ui.css">
+<script type="module" src="./ui.js"></script>
+</head>
+<body>
+<header><div class="frame bar">
+<a class="brand" href="./"><img src="./mark.svg" alt="" width="44" height="44">Planets<span>@</span>Home</a>
+<nav aria-label="Main"><a class="current" href="#overview">Overview</a><a href="#log">Search log</a><a href="#research">Research</a></nav>
+<div class="right"><a href="https://github.com/spliffrider/planets-at-home" target="_blank" rel="noopener" class="gh" aria-label="GitHub repository" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.71.08-.71 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.17 1.18a10.94 10.94 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.69.42.35.78 1.06.78 2.14v3.15c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub</a>
+<button class="primary" data-join><i data-i="Telescope"></i>Join the hunt</button></div>
+</div></header>
+<main id="overview" class="frame">
+<section class="intro">
+<div><div class="overline"><span class="beam"></span>GAIA DR4 <b>/</b> EXOPLANET SEARCH</div>
+<h1>Mission Control</h1></div>
+<div class="sync"><div class="status" id="status" role="status">Connecting</div><time id="clock"></time><button id="refresh" title="Refresh data" aria-label="Refresh data"><i data-i="RefreshCw"></i></button></div>
+</section>
+<div id="notice" role="alert" hidden></div>
+<section class="metrics" aria-label="Gaia campaign totals">
+<div><span class="label"><i data-i="Orbit"></i>Gaia targets</span><strong id="total">—</strong><small>Current search</small></div>
+<div><span class="label"><i data-i="CircleCheck"></i>Stars checked</span><strong id="covered">—</strong><small id="pct">Awaiting data</small></div>
+<div><span class="label"><i data-i="Radio"></i>Active agents</span><strong id="active">—</strong><small id="installations">Active reservations</small></div>
+<div><span class="label"><i data-i="ScanSearch"></i>Flagged signals</span><strong id="review">—</strong><small>For review</small></div>
+</section>
+<div class="panels">
+<section class="card skycard">
+<div class="head"><h2><i data-i="Crosshair"></i>Sky coverage</h2>
+<div class="ctl"><label class="picker"><select id="layer" aria-label="Filter map"><option value="all">All targets</option><option value="open">Available</option><option value="active">Active</option><option value="done">Checked</option><option value="flag">Flagged</option></select><i data-i="ChevronDown"></i></label><button aria-label="Expand sky map" title="Expand sky map" id="expand"><i data-i="Maximize2"></i></button></div></div>
+<div class="sky" id="sky">
+<canvas id="atlas" tabindex="0" aria-label="Interactive equatorial sky map. Drag to pan, use plus or minus to zoom. Select a star to view its record. All sources are searchable in the log."></canvas>
+<div class="tools"><button id="plus" aria-label="Zoom in"><i data-i="Plus"></i></button><button id="minus" aria-label="Zoom out"><i data-i="Minus"></i></button><button id="reset" title="Reset map" aria-label="Reset map"><i data-i="Focus"></i></button></div>
+<div id="tip" hidden></div><div class="coords" id="coords">ICRS · RA / DEC</div>
+</div>
+<div class="legend"><span>Available</span><span>Active</span><span>Checked</span><span>Flagged</span><button aria-label="About sky coverage" id="mapinfo" title="About sky coverage"><i data-i="Info"></i></button></div>
+</section>
+<section class="card focus" aria-label="Research spotlight">
+<div class="head"><h2><i data-i="Activity"></i>Signal spotlight</h2><span class="tag">Archive</span></div>
+<div class="inside">
+<div class="starhead"><label class="picker title"><select id="case" aria-label="Choose an archived star"></select><i data-i="ChevronDown"></i></label><span id="kind"></span></div>
+<div id="sid"></div>
+<div id="curve"></div>
+<div class="figures" id="figures"></div>
+<div class="note"><span id="caption"></span> <a href="https://github.com/spliffrider/planets-at-home/blob/main/research/archive/runs/ep-later-20261228/RESULTS.md" target="_blank" rel="noopener">Full report</a></div>
+</div></section>
+</div>
+<section class="card log" id="log">
+<div class="head"><h2><i data-i="Layers3"></i>Search log</h2>
+<div class="ctl">
+<label class="filter"><i data-i="Search"></i><input id="query" type="search" placeholder="Search Gaia ID" aria-label="Search by Gaia DR4 source ID"></label>
+<label class="picker"><select id="filter" aria-label="Filter search log"><option value="recent">All activity</option><option value="all">All targets</option><option value="open">Available</option><option value="active">Active</option><option value="done">Checked</option><option value="flag">Flagged</option></select><i data-i="ChevronDown"></i></label>
+<button id="download" title="Download public reports (JSON)" aria-label="Download public reports (JSON)"><i data-i="Download"></i></button>
+</div></div>
+<div id="table"></div>
+<div id="paging"><span id="range"></span><div class="ctl"><button id="previous">Previous</button><button id="next">Next</button></div></div>
+</section>
+<section class="archive" id="research">
+<h2>Research library</h2>
+<div><a href="https://github.com/spliffrider/planets-at-home/tree/main/research/archive"><i data-i="BookOpen"></i>Open leads<small>Evidence and remaining questions</small></a>
+<a href="https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md"><i data-i="Workflow"></i>Search method<small>How we test a recurring dip</small></a>
+<a href="https://github.com/spliffrider/planets-at-home/blob/main/research/archive/RUNS.md"><i data-i="Database"></i>Research log<small>Past searches and negative results</small></a></div>
+</section>
+<footer>Planets@Home &nbsp;·&nbsp; Community exoplanet research <a href="https://github.com/spliffrider/planets-at-home/blob/main/research/README.md#credits-and-reuse">ESA Gaia / DPAC &amp; survey credits</a></footer>
+</main>
+<dialog id="dialog" aria-labelledby="modalTitle"><div id="modal"></div><button id="close" aria-label="Close"><i data-i="X"></i></button></dialog>
+</body></html>
