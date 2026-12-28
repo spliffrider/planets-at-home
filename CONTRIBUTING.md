@@ -8,6 +8,8 @@ From the repository root, run `uv run gaia-benchmark/hunt.py --join`. [Mission C
 
 You can also [ask an agent to join](README.md#ask-your-agent). Omit `--join` for a local result. See the [Gaia guide](gaia-benchmark/README.md#join-mission-control) for privacy, retries and what goes into each receipt.
 
+To contribute regularly, [run a volunteer worker](gaia-benchmark/README.md#keep-searching-automatically). It publishes each completed search automatically. Run one worker per computer so other volunteers can take part.
+
 ## Work on a star together
 
 1. **Start with the exact Gaia source ID and release.** Search the [live log](https://planets-at-home.vercel.app/#log), [research record](research/archive/COVERAGE.md), [shortlist](research/archive/README.md) and [open and closed issues](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue). Different Gaia releases can use different IDs for the same object.

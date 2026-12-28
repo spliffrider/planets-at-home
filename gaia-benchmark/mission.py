@@ -213,13 +213,13 @@ def join(base, measure):
         if state.get("releasing"):
             _release(state, save)
             print("Released the previous assignment. No report submitted.")
-            return
+            return {"state": "released"}
         try:
             reply = _request({"action": "claim", "key": key, "agent": state["agent"]})
             if reply.get("state") == "empty" and "id" not in state:
                 _finish(state, save)
                 print("No Gaia searches are available. Nothing submitted.")
-                return
+                return {"state": "empty"}
             if reply.get("state") == "assigned":
                 try:
                     assignment, source = _assignment(reply, state)
@@ -243,3 +243,6 @@ def join(base, measure):
         _verify(receipt, state)
         _public_copy(base, state["id"], state["report"])
         _finish(state, save)
+        return {"state": "submitted", "id": receipt["id"],
+                "source": receipt["report"]["source_id"],
+                "verdict": receipt["report"]["result"]["verdict"]}

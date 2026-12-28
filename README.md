@@ -61,6 +61,19 @@ uv run gaia-benchmark/hunt.py --join
 
 The search uses early visits to predict dips and later visits to test them. **`--join` makes your result public** with the Gaia ID, method, timing, visit counts and input hash. Raw measurements stay on your computer. No account or GitHub post is needed. Omit `--join` to keep your result local. [See the method, privacy details and offline example](gaia-benchmark/README.md).
 
+### Keep a computer on the hunt
+
+The command above checks one star. To keep volunteering, choose one of these options from the repository root. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.
+
+| How long? | Command | How to stop |
+| --- | --- | --- |
+| While the terminal is open | `uv run gaia-benchmark/worker.py --continuous` | Press Ctrl+C |
+| In the background on a Mac, including after login | `uv run gaia-benchmark/macos.py install` | Run `uv run gaia-benchmark/macos.py pause` |
+
+You can also ask an agent in this checkout, **“Keep this Mac on the Planets@Home hunt in the background. Publish each Gaia result to Mission Control. Show me the first receipt and how to pause.”**
+
+[Check progress, resume or remove the worker](gaia-benchmark/README.md#keep-searching-automatically) · [Watch the live search log](https://planets-at-home.vercel.app/#log)
+
 ## Research and tools
 
 - [Research diary](research/archive/DIARY.md) · [Data already checked](research/archive/COVERAGE.md) · [All runs](research/archive/RUNS.md) · [Dates and hashes](research/archive/PROVENANCE.md)

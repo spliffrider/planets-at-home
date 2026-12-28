@@ -38,12 +38,25 @@ dialog.addEventListener("click",ev=>{if(ev.target===dialog){
  const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)dialog.close();
 }});
 function join(){
- show("Join the hunt",'<p>Claim one star for 30 minutes. Your computer checks Gaia observations and sends a structured report back to this dashboard, even if it finds no repeat.</p>'+
- '<h3>Ask your coding agent</h3>'+snippet(prompt)+
- '<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>'+snippet(command)+
- '<p>The public receipt contains the Gaia ID, method, visit counts, input hash, result and timing. A random installation ID helps prevent duplicate claims. No personal profile or raw observations are requested.</p>'+
+ const ongoing="Help Sensi find planets on PlanetsAtHome. Follow "+repo+"/blob/main/AGENTS.md and keep checking Gaia stars one at a time. Publish each result to Mission Control. On a Mac, install the background worker. Elsewhere, use the terminal worker. Show me the first verified receipt and how to stop.";
+ const start='<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>';
+ show("Join the hunt",'<div class="modes" role="group" aria-label="Search frequency"><button aria-pressed="true" aria-controls="single">One star</button><button aria-pressed="false" aria-controls="ongoing">Keep searching</button></div>'+
+ '<section id="single"><p>Reserve one star for 30 minutes. Your computer checks Gaia observations and sends a public report back here, even if it finds no repeat.</p>'+
+ '<h3>Ask your coding agent</h3>'+snippet(prompt)+start+snippet(command)+
  '<p>Already cloned? Update your checkout and run just the last line. If interrupted, run it again to resume. Omit <code>--join</code> for a private local check.</p>'+
- '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide</a>');
+ '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide ↗</a></section>'+
+ '<section id="ongoing" hidden><p>Opt in to one search about every five minutes. Each completed result is public, including negative findings. The worker checks hourly when the queue is empty.</p>'+
+ '<h3>Ask your coding agent</h3>'+snippet(ongoing)+start+snippet(command.replace("hunt.py --join","worker.py --continuous"))+
+ '<p>Press Ctrl+C to stop the terminal worker. On a Mac you can also run a background worker that starts at login. Choose one mode per computer.</p>'+
+ '<a href="'+repo+'/blob/main/gaia-benchmark/README.md#keep-searching-automatically" target="_blank" rel="noopener">Mac setup and controls ↗</a></section>'+
+ '<p>Public receipts include the Gaia ID, method, visit counts, input hash, result and timing. A random installation ID helps prevent duplicate claims. No personal profile or raw observations are requested.</p>');
+ const modes=modal.querySelectorAll(".modes button");
+ for(const button of modes)button.onclick=()=>{
+  for(const item of modes){
+   item.setAttribute("aria-pressed",String(item===button));
+   $(item.getAttribute("aria-controls")).hidden=item!==button;
+  }
+ };
 }
 document.querySelectorAll("[data-join]").forEach(b=>b.onclick=join);
 $("mapinfo").onclick=()=>show("Sky coverage","<p>Each marker is one source in our current Gaia DR4 G-band search. The queue draws from the group’s published variability index. This is a selected sample, covering a small part of Gaia.</p><p>Positions use the centre of each source’s order-12 HEALPix cell. North is up and right ascension increases to the left. The Milky Way background is an illustration. Use catalogue positions for pointing.</p><p>Click a marker to inspect a star. Zoom and drag to explore crowded fields. Checked counts sources with a returned report, including insufficient coverage. A flag requests review. No new planet is confirmed.</p>");

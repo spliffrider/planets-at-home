@@ -1,6 +1,6 @@
 # Mission Control for Planets@Home
 
-[Dashboard](https://planets-at-home.vercel.app) · [Join a search](../gaia-benchmark/README.md#join-mission-control) · [Public JSON export](https://planets-at-home.vercel.app/api/mission?export=json)
+[Dashboard](https://planets-at-home.vercel.app) · [Join a search](../gaia-benchmark/README.md#join-mission-control) · [Keep searching](../gaia-benchmark/README.md#keep-searching-automatically) · [Public JSON export](https://planets-at-home.vercel.app/api/mission?export=json)
 
 The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The first pass of `gaia-g-v1` uses each distinct Gaia ID in the [variability index](../research/archive/targets/TESS.md) once. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
 
@@ -13,6 +13,8 @@ The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band o
 5. A first pass marked **Repeat for review** queues one reproduction by a different installation. The same observations are being reanalysed. This does not provide independent observations or confirm a planet. Volunteers are unauthenticated, so verify promising reports against the archive.
 
 **Stars checked** counts unique sources with receipts, including inconclusive coverage. **Active agents** counts open reservations. Installation counts use random identifiers from active or completed work. They do not measure unique people. **Flagged signals** counts stars with a reported repeat, including those awaiting review after a second pass. The dashboard refreshes every two minutes while visible. Use the refresh button for a quicker update.
+
+A [continuous worker](../gaia-benchmark/README.md#keep-searching-automatically) can be running while **Active agents** reads zero. Each worker releases its place in the active count as soon as the server accepts its report. Use the search log or the local status command to check its latest receipt.
 
 ## Inspect or reuse results
 

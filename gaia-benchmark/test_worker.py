@@ -1,0 +1,150 @@
+"""Offline checks for continuous volunteering. No live jobs or network calls."""
+from contextlib import redirect_stdout, redirect_stderr
+import io
+import os
+from pathlib import Path
+import plistlib
+import tempfile
+import unittest
+from unittest.mock import patch
+from uuid import uuid4
+
+import macos
+import worker
+
+
+def submitted():
+    return dict(state="submitted", source="9007199254740993", id=str(uuid4()),
+                verdict="No convincing signal")
+
+
+class WorkerTests(unittest.TestCase):
+    def setUp(self):
+        self.base = Path(self.enterContext(tempfile.TemporaryDirectory())) / "results"
+        self.job = self.enterContext(patch.object(worker, "run_mission"))
+        self.clock = self.enterContext(patch.object(worker.time, "time", return_value=10000))
+        self.output = self.enterContext(redirect_stdout(io.StringIO()))
+
+    def test_requires_explicit_mode(self):
+        for args in ([], ["--cont"], ["--continuous", "--tick"]):
+            with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as halted:
+                worker.main(args)
+            self.assertEqual(halted.exception.code, 2)
+        self.job.assert_not_called()
+
+    def test_one_run_per_interval_with_a_restart(self):
+        first, second = submitted(), submitted()
+        self.job.side_effect = [first, second]
+        self.assertEqual(worker.tick(self.base), 300)
+        record = worker.read_status(self.base)
+        self.assertEqual(record["last_receipt"]["url"], worker.mission.ORIGIN + "/?receipt=" + first["id"])
+        self.clock.return_value += 299
+        self.assertEqual(worker.tick(self.base), 1)
+        self.job.assert_called_once_with(self.base)
+        self.clock.return_value += 1
+        self.assertEqual(worker.tick(self.base), 300)
+        self.assertEqual(self.job.call_count, 2)
+        self.assertEqual(worker.read_status(self.base)["last_receipt"]["source"], second["source"])
+
+    def test_empty_queue_checks_hourly_and_preserves_receipt(self):
+        self.job.side_effect = [submitted(), {"state": "empty"}, {"state": "released"}]
+        worker.tick(self.base)
+        last = worker.read_status(self.base)["last_receipt"]
+        self.clock.return_value += 300
+        self.assertEqual(worker.tick(self.base), 3600)
+        self.clock.return_value += 3599
+        self.assertEqual(worker.tick(self.base), 1)
+        self.clock.return_value += 1
+        self.assertEqual(worker.tick(self.base), 300)
+        self.assertEqual(worker.read_status(self.base)["last_receipt"], last)
+        self.assertEqual(self.job.call_count, 3)
+
+    def test_failure_waits_are_capped_and_reset_on_success(self):
+        self.job.side_effect = [OSError("private request data")] * 6 + [submitted()]
+        for seconds in (300, 600, 1200, 2400, 3600, 3600):
+            self.assertEqual(worker.tick(self.base), seconds)
+            self.clock.return_value += seconds
+        status = worker.read_status(self.base)
+        self.assertIsNone(status["last_receipt"])
+        self.assertNotIn("private request data", str(status) + self.output.getvalue())
+        self.assertEqual(worker.tick(self.base), 300)
+        self.assertEqual(worker.read_status(self.base)["failures"], 0)
+
+    def test_pause_finishes_a_running_job_and_blocks_new_work(self):
+        def pause(base):
+            (base / worker.PAUSE).touch()
+            return submitted()
+        self.job.side_effect = pause
+        worker.tick(self.base)
+        self.assertEqual(worker.read_status(self.base)["state"], "submitted")
+        self.clock.return_value += 7200
+        worker.tick(self.base)
+        self.job.assert_called_once_with(self.base)
+
+    def test_time_budget_cannot_be_swallowed_as_a_network_retry(self):
+        self.job.side_effect = worker.expired
+        self.assertFalse(issubclass(worker.TimeBudgetExceeded, OSError))
+        self.assertEqual(worker.tick(self.base), 300)
+        self.assertEqual(worker.read_status(self.base)["error"], "TimeBudgetExceeded")
+        self.assertIn("Will retry with saved state", self.output.getvalue())
+
+    def test_ctrl_c_exits_the_foreground_loop(self):
+        with patch.object(worker, "tick", return_value=300) as tick, \
+                patch.object(worker.time, "sleep", side_effect=KeyboardInterrupt) as sleep:
+            self.assertEqual(worker.main(["--continuous"]), 0)
+        tick.assert_called_once_with(Path("results"))
+        sleep.assert_called_once_with(300)
+
+
+class MacControls(unittest.TestCase):
+    def setUp(self):
+        home = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.app = home / "Application Support/PlanetsAtHome"
+        self.plist = home / "LaunchAgents" / (macos.LABEL + ".plist")
+        self.enterContext(patch.object(macos, "APP", self.app))
+        self.enterContext(patch.object(macos, "PLIST", self.plist))
+        self.enterContext(patch.object(os, "getuid", return_value=501, create=True))
+        self.ctl = self.enterContext(patch.object(macos, "launch", return_value=False))
+        self.output = self.enterContext(redirect_stdout(io.StringIO()))
+
+    def test_installs_one_user_job_and_preserves_results(self):
+        results = self.app / "results"
+        results.mkdir(parents=True)
+        existing = results / "example"
+        existing.write_text("saved", encoding="utf-8")
+        with patch.object(macos, "prepare"):
+            macos.manage("install")
+            self.ctl.assert_called_with("bootstrap", "gui/501", str(self.plist))
+            with self.assertRaises(ValueError):
+                macos.manage("install")
+        config = plistlib.loads(self.plist.read_bytes())
+        self.assertTrue(config["RunAtLoad"])
+        self.assertEqual(config["ProgramArguments"][-1], "--tick")
+        self.assertEqual(config["WorkingDirectory"], str(self.app))
+        self.assertNotIn("KeepAlive", config)
+        self.ctl.return_value = True
+        macos.manage("pause")
+        self.assertTrue((results / worker.PAUSE).exists())
+        macos.manage("status")
+        self.assertIn("Paused", self.output.getvalue())
+        macos.manage("resume")
+        self.ctl.assert_called_with("kickstart", "gui/501/" + macos.LABEL)
+        self.assertFalse((results / worker.PAUSE).exists())
+        macos.manage("uninstall")
+        self.ctl.assert_called_with("bootout", "gui/501/" + macos.LABEL)
+        self.assertFalse(self.plist.exists())
+        self.assertEqual(existing.read_text(encoding="utf-8"), "saved")
+
+    def test_never_adopt_an_unrelated_job(self):
+        self.plist.parent.mkdir()
+        original = plistlib.dumps({"Label": macos.LABEL, "ProgramArguments": ["other"]})
+        self.plist.write_bytes(original)
+        for action in ("install", "uninstall", "pause", "resume"):
+            with self.assertRaises(ValueError):
+                macos.manage(action)
+        self.ctl.assert_not_called()
+        self.assertEqual(self.plist.read_bytes(), original)
+
+
+if __name__ == "__main__":
+    unittest.main()

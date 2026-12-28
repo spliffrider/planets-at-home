@@ -28,9 +28,42 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 
 **If interrupted**, rerun `uv run gaia-benchmark/hunt.py --join` from the same user account to resume a pending request. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
 
+## Keep searching automatically
+
+**Choose this only if you want to publish results repeatedly.** Each worker uses the same [public reporting and privacy rules](#join-mission-control) as `hunt.py --join`. It claims one star at a time, checks Gaia data and verifies each receipt. It aims for one search every five minutes, checks hourly if the queue is empty and waits longer between attempts after errors.
+
+Choose one mode per computer. The worker and manual `--join` share the private installation ID and pending work in `~/.planets-at-home/`. Let the worker finish before starting a manual claim. Run the commands below from the repository root with [uv](https://docs.astral.sh/uv/) installed.
+
+### Run in a terminal
+
+```sh
+uv run gaia-benchmark/worker.py --continuous
+```
+
+Keep the terminal open. Press **Ctrl+C** to stop. Run the command again to resume. Find the verified receipts and reports under `results/mission/`.
+
+### Run in the background on macOS
+
+```sh
+uv run gaia-benchmark/macos.py install
+```
+
+This installs and starts a macOS LaunchAgent for your user account. It runs while you’re logged in and the Mac is awake. You can close the terminal. The worker starts again at login and leaves sleep settings unchanged. It uses a local copy of the client that stays at the installed version. To update it, pause the worker, let the current search finish, then uninstall and install again from the updated checkout.
+
+The LaunchAgent checks a local timestamp every minute. It contacts Mission Control only when another search or retry is due. Missed intervals never generate a burst of claims. After an error it waits 5, 10, 20, 40 and then 60 minutes between retries. The status command shows the last attempt and most recent verified receipt.
+
+| Command | Effect |
+| --- | --- |
+| `uv run gaia-benchmark/macos.py status` | Check the worker’s current state. |
+| `uv run gaia-benchmark/macos.py pause` | Finish the current search and stop claiming stars. |
+| `uv run gaia-benchmark/macos.py resume` | Start claiming stars again. |
+| `uv run gaia-benchmark/macos.py uninstall` | Remove the background job and keep local files and results. |
+
+In Finder, press **Shift+Command+G** and enter `~/Library/Application Support/PlanetsAtHome/results/mission/`. Open a receipt folder’s `review.md` for its public link and `report.json` for the measurements. Compare the receipt with the [live log](https://planets-at-home.vercel.app/#log). A receipt confirms that the group received your report. A possible signal still needs review.
+
 ## Keep a result local
 
-Without `--join`, the tool makes no reservation and submits nothing. The default picks from the same index. Automatic local selection skips existing local results and matching open or closed GitHub report titles. It can overlap with Mission Control work.
+Run `uv run gaia-benchmark/hunt.py` without `--join` to make no reservation and submit nothing. This command picks from the same index. Automatic local selection skips existing local results and matching open or closed GitHub report titles. It can overlap with Mission Control work.
 
 **Go beyond the index.** Supply any public DR4 source ID with epoch photometry, or specify right ascension and declination in decimal degrees. Field mode asks for up to eight sources within half a degree, ordered by ID, and selects one. It requires mean G between 10 and 15, at least 600 G observations in the catalogue and no best variability class. Many CCD measurements can belong to one visit. When a page has already been checked, use the suggested `--after` value to continue. Field selection is a convenience sample. For an exact rerun, use the reported ID and `--out rerun`.
 

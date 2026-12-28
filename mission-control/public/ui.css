@@ -118,6 +118,10 @@ dialog h3{font-size:1rem;margin-top:22px}
 .snippet{display:flex;align-items:center;gap:10px;background:#080f1c;border:1px solid var(--border);padding:14px;border-radius:10px;margin:9px 0 16px}
 .snippet span{font:.86rem/1.6 var(--mono);min-width:0;overflow-wrap:anywhere;color:#bde5dd;flex:1;white-space:pre-wrap}
 .snippet button{flex:none;padding:6px 9px}
+.modes{display:flex;padding:4px;gap:4px;background:#080f1c;border-radius:11px;border:1px solid var(--border)}
+.modes button{flex:1;background:none;color:var(--mist);border:1px solid transparent;font-size:.92rem;padding:6px 4px}
+.modes [aria-pressed="true"]{background:#16322f;border-color:#326258;color:var(--mint)}
+.modes button:hover{color:white;background:#202e40}
 dl{margin:16px 0;display:grid;grid-template-columns:40% 1fr;gap:10px 13px;overflow-wrap:anywhere;font-size:.9rem}
 dt{color:var(--mist)}dd{margin:0;font:400 .87rem var(--mono)}
 @media(max-width:1150px){
