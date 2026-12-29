@@ -16,6 +16,7 @@ from uuid import UUID, uuid4
 
 
 ORIGIN = "https://planets-at-home.vercel.app"
+NAME_POLICY = Path(__file__).resolve().parents[1] / "mission-control" / "public" / "name-policy.json"
 VERDICTS = {"No convincing signal", "Insufficient coverage", "No reliable repeat",
             "Repeat for review"}
 
@@ -34,11 +35,30 @@ class CreditMismatch(ValueError):
 
 
 def check_credit(credit):
-    if credit is not None and (not isinstance(credit, str) or
+    if credit is None:
+        return
+    if (not isinstance(credit, str) or
             not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", credit) or
             credit.lower() == "anonymous"):
         raise ValueError("Use 1 to 32 ASCII letters, digits, underscores or hyphens for --credit. "
                          "Start with a letter or digit. Anonymous is reserved.")
+    # Check the same rules as Mission Control before claiming or downloading a star.
+    try:
+        policy = json.loads(NAME_POLICY.read_bytes())
+        leet = str.maketrans(policy["leet"])
+        fragments, words = policy["substrings"], policy["words"]
+    except (OSError, KeyError, TypeError, ValueError):
+        raise ValueError("Cannot load the public name policy. Update the project checkout.") from None
+    parts = re.split(r"[_-]+", credit.lower())
+    compact = "".join(parts)
+    folded = compact.translate(leet)
+    forms = (compact, folded, re.sub(r"(.)\1+", r"\1", folded))
+    tokens = set()
+    for part in [*parts, compact]:
+        token = part.translate(leet).strip("0123456789")
+        tokens.update((part.strip("0123456789"), token, re.sub(r"(.)\1+", r"\1", token)))
+    if tokens.intersection(words) or any(fragment in form for fragment in fragments for form in forms):
+        raise ValueError("Choose another nickname or omit --credit for an anonymous search.")
 
 
 def add_credit_argument(parser):

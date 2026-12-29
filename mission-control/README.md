@@ -68,6 +68,8 @@ The database keeps hashed claim keys and installation IDs. Expired and released 
 
 ### Optional public credit
 
+The form, Python client and API check [one list](public/name-policy.json) for Nazi references, hate slogans and common disguised spellings. Use whole-word checks for short terms to limit false positives. A blocked name stops submission. The owner can choose a different nickname or explicitly leave the name blank. If abusive credit gets through, add a narrowly scoped rule and a regression test. The public API also applies current rules to existing receipts, log entries and exports without altering stored research.
+
 A volunteer can explicitly add `--credit SkyWatcher` to a one-off public search or terminal worker. The API accepts an optional `report.credit` on submission only. It must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. The label “Anonymous” is reserved in every capitalisation. Omit the field for anonymous searches. A label is self-chosen, has no sign-in and may be shared by multiple people.
 
 Credit is frozen with the report. The receipt and JSON export include it, and submitted log entries expose it as `credit`. An installation can subsequently submit anonymously without revealing a link to earlier reports. Existing anonymous reports stay anonymous. The scientific method, input digest, counts and review rules are unchanged.

@@ -117,6 +117,26 @@ class MissionTests(unittest.TestCase):
         self.open.assert_not_called()
         self.assertEqual(pending, self.state())
 
+    def test_disallowed_credit_never_claims_or_falls_back_to_anonymous(self):
+        for name in ("N_4-Z-1", "Hitler123", "s1eg_h31l", "x1488x", "w_h_i_t_e_p_o_w_e_r",
+                     "naaazii", "star-Naaazii2"):
+            for main, mode in ((hunt.main, "--join"), (worker.main, "--tick")):
+                errors = io.StringIO()
+                with self.subTest(name=name, mode=mode), chdir(self.home), redirect_stderr(errors):
+                    with self.assertRaises(SystemExit):
+                        main([mode, "--credit", name])
+                    self.assertIn("another nickname", errors.getvalue())
+                    self.assertIn("anonymous", errors.getvalue())
+                    self.assertNotIn(name, errors.getvalue())
+        self.assertFalse(self.private.exists())
+        self.open.assert_not_called()
+        self.archive.assert_not_called()
+
+    def test_ordinary_names_and_anonymous_credit_are_allowed(self):
+        for name in (None, "Cassie88", "Ignazio", "sky-watcher"):
+            with self.subTest(name=name):
+                mission.check_credit(name)
+
     def test_worker_blocks_on_credit_mismatch_then_resumes_named(self):
         self.open.side_effect = TimeoutError()
         self.invoke(2, "--credit", "StarWatch")

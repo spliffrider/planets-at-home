@@ -1,0 +1,15 @@
+{
+  "leet": {"0":"o","1":"i","3":"e","4":"a","5":"s","7":"t","8":"b"},
+  "substrings": [
+    "hitler", "hitier", "heilhit", "siegheil", "sigheil", "zeigheil", "heilfuhrer",
+    "heilfuehrer", "thirdreich", "drittesreich", "reichsfuhrer", "waffenss",
+    "schutzstaffel", "nsdap", "totenkopf", "hakenkreuz", "swastika", "neonazi",
+    "nazism", "nazipower", "nazipride", "nazigermany", "nazireich", "ilovenazi",
+    "nazilover", "naziboy", "nazigirl", "nazifan", "naziforlife", "nazi4life", "naziskin",
+    "nazi88", "nazis88", "heil88", "naziarmy", "naziparty",
+    "1488", "8814", "14words", "fourteenwords", "whitepower", "whitesuprem",
+    "whitepride", "bloodandsoil", "blutundboden", "kukluxklan",
+    "killalljews", "gasjews", "gasthejews", "deathtojews", "holocaustdenier"
+  ],
+  "words": ["nazi", "nazis", "nazist", "nationalsozialist", "kkk", "fuhrer", "fuehrer", "heil"]
+}

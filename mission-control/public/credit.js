@@ -1,11 +1,9 @@
+import { creditError } from "./name-policy.js";
+
 // Build copyable text locally. Never truncate a name or silently drop a bad one.
 export function joinInstructions(repo, name) {
-  if (typeof name !== "string" || (name && !/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(name))) {
-    return { error: "Use 1–32 letters (A–Z), digits, underscores or hyphens. Start with a letter or digit." };
-  }
-  if (name.toLowerCase() === "anonymous") {
-    return { error: "Leave the field blank for anonymous credit, or choose another name." };
-  }
+  const error = name === "" ? "" : creditError(name);
+  if (error) return { error };
   const flag = name ? " --credit " + name : "";
   const start = "git clone --depth 1 " + repo + ".git\ncd planets-at-home\nuv run gaia-benchmark/";
   const ask = "Help Sensi find planets on PlanetsAtHome. Follow " + repo + "/blob/main/AGENTS.md and ";

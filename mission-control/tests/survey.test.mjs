@@ -45,6 +45,33 @@ test("public credit is an optional strict byline, never an identity on a reserva
   assert.throws(()=>writePayload({...body,report:{...body.report,credit:"Sky",metadata:{}}}),refused(400));
 });
 
+test("prohibited bylines never reach storage even if the submitting client skips checks",async()=>{
+  const body=submit(claim(),{source_id:ids[0]});
+  let writes=0;
+  const store={async writeSurvey(){writes++;return {state:"empty"}}};
+  for(const credit of ["H1t_l3r","n_a_Z_i","n4z1","Star-Naaazii2","s1eg_h31l","x1488x","W-h-i-t-e_Power"]){
+    const packet={...body,report:{...body.report,credit}};
+    await assert.rejects(survey(store,{method:"POST",body:packet}),
+      e=>e.status===400 && e.message.includes("another") && !e.message.includes(credit));
+  }
+  assert.equal(writes,0);
+  for(const credit of ["Ignazio","Sky_88","Cassiopeia","Star-14"])
+    assert.equal(writePayload({...body,report:{...body.report,credit}}).report.credit,credit);
+});
+
+test("a later name rule masks legacy report and log credit without touching stored observations",async()=>{
+  const report=result({source_id:ids[0]}), row={id:randomUUID(),report:{...report,credit:"HeilHitler"}};
+  const read=(data,query)=>survey({async readSurvey(){return data}},{method:"GET",query});
+  const clean={...row,report};
+  assert.deepEqual(await read(row,{receipt:row.id}),clean);
+  assert.deepEqual(await read({reports:[row]},{export:"json"}),{reports:[clean]});
+  const events=[{id:row.id,credit:row.report.credit},{credit:"Orion88"}];
+  for(const query of [{},{log:"all"}])
+    assert.deepEqual(await read({events},query),{events:[{id:row.id},events[1]]});
+  assert.equal(row.report.credit,"HeilHitler");
+  assert.equal(events[0].credit,row.report.credit);
+});
+
 test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campaign",async t=>{
   const db=new PGlite();
   t.after(()=>db.close());

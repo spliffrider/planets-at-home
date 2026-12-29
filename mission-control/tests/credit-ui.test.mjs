@@ -37,3 +37,14 @@ test("invalid names never produce a command or a prompt", () => {
     assert.deepEqual(Object.keys(options), ["error"]);
   }
 });
+
+test("hate references are blocked locally, with no silent anonymous substitution", () => {
+  for (const name of ["N_4-Z-1", "Star-NAaaZi2", "H1t_l3r", "Sieg-Heil", "x1488x", "White_Power"]) {
+    const answer = joinInstructions(repo, name);
+    assert.deepEqual(Object.keys(answer), ["error"]);
+    assert.ok(!answer.error.includes(name));
+  }
+  for (const name of ["Ignazio", "SkyWatcher88", "Cassiopeia", "Luna_14", "Orion-1988"]) {
+    assert.ok(joinInstructions(repo, name).single.command.endsWith("--credit " + name));
+  }
+});

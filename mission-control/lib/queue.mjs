@@ -1,6 +1,7 @@
 import { createHash, randomInt, randomUUID } from "node:crypto";
 import { isDeepStrictEqual } from "node:util";
 import { readFileSync } from "node:fs";
+import { creditError } from "../public/name-policy.js";
 
 const catalog = JSON.parse(readFileSync(new URL("../public/sky.json",import.meta.url)));
 export const ids = catalog.map(([id])=>id);
@@ -21,8 +22,10 @@ const number = (v,lo,hi) => Number.isFinite(v) && v>=lo && v<=hi;
 export function validate(report,source){
   const named=report!=null && Object.hasOwn(report,"credit");
   requireThat(fields(report,"release source_id method input_sha256 first_g_obs_time result"+(named?" credit":"")));
-  if(named) requireThat(typeof report.credit==="string" &&
-    /^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(report.credit) && report.credit.toLowerCase()!=="anonymous");
+  if(named){
+    const error=creditError(report.credit);
+    requireThat(!error,400,error);
+  }
   const r=report.result;
   requireThat(report.release===release && report.method===method && report.source_id===source &&
     typeof report.input_sha256==="string" && /^[0-9a-f]{64}$/.test(report.input_sha256) &&
@@ -107,8 +110,21 @@ function checkAnswer(data){
   return data;
 }
 
+// Recheck on read so a later rule can hide an abusive byline without rewriting
+// the measurement, receipt or saved ledger. Never mutate the store's objects.
+function publicCredit(row){
+  if(!Object.hasOwn(row,"credit") || !creditError(row.credit))return row;
+  const {credit,...rest}=row;
+  return rest;
+}
+function publicRead(data){
+  if(data.report)return {...data,report:publicCredit(data.report)};
+  if(Array.isArray(data.reports))return {...data,reports:data.reports.map(publicRead)};
+  if(Array.isArray(data.events))return {...data,events:data.events.map(publicCredit)};
+  return data;
+}
 export async function survey(store,{method:verb,query={},body}){
-  if(verb==="GET")return checkAnswer(await store.readSurvey(readOptions(query)));
+  if(verb==="GET")return publicRead(checkAnswer(await store.readSurvey(readOptions(query))));
   requireThat(verb==="POST",405,"Use GET or POST");
   const payload=writePayload(body);
   const a=checkAnswer(await store.writeSurvey(payload));
@@ -124,7 +140,7 @@ function publicSlot(a){
   return {id:a.id,source_id:a.source,started:iso(a.started),purpose:a.purpose};
 }
 function receipt(a){
-  return {...publicSlot(a),state:"submitted",submitted:iso(a.submitted),report:a.report};
+  return {...publicSlot(a),state:"submitted",submitted:iso(a.submitted),report:publicCredit(a.report)};
 }
 export function lookup(log,id){
   const found=log.find(a=>a.id===id && a.submitted);
@@ -142,7 +158,7 @@ export function overview(log,now){
     active:rows.length-confirmed.length,review:review.size,
     agents:new Set(rows.map(a=>a.client)).size,
     events:rows.map(a=>a.submitted?{...publicSlot(a),state:"submitted",submitted:iso(a.submitted),
-       ...(a.report.credit ? {credit:a.report.credit} : {}),
+       ...(publicCredit(a.report).credit ? {credit:a.report.credit} : {}),
        verdict:a.report.result.verdict,period:a.report.result.period_days,
        visits:a.report.result.early_visits+a.report.result.late_visits}:
        {...publicSlot(a),state:"assigned",expires:iso(a.expires)})
