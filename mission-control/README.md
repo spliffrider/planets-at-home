@@ -4,6 +4,14 @@
 
 The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The all-sky queue combines the 1,139 distinct Gaia IDs from our [original variability index](../research/archive/targets/TESS.md) with new targets from catalogue queries outside that list. Each source gets one first pass with `gaia-g-v1`. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
 
+## Contributor leaderboard
+
+The [all-time leaderboard](https://planets-at-home.vercel.app/#leaderboard) ranks exact, case-sensitive nicknames by completed reports. A first search, a follow-up and a report with insufficient coverage each count once. Retries reuse their original receipt. Ties share a place, so two contributors tied for first are followed by third place. Search keeps the overall rank. Select a nickname to share a link to that entry.
+
+The [public standings](https://planets-at-home.vercel.app/api/mission?leaderboard=all) show distinct stars, total visits across reports, follow-up counts and the latest receipt for each nickname. The service applies its current name rules before ranking. Anonymous and withheld names contribute only to the overall survey count. Anyone can use the same nickname. Rankings measure contributions and do not establish identity, scientific quality or discovery priority.
+
+On an existing v2 deployment, update the guarded `public.pah_survey_read_v2(jsonb)` definition in [survey_read.sql](survey_read.sql) before deploying the client. The query groups the full submission history in a single snapshot. It needs no new table, seed or change to a stored report.
+
 ## How the sky survey works
 
 The sky map divides the entire celestial sphere into **3,072 equal-area regions** using nested HEALPix order 4. Each covers roughly 13.43 square degrees. [ESA’s source ID documentation](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html) describes the encoded position. We compute the region as `BigInt(source_id) >> 51n`. The ID gives an approximate position. Near a cell edge the catalogue coordinates can lie just across the boundary.

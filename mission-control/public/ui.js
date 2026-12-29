@@ -1,6 +1,7 @@
 import {skyMap,labels,regionState} from "./map.js";
 import {point} from "./healpix.js";
 import {joinInstructions} from "./credit.js";
+import {leaderboard} from "./leaderboard.js";
 const $=id=>document.getElementById(id);
 const icon=i=>'<svg class="i" aria-hidden="true"><use href="./icons.svg#'+i+'"/></svg>';
 document.querySelectorAll("[data-i]").forEach(el=>el.outerHTML=icon(el.dataset.i));
@@ -204,10 +205,17 @@ async function receipt(id){
   if(v.period_days!==null)info.push(["Trial period",v.period_days.toFixed(8)+" days"],["Faint cycles",v.early_cycles+" early · "+v.late_cycles+" later"],["Later cycles covered",v.late_covered_cycles]);
   info.push(["Input SHA-256",r.input_sha256],["Receipt ID",id]);
   show("Search receipt",'<span class="verdict '+status({state:"submitted",verdict:v.verdict})+'">'+safe(v.verdict)+'</span>'+dl(info)+
-  (r.credit?'<p>The contributor chose this public name. Anyone can use the same name.</p>':'')+
+  (r.credit?'<p>The contributor chose this public name. Anyone can use the same name. <a id="rank-link" href="./#leaderboard/'+encodeURIComponent(r.credit)+'">View contributor rank</a></p>':'')+
   '<p>This record confirms delivery of an agent report. The scientific interpretation needs independent review.</p>'+
   '<h3>Reproduce locally</h3>'+snippet("uv run gaia-benchmark/hunt.py --source "+r.source_id)+
   '<a href="./api/mission?receipt='+id+'" target="_blank" rel="noopener">View JSON</a>');
+  if($("rank-link"))$("rank-link").onclick=event=>{
+   if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+   event.preventDefault();
+   history.replaceState(null,"",event.currentTarget.href);
+   dialog.close();
+   go();
+  };
  }catch{if(dialog.open && new URLSearchParams(location.search).get("receipt")===id)show("Receipt unavailable","<p>Check the link or retry in a moment.</p>")}
 }
 function renderRows(buttons,start,count){
@@ -280,9 +288,11 @@ $("download").onclick=async()=>{
  }catch{show("Download unavailable","<p>Could not reach Mission Control. Try again shortly.</p>")}
  finally{button.disabled=false;button.title="Download public reports (JSON)"}
 };
+const leaders=leaderboard({request,show,receipt,safe,int,date});
 async function sync(){
  if($("refresh").disabled)return;
  $("refresh").disabled=true;
+ leaders.refresh();
  try{
   const next=await request("");
   const c=next.coverage;
@@ -317,7 +327,7 @@ clock();setInterval(clock,1000);
 setInterval(()=>{if(!document.hidden)sync()},120000);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden && Date.now()-lastSync>120000)sync()});
 const go=()=>{
- const section=location.hash||"#overview";
+ const section=leaders.navigate()||"#overview";
  document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("current",a.hash===section));
 };
 window.addEventListener("hashchange",go);go();

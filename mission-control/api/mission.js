@@ -12,7 +12,7 @@ export default async function mission(req,res){
         JSON.stringify(req.body).length>4096)throw new Invalid(400,"Invalid payload");
     }
     const result=await survey(productionStore(),{method:req.method,query:req.query,body:req.body});
-    if(req.method==="GET" && !Object.keys(req.query).length){
+    if(req.method==="GET" && (!Object.keys(req.query).length || req.query.leaderboard==="all")){
       res.setHeader("Cache-Control","public, max-age=0, must-revalidate");
       res.setHeader("Vercel-CDN-Cache-Control","public, s-maxage=30");
     }

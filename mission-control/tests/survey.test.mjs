@@ -84,6 +84,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
     ingest:(op,n,i=null)=>first("public.pah_survey_import_v2($1,$2,$3)",[op,n,i && JSON.stringify(i)])
   };
   const get=(query={})=>survey(store,{method:"GET",query});
+  const leaderboard=()=>store.readSurvey({leaderboard:"all"});
   const post=body=>survey(store,{method:"POST",body});
   const old=body=>dispatch(store,{method:"POST",body});
   const reserve=()=>first("planets_at_home.reserve_page_v2()");
@@ -105,6 +106,10 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const baseline=await get();
   assert.equal(baseline.total,1139);
   assert.equal(baseline.active,1);
+  const initialBoard=await leaderboard();
+  assert.equal(initialBoard.returned,1);
+  assert.deepEqual(initialBoard.contributors,[]);
+  assert.ok(Number.isFinite(Date.parse(initialBoard.asOf)));
   assert.equal(baseline.coverage.sampled,1);
   assert.equal(baseline.coverage.total,3072);
   assert.equal(baseline.coverage.queried,0);
@@ -151,6 +156,9 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal(done.report.credit,"Night_Sky-3");
   assert.deepEqual(await get({receipt:done.id}),done);
   assert.deepEqual(await post(named),done);
+  assert.deepEqual((await leaderboard()).contributors,[{
+    credit:"Night_Sky-3",reports:1,stars:1,visits:52,followups:0,latest:done.id,lastSubmitted:done.submitted
+  }],"retrying a report cannot earn extra credit");
   await assert.rejects(post(submit(a,response,"Insufficient coverage")),refused(409));
   await assert.rejects(post({...named,report:{...named.report,credit:"Other"}}),refused(409));
   await assert.rejects(post(submit(a,response)),refused(409));
@@ -213,6 +221,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   await db.exec("update planets_at_home.missions set started=1,expires=2 where released is null and submitted is null");
   await assert.rejects(post(b),refused(410));
   const d=claim(), star=await post(d), flag=submit(d,star,"Repeat for review");
+  flag.report.credit="Night_Sky-3";
   Object.assign(flag.report.result,{period_days:2,epoch_day:1,duration_days:0.08,score:4,
     early_cycles:5,late_cycles:3,early_depth_mmag:9,late_depth_mmag:8,late_covered_cycles:3});
   await post(flag);
@@ -221,7 +230,10 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal(repeat.purpose,"followup");
   assert.notEqual((await post(claim(d.agent))).source_id,star.source_id);
   const before=await get();
-  await post(submit(other,repeat));
+  // Two installations can share one byline, including a recheck of the same star.
+  const recheck=submit(other,repeat);
+  recheck.report.credit="Night_Sky-3";
+  await post(recheck);
   const after=await get();
   assert.equal(before.coverage.sampled,after.coverage.sampled);
   assert.equal(before.covered,after.covered);
@@ -230,7 +242,9 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const reportExport=await get({export:"json"});
   assert.equal(reportExport.reports.length,4);
   assert.deepEqual(reportExport.reports.find(r=>r.id===done.id),done);
-  assert.ok(reportExport.reports.filter(r=>r.id!==done.id).every(r=>!Object.hasOwn(r.report,"credit")));
+  assert.ok(!Object.hasOwn(reportExport.reports.find(r=>r.id===slot.id).report,"credit"));
+  const credited=reportExport.reports.filter(r=>r.id!==slot.id);
+  assert.ok(credited.every(r=>r.report.credit==="Night_Sky-3"));
   assert.equal(reportExport.next,null);
   assert.equal((await get({export:"json",after:reportExport.reports[2].id})).reports.length,1);
   assert.doesNotMatch(JSON.stringify([current,receipt,reportExport,cell,after]),/"(?:signature|client|agent|key|ticket)"\s*:/);
@@ -271,7 +285,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   await db.exec(`
     insert into planets_at_home.missions(id,signature,client,source,purpose,started,expires,submitted,report)
       select gen_random_uuid(),lpad(i::text,64,'0'),repeat('a',64),(2000000000+i)::text,
-        'first',1,5,3,jsonb_build_object('source_id',(2000000000+i)::text,
+        'first',1,5,3,jsonb_build_object('source_id',(2000000000+i)::text,'credit','night_sky-3',
           'result',jsonb_build_object('verdict','No convincing signal','early_visits',50,'late_visits',30))
         from generate_series(1,501) i;
   `);
@@ -280,6 +294,23 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const page2=await get({export:"json",after:page1.next});
   assert.equal(page2.next,null);
   assert.equal(new Set([...page1.reports,...page2.reports].map(e=>e.id)).size,505);
+  // All 501 synthetic reports share a timestamp, beyond a single export page.
+  const board=await leaderboard();
+  assert.equal(board.returned,505);
+  assert.equal(board.contributors.length,2);
+    const standings=await get({leaderboard:"all"});
+    assert.equal(standings.named,504);
+    assert.deepEqual(standings.contributors.map(r=>[r.credit,r.rank,r.reports]),
+      [["night_sky-3",1,501],["Night_Sky-3",2,3]]);
+  const latest=credited.sort((a,b)=>b.submitted.localeCompare(a.submitted)||a.id.localeCompare(b.id))[0];
+  assert.deepEqual(board.contributors.find(row=>row.credit==="Night_Sky-3"),{
+    credit:"Night_Sky-3",reports:3,stars:2,visits:236,followups:1,latest:latest.id,lastSubmitted:latest.submitted
+  });
+  assert.deepEqual(board.contributors.find(row=>row.credit==="night_sky-3"),{
+    credit:"night_sky-3",reports:501,stars:501,visits:501*80,followups:0,
+    latest:await first("(select id from planets_at_home.missions where submitted=3 order by id limit 1)"),
+    lastSubmitted:new Date(3).toISOString()
+  });
   assert.equal((await get()).events.length,32);
   assert.equal((await get({log:"recent",offset:"32"})).events.length,8);
   const addedRegion=after.coverage.cells.some(c=>c[0]===0 && c[3]>0)?0:1;
@@ -300,6 +331,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   await assert.rejects(db.query("select * from planets_at_home.targets"));
   await db.exec("select set_config('request.headers','{}',false)");
   await assert.rejects(get(),/authorization required/);
+  await assert.rejects(leaderboard(),/authorization required/);
   await assert.rejects(post(claim()),/authorization required/);
   await assert.rejects(store.ingest("begin",randomUUID()),/authorization required/);
 });

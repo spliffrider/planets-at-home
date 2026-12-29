@@ -1,7 +1,7 @@
 // Local preview only. Project the legacy queue's public fields onto the seed
 // catalogue. Running a preview never contacts the archive or production.
 import { readFileSync } from "node:fs";
-import { dispatch, Invalid } from "./queue.mjs";
+import { dispatch, Invalid, publicLeaderboard, readOptions } from "./queue.mjs";
 
 const sky = JSON.parse(readFileSync(new URL("../public/sky.json", import.meta.url)));
 const coordinates = new Map(sky.map(([source, ra, dec]) => [source, { ra, dec }]));
@@ -70,9 +70,36 @@ function logPage(events, { active, checked }, { log, q = "", cell, offset = "0" 
   return { events: entries.slice(start, start + 8), count: entries.length, offset: start };
 }
 
+// Mirror the database aggregation before slicing the overview to 32 events.
+function leaderboard({ asOf, returned, events }) {
+  const groups = new Map();
+  for (const { state, credit, source_id, purpose, visits, submitted, id } of events) {
+    if (state !== "submitted" || !credit) continue;
+    if (!groups.has(credit)) {
+      groups.set(credit, { credit, reports: 0, stars: new Set(), visits: 0, followups: 0,
+        latest: id, lastSubmitted: submitted });
+    }
+    const group = groups.get(credit);
+    group.reports++;
+    group.stars.add(source_id);
+    group.visits += visits;
+    if (purpose === "followup") group.followups++;
+    if (submitted > group.lastSubmitted || (submitted === group.lastSubmitted && id < group.latest)) {
+      group.lastSubmitted = submitted;
+      group.latest = id;
+    }
+  }
+  const contributors = Array.from(groups.values(), row => ({ ...row, stars: row.stars.size }));
+  return publicLeaderboard({ asOf, returned, contributors });
+}
+
 export async function localDispatch(store, request, clock = Date.now) {
-  const result = await dispatch(store, request, clock);
   const { method, query = {} } = request;
+  if (method === "GET" && Object.hasOwn(query, "leaderboard")) {
+    readOptions(query);
+    return leaderboard(await dispatch(store, { method }, clock));
+  }
+  const result = await dispatch(store, request, clock);
   if (method !== "GET" || query.receipt || query.export === "json") return result;
   const events = result.events.map(event => ({ ...event, ...coordinates.get(event.source_id) }));
   const counts = activity(events);

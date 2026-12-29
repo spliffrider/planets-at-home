@@ -51,6 +51,29 @@ declare
   v_offset integer;
 begin
   perform planets_at_home.authorize_request();
+  if opts->>'leaderboard' = 'all' then
+    -- One row per exact public nickname. The API moderates names before ranking.
+    return (
+      with totals as (
+        select (m.report->>'credit') collate "C" as credit,
+               count(*) as reports, count(distinct m.source) as stars,
+               sum((m.report #>> '{result,early_visits}')::int
+                 + (m.report #>> '{result,late_visits}')::int) as visits,
+               count(*) filter (where m.purpose='followup') as followups,
+               (array_agg(m.id order by m.submitted desc, m.id))[1] as latest,
+               planets_at_home.iso_v2(max(m.submitted)) as "lastSubmitted"
+        from planets_at_home.missions m
+        where m.submitted is not null and nullif(m.report->>'credit','') is not null
+        group by 1
+      )
+      select jsonb_build_object(
+        'asOf', planets_at_home.iso_v2(v_now),
+        'returned', (select count(*) from planets_at_home.missions where submitted is not null),
+        'contributors', coalesce(jsonb_agg(totals order by credit), '[]'::jsonb))
+      from totals
+    );
+  end if;
+
   if opts ? 'receipt' then
     return coalesce((
       select planets_at_home.receipt_v2(m)

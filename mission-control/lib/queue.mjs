@@ -83,6 +83,10 @@ export function writePayload(body){
 export function readOptions(query){
   requireThat(Object.values(query).every(v=>typeof v==="string"));
   if(!Object.keys(query).length)return {};
+  if(Object.hasOwn(query,"leaderboard")){
+    requireThat(fields(query,"leaderboard") && query.leaderboard==="all");
+    return {leaderboard:"all"};
+  }
   if(query.receipt){
     requireThat(fields(query,"receipt")&&uuid.test(query.receipt),404,"Receipt not found");
     return {receipt:query.receipt};
@@ -123,8 +127,40 @@ function publicRead(data){
   if(Array.isArray(data.events))return {...data,events:data.events.map(publicCredit)};
   return data;
 }
+
+// Rank the complete set of currently displayable bylines, independent of the
+// recent event list. Only these aggregate fields can cross the public API.
+export function publicLeaderboard({asOf,returned,contributors}){
+  const check=ok=>requireThat(ok,503,"Leaderboard unavailable");
+  const timestamp=t=>typeof t==="string" && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(t);
+  check(timestamp(asOf) && Number.isSafeInteger(returned) && returned>=0 && Array.isArray(contributors));
+  const rows=[], names=new Set();
+  let named=0;
+  for(const item of contributors){
+    if(creditError(item?.credit))continue;
+    const {credit,reports,stars,visits,followups,latest,lastSubmitted}=item;
+    check(!names.has(credit) && [reports,stars,visits,followups].every(Number.isSafeInteger) &&
+      reports>0 && stars>0 && stars<=reports && visits>=reports && followups>=0 && followups<=reports &&
+      typeof latest==="string" && uuid.test(latest) && timestamp(lastSubmitted));
+    names.add(credit);
+    named+=reports;
+    rows.push({credit,reports,stars,visits,followups,latest,lastSubmitted});
+  }
+  check(named<=returned);
+  rows.sort((a,b)=>b.reports-a.reports || (a.credit<b.credit?-1:a.credit>b.credit?1:0));
+  // Competition ranking. A tie shares the place and skips the next one.
+  rows.forEach((row,i)=>{
+    row.rank=row.reports===rows[i-1]?.reports?rows[i-1].rank:i+1;
+  });
+  return {asOf,returned,named,contributors:rows};
+}
+
 export async function survey(store,{method:verb,query={},body}){
-  if(verb==="GET")return publicRead(checkAnswer(await store.readSurvey(readOptions(query))));
+  if(verb==="GET"){
+    const opts=readOptions(query);
+    const data=checkAnswer(await store.readSurvey(opts));
+    return opts.leaderboard?publicLeaderboard(data):publicRead(data);
+  }
   requireThat(verb==="POST",405,"Use GET or POST");
   const payload=writePayload(body);
   const a=checkAnswer(await store.writeSurvey(payload));

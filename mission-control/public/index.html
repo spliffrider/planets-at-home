@@ -12,7 +12,7 @@
 <body>
 <header><div class="frame bar">
 <a class="brand" href="./"><img src="./mark.svg" alt="" width="44" height="44">Planets<span>@</span>Home</a>
-<nav aria-label="Main"><a class="current" href="#overview">Overview</a><a href="#log">Search log</a><a href="#research">Research</a></nav>
+<nav aria-label="Main"><a class="current" href="#overview">Overview</a><a href="#leaderboard">Leaderboard</a><a href="#log">Search log</a><a href="#research">Research</a></nav>
 <div class="right"><a href="https://github.com/spliffrider/planets-at-home" target="_blank" rel="noopener" class="gh" aria-label="GitHub repository" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.71.08-.71 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.17 1.18a10.94 10.94 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.69.42.35.78 1.06.78 2.14v3.15c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub</a>
 <button class="primary" data-join><i data-i="Telescope"></i>Join the hunt</button></div>
 </div></header>
@@ -60,6 +60,30 @@
 <div class="note"><span id="caption"></span> <a href="https://github.com/spliffrider/planets-at-home/blob/main/research/archive/runs/ep-later-20261228/RESULTS.md" target="_blank" rel="noopener">Full report</a></div>
 </div></section>
 </div>
+<section class="card" id="leaderboard" aria-labelledby="leader-title">
+<div class="head">
+<div><h2 id="leader-title"><i data-i="UsersRound"></i>Contributor leaderboard</h2>
+<small id="leader-summary" aria-live="polite">Loading completed reports…</small></div>
+<div class="ctl">
+<label class="filter"><i data-i="Search"></i><input id="leader-search" type="search" maxlength="32" autocomplete="off" spellcheck="false" placeholder="Find a nickname" aria-label="Find a contributor by nickname"></label>
+<button id="leader-info" aria-label="How rankings work" title="How rankings work"><i data-i="Info"></i></button>
+</div></div>
+<div id="leader-warning" role="status" hidden><span></span> <button id="leader-retry">Retry</button></div>
+<table id="leader-table" aria-labelledby="leader-title" hidden>
+<thead><tr><th scope="col">Rank</th><th scope="col">Nickname</th><th scope="col" aria-sort="descending">Reports ↓</th>
+<th scope="col" class="leader-detail">Stars</th><th scope="col" class="leader-detail">Gaia visits</th>
+<th scope="col" class="leader-detail">Follow-ups</th><th scope="col"><span class="leader-detail">Latest receipt</span><span class="leader-brief">Receipt</span></th></tr></thead>
+<tbody id="leader-rows"></tbody>
+</table>
+<div id="leader-empty" class="empty" role="status" hidden></div>
+<div class="leader-foot">
+<span id="leader-range" aria-live="polite"></span>
+<span id="leader-note">All time · Nicknames are unverified and can be shared.</span>
+<div class="ctl"><button id="leader-clear" hidden>Show all</button>
+<button id="leader-prev" aria-label="Previous contributor page" hidden>Previous</button>
+<button id="leader-next" aria-label="Next contributor page" hidden>Next</button></div>
+</div>
+</section>
 <section class="card log" id="log">
 <div class="head"><h2><i data-i="Layers3"></i>Search log</h2>
 <div class="ctl">

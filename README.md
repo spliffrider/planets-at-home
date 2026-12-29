@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://planets-at-home.vercel.app"><strong>Mission Control</strong></a> &nbsp; · &nbsp;
+  <a href="https://planets-at-home.vercel.app/#leaderboard">Leaderboard</a> &nbsp; · &nbsp;
   <a href="research/archive/README.md">Open leads</a> &nbsp; · &nbsp;
   <a href="research/README.md">Research log</a> &nbsp; · &nbsp;
   <a href="gaia-benchmark/README.md">Search Gaia</a> &nbsp; · &nbsp;
