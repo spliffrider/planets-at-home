@@ -6,7 +6,7 @@ The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band o
 
 ## Planet candidate leaderboard
 
-The [project leads](https://planets-at-home.vercel.app/#candidates) are a curated follow-up list based on the [7–28 December research archive](../research/archive/README.md). Each row links to measurements, competing explanations and the reason for its position. The archive credits [Sensi for the analysis](../research/README.md). The [earlier listings](https://planets-at-home.vercel.app/#candidates/prior) credit the catalogues or authors recorded in the source reports. Neither byline establishes discovery priority.
+The [project leads](https://planets-at-home.vercel.app/#candidates) are a curated follow-up list based on the [7–28 December research archive](../research/archive/README.md). Each row links to measurements, competing explanations and the reason for its position. The author of the [original research published as Sensi](../research/README.md) chose [sensiburner](https://planets-at-home.vercel.app/#leaderboard/sensiburner) for both leaderboards. The [earlier listings](https://planets-at-home.vercel.app/#candidates/prior) retain the original catalogue credits alongside the follow-up analyst. Neither byline establishes discovery priority.
 
 The order expresses a judgement about which leads merit the next checks. TIC 357497707 has broad timing and blend checks. TIC 23350311 has strong evidence about which star dims but weaker mass constraints. TIC 441636652 and TIC 65035911 share third place. The other project leads share fifth place. These ranks do not estimate the odds of a planet. To revise one, update the evidence, sources, caveat and rank in [shortlist.json](public/shortlist.json) and its regression test.
 
@@ -17,6 +17,8 @@ Matching reports on identical data come first, followed by pending checks, incon
 Deploy the updated `public.pah_survey_read_v2(jsonb)` definition in [survey_read.sql](survey_read.sql) before enabling the live tab on an existing v2 installation. No change to report storage is needed.
 
 ## Contributor leaderboard
+
+The [archive credit](public/archive-credit.js) adds a separate `archive` breakdown to the contributor’s row. The [v0.1.0 run log](https://github.com/spliffrider/planets-at-home/blob/v0.1.0/research/archive/RUNS.md) records 249 reports. The shortlist includes seven project leads and three studies of earlier listings. These overlapping counts contribute no live survey receipts, visits or ranking points. A new volunteer using the nickname Sensi keeps that spelling on live reports.
 
 The [all-time leaderboard](https://planets-at-home.vercel.app/#leaderboard) ranks exact, case-sensitive nicknames by completed reports. A first search, a follow-up and a report with insufficient coverage each count once. Retries reuse their original receipt. Ties share a place, so two contributors tied for first are followed by third place. Search keeps the overall rank. Select a nickname to share a link to that entry.
 
@@ -90,7 +92,7 @@ The database keeps hashed claim keys and installation IDs. Expired and released 
 
 The form offers public credit first. Volunteers choose a nickname or select anonymous participation. The one-off search, terminal worker and Mac installer require either `--credit "<nickname>"` with the volunteer’s chosen name in place of `<nickname>`, or `--anonymous`. No signup is needed.
 
-The API still accepts an optional `report.credit` on submission only. Older clients that omit the field stay anonymous. A nickname must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. “Anonymous” is reserved in every capitalisation. Nicknames are unverified and may be shared.
+The API still accepts an optional `report.credit` on submission only. Older clients that omit the field stay anonymous. A nickname must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. “Anon” and “Anonymous” are reserved in every capitalisation. Agents use `--anonymous` or `--anon` for either reply. Nicknames are unverified and may be shared.
 
 The form, Python client and API check [one list](public/name-policy.json) for Nazi references, hate slogans and common disguised spellings. Use whole-word checks for short terms to limit false positives. A blocked name stops submission. The owner can choose a different nickname or explicitly select anonymous participation. If abusive credit gets through, add a narrowly scoped rule and a regression test. The public API also applies current rules to existing receipts, log entries and exports without altering stored research.
 

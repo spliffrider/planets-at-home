@@ -37,7 +37,8 @@ class WorkerTests(unittest.TestCase):
 
     def test_continuous_mode_requires_one_public_credit_choice(self):
         with patch.object(worker, "tick", side_effect=KeyboardInterrupt) as tick:
-            for flags in ([], ["--credit", "Sky", "--anonymous"]):
+            for flags in ([], ["--credit", "Sky", "--anonymous"], ["--anon", "--credit", "Sky"],
+                          ["--credit", "Anon"]):
                 errors = io.StringIO()
                 with redirect_stderr(errors), self.assertRaises(SystemExit) as halted:
                     worker.main(["--continuous", *flags])
@@ -49,6 +50,11 @@ class WorkerTests(unittest.TestCase):
     def test_legacy_background_tick_remains_anonymous(self):
         with patch.object(worker, "tick", return_value=300) as tick:
             self.assertEqual(worker.main(["--tick"]), 0)
+        tick.assert_called_once_with(Path("results"), credit=None)
+
+    def test_continuous_anon_alias_passes_no_name(self):
+        with patch.object(worker, "tick", side_effect=KeyboardInterrupt) as tick:
+            self.assertEqual(worker.main(["--continuous", "--anon"]), 0)
         tick.assert_called_once_with(Path("results"), credit=None)
 
     def test_one_run_per_interval_with_a_restart(self):

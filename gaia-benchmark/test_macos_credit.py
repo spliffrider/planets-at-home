@@ -29,6 +29,7 @@ class MacCredit(unittest.TestCase):
     def test_explicit_choice_only_at_install(self):
         with patch.object(macos, "prepare") as prepare:
             for args in (["install"], ["install", "--credit", "Anonymous"],
+                         ["install", "--credit", "AnOn"],
                          ["install", "--credit", "N_4-Z-1"],
                          ["install", "--credit", "Vega", "--anonymous"],
                          ["resume", "--credit", "Vega"], ["status", "--anonymous"]):
@@ -72,6 +73,19 @@ class MacCredit(unittest.TestCase):
         self.assertEqual(plistlib.loads(self.plist.read_bytes()), macos.specification())
         self.assertEqual(macos.main(["status"]), 0)
         self.assertIn("Anonymous", self.output.getvalue())
+
+    def test_anon_alias_installs_anonymous_job(self):
+        with patch.object(macos, "prepare"):
+            self.assertEqual(macos.main(["install", "--anon"]), 0)
+        self.assertEqual(macos.installed(), (True, None))
+
+    def test_legacy_anon_nickname_can_be_removed_but_never_reassigned(self):
+        self.plist.write_bytes(plistlib.dumps(macos.specification("AnOn")))
+        self.assertEqual(macos.installed(), (True, "AnOn"))
+        with self.assertRaisesRegex(ValueError, "--anonymous"):
+            macos.manage("resume")
+        macos.manage("uninstall")
+        self.assertFalse(self.plist.exists())
 
     def test_reject_unexpected_arguments_before_launchctl(self):
         for extra in (["--credit"], ["--credit", "--unsafe"], ["--credit", "x", "--extra"],

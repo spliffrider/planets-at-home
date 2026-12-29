@@ -1,6 +1,7 @@
 import {skyMap,labels,regionState} from "./map.js";
 import {point} from "./healpix.js";
 import {joinInstructions} from "./credit.js";
+import {isAnonymousReply} from "./name-policy.js";
 import {leaderboard} from "./leaderboard.js";
 import {candidateBoard} from "./candidates.js";
 const $=id=>document.getElementById(id);
@@ -44,8 +45,8 @@ dialog.addEventListener("click",ev=>{if(ev.target===dialog){
 function join(){
  show("Join the hunt",'<div class="modes" role="group" aria-label="Search frequency"><button aria-pressed="true" aria-controls="single">One star</button><button aria-pressed="false" aria-controls="ongoing">Keep searching</button></div>'+
  '<div class="credit-field"><label for="credit">Public nickname</label>'+
- '<input id="credit" type="text" placeholder="Choose a nickname" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="credit-help credit-error">'+
- '<small id="credit-help">Your nickname appears on receipts, in the search log and in exports. Anyone can use it. Avoid personal details.</small>'+
+ '<input id="credit" type="text" placeholder="Or let your agent ask" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="credit-help credit-error">'+
+ '<small id="credit-help"></small>'+
  '<small id="credit-error" role="status"></small>'+
  '<label class="anonymous-choice"><input id="anonymous" type="checkbox" autocomplete="off"> Contribute anonymously</label></div>'+
  '<section id="single"><p>Reserve one star for 30 minutes. Your computer checks Gaia observations and sends a public report back here, even if it finds no repeat.</p>'+
@@ -60,6 +61,10 @@ function join(){
  const credit=$("credit"),anonymous=$("anonymous");
  function updateInstructions(){
   const options=joinInstructions(repo,credit.value,anonymous.checked);
+  $("credit-help").textContent=anonymous.checked?
+   "Your report will be public without a nickname.":credit.value?
+   "This name appears on public receipts, logs and exports. Anyone can use it. Avoid personal details.":
+   "You can copy the prompt as is. Your agent will ask for a public nickname or “anon”.";
   credit.setAttribute("aria-invalid",String(!!options.error));
   $("credit-error").textContent=options.error||"";
   for(const mode of ["single","ongoing"]){
@@ -71,11 +76,15 @@ function join(){
    else if(guide)section.insertAdjacentHTML("beforeend",'<p>To get a terminal command, enter your nickname or choose anonymous credit above.</p>');
   }
  }
- credit.oninput=updateInstructions;
+ credit.oninput=()=>{
+  // Keep the field editable so someone typing Anon42 can finish their nickname.
+  anonymous.checked=isAnonymousReply(credit.value);
+  updateInstructions();
+ };
  anonymous.onchange=()=>{
   credit.value="";
   credit.disabled=anonymous.checked;
-  credit.placeholder=anonymous.checked?"Anonymous":"Choose a nickname";
+  credit.placeholder=anonymous.checked?"Anonymous":"Or let your agent ask";
   $("credit-help").hidden=anonymous.checked;
   updateInstructions();
   if(!anonymous.checked)credit.focus();
@@ -289,7 +298,7 @@ $("download").onclick=async()=>{
  }catch{show("Download unavailable","<p>Could not reach Mission Control. Try again shortly.</p>")}
  finally{button.disabled=false;button.title="Download public reports (JSON)"}
 };
-const leaders=leaderboard({request,show,receipt,safe,int,date});
+const leaders=leaderboard({request,show,receipt,safe,int,date,repo});
 const candidates=candidateBoard({request,show,safe,int,date,icon,repo});
 async function sync(){
  if($("refresh").disabled)return;

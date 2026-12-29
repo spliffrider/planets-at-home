@@ -6,9 +6,11 @@ This tool looks for repeating dips in individual brightness measurements from [E
 
 ## Pick a question
 
+For one public search, [ask your agent to join](../README.md#ask-your-agent). Give it a public nickname or reply `anon`. It will return a verified receipt.
+
 Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/) sets up Python and NumPy. If you have Python 3.11 or later with NumPy 1.26 or later installed, replace `uv run` with `python3`.
 
-Replace `<nickname>` with your chosen public nickname. To contribute without a name, choose the anonymous command.
+Replace `<nickname>` with your chosen public nickname. For anonymous searches, `--anon` is short for `--anonymous`.
 
 | Goal | Command |
 | --- | --- |
@@ -27,7 +29,7 @@ Replace `<nickname>` with your chosen public nickname. To contribute without a n
 2. Your computer downloads visits from ESA, searches locally and automatically submits a structured report for any completed search, including negatives. Allow several minutes. No account is needed.
 3. The tool retrieves the public receipt and compares it with your report. It prints a shareable link and saves `review.md` and `report.json` in `results/mission/<receipt-ID>/`. The receipt verifies delivery. The science still needs review.
 
-**Public credit.** Each new public search, terminal worker or Mac installation requires `--credit "<nickname>"` or `--anonymous`. Use 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. The word `Anonymous` in any case is reserved. Your nickname appears on receipts, in the log and in data exports. It can link your reports together. Nicknames are case-sensitive, unverified and available to anyone.
+**Public credit.** Each new public search, terminal worker or Mac installation requires `--credit "<nickname>"` or `--anonymous`. Use 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. Agents treat `anon` and `anonymous` in any letter case as a request to omit your name. Nicknames are unverified and can link your reports across receipts, the log, the leaderboard and data exports.
 
 **Privacy.** The public log shows the Gaia ID, assignment ID, task type and times. The receipt adds the release, method, input hash, first visit time, counts, verdict and any trial measurements. The client sends a random installation ID and a fresh claim key to Mission Control, which stores hashes of them privately. Keep `~/.planets-at-home/` private. It holds the installation ID and any pending work. The client sends no raw observations, file paths or logs in the report. As with other web requests, servers can see connection details such as IP addresses.
 

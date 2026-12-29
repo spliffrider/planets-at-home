@@ -1,6 +1,8 @@
 import shortlist from "./shortlist.json" with { type: "json" };
 import {creditError} from "./name-policy.js";
+import {archiveCredit} from "./archive-credit.js";
 
+const author=archiveCredit.nickname;
 export const project=shortlist.filter(c=>c.origin==="Project search").sort((a,b)=>a.rank-b.rank);
 export const prior=shortlist.filter(c=>c.origin==="Previously listed");
 const byline=r=>creditError(r.report.credit)?"Anonymous":r.report.credit;
@@ -48,7 +50,8 @@ export function findCandidates(rows,query){
   const q=clean(query);
   if(!q)return rows;
   return rows.filter(r=>[r.target,r.alias,r.source,"Gaia DR4 "+r.source,r.method,
-    r.finder,r.listedBy,!r.first&&"Sensi",...(r.checks||[]).map(byline)].some(s=>s && clean(s).includes(q)));
+    r.finder,r.listedBy,!r.first&&author,!r.first&&archiveCredit.publishedAs,
+    ...(r.checks||[]).map(byline)].some(s=>s && clean(s).includes(q)));
 }
 
 export function candidateBoard({request,show,safe,int,date,icon,repo}){
@@ -59,12 +62,13 @@ export function candidateBoard({request,show,safe,int,date,icon,repo}){
   let mode="project",limit=4,asOf="",version=0,selected="",error=false;
   const link=(c)=>"#candidates/"+(c.first?"live/":"")+c.source;
   const outside=(path,label)=>'<a target="_blank" rel="noopener" href="'+repo+'/blob/main/'+safe(path)+'">'+safe(label)+' ↗</a>';
+  const analyst='<a class="archive-author" href="#leaderboard/'+encodeURIComponent(author)+'">'+safe(author)+'</a>';
   const action=(c)=>'<a href="'+link(c)+'">Link to this signal</a>';
   const receipt=(r,label)=>'<a href="./?receipt='+encodeURIComponent(r.id)+'">'+label+' receipt</a>';
   function research(c){
     return '<p><b>What remains open</b> '+safe(c.caveat)+'</p><p><b>'+(c.prior?'Earlier listing':'Why this rank')+
       '</b> '+safe(c.prior||c.reason)+'</p><p>Gaia DR4 '+safe(c.source)+(c.alias?' · '+safe(c.alias):'')+
-      ' · '+outside("research/README.md","Archive analysis by Sensi")+'</p>'+
+      ' · Archive analysis by '+analyst+' · '+outside("research/README.md","Original citation")+'</p>'+
       '<div class="candidate-links">'+c.refs.map(ref=>outside(ref.path,ref.title)).join("")+action(c)+'</div>';
   }
   function reportLine(r,role){
@@ -84,12 +88,13 @@ export function candidateBoard({request,show,safe,int,date,icon,repo}){
     const live=!!c.first, result=c.first?.report.result;
     const evidence=live?'<b>'+c.status+'</b> · '+int(result.early_cycles)+' early dips. '+int(c.hits)+
       ' of '+int(result.late_covered_cycles)+' sampled later cycles dimmed.':safe(c.evidence);
-    const credit=live?c.finder:c.listedBy||"Sensi";
+    const credit=live?c.finder:c.listedBy||author;
     return '<details class="candidate-row" data-source="'+safe(c.source)+'"'+(open?' open':'')+'>'+
       '<summary><span class="candidate-rank">'+(c.rank?'#'+int(c.rank):icon("BookOpen"))+'</span>'+
       '<span class="candidate-target"><b>'+safe(c.target)+'</b><small>'+safe(c.period)+' d · '+(live?'Gaia G':safe(c.method))+'</small></span>'+
       '<span class="candidate-evidence">'+evidence+'</span>'+
-      '<span class="candidate-by"><small>'+(live?'First flag':c.prior?'Listed by':'Analysis by')+'</small>'+safe(credit)+'</span>'+
+      '<span class="candidate-by"><small>'+(live?'First flag':c.prior?'Listed by':'Analysis by')+'</small>'+safe(credit)+
+      (c.prior?'<small>Analysis by</small>'+safe(author):'')+'</span>'+
       icon("ChevronDown")+'</summary><div class="candidate-eval">'+(live?liveDetail(c):research(c))+'</div></details>';
   }
   function render(){
@@ -110,7 +115,7 @@ export function candidateBoard({request,show,safe,int,date,icon,repo}){
       '<div class="empty">'+message+'</div>';
     el("note").textContent=missing && (!live||asOf)?"No signal for this source in this list.":
       live?"First flags and rechecks from Mission Control. Each receipt records a report, not a discovery.":
-      mode==="prior"?"Earlier catalogue entries · Follow-up analysis by Sensi":"Sensi’s archive · 7–28 Dec 2026 · Select a lead for caveats and evidence.";
+      mode==="prior"?"Earlier catalogue entries · Follow-up analysis by "+author:"7–28 Dec 2026 · Select a lead for caveats and evidence.";
     more.hidden=matches.length<=4;
     more.textContent=matches.length>limit?(live&&matches.length>limit+8?"Show 8 more":"Show all "+int(matches.length)):"Show fewer";
   }
@@ -169,7 +174,7 @@ export function candidateBoard({request,show,safe,int,date,icon,repo}){
   }
   el("info").onclick=()=>show("How candidates are ranked",
     "<p>Project leads are a curated follow-up list based on the December archive. We prioritise timing across surveys, evidence for which star dims, and tests that rule out stellar alternatives. Similar cases share a rank. These are judgement calls, not planet probabilities.</p>"+
-    "<p>Sensi is credited for the archive analysis. Earlier listings keep their catalogue credit. The archive cannot establish who first discovered a planet.</p>"+
+    "<p>"+safe(author)+" published the archive as "+safe(archiveCredit.publishedAs)+". Earlier listings keep their catalogue credit. The archive cannot establish who first discovered a planet.</p>"+
     "<p>Live flags come from volunteer reports. An identical result on the same Gaia data ranks first, followed by pending, inconclusive and differing checks. More distinct dimming cycles in the later data break ties. A shared nickname does not prove identity.</p>");
   for(const button of buttons)button.onclick=()=>{
     clearLink(button.dataset.board);reset(button.dataset.board);render();

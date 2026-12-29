@@ -131,6 +131,25 @@ class MissionTests(unittest.TestCase):
         self.open.assert_not_called()
         self.assertEqual(pending, self.state())
 
+    def test_anon_alias_resumes_anonymous_only(self):
+        self.open.side_effect = TimeoutError()
+        self.invoke(2, "--anonymous")
+        pending = self.state()
+        self.open.side_effect = self.respond
+        self.invoke(0, "--anon")
+        self.assertEqual(self.calls[0]["key"], pending["key"])
+        self.assertNotIn("credit", self.saved["report"])
+
+    def test_reserved_names_explain_anonymous_option_before_claim(self):
+        for name in ("anon", "ANON", "aNoN", "Anonymous"):
+            errors = io.StringIO()
+            with self.subTest(name=name), redirect_stderr(errors), self.assertRaises(SystemExit):
+                hunt.main(["--join", "--credit", name, "--out", str(self.out)])
+            self.assertIn("--anonymous", errors.getvalue().splitlines()[-1])
+        self.open.assert_not_called()
+        self.archive.assert_not_called()
+        self.assertFalse(self.private.exists())
+
     def test_disallowed_credit_never_claims_or_falls_back_to_anonymous(self):
         for name in ("N_4-Z-1", "Hitler123", "s1eg_h31l", "x1488x", "w_h_i_t_e_p_o_w_e_r",
                      "naaazii", "star-Naaazii2"):

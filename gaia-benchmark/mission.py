@@ -47,9 +47,11 @@ def valid_credit_shape(value):
 def check_credit(credit):
     if credit is None:
         return
+    if isinstance(credit, str) and credit.lower() in ("anon", "anonymous"):
+        raise ValueError("Anon and Anonymous are reserved. Use --anonymous or --anon to publish without a name.")
     if not valid_credit_shape(credit):
         raise ValueError("Use 1 to 32 ASCII letters, digits, underscores or hyphens for --credit. "
-                         "Start with a letter or digit. Anonymous is reserved.")
+                         "Start with a letter or digit.")
     # Check the same rules as Mission Control before claiming or downloading a star.
     try:
         policy = json.loads(NAME_POLICY.read_bytes())
@@ -79,7 +81,7 @@ def add_credit_argument(parser):
     choice = parser.add_mutually_exclusive_group()
     choice.add_argument("--credit", metavar="NAME", type=parse,
                         help="Credit your chosen public nickname on each report")
-    choice.add_argument("--anonymous", action="store_true",
+    choice.add_argument("--anonymous", "--anon", action="store_true",
                         help="Publish without a contributor name")
 
 

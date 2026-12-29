@@ -1,36 +1,38 @@
-# Planets@Home · a group search for planets in Gaia data
+# Contribute to Planets@Home
 
-When someone asks to join the hunt or says “Help Sensi find some planets on PlanetsAtHome”, the usual contribution is one Gaia DR4 brightness search. Honour specific requests for a target, a method, a review or an explanation. The [open leads](https://github.com/spliffrider/planets-at-home/blob/main/research/archive/README.md) include orbital motion, velocity studies and tests of alternative explanations.
+When the user says “contribute to Planets@Home” or asks to join the hunt, check **one Gaia DR4 star**, publish the result and return the verified receipt. No signup is needed. Honour specific requests for local work, a target, a review or an explanation.
 
-## Join the group search
+## 1. Ask about credit
 
-Use [spliffrider/planets-at-home](https://github.com/spliffrider/planets-at-home). If needed, use `git clone --depth 1 https://github.com/spliffrider/planets-at-home.git` in a fresh directory. Work from the checkout root.
+Use the owner’s stated choice for this run. If they already supplied a nickname or requested anonymity, skip the question. Otherwise ask once before claiming a star and wait for the answer.
 
-When someone joins the public search, explain that [Mission Control](https://planets-at-home.vercel.app) publishes the Gaia ID, timing and structured result automatically, including negative findings. No account is needed. If sharing is unclear, use the local option below.
+> What public nickname should I use for credit? Reply anon to stay anonymous.
 
-Use the volunteer’s chosen public nickname or explicit anonymous preference without asking again. If neither is known, ask once before claiming a star, “What public nickname should appear on your reports, or would you prefer to stay anonymous?” Wait for their choice. Never infer a name from a device, profile or account.
+- Treat `anon` and `anonymous` in any letter case as `--anonymous`. Send no nickname.
+- Otherwise use only the nickname the owner chose. Never infer it from their account, device or profile. Before using it, require a full match for `[A-Za-z0-9][A-Za-z0-9_-]{0,31}`. Pass it unchanged as a single argument to `--credit`. Never insert a raw reply into a shell command. If the name is invalid or blocked, ask for a different choice.
 
-Replace `<nickname>` below with the exact chosen nickname. For anonymous work, replace the entire `--credit "<nickname>"` option with `--anonymous`. Use the same choice for every search in the requested run.
+## 2. Run one search
 
-```sh
-uv run gaia-benchmark/hunt.py --join --credit "<nickname>"
-```
+Work from the repository root. If needed, run `git clone --depth 1 https://github.com/spliffrider/planets-at-home.git` in a fresh directory and enter `planets-at-home`. Choose exactly one command, replacing `<nickname>` with the validated name.
 
-This reserves one source for 30 minutes, reads Gaia visits from ESA, searches locally and checks the public receipt against the submitted report. The service can assign a deliberate second check of an interesting signal. Keep the installation ID, claim key and `~/.planets-at-home/` private. The public receipt link is safe to share.
+- Named credit — `uv run gaia-benchmark/hunt.py --join --credit "<nickname>"`
+- Anonymous — `uv run gaia-benchmark/hunt.py --join --anonymous` (`--anon` also works)
 
-Read `review.md` and `report.json` in the printed results folder. Give the contributor the verified receipt link. If interrupted, rerun the same command with the same home directory to resume pending work. If the queue is empty, the archive fails or delivery is unverified, explain what happened. Never count an incomplete search as a negative result. Stop after the requested work.
+[Mission Control](https://planets-at-home.vercel.app) reserves a star for 30 minutes. The client checks ESA visits locally and publishes the Gaia ID, timing, structured result (including negative findings) and any chosen nickname. Credit is public and unverified. Keep raw observations, installation IDs, claim keys and `~/.planets-at-home/` private.
 
-## Verify public credit
+## 3. Return the receipt and stop
 
-Nicknames appear on public receipts, logs and exports. They are unverified and may be shared. Use 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. “Anonymous” is reserved. If a name is rejected, ask for a different choice. Never silently change it or drop credit. Check the receipt against the chosen name or anonymous preference. Keep the original choice on retries, using `--anonymous` for pending anonymous searches from older clients.
+Read `review.md` and `report.json` in the printed results folder. Check that the verified receipt matches the result and shows the exact chosen nickname or no credit for anonymous work. Return the star ID, finding and receipt link. Stop after one star.
+
+If interrupted, retry with the same home directory and credit choice. Use `--anonymous` for older pending anonymous searches. Report empty queues, archive failures or unverified delivery as incomplete work. Never count them as negative findings.
+
+Use public Gaia data only. Run one download at a time. On a rate limit or server error, wait at least an hour or the full `Retry-After` delay, whichever is longer, even after restarting. If access is denied or requires sign-in, pause and report it.
 
 ## Continuous volunteering
 
 Default to one search. Only start a [continuous worker](https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md#keep-searching-automatically) when the contributor explicitly asks for repeated public searches. Explain that it automatically publishes each completed result, including negatives, about every five minutes. It waits an hour when the queue is empty and backs off after errors. Run one worker per computer. It shares private state with manual `--join` runs.
 
-Use the anonymous public Gaia services only. Never run multiple downloads in parallel or loop to get past a refusal. Respect archive delays even across restarts. On a rate limit or server error, stop and wait at least an hour or the full `Retry-After` delay, whichever is longer. If public access is denied or a login is requested, leave the worker paused and report it.
-
-- For a terminal session, run `uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"` with the chosen credit option above. Stop with Ctrl+C.
+- For a terminal session, run `uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"` with the validated name, or replace `--credit "<nickname>"` with `--anonymous`. Stop with Ctrl+C.
 - Only for an explicit request to keep a Mac searching in the background, check `uv run gaia-benchmark/macos.py status` first. For a new worker use `uv run gaia-benchmark/macos.py install --credit "<nickname>"` or `uv run gaia-benchmark/macos.py install --anonymous` according to the volunteer’s choice. The LaunchAgent runs while the Mac is awake and logged in and starts again at login.
 - A paused Mac worker retains its original credit. Only run `uv run gaia-benchmark/macos.py resume` if the credit shown by status matches the requested nickname or anonymous choice. If it differs or is unclear, leave the job paused and explain. Never silently replace a worker or change a byline.
 

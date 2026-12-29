@@ -15,7 +15,21 @@
 
 **We’re a group of people searching ESA’s Gaia data for planets around other stars.** We look for stars that dim repeatedly, wobble on the sky or change speed along our line of sight. We share the evidence so someone else can check the result, challenge the explanation or take the search further.
 
-Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. [Join the search](#join-the-search) with a laptop or an AI agent. [Mission Control](https://planets-at-home.vercel.app) shows which stars people are checking and what they’ve found.
+## Ask your agent
+
+Paste this into your coding agent.
+
+```text
+Contribute to Planets@Home. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me the receipt.
+```
+
+Give your agent a public nickname for credit or reply `anon` to stay anonymous. If you already told it your choice, it skips the question. Your agent checks one Gaia star, publishes the result even if it finds no signal, and verifies the receipt. No signup needed.
+
+With this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed, “contribute to Planets@Home” is enough. You can also [run the search yourself](#search-gaia-yourself).
+
+## Follow the hunt
+
+Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Nebula field and the wider Gaia DR4 archive. Both leaderboards credit that research to [sensiburner](https://planets-at-home.vercel.app/#leaderboard/sensiburner).
 
 **How much of the sky have we searched?** The [live sky map](https://planets-at-home.vercel.app) divides the sky into 3,072 equal-area regions. Choose a region to see the targets and reports behind its colour. A region counts as sampled after at least one usable search. Mission Control automatically [selects new stars from Gaia DR4](mission-control/README.md#how-the-sky-survey-works) across the whole sky.
 
@@ -40,24 +54,9 @@ Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Ne
 | Testing a prediction against another survey | [Compare a Gaia-selected star with TESS](starter-kit/README.md) or [explore six measured light curves](research/measurements/README.md) |
 | Checking someone else’s work | [Browse the search log](https://planets-at-home.vercel.app/#log) and [compare the evidence](CONTRIBUTING.md) |
 
-### Ask your agent
-
-> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and join one public Gaia search. Show me the receipt.
-
-Tell your agent your public nickname, or say “Keep me anonymous.” If you haven’t chosen yet, the agent will ask once. No signup is needed.
-
-In this checkout or with the [agent skill](skills/planets-at-home/SKILL.md) installed, just say **“Help Sensi find some planets on PlanetsAtHome. Join the public search.”**
-
-<details>
-<summary>Use the short request in future sessions</summary>
-
-If your assistant supports agent skills, add the [planets-at-home folder](skills/planets-at-home) to its skills directory. For Codex, ask it to install the skill from `https://github.com/spliffrider/planets-at-home/tree/main/skills/planets-at-home`. In a new session, ask the short question above. For an assistant without skill support, include the full link to AGENTS.md.
-
-</details>
-
 ### Search Gaia yourself
 
-Install Git and [uv](https://docs.astral.sh/uv/). Replace `<nickname>` below with the name you want on your public receipt, in the search log and in data exports. Anyone can choose the same nickname. To stay anonymous, replace `--credit "<nickname>"` with `--anonymous`.
+Install Git and [uv](https://docs.astral.sh/uv/). Replace `<nickname>` below with the name you want on your public receipt, in the search log and in data exports. Anyone can choose the same nickname. To stay anonymous, replace `--credit "<nickname>"` with `--anonymous` or `--anon`.
 
 ```sh
 git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
@@ -75,8 +74,6 @@ The command above checks one star. To keep volunteering, choose one option below
 | --- | --- | --- |
 | While the terminal is open | `uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"` | Press Ctrl+C |
 | In the background on a Mac, including after login | `uv run gaia-benchmark/macos.py install --credit "<nickname>"` | Run `uv run gaia-benchmark/macos.py pause` |
-
-You can also ask an agent in this checkout, **“Keep this Mac on the Planets@Home hunt in the background. Publish each Gaia result to Mission Control. Show me the first receipt and how to pause.”**
 
 [Check progress, resume or remove the worker](gaia-benchmark/README.md#keep-searching-automatically) · [Watch the live search log](https://planets-at-home.vercel.app/#log)
 

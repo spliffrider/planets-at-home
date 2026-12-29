@@ -7,7 +7,7 @@ const repo = "https://github.com/spliffrider/planets-at-home";
 test("the initial and cleared field both ask for a nickname before a claim", () => {
   const pending = joinInstructions(repo, "");
   for (const mode of Object.values(pending)) {
-    assert.match(mode.prompt, /Ask me .*public nickname/);
+    assert.match(mode.prompt, /Ask me .*public nickname or “anon” before claiming/);
     assert.doesNotMatch(mode.prompt, /--anonymous|--credit|publish .*anonymously/i);
     assert.equal(mode.command, undefined);
   }
@@ -39,9 +39,15 @@ test("each named prompt copies the exact terminal command for that mode", () => 
   }
 });
 
+test("typing anon has the same effect as choosing anonymous credit, only on an exact match", () => {
+  for (const reply of ["anon", "aNoN", "ANONYMOUS", "Anonymous", "anonymous"]) {
+    assert.deepEqual(joinInstructions(repo, reply), joinInstructions(repo, "", true));
+  }
+  assert.match(joinInstructions(repo, "Anon42").single.command, /--credit Anon42$/);
+});
+
 test("invalid names never produce a command or a prompt", () => {
-  assert.match(joinInstructions(repo, "Anonymous").error, /Contribute anonymously/);
-  for (const name of ["ANONYMOUS", "Anonymous", "anonymous", "a".repeat(33), "-x", "_", " bob", "bob ",
+  for (const name of ["a".repeat(33), "-x", "_", " bob", "bob ",
     "x\ny", "a\n", "a;cmd", "<x>", "a&b", "a|b", "$(pwd)", "a/../b", "ø", undefined]) {
     const options = joinInstructions(repo, name);
     assert.ok(options.error);

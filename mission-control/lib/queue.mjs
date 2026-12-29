@@ -2,6 +2,7 @@ import { createHash, randomInt, randomUUID } from "node:crypto";
 import { isDeepStrictEqual } from "node:util";
 import { readFileSync } from "node:fs";
 import { creditError } from "../public/name-policy.js";
+import { archiveCredit } from "../public/archive-credit.js";
 
 const catalog = JSON.parse(readFileSync(new URL("../public/sky.json",import.meta.url)));
 export const ids = catalog.map(([id])=>id);
@@ -155,6 +156,7 @@ export function publicLeaderboard({asOf,returned,contributors}){
   // Competition ranking. A tie shares the place and skips the next one.
   rows.forEach((row,i)=>{
     row.rank=row.reports===rows[i-1]?.reports?rows[i-1].rank:i+1;
+    if(row.credit===archiveCredit.nickname)row.archive=archiveCredit.work;
   });
   return {asOf,returned,named,contributors:rows};
 }
