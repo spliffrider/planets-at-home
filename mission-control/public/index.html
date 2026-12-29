@@ -12,7 +12,7 @@
 <body>
 <header><div class="frame bar">
 <a class="brand" href="./"><img src="./mark.svg" alt="" width="44" height="44">Planets<span>@</span>Home</a>
-<nav aria-label="Main"><a class="current" href="#overview">Overview</a><a href="#leaderboard">Leaderboard</a><a href="#log">Search log</a><a href="#research">Research</a></nav>
+<nav aria-label="Main"><a class="current" href="#overview">Overview</a><a href="#candidates">Candidates</a><a href="#leaderboard">Contributors</a><a href="#log"><span>Search&nbsp;</span>log</a><a href="#research">Research</a></nav>
 <div class="right"><a href="https://github.com/spliffrider/planets-at-home" target="_blank" rel="noopener" class="gh" aria-label="GitHub repository" title="GitHub repository"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.55v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.71.08-.71 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.47.11-3.05 0 0 .96-.31 3.17 1.18a10.94 10.94 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.69.42.35.78 1.06.78 2.14v3.15c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>GitHub</a>
 <button class="primary" data-join><i data-i="Telescope"></i>Join the hunt</button></div>
 </div></header>
@@ -27,7 +27,7 @@
 <div><span class="label"><i data-i="Orbit"></i>Targets loaded</span><strong id="total">—</strong><small id="available">Awaiting data</small></div>
 <div><span class="label"><i data-i="CircleCheck"></i>Stars checked</span><strong id="covered">—</strong><small id="usable">Awaiting data</small></div>
 <div><span class="label"><i data-i="Radio"></i>Active agents</span><strong id="active">—</strong><small id="installations">Active reservations</small></div>
-<div><span class="label"><i data-i="ScanSearch"></i>Flagged signals</span><strong id="review">—</strong><small>For review</small></div>
+<div><span class="label"><i data-i="ScanSearch"></i>Flagged signals</span><strong id="review">—</strong><small><a href="#candidates/live">View live flags</a></small></div>
 </section>
 <div class="panels">
 <section class="card skycard">
@@ -60,6 +60,23 @@
 <div class="note"><span id="caption"></span> <a href="https://github.com/spliffrider/planets-at-home/blob/main/research/archive/runs/ep-later-20261228/RESULTS.md" target="_blank" rel="noopener">Full report</a></div>
 </div></section>
 </div>
+<section class="card" id="candidates" aria-labelledby="candidate-title">
+<div class="head">
+<div><h2 id="candidate-title"><i data-i="Orbit"></i>Planet candidate leaderboard</h2>
+<small>Follow-up priorities · No new planets confirmed</small></div>
+<div class="ctl">
+<label class="filter"><i data-i="Search"></i><input id="candidate-search" type="search" maxlength="64" autocomplete="off" spellcheck="false" placeholder="Target or nickname" aria-label="Find a target or nickname in this list"></label>
+<button id="candidate-info" aria-label="How candidates are ranked" title="How candidates are ranked"><i data-i="Info"></i></button>
+</div></div>
+<div id="candidate-tabs" role="group" aria-label="Candidate lists">
+<button data-board="project" aria-pressed="true">Project leads <span>–</span></button>
+<button data-board="prior" aria-pressed="false">Earlier listings <span>–</span></button>
+<button data-board="live" aria-pressed="false">Live flags <span>–</span></button>
+</div>
+<div id="candidate-warning" role="status" hidden><span></span> <button id="candidate-retry">Retry</button></div>
+<div id="candidate-list"></div>
+<div class="candidate-foot"><small id="candidate-note" role="status"></small><button id="candidate-more" hidden>Show all</button></div>
+</section>
 <section class="card" id="leaderboard" aria-labelledby="leader-title">
 <div class="head">
 <div><h2 id="leader-title"><i data-i="UsersRound"></i>Contributor leaderboard</h2>

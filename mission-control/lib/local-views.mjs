@@ -95,6 +95,16 @@ function leaderboard({ asOf, returned, events }) {
 
 export async function localDispatch(store, request, clock = Date.now) {
   const { method, query = {} } = request;
+  if (method === "GET" && Object.hasOwn(query, "candidates")) {
+    readOptions(query);
+    const { asOf, reports } = await dispatch(store, { method, query: { export: "json" } }, clock);
+    const first = r => r.purpose === "first" && r.report.result.verdict === "Repeat for review";
+    const sources = new Set(reports.filter(first).map(r => r.source_id));
+    const cmp = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+    return { asOf, reports: reports
+      .filter(r => first(r) || (r.purpose === "followup" && sources.has(r.source_id)))
+      .sort((a,b) => cmp(a.source_id,b.source_id) || cmp(a.purpose,b.purpose) || cmp(a.id,b.id)) };
+  }
   if (method === "GET" && Object.hasOwn(query, "leaderboard")) {
     readOptions(query);
     return leaderboard(await dispatch(store, { method }, clock));

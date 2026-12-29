@@ -85,6 +85,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   };
   const get=(query={})=>survey(store,{method:"GET",query});
   const leaderboard=()=>store.readSurvey({leaderboard:"all"});
+  const candidates=()=>store.readSurvey({candidates:"all"});
   const post=body=>survey(store,{method:"POST",body});
   const old=body=>dispatch(store,{method:"POST",body});
   const reserve=()=>first("planets_at_home.reserve_page_v2()");
@@ -106,6 +107,8 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const baseline=await get();
   assert.equal(baseline.total,1139);
   assert.equal(baseline.active,1);
+  assert.deepEqual((await candidates()).reports,[]);
+  assert.deepEqual(await store.readSurvey({candidates:"all",offset:1}),{error:400});
   const initialBoard=await leaderboard();
   assert.equal(initialBoard.returned,1);
   assert.deepEqual(initialBoard.contributors,[]);
@@ -224,16 +227,21 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   flag.report.credit="Night_Sky-3";
   Object.assign(flag.report.result,{period_days:2,epoch_day:1,duration_days:0.08,score:4,
     early_cycles:5,late_cycles:3,early_depth_mmag:9,late_depth_mmag:8,late_covered_cycles:3});
-  await post(flag);
+  const finder=await post(flag);
   const other=claim(), repeat=await post(other);
   assert.equal(repeat.source_id,star.source_id);
   assert.equal(repeat.purpose,"followup");
+  assert.deepEqual((await candidates()).reports,[finder],"exclude unreturned checks");
   assert.notEqual((await post(claim(d.agent))).source_id,star.source_id);
   const before=await get();
   // Two installations can share one byline, including a recheck of the same star.
   const recheck=submit(other,repeat);
   recheck.report.credit="Night_Sky-3";
-  await post(recheck);
+  const checked=await post(recheck);
+  const raw=await candidates();
+  assert.deepEqual(raw,{asOf:raw.asOf,reports:[finder,checked]});
+  assert.ok(Number.isFinite(Date.parse(raw.asOf)));
+  assert.deepEqual((await get({candidates:"all"})).reports,[finder,checked]);
   const after=await get();
   assert.equal(before.coverage.sampled,after.coverage.sampled);
   assert.equal(before.covered,after.covered);
@@ -294,6 +302,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const page2=await get({export:"json",after:page1.next});
   assert.equal(page2.next,null);
   assert.equal(new Set([...page1.reports,...page2.reports].map(e=>e.id)).size,505);
+  assert.deepEqual((await get({candidates:"all"})).reports,[finder,checked]);
   // All 501 synthetic reports share a timestamp, beyond a single export page.
   const board=await leaderboard();
   assert.equal(board.returned,505);
@@ -332,6 +341,7 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   await db.exec("select set_config('request.headers','{}',false)");
   await assert.rejects(get(),/authorization required/);
   await assert.rejects(leaderboard(),/authorization required/);
+  await assert.rejects(candidates(),/authorization required/);
   await assert.rejects(post(claim()),/authorization required/);
   await assert.rejects(store.ingest("begin",randomUUID()),/authorization required/);
 });

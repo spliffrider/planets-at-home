@@ -2,6 +2,7 @@ import {skyMap,labels,regionState} from "./map.js";
 import {point} from "./healpix.js";
 import {joinInstructions} from "./credit.js";
 import {leaderboard} from "./leaderboard.js";
+import {candidateBoard} from "./candidates.js";
 const $=id=>document.getElementById(id);
 const icon=i=>'<svg class="i" aria-hidden="true"><use href="./icons.svg#'+i+'"/></svg>';
 document.querySelectorAll("[data-i]").forEach(el=>el.outerHTML=icon(el.dataset.i));
@@ -289,10 +290,12 @@ $("download").onclick=async()=>{
  finally{button.disabled=false;button.title="Download public reports (JSON)"}
 };
 const leaders=leaderboard({request,show,receipt,safe,int,date});
+const candidates=candidateBoard({request,show,safe,int,date,icon,repo});
 async function sync(){
  if($("refresh").disabled)return;
  $("refresh").disabled=true;
  leaders.refresh();
+ candidates.refresh();
  try{
   const next=await request("");
   const c=next.coverage;
@@ -327,7 +330,7 @@ clock();setInterval(clock,1000);
 setInterval(()=>{if(!document.hidden)sync()},120000);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden && Date.now()-lastSync>120000)sync()});
 const go=()=>{
- const section=leaders.navigate()||"#overview";
+ const section=candidates.navigate(leaders.navigate())||"#overview";
  document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("current",a.hash===section));
 };
 window.addEventListener("hashchange",go);go();

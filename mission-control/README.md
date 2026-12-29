@@ -4,6 +4,18 @@
 
 The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The all-sky queue combines the 1,139 distinct Gaia IDs from our [original variability index](../research/archive/targets/TESS.md) with new targets from catalogue queries outside that list. Each source gets one first pass with `gaia-g-v1`. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
 
+## Planet candidate leaderboard
+
+The [project leads](https://planets-at-home.vercel.app/#candidates) are a curated follow-up list based on the [7–28 December research archive](../research/archive/README.md). Each row links to measurements, competing explanations and the reason for its position. The archive credits [Sensi for the analysis](../research/README.md). The [earlier listings](https://planets-at-home.vercel.app/#candidates/prior) credit the catalogues or authors recorded in the source reports. Neither byline establishes discovery priority.
+
+The order expresses a judgement about which leads merit the next checks. TIC 357497707 has broad timing and blend checks. TIC 23350311 has strong evidence about which star dims but weaker mass constraints. TIC 441636652 and TIC 65035911 share third place. The other project leads share fifth place. These ranks do not estimate the odds of a planet. To revise one, update the evidence, sources, caveat and rank in [shortlist.json](public/shortlist.json) and its regression test.
+
+[Live flags](https://planets-at-home.vercel.app/#candidates/live) come from [submitted receipts](https://planets-at-home.vercel.app/api/mission?candidates=all) even when the signal is older than the recent log. A source qualifies only if the first search returned “Repeat for review”. Its public byline stays with that first flag. Each follow-up has its own credit and receipt, including contradictory or inconclusive results. Withheld nicknames display as anonymous. A previously studied source may have a different signal in the archive.
+
+Matching reports on identical data come first, followed by pending checks, inconclusive checks and results that differ. A match requires the same input hash, release, method, time origin and numerical result. Within each group, more distinct later dimming cycles rank higher. Equal counts share a place. A replay tests reproducibility on the same Gaia observations. Promotion to the curated list requires separate review of the evidence.
+
+Deploy the updated `public.pah_survey_read_v2(jsonb)` definition in [survey_read.sql](survey_read.sql) before enabling the live tab on an existing v2 installation. No change to report storage is needed.
+
 ## Contributor leaderboard
 
 The [all-time leaderboard](https://planets-at-home.vercel.app/#leaderboard) ranks exact, case-sensitive nicknames by completed reports. A first search, a follow-up and a report with insufficient coverage each count once. Retries reuse their original receipt. Ties share a place, so two contributors tied for first are followed by third place. Search keeps the overall rank. Select a nickname to share a link to that entry.

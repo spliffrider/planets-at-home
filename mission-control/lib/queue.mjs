@@ -83,6 +83,10 @@ export function writePayload(body){
 export function readOptions(query){
   requireThat(Object.values(query).every(v=>typeof v==="string"));
   if(!Object.keys(query).length)return {};
+  if(Object.hasOwn(query,"candidates")){
+    requireThat(fields(query,"candidates") && query.candidates==="all");
+    return {candidates:"all"};
+  }
   if(Object.hasOwn(query,"leaderboard")){
     requireThat(fields(query,"leaderboard") && query.leaderboard==="all");
     return {leaderboard:"all"};
@@ -159,6 +163,11 @@ export async function survey(store,{method:verb,query={},body}){
   if(verb==="GET"){
     const opts=readOptions(query);
     const data=checkAnswer(await store.readSurvey(opts));
+    if(opts.candidates){
+      requireThat(fields(data,"asOf reports") && Array.isArray(data.reports) &&
+        data.reports.every(r=>fields(r,"id source_id purpose started state submitted report") &&
+          r.state==="submitted" && r.report?.source_id===r.source_id),503,"Candidate reports unavailable");
+    }
     return opts.leaderboard?publicLeaderboard(data):publicRead(data);
   }
   requireThat(verb==="POST",405,"Use GET or POST");

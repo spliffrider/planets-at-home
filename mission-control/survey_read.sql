@@ -51,6 +51,22 @@ declare
   v_offset integer;
 begin
   perform planets_at_home.authorize_request();
+  if opts ? 'candidates' then
+    if opts <> '{"candidates":"all"}'::jsonb then return '{"error":400}'::jsonb; end if;
+    -- One submitted first pass per source. Keep every completed recheck,
+    -- even if it failed to recover the signal or sampled too few cycles.
+    return (
+      select jsonb_build_object(
+        'asOf', planets_at_home.iso_v2(v_now),
+        'reports', coalesce(jsonb_agg(planets_at_home.receipt_v2(m)
+          order by m.source collate "C", m.purpose collate "C", m.id), '[]'::jsonb))
+      from planets_at_home.missions f
+      join planets_at_home.missions m on m.source=f.source and m.submitted is not null
+      where f.submitted is not null and f.purpose='first'
+        and f.report->'result'->>'verdict'='Repeat for review'
+    );
+  end if;
+
   if opts->>'leaderboard' = 'all' then
     -- One row per exact public nickname. The API moderates names before ranking.
     return (

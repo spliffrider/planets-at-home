@@ -1,0 +1,175 @@
+[
+  {
+    "target": "TIC 357497707",
+    "rank": 1,
+    "reason": "The strongest combination of timing and tests of other explanations. Gaia image widths disfavor six specific background pairs, and the spectra weaken the case for an ordinary stellar companion.",
+    "alias": "",
+    "source": "1317934702171679616",
+    "period": "3.007906",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "A fit to 26 TESS dips matches dimming across 54 ZTF cycles and implies a size 1.11 times Jupiter’s if the bright star hosts the transit.",
+    "caveat": "An inflated brown dwarf or an unresolved pair of eclipsing stars could still explain the dips.",
+    "refs": [
+      {"title": "TESS and ZTF timing", "path": "research/archive/runs/gaia-ep-reserve-20261212/RESULTS.md"},
+      {"title": "Tests of nearby eclipsing stars", "path": "research/archive/runs/tic357497707-six-20261226/RESULTS.md"},
+      {"title": "Brown dwarf models", "path": "research/archive/runs/tic357497707-host-age-20261226/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 441636652",
+    "rank": 3,
+    "reason": "Several surveys recovered the timing, but the measured light could still come from more than one star.",
+    "alias": "",
+    "source": "1137605346288223104",
+    "period": "3.97196",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "TESS saw all 17 predicted dips it covered in three later sectors, and both ZTF and ASAS-SN recorded dimming at the predicted times.",
+    "caveat": "A pair of eclipsing stars bound to the bright star could mimic the signal.",
+    "refs": [
+      {"title": "Later TESS observations", "path": "research/archive/runs/gaia-ep-subthreshold-20261212/RESULTS.md"},
+      {"title": "Ground observations", "path": "research/archive/runs/tic441636652-otherphot-20261212/RESULTS.md"},
+      {"title": "Three-star models", "path": "research/archive/runs/tic441636652-meanxp-20261212/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 23350311",
+    "rank": 2,
+    "reason": "Gaia helps isolate the star that dims. Its inferred companion is about Jupiter’s size, but there are fewer independent checks on the companion’s mass than for TIC 357497707.",
+    "alias": "",
+    "source": "5400854751187824896",
+    "period": "3.57799",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "TESS recorded all 30 predicted later dips, and five paired Gaia visits showed the target fading while its brighter neighbour stayed nearly steady.",
+    "caveat": "The 16 usable Gaia velocities cannot distinguish a planet from a brown dwarf.",
+    "refs": [
+      {"title": "Early TESS events", "path": "research/archive/runs/ep-extended-20261228/RESULTS.md"},
+      {"title": "Five paired Gaia measurements", "path": "research/measurements/gaia-pairs.md"},
+      {"title": "Later dips and velocity tests", "path": "research/archive/runs/ep-later-20261228/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 65035911",
+    "rank": 3,
+    "reason": "The timing holds across surveys. The unusually large inferred size makes the identity of the host especially important.",
+    "alias": "",
+    "source": "2008402543859089920",
+    "period": "2.74789",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "ZTF sampled dimming over 44 cycles and ASAS-SN over 26, while two Gaia visits favoured the target over a nearby variable star.",
+    "caveat": "The estimated radius of 1.49–1.82 Jupiter radii depends on the host star and how close the transit passes to its edge.",
+    "refs": [
+      {"title": "TESS timing tests", "path": "research/archive/runs/gaia-ep-faces-20261228/RESULTS.md"},
+      {"title": "Neighbour and mass checks", "path": "research/archive/runs/ep-later-20261228/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 165891935",
+    "rank": 5,
+    "reason": "Ground observations support the timing. Only six TESS dips and no usable velocity series limit the case for a planet.",
+    "alias": "",
+    "source": "716462602957144832",
+    "period": "7.60601",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "Six TESS dips agree in timing with dimming across 18 ZTF cycles in two filters.",
+    "caveat": "All 33 Gaia velocity measurements failed quality checks, leaving the companion’s mass unknown.",
+    "refs": [
+      {"title": "TESS and ground observations", "path": "research/archive/runs/ep-extended-ground-20261228/RESULTS.md"},
+      {"title": "Gaia measurements and limits", "path": "research/archive/runs/ep-later-20261228/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "HD 153950",
+    "rank": 5,
+    "reason": "This is a possible additional companion. A later observing season could distinguish the short signal from changes in the star.",
+    "alias": "TIC 124165580",
+    "source": "5965406010180880640",
+    "period": "3.8",
+    "method": "Velocity",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "Adding a short orbit alongside the known giant planet reduced velocity prediction errors from 2.80 to 2.23 m/s on 21 withheld HARPS nights.",
+    "caveat": "Seasonal changes in the star itself predict similar velocities.",
+    "refs": [
+      {"title": "Search for an additional planet", "path": "research/archive/runs/gaia-harps-additional-20261211/RESULTS.md"},
+      {"title": "Test on withheld nights", "path": "research/archive/runs/hd153950-joint-20261212/RESULTS.md"},
+      {"title": "Seasonal variability", "path": "research/archive/runs/hd153950-winter-20261212/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 144820018",
+    "rank": 5,
+    "reason": "The timing is persuasive, but a close eclipsing pair remains possible and velocities have yet to settle the mass.",
+    "alias": "",
+    "source": "5329091830578000512",
+    "period": "3.91076",
+    "method": "Transit",
+    "origin": "Project search",
+    "prior": "",
+    "evidence": "ASAS-SN measured a 1.13% dip across 103 cycles using timing from Gaia and six TESS sectors.",
+    "caveat": "A low-mass star on an eccentric orbit could produce similar dips.",
+    "refs": [
+      {"title": "Ground survey recovery", "path": "research/archive/runs/tic144820018-skypatrol-v3-20261210/RESULTS.md"},
+      {"title": "Catalogue checks", "path": "research/archive/runs/tic144820018-catalogues-20261210-v3/RESULTS.md"},
+      {"title": "Stellar alternatives", "path": "research/archive/runs/tic144820018-tidal-20261211/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "HIP 64443",
+    "listedBy": "Gaia",
+    "alias": "Gaia-ASOI-00130",
+    "source": "6167087430874983552",
+    "period": "839.7",
+    "method": "Astrometry",
+    "origin": "Previously listed",
+    "prior": "Gaia listed this candidate as Gaia-ASOI-00130.",
+    "evidence": "Gaia positions and CORALIE velocities fit one orbit implying 3.14 Jupiter masses if the companion contributes negligible light.",
+    "caveat": "Gaia images disfavor a pair of near-identical stars, but other unresolved stars could bias the mass estimate.",
+    "refs": [
+      {"title": "Original Gaia candidate", "path": "research/archive/runs/gaia-coralie-exact-20261210/RESULTS.md"},
+      {"title": "Joint orbital fit", "path": "research/archive/runs/hip64443-joint-20261210/RESULTS.md"},
+      {"title": "Gaia image checks", "path": "research/archive/runs/hip64443-same-orbit-20261210-v2/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "TIC 297211249",
+    "listedBy": "Eumemic",
+    "alias": "NOI-106050",
+    "source": "6299403523449887616",
+    "period": "4.54085",
+    "method": "Transit",
+    "origin": "Previously listed",
+    "prior": "Eumemic listed the transit, and HARPS had observed the star as NOI-106050.",
+    "evidence": "Across 12 nights, HARPS measured a 34 ± 6 m/s wobble at the transit period from Gaia and TESS.",
+    "caveat": "Two large starspots could mimic much of the velocity signal.",
+    "refs": [
+      {"title": "Earlier listing and velocity fit", "path": "research/archive/runs/gaia-eumemic-doppler-20261211/RESULTS.md"},
+      {"title": "Starspot models", "path": "research/archive/runs/noi106050-width-20261211/RESULTS.md"}
+    ]
+  },
+  {
+    "target": "HATS755-013",
+    "listedBy": "Roth et al.",
+    "alias": "TIC 234523471",
+    "source": "4902788014009947904",
+    "period": "7.324",
+    "method": "Transit",
+    "origin": "Previously listed",
+    "prior": "Roth et al. listed the TESS transit in the T16 catalogue.",
+    "evidence": "The velocity signal across 17 FEROS nights implies 8–9 Jupiter masses if the same star both dims and wobbles.",
+    "caveat": "A faint feature 0.22 arcseconds west leaves the identity of the eclipsed star uncertain.",
+    "refs": [
+      {"title": "T16 listing and FEROS mass estimate", "path": "research/archive/runs/hats755-013-mass-audit-20261208/RESULTS.md"},
+      {"title": "Gaia image checks", "path": "research/archive/runs/hats755-013-host-20261210/SM-XP-RESULTS.md"}
+    ]
+  }
+]
