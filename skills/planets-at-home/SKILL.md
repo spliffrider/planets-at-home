@@ -21,6 +21,10 @@ This reserves one source for 30 minutes, reads Gaia visits from ESA, searches lo
 
 Read `review.md` and `report.json` in the printed results folder. Give the contributor the verified receipt link. If interrupted, rerun the same command with the same home directory to resume pending work. If the queue is empty, the archive fails or delivery is unverified, explain what happened. Never count an incomplete search as a negative result. Stop after the requested work.
 
+## Optional public credit
+
+Only when the volunteer explicitly chooses a public nickname, append `--credit NAME` to `hunt.py --join` or the terminal worker and use the same name on retries. Never infer a name from a device, profile or account. It appears on the public receipt, log and export. Use 1–32 ASCII letters, digits, underscores or hyphens, beginning with a letter or digit. “Anonymous” is reserved. Nicknames are unverified and can be shared. Check the returned credit before reporting success. Leave it off for anonymous work. The macOS background installer supports anonymous work only.
+
 ## Continuous volunteering
 
 Default to one search. Only start a [continuous worker](https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md#keep-searching-automatically) when the contributor explicitly asks for repeated public searches. Explain that it automatically publishes each completed result, including negatives, about every five minutes. It waits an hour when the queue is empty and backs off after errors. Run one worker per computer. It shares private state with manual `--join` runs.

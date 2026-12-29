@@ -29,6 +29,8 @@ returns jsonb language sql stable set search_path = pg_catalog as $$
             'verdict', m.report #>> '{result,verdict}', 'period', m.report #> '{result,period_days}',
             'visits', (m.report #>> '{result,early_visits}')::int
                     + (m.report #>> '{result,late_visits}')::int)
+            || case when m.report ? 'credit' then jsonb_build_object('credit',m.report->>'credit')
+                    else '{}'::jsonb end
           end
     end
 $$;

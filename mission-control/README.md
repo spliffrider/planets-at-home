@@ -64,7 +64,15 @@ A [continuous worker](../gaia-benchmark/README.md#keep-searching-automatically) 
 
 Use the download button in the search log to save a snapshot. Preserve Gaia IDs **as strings**. Reproduce a report locally from the repository root with `uv run gaia-benchmark/hunt.py --source <Gaia-ID>`. Compare the input hash, visit counts and result. The public export excludes private hashes, so it cannot restore pending assignments.
 
-The database keeps hashed claim keys and installation IDs. Expired and released work can be removed on a later write once a day has passed since expiry. Public reports include the Gaia ID, method, input digest, timings and measurements. Connection details may be visible to the hosting providers. Keep raw observations, names, client state and credentials out of reports.
+The database keeps hashed claim keys and installation IDs. Expired and released work can be removed on a later write once a day has passed since expiry. Public reports include the Gaia ID, method, input digest, timings and measurements. Connection details may be visible to the hosting providers. Keep raw observations, personal details, client state and credentials out of reports.
+
+### Optional public credit
+
+A volunteer can explicitly add `--credit SkyWatcher` to a one-off public search or terminal worker. The API accepts an optional `report.credit` on submission only. It must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. The label “Anonymous” is reserved in every capitalisation. Omit the field for anonymous searches. A label is self-chosen, has no sign-in and may be shared by multiple people.
+
+Credit is frozen with the report. The receipt and JSON export include it, and submitted log entries expose it as `credit`. An installation can subsequently submit anonymously without revealing a link to earlier reports. Existing anonymous reports stay anonymous. The scientific method, input digest, counts and review rules are unchanged.
+
+On an existing v2 deployment, the only SQL change for this feature is the definition of `planets_at_home.event_v2` in [survey_read.sql](survey_read.sql). Apply that function in a transaction to display credit in the log. Receipt storage and exports already preserve the entire report.
 
 ## Run locally
 

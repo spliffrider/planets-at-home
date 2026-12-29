@@ -28,7 +28,8 @@ class WorkerTests(unittest.TestCase):
         self.output = self.enterContext(redirect_stdout(io.StringIO()))
 
     def test_requires_explicit_mode(self):
-        for args in ([], ["--cont"], ["--continuous", "--tick"]):
+        for args in ([], ["--cont"], ["--continuous", "--tick"],
+                     ["--tick", "--credit", "Anonymous"], ["--continuous", "--credit", "<name>"]):
             with redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as halted:
                 worker.main(args)
             self.assertEqual(halted.exception.code, 2)
@@ -42,7 +43,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(record["last_receipt"]["url"], worker.mission.ORIGIN + "/?receipt=" + first["id"])
         self.clock.return_value += 299
         self.assertEqual(worker.tick(self.base), 1)
-        self.job.assert_called_once_with(self.base)
+        self.job.assert_called_once_with(self.base, credit=None)
         self.clock.return_value += 1
         self.assertEqual(worker.tick(self.base), 300)
         self.assertEqual(self.job.call_count, 2)
@@ -73,7 +74,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(worker.read_status(self.base)["failures"], 0)
 
     def test_pause_finishes_a_running_job_and_blocks_new_work(self):
-        def pause(base):
+        def pause(base, *, credit):
             (base / worker.PAUSE).touch()
             return submitted()
         self.job.side_effect = pause
@@ -81,7 +82,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(worker.read_status(self.base)["state"], "submitted")
         self.clock.return_value += 7200
         worker.tick(self.base)
-        self.job.assert_called_once_with(self.base)
+        self.job.assert_called_once_with(self.base, credit=None)
 
     def test_archive_cooldown_starts_after_response_and_survives_restarts(self):
         for code, header, delay in [(429, None, 3600), (429, "1", 3600),
@@ -89,7 +90,7 @@ class WorkerTests(unittest.TestCase):
                                     (503, None, 3600),
                                     (503, formatdate(20100, usegmt=True), 10000)]:
             with self.subTest(code=code, header=header):
-                def slow_refusal(_):
+                def slow_refusal(_, *, credit):
                     self.clock.return_value += 100
                     raise HTTPError("https://example.invalid", code, "private reason",
                                     {"Retry-After": header} if header else {}, None)
@@ -111,7 +112,7 @@ class WorkerTests(unittest.TestCase):
                 self.clock.return_value += 1
                 self.job.side_effect = [submitted()]
                 self.assertEqual(worker.tick(base), 300)
-                self.job.assert_called_once_with(base)
+                self.job.assert_called_once_with(base, credit=None)
 
     def test_archive_access_denial_pauses_indefinitely(self):
         for code in (401, 403, 302):
@@ -124,10 +125,10 @@ class WorkerTests(unittest.TestCase):
                 self.assertEqual(worker.read_status(base)["state"], "paused")
                 self.clock.return_value += 86400
                 worker.tick(base)
-                self.job.assert_called_once_with(base)
+                self.job.assert_called_once_with(base, credit=None)
 
     def test_time_budget_cannot_be_swallowed_as_a_network_retry(self):
-        self.job.side_effect = worker.expired
+        self.job.side_effect = lambda base, credit: worker.expired(base)
         self.assertFalse(issubclass(worker.TimeBudgetExceeded, OSError))
         self.assertEqual(worker.tick(self.base), 300)
         self.assertEqual(worker.read_status(self.base)["error"], "TimeBudgetExceeded")
@@ -137,7 +138,7 @@ class WorkerTests(unittest.TestCase):
         with patch.object(worker, "tick", return_value=300) as tick, \
                 patch.object(worker.time, "sleep", side_effect=KeyboardInterrupt) as sleep:
             self.assertEqual(worker.main(["--continuous"]), 0)
-        tick.assert_called_once_with(Path("results"))
+        tick.assert_called_once_with(Path("results"), credit=None)
         sleep.assert_called_once_with(300)
 
 

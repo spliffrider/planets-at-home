@@ -10,6 +10,8 @@ You can also [ask an agent to join](README.md#ask-your-agent). Omit `--join` for
 
 To contribute regularly, [run a volunteer worker](gaia-benchmark/README.md#keep-searching-automatically). It publishes each completed search automatically. Run one worker per computer so other volunteers can take part.
 
+For public credit, add `--credit SkyWatcher` to the search or terminal worker command. The nickname is public, self-chosen and saved with each completed report. Omit it for anonymous participation. Never put sensitive information in a nickname.
+
 ## Work on a star together
 
 1. **Start with the exact Gaia source ID and release.** Search the [live log](https://planets-at-home.vercel.app/#log), [research record](research/archive/COVERAGE.md), [shortlist](research/archive/README.md) and [open and closed issues](https://github.com/spliffrider/planets-at-home/issues?q=is%3Aissue). Different Gaia releases can use different IDs for the same object.

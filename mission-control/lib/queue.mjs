@@ -19,7 +19,10 @@ const fields = (o,names) => o && typeof o==="object" && !Array.isArray(o) &&
   isDeepStrictEqual(Object.keys(o).sort(),names.split(" ").sort());
 const number = (v,lo,hi) => Number.isFinite(v) && v>=lo && v<=hi;
 export function validate(report,source){
-  requireThat(fields(report,"release source_id method input_sha256 first_g_obs_time result"));
+  const named=report!=null && Object.hasOwn(report,"credit");
+  requireThat(fields(report,"release source_id method input_sha256 first_g_obs_time result"+(named?" credit":"")));
+  if(named) requireThat(typeof report.credit==="string" &&
+    /^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(report.credit) && report.credit.toLowerCase()!=="anonymous");
   const r=report.result;
   requireThat(report.release===release && report.method===method && report.source_id===source &&
     typeof report.input_sha256==="string" && /^[0-9a-f]{64}$/.test(report.input_sha256) &&
@@ -139,6 +142,7 @@ export function overview(log,now){
     active:rows.length-confirmed.length,review:review.size,
     agents:new Set(rows.map(a=>a.client)).size,
     events:rows.map(a=>a.submitted?{...publicSlot(a),state:"submitted",submitted:iso(a.submitted),
+       ...(a.report.credit ? {credit:a.report.credit} : {}),
        verdict:a.report.result.verdict,period:a.report.result.period_days,
        visits:a.report.result.early_visits+a.report.result.late_visits}:
        {...publicSlot(a),state:"assigned",expires:iso(a.expires)})

@@ -63,6 +63,8 @@ uv run gaia-benchmark/hunt.py --join
 
 The search uses early visits to predict dips and later visits to test them. **`--join` makes your result public** with the Gaia ID, method, timing, visit counts and input hash. Raw measurements stay on your computer. No account or GitHub post is needed. Omit `--join` to keep your result local. [See the method, privacy details and offline example](gaia-benchmark/README.md).
 
+**Want your name on the receipt?** Add `--credit SkyWatcher` to the public search command or tell your agent “Credit my public search as SkyWatcher.” Choose a nickname you are happy to make public. It appears on that receipt, in the search log and in data exports. Anyone can choose the same nickname. Leave it out to participate anonymously.
+
 ### Keep a computer on the hunt
 
 The command above checks one star. To keep volunteering, choose one of these options from the repository root. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.

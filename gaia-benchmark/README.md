@@ -11,6 +11,7 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 | Goal | Command |
 | --- | --- |
 | Claim one star and publish the result automatically | `uv run gaia-benchmark/hunt.py --join` |
+| Publish one search under a public display name | `uv run gaia-benchmark/hunt.py --join --credit StarWatch` |
 | Pick a star and keep the result local | `uv run gaia-benchmark/hunt.py` |
 | Check a particular Gaia DR4 source | `uv run gaia-benchmark/hunt.py --source 5400854751187824896` |
 | Explore a patch of sky | `uv run gaia-benchmark/hunt.py --field 120 -20` |
@@ -24,9 +25,11 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 2. Your computer downloads visits from ESA, searches locally and automatically submits a structured report for any completed search, including negatives. Allow several minutes. No account is needed.
 3. The tool retrieves the public receipt and compares it with your report. It prints a shareable link and saves `review.md` and `report.json` in `results/mission/<receipt-ID>/`. The receipt verifies delivery. The science still needs review.
 
-**Privacy.** The public log shows the Gaia ID, assignment ID, task type and times. The receipt adds the release, method, input hash, first visit time, counts, verdict and any trial measurements. The client sends a random installation ID and a fresh claim key to Mission Control, which stores hashes of them privately. Keep `~/.planets-at-home/` private. It holds the installation ID and any pending work. The client sends no raw observations, names, file paths or logs in the report. As with other web requests, servers can see connection details such as IP addresses.
+**Optional public credit.** Searches are anonymous by default. Add `--credit StarWatch` to `hunt.py --join` or `worker.py --continuous` to put your chosen name on every report from that command, including negative results. Replace `StarWatch` with 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. The word `Anonymous` in any case is reserved. Names are self-reported, public on receipts and in downloads, and can link your searches together. They are case-sensitive and do not verify identity. The next command defaults to anonymous again.
 
-**If interrupted**, rerun `uv run gaia-benchmark/hunt.py --join` from the same user account to resume a pending request. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
+**Privacy.** The public log shows the Gaia ID, assignment ID, task type and times. The receipt adds the release, method, input hash, first visit time, counts, verdict and any trial measurements. The client sends a random installation ID and a fresh claim key to Mission Control, which stores hashes of them privately. Keep `~/.planets-at-home/` private. It holds the installation ID and any pending work. The client sends no raw observations, file paths or logs in the report. As with other web requests, servers can see connection details such as IP addresses.
+
+**If interrupted**, rerun the same command from the same user account. Keep the exact original `--credit` setting, including its absence for an anonymous search. A different setting stops the client before it contacts Mission Control. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
 
 ## Keep searching automatically
 

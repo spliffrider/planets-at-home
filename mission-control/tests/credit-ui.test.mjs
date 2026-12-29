@@ -1,0 +1,39 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { joinInstructions } from "../public/credit.js";
+
+const repo = "https://github.com/spliffrider/planets-at-home";
+
+test("the initial and cleared public name both give anonymous commands", () => {
+  const anonymous = joinInstructions(repo, "");
+  assert.ok(anonymous.single.command.endsWith("hunt.py --join"));
+  assert.ok(anonymous.ongoing.command.endsWith("worker.py --continuous"));
+  for (const mode of Object.values(anonymous)) {
+    assert.match(mode.prompt, /anonymous/);
+    assert.doesNotMatch(mode.command + mode.prompt, /--credit/);
+  }
+  joinInstructions(repo, "skywalker42");
+  assert.deepEqual(joinInstructions(repo, ""), anonymous);
+});
+
+test("each named prompt copies the exact terminal command for that mode", () => {
+  for (const name of ["skywalker42", "A", "0-Star_42", "X".repeat(32)]) {
+    const options = joinInstructions(repo, name);
+    for (const [mode, task] of [["single", "hunt.py --join"], ["ongoing", "worker.py --continuous"]]) {
+      const { command, prompt } = options[mode];
+      const run = "uv run gaia-benchmark/" + task + " --credit " + name;
+      assert.equal(command.split("\n").at(-1), run);
+      assert.ok(prompt.includes(run));
+      assert.doesNotMatch(prompt, /install the background worker|anonymous/);
+    }
+  }
+});
+
+test("invalid names never produce a command or a prompt", () => {
+  for (const name of ["ANONYMOUS", "Anonymous", "anonymous", "a".repeat(33), "-x", "_", " bob", "bob ",
+    "x\ny", "a\n", "a;cmd", "<x>", "a&b", "a|b", "$(pwd)", "a/../b", "ø", undefined]) {
+    const options = joinInstructions(repo, name);
+    assert.ok(options.error);
+    assert.deepEqual(Object.keys(options), ["error"]);
+  }
+});

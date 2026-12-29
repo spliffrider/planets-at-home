@@ -40,9 +40,9 @@ def save_status(base, status):
     os.replace(f.name, base / STATUS)
 
 
-def run_mission(base):
+def run_mission(base, *, credit=None):
     from hunt import measure_source
-    return mission.join(base, measure_source)
+    return mission.join(base, measure_source, credit=credit)
 
 
 class TimeBudgetExceeded(Exception):
@@ -77,8 +77,9 @@ def archive_deadline(error, now):
         return earliest
 
 
-def tick(base):
+def tick(base, *, credit=None):
     """Run at most one assignment, preserving the client's existing lock and retry key."""
+    mission.check_credit(credit)
     base.mkdir(mode=0o700, parents=True, exist_ok=True)
     if (base / PAUSE).exists():
         return IDLE
@@ -98,18 +99,26 @@ def tick(base):
             previous = signal.signal(signal.SIGALRM, expired)
             signal.alarm(900)
             try:
-                result = run_mission(base)
+                result = run_mission(base, credit=credit)
             finally:
                 signal.alarm(0)
                 signal.signal(signal.SIGALRM, previous)
         else:
-            result = run_mission(base)
+            result = run_mission(base, credit=credit)
         status["state"] = result["state"]
         if result["state"] == "submitted":
             status["last_receipt"] = {"url": mission.ORIGIN + "/?receipt=" + result["id"],
                                       "source": result["source"], "verdict": result["verdict"]}
+            if credit is not None:
+                status["last_receipt"]["credit"] = credit
         status["failures"] = 0
         delay = IDLE if result["state"] == "empty" else INTERVAL
+    except mission.CreditMismatch:
+        # A retry cannot change the pending opt-in. Let the original command resume.
+        now = int(time.time())
+        status.update(state="blocked", error="CreditMismatch", finished=now, next_check=now)
+        save_status(base, status)
+        raise
     except Exception as error:
         # Do not log request data, response bodies or claim identifiers.
         status["failures"] += 1
@@ -143,14 +152,18 @@ def main(argv=None):
     mode.add_argument("--continuous", action="store_true",
                       help="Publish verified Gaia summaries every five minutes until stopped")
     mode.add_argument("--tick", action="store_true", help=argparse.SUPPRESS)
+    mission.add_credit_argument(parser)
     args = parser.parse_args(argv)
     base = Path("results")
     try:
         while True:
-            delay = tick(base)
+            delay = tick(base, credit=args.credit)
             if args.tick or (base / PAUSE).exists():
                 return 0
             time.sleep(delay)
+    except mission.CreditMismatch as exc:
+        print(f"Stopped. {exc}", flush=True)
+        return 2
     except KeyboardInterrupt:
         print("Stopped. Pending work resumes on the next run.")
         return 0

@@ -124,6 +124,7 @@ body:has(.expanded),body:has(dialog[open]){overflow:hidden}
 .row{display:grid;grid-template-columns:2fr 1.12fr 1.45fr 1fr 1fr 1.28fr;gap:12px;align-items:center;text-align:left;width:100%;border:0;border-top:1px solid #212e40;border-radius:0;background:none;padding:15px 21px;color:#c6d4e5;white-space:normal;font-size:.895rem;font-weight:420}
 .row :is(.id,time,.numeric){font:400 .86rem var(--mono)}
 .row .id{color:#e7eefa}
+.row .id small{display:block;color:var(--mist);font:400 .8rem/1.35 Inter,system-ui,sans-serif;overflow-wrap:anywhere;margin-top:3px}
 .headers{background:#0d1521;color:var(--mist);font-size:.8rem;padding-block:10px;font-weight:500}
 .verdict{justify-self:start;white-space:nowrap}
 .verdict.done{color:var(--mint);background:#64d9bd0b;border-color:#33887a4d}
@@ -152,6 +153,15 @@ dialog h3{font-size:1rem;margin-top:22px}
 .modes button{flex:1;background:none;color:var(--mist);border:1px solid transparent;font-size:.92rem;padding:6px 4px}
 .modes [aria-pressed="true"]{background:#16322f;border-color:#326258;color:var(--mint)}
 .modes button:hover{color:white;background:#202e40}
+.credit-field{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 12px;margin:17px 0;font-size:.93rem;font-weight:550}
+.credit-field label span,.credit-field small{color:var(--mist);font-size:.84rem;font-weight:400}
+.credit-field small{grid-column:1/-1}
+#credit{min-width:0;background:#080f1c;border:1px solid #36465d;border-radius:8px;padding:8px 10px;font:400 1rem var(--mono)}
+#credit::placeholder{color:var(--mist)}
+#credit[aria-invalid=true]{border-color:var(--gold)}
+#credit-error{color:var(--gold)}
+#credit-error:empty{display:none}
+@media(max-width:500px){.credit-field{grid-template-columns:1fr}}
 dl{margin:16px 0;display:grid;grid-template-columns:40% 1fr;gap:10px 13px;overflow-wrap:anywhere;font-size:.9rem}
 dt{color:var(--mist)}dd{margin:0;font:400 .87rem var(--mono)}
 @media(max-width:1150px){

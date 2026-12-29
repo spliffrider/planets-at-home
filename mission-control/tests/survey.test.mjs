@@ -29,6 +29,22 @@ test("paging options are bounded and clients never send a raw lease to the datab
   assert.throws(()=>writePayload({...c,agent:c.key}),refused(400));
 });
 
+test("public credit is an optional strict byline, never an identity on a reservation",()=>{
+  const c=claim(), body=submit(c,{source_id:ids[0]});
+  const name=credit=>({...body,report:{...body.report,credit}});
+  assert.ok(!Object.hasOwn(writePayload(body).report,"credit"));
+  for(const credit of ["J","Observer_4-a","x".repeat(32)]){
+    assert.equal(writePayload(name(credit)).report.credit,credit);
+  }
+  for(const value of [null,1,false,{},["Name"],"","a".repeat(33),"Unknown User","_admin",
+    "@handle","user@example.org","<img>","a\n"," Bob","王","a\u200b","AnOnYmOuS",c.key,c.agent]){
+    assert.throws(()=>writePayload(name(value)),refused(400));
+  }
+  assert.throws(()=>writePayload({...c,credit:"Sky"}),refused(400));
+  assert.throws(()=>writePayload({...body,credit:"Sky"}),refused(400));
+  assert.throws(()=>writePayload({...body,report:{...body.report,credit:"Sky",metadata:{}}}),refused(400));
+});
+
 test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campaign",async t=>{
   const db=new PGlite();
   t.after(()=>db.close());
@@ -102,9 +118,14 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.notEqual((await post(b)).source_id,response.source_id);
   await assert.rejects(post(submit(a,slot)),refused(400));
   await assert.rejects(post({...submit(a,response),note:"not public"}),refused(400));
-  const done=await post(submit(a,response,"Insufficient coverage"));
+  const named=submit(a,response,"Insufficient coverage");
+  named.report.credit="Night_Sky-3";
+  const done=await post(named);
+  assert.equal(done.report.credit,"Night_Sky-3");
   assert.deepEqual(await get({receipt:done.id}),done);
-  assert.deepEqual(await post(submit(a,response,"Insufficient coverage")),done);
+  assert.deepEqual(await post(named),done);
+  await assert.rejects(post(submit(a,response,"Insufficient coverage")),refused(409));
+  await assert.rejects(post({...named,report:{...named.report,credit:"Other"}}),refused(409));
   await assert.rejects(post(submit(a,response)),refused(409));
   current=await get();
   assert.equal(current.coverage.sampled,1);
@@ -112,6 +133,9 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal(current.coverage.screened,1);
   assert.equal(current.covered,2);
   assert.equal((await get({log:"all",q:response.source_id})).events[0].visits,52);
+  assert.equal((await get({log:"recent",q:response.source_id})).events[0].credit,"Night_Sky-3");
+  assert.equal(current.events.find(event=>event.id===done.id).credit,"Night_Sky-3");
+  assert.ok(current.events.filter(e=>e.id!==done.id).every(e=>!Object.hasOwn(e,"credit")));
 
   // Changes to the selection filters or a duplicate during an import must never
   // create a second target or turn catalogue work into a measurement.
@@ -178,6 +202,8 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   assert.equal((await get({log:"flag"})).count,1);
   const reportExport=await get({export:"json"});
   assert.equal(reportExport.reports.length,4);
+  assert.deepEqual(reportExport.reports.find(r=>r.id===done.id),done);
+  assert.ok(reportExport.reports.filter(r=>r.id!==done.id).every(r=>!Object.hasOwn(r.report,"credit")));
   assert.equal(reportExport.next,null);
   assert.equal((await get({export:"json",after:reportExport.reports[2].id})).reports.length,1);
   assert.doesNotMatch(JSON.stringify([current,receipt,reportExport,cell,after]),/"(?:signature|client|agent|key|ticket)"\s*:/);

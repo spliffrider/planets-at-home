@@ -29,6 +29,29 @@ class _Expired(ValueError):
     pass
 
 
+class CreditMismatch(ValueError):
+    """A pending mission must resume with the original opt-in."""
+
+
+def check_credit(credit):
+    if credit is not None and (not isinstance(credit, str) or
+            not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", credit) or
+            credit.lower() == "anonymous"):
+        raise ValueError("Use 1 to 32 ASCII letters, digits, underscores or hyphens for --credit. "
+                         "Start with a letter or digit. Anonymous is reserved.")
+
+
+def add_credit_argument(parser):
+    def parse(name):
+        try:
+            check_credit(name)
+        except ValueError as exc:
+            parser.error(str(exc))
+        return name
+    parser.add_argument("--credit", metavar="NAME", type=parse,
+                        help="Include this public display name on each receipt (default anonymous)")
+
+
 def _uuid(value, private=False):
     if not isinstance(value, str) or str(UUID(value)) != value or (private and UUID(value).version != 4):
         raise ValueError("Invalid mission identifier.")
@@ -120,9 +143,13 @@ def _number(value):
     return type(value) in (int, float) and math.isfinite(value)
 
 
-def _check_report(report, source):
+def _check_report(report, source, credit=None):
     """Apply the same allowlist to new and recovered data before transmission."""
     expected = {"release", "source_id", "method", "input_sha256", "first_g_obs_time", "result"}
+    if credit is not None:
+        expected.add("credit")
+    if report.get("credit") != credit:
+        raise CreditMismatch("Report credit differs from the original --credit setting.")
     if (set(report) != expected or report["release"] != "Gaia DR4"
             or report["method"] != "gaia-g-v1" or report["source_id"] != source
             or not re.fullmatch(r"[1-9][0-9]{0,18}", source) or int(source) >= 2**63
@@ -148,8 +175,9 @@ def _public_copy(base, assignment, report):
     folder = base / "mission" / assignment
     folder.mkdir(parents=True, exist_ok=True)
     url = f"{ORIGIN}/?receipt={assignment}"
+    byline = f"Public credit: `{report['credit']}`\n\n" if "credit" in report else ""
     text = (f"# Gaia DR4 {report['source_id']}\n\n**{report['result']['verdict']}**\n\n"
-            f"[Verified public receipt]({url})\n\nA repeat still needs independent review.\n")
+            f"{byline}[Verified public receipt]({url})\n\nA repeat still needs independent review.\n")
     for name, content in [("report.json", json.dumps(report, indent=2, allow_nan=False) + "\n"),
                           ("review.md", text)]:
         path = folder / name
@@ -160,6 +188,8 @@ def _public_copy(base, assignment, report):
             if path.is_symlink() or path.read_text(encoding="utf-8") != content:
                 raise ValueError("Local copy differs. Use --out with a new folder to resume.")
     print(f"Gaia DR4 {report['source_id']} · {report['result']['verdict']}")
+    if "credit" in report:
+        print(f"Public credit: {report['credit']}")
     print(f"Verified public receipt {url}")
     print(f"Local review {folder / 'review.md'}")
 
@@ -199,13 +229,22 @@ def _verify(reply, state):
     if (reply.get("state") != "submitted" or reply.get("id") != state["id"]
             or reply.get("report") != state["report"]):
         raise ValueError("Mission receipt differs from the saved report. No receipt verified.")
-    _check_report(reply["report"], state["report"]["source_id"])
+    _check_report(reply["report"], state["report"]["source_id"], state.get("credit"))
 
 
-def join(base, measure):
+def join(base, measure, *, credit=None):
     """Opt in to one public result, or finish the single pending request."""
+    check_credit(credit)
     print("Joining one Gaia search. Its structured report will be public.", flush=True)
     with _private_state() as (state, save):
+        # A retry cannot name an anonymous claim, drop its name or switch names.
+        # Older pending claims have no credit field and stay anonymous.
+        if "key" in state and state.get("credit") != credit:
+            raise CreditMismatch("Pending search. Rerun with the original --credit setting.")
+        if "report" in state and state["report"].get("credit") != credit:
+            raise CreditMismatch("Saved report differs from the original --credit setting.")
+        if credit is not None:
+            state["credit"] = credit
         key = _uuid(state.setdefault("key", str(uuid4())), private=True)
         if key == state["agent"]:
             raise ValueError("Invalid installation state.")
@@ -227,7 +266,9 @@ def join(base, measure):
                         state["id"] = assignment
                         save()
                         state["report"] = measure(source)
-                    _check_report(state["report"], source)
+                        if credit is not None:
+                            state["report"]["credit"] = credit
+                    _check_report(state["report"], source, credit)
                     save()  # Save the exact report before the first submit attempt.
                 except Exception as failure:
                     try:

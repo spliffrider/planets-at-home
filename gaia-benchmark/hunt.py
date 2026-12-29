@@ -18,6 +18,7 @@ import urllib.request
 from xml.etree import ElementTree
 import zipfile
 
+import mission
 from screen import screen
 from seed_queue import read_visits, selection_query, select_page
 
@@ -140,20 +141,22 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--join", action="store_true",
-                      help="Opt in to one automatic public anonymous report at Planets@Home")
+                      help="Opt in to one automatic public report at Planets@Home")
     mode.add_argument("--source", metavar="DR4_ID", help="Check any specified Gaia DR4 ID directly")
     mode.add_argument("--field", type=float, nargs=2, metavar=("RA", "DEC"),
                       help="Pick a source in a new field using ICRS degrees")
     mode.add_argument("--example", action="store_true", help="Offline benchmark only")
     parser.add_argument("--after", help="For --field, continue after this Gaia DR4 ID")
     parser.add_argument("--out", type=Path, default=Path("results"))
+    mission.add_credit_argument(parser)
     args = parser.parse_args(argv)
+    if args.credit is not None and not args.join:
+        parser.error("--credit requires --join")
     if args.after is not None and not args.field:
         parser.error("--after requires --field")
     try:
         if args.join:
-            from mission import join
-            join(args.out, measure_source)
+            mission.join(args.out, measure_source, credit=args.credit)
             return 0
         if args.example:
             example()

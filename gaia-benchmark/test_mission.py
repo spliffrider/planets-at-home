@@ -1,5 +1,5 @@
 """Use a fake service and a temporary home. No ESA, GitHub or mission traffic."""
-from contextlib import redirect_stderr, redirect_stdout
+from contextlib import chdir, redirect_stderr, redirect_stdout
 from copy import deepcopy
 from datetime import datetime, timedelta, timezone
 import io
@@ -14,6 +14,7 @@ from uuid import UUID, uuid4
 
 import hunt
 import mission
+import worker
 
 
 SOURCE = "9007199254740993"
@@ -70,16 +71,105 @@ class MissionTests(unittest.TestCase):
     def response(data):
         return io.BytesIO(json.dumps(data).encode())
 
-    def invoke(self, expected=0):
+    def invoke(self, expected=0, *flags):
         log = io.StringIO()
         with redirect_stdout(log), redirect_stderr(log):
-            status = hunt.main(["--join", "--out", str(self.out)])
+            status = hunt.main(["--join", "--out", str(self.out), *flags])
         self.assertEqual(status, expected, log.getvalue())
         self.network.assert_not_called()
         return log.getvalue()
 
     def state(self):
         return json.loads((self.private / "state.json").read_bytes())
+
+    def test_explicit_credit_is_on_report_and_verified_local_copy_only(self):
+        log = self.invoke(0, "--credit", "Sky_Observer-3")
+        claim, submission, _ = self.calls
+        self.assertNotIn("Sky_Observer-3", str(claim))
+        self.assertEqual(submission["report"]["credit"], "Sky_Observer-3")
+        self.assertEqual(self.state(), {"agent": claim["agent"]})
+        self.assertEqual(json.loads((self.dest / "report.json").read_bytes()), submission["report"])
+        self.assertIn("Sky_Observer-3", (self.dest / "review.md").read_text())
+        self.assertIn("Sky_Observer-3", log)
+        # A new command with no --credit must be anonymous on this installation.
+        self.assignment["id"] = str(uuid4())
+        self.saved = None
+        self.invoke()
+        self.assertNotIn("credit", self.saved["report"])
+
+    def test_invalid_or_local_credit_stops_before_claim(self):
+        invalid = ["", " Anonymous", "aNonYmouS", "X" * 33, "_name", "-name", "a\n",
+                   "two words", "a.b", "a@b", "é", "x<y"]
+        for args in [*(["--join", "--credit=" + name] for name in invalid),
+                     ["--credit", "A"], ["--source", SOURCE, "--credit", "B"]]:
+            with self.subTest(args=args), redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+                hunt.main(args)
+        self.assertFalse(self.private.exists())
+        self.open.assert_not_called()
+        self.archive.assert_not_called()
+
+    def test_anonymous_pending_cannot_be_renamed(self):
+        self.open.side_effect = TimeoutError()
+        self.invoke(2)
+        pending = self.state()
+        self.open.reset_mock()
+        self.assertIn("--credit", self.invoke(2, "--credit", "A"))
+        self.open.assert_not_called()
+        self.assertEqual(pending, self.state())
+
+    def test_worker_blocks_on_credit_mismatch_then_resumes_named(self):
+        self.open.side_effect = TimeoutError()
+        self.invoke(2, "--credit", "StarWatch")
+        self.open.reset_mock()
+        self.open.side_effect = self.respond
+        with chdir(self.home), redirect_stdout(io.StringIO()):
+            self.assertEqual(worker.main(["--continuous"]), 2)
+            self.open.assert_not_called()
+            self.assertEqual(worker.read_status(self.out)["state"], "blocked")
+            self.assertEqual(worker.main(["--tick", "--credit", "StarWatch"]), 0)
+        self.assertEqual(self.saved["report"]["credit"], "StarWatch")
+        self.assertEqual(worker.read_status(self.out)["last_receipt"]["credit"], "StarWatch")
+
+    def test_continuous_worker_passes_name_through_to_mission(self):
+        with chdir(self.home), redirect_stdout(io.StringIO()), \
+                patch.object(worker.time, "sleep", side_effect=KeyboardInterrupt):
+            self.assertEqual(worker.main(["--continuous", "--credit", "StarWatch"]), 0)
+        self.assertEqual(self.saved["report"]["credit"], "StarWatch")
+
+    def test_credit_bound_even_if_claim_ack_lost(self):
+        name = "X" * 32
+        self.open.side_effect = TimeoutError()
+        self.invoke(2, "--credit", name)
+        pending = self.state()
+        self.open.reset_mock()
+        self.open.side_effect = self.respond
+        self.invoke(2)
+        self.invoke(2, "--credit", name.lower())
+        self.open.assert_not_called()
+        self.assertEqual(pending, self.state())
+        self.invoke(0, "--credit", name)
+        self.assertEqual(self.calls[0]["key"], pending["key"])
+        self.assertEqual(self.saved["report"]["credit"], name)
+
+    def test_receipt_must_keep_exact_credit_across_retries(self):
+        def drop_credit(request, timeout):
+            response = self.respond(request, timeout)
+            if request.data is None:
+                wrong = deepcopy(self.saved)
+                del wrong["report"]["credit"]
+                return self.response(wrong)
+            return response
+
+        self.open.side_effect = drop_credit
+        self.invoke(2, "--credit", "A")
+        self.assertFalse(self.dest.exists())
+        self.assertEqual(self.state()["report"], self.saved["report"])
+        self.open.side_effect = self.respond
+        self.invoke(2)
+        self.invoke(0, "--credit", "A")
+        self.assertEqual([x["action"] for x in self.calls],
+                         ["claim", "submit", "receipt", "claim", "receipt"])
+        self.archive.assert_called_once_with([SOURCE])
 
     def test_one_anonymous_report_verified_against_public_get(self):
         log = self.invoke()

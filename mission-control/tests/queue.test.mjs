@@ -55,6 +55,22 @@ const trial = {
   late_cycles: 3, late_covered_cycles: 3, late_depth_mmag: 15,
 };
 
+test("a local byline belongs to one frozen report, not all work from that installation", async () => {
+  const {post,get}=fixture();
+  const a=claim(),s=await post(a);
+  const body={action:"submit",key:a.key,report:{...report(s),credit:"Night_Sky-3"}};
+  await assert.rejects(post({...body,report:{...report(s),credit:"bad name"}}),err=>err.status===400);
+  const done=await post(body);
+  assert.deepEqual(await post(body),done);
+  assert.equal((await get({receipt:s.id})).report.credit,"Night_Sky-3");
+  await assert.rejects(post({...body,report:report(s)}),err=>err.status===409);
+  const b={...claim(),agent:a.agent},next=await post(b);
+  await post({action:"submit",key:b.key,report:report(next)});
+  const rows=(await get({})).events;
+  assert.equal(rows.find(e=>e.id===s.id).credit,"Night_Sky-3");
+  assert.ok(!Object.hasOwn(rows.find(e=>e.id===next.id),"credit"));
+});
+
 test("racing volunteers get distinct sources and a retry observes the winning claim", async () => {
   const { store, post, get } = fixture();
   const requests = [claim(), claim(), claim()];

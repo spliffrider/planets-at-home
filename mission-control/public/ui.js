@@ -1,11 +1,10 @@
 import {skyMap,labels,regionState} from "./map.js";
 import {point} from "./healpix.js";
+import {joinInstructions} from "./credit.js";
 const $=id=>document.getElementById(id);
 const icon=i=>'<svg class="i" aria-hidden="true"><use href="./icons.svg#'+i+'"/></svg>';
 document.querySelectorAll("[data-i]").forEach(el=>el.outerHTML=icon(el.dataset.i));
 const repo="https://github.com/spliffrider/planets-at-home";
-const prompt="Help Sensi find some planets on PlanetsAtHome. Follow "+repo+"/blob/main/AGENTS.md and join one Gaia search. You may send the anonymous result to Mission Control. Show me the receipt.";
-const command="git clone --depth 1 "+repo+".git\ncd planets-at-home\nuv run gaia-benchmark/hunt.py --join";
 const dialog=$("dialog"),modal=$("modal");
 const safe=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
 const int=n=>n.toLocaleString("en-US");
@@ -41,18 +40,33 @@ dialog.addEventListener("click",ev=>{if(ev.target===dialog){
  const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)dialog.close();
 }});
 function join(){
- const ongoing="Help Sensi find planets on PlanetsAtHome. Follow "+repo+"/blob/main/AGENTS.md and keep checking Gaia stars one at a time. Publish each result to Mission Control. On a Mac, install the background worker. Elsewhere, use the terminal worker. Show me the first verified receipt and how to stop.";
- const start='<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>';
  show("Join the hunt",'<div class="modes" role="group" aria-label="Search frequency"><button aria-pressed="true" aria-controls="single">One star</button><button aria-pressed="false" aria-controls="ongoing">Keep searching</button></div>'+
+ '<div class="credit-field"><label for="credit">Public name <span>(optional)</span></label>'+
+ '<input id="credit" type="text" placeholder="Anonymous" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="credit-help credit-error">'+
+ '<small id="credit-help">Leave blank to stay anonymous. Choose a nickname without personal details. Names appear on public reports and are unverified.</small>'+
+ '<small id="credit-error" role="status"></small></div>'+
  '<section id="single"><p>Reserve one star for 30 minutes. Your computer checks Gaia observations and sends a public report back here, even if it finds no repeat.</p>'+
- '<h3>Ask your coding agent</h3>'+snippet(prompt)+start+snippet(command)+
- '<p>Already cloned? Update your checkout and run just the last line. If interrupted, run it again to resume. Omit <code>--join</code> for a private local check.</p>'+
+ '<div id="single-instructions"></div>'+
+ '<p>Already cloned? Update your checkout and run just the last line. If interrupted, repeat the same command to resume. For a private local check, run <code>uv run gaia-benchmark/hunt.py</code> without flags.</p>'+
  '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide ↗</a></section>'+
  '<section id="ongoing" hidden><p>Opt in to one search about every five minutes. Each completed result is public, including negative findings. The worker checks hourly when the queue is empty.</p>'+
- '<h3>Ask your coding agent</h3>'+snippet(ongoing)+start+snippet(command.replace("hunt.py --join","worker.py --continuous"))+
- '<p>Press Ctrl+C to stop the terminal worker. On a Mac you can also run a background worker that starts at login. Choose one mode per computer.</p>'+
- '<a href="'+repo+'/blob/main/gaia-benchmark/README.md#keep-searching-automatically" target="_blank" rel="noopener">Mac setup and controls ↗</a></section>'+
- '<p>Public receipts include the Gaia ID, method, visit counts, input hash, result and timing. A random installation ID helps prevent duplicate claims. No personal profile or raw observations are requested.</p>');
+ '<div id="ongoing-instructions"></div>'+
+ '<p>Press Ctrl+C to stop the terminal worker. Run one worker per computer. For named credit on a Mac, use the terminal worker.</p>'+
+ '<a href="'+repo+'/blob/main/gaia-benchmark/README.md#keep-searching-automatically" target="_blank" rel="noopener">Worker setup and controls ↗</a></section>'+
+ '<p>Public receipts include the Gaia ID, method, visit counts, input hash, result and timing. A random installation ID helps prevent duplicate claims. No account or raw observations are requested.</p>');
+ const credit=$("credit");
+ function updateInstructions(){
+  const options=joinInstructions(repo,credit.value);
+  credit.setAttribute("aria-invalid",String(!!options.error));
+  $("credit-error").textContent=options.error||"";
+  for(const mode of ["single","ongoing"]){
+   const guide=options[mode];
+   $(mode+"-instructions").innerHTML=guide?'<h3>Ask your coding agent</h3>'+snippet(guide.prompt)+
+    '<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>'+snippet(guide.command):"";
+  }
+ }
+ credit.oninput=updateInstructions;
+ updateInstructions();
  const modes=modal.querySelectorAll(".modes button");
  for(const button of modes)button.onclick=()=>{
   for(const item of modes){
@@ -174,10 +188,11 @@ async function receipt(id){
   const entry=await request("?receipt="+id);
   if(!dialog.open || entry.id!==id || new URLSearchParams(location.search).get("receipt")!==id)return;
   const r=entry.report,v=r.result;
-  const info=[["Gaia DR4",r.source_id],["Method",r.method],["Submitted",date(entry.submitted)],["Search",entry.purpose==="first"?"First pass":"Follow-up"],["Early / later visits",v.early_visits+" / "+v.late_visits]];
+  const info=[["Gaia DR4",r.source_id],["Contributor",r.credit||"Anonymous"],["Method",r.method],["Submitted",date(entry.submitted)],["Search",entry.purpose==="first"?"First pass":"Follow-up"],["Early / later visits",v.early_visits+" / "+v.late_visits]];
   if(v.period_days!==null)info.push(["Trial period",v.period_days.toFixed(8)+" days"],["Faint cycles",v.early_cycles+" early · "+v.late_cycles+" later"],["Later cycles covered",v.late_covered_cycles]);
   info.push(["Input SHA-256",r.input_sha256],["Receipt ID",id]);
   show("Search receipt",'<span class="verdict '+status({state:"submitted",verdict:v.verdict})+'">'+safe(v.verdict)+'</span>'+dl(info)+
+  (r.credit?'<p>The contributor chose this public name. Anyone can use the same name.</p>':'')+
   '<p>This record confirms delivery of an agent report. The scientific interpretation needs independent review.</p>'+
   '<h3>Reproduce locally</h3>'+snippet("uv run gaia-benchmark/hunt.py --source "+r.source_id)+
   '<a href="./api/mission?receipt='+id+'" target="_blank" rel="noopener">View JSON</a>');
@@ -190,7 +205,8 @@ function renderRows(buttons,start,count){
  for(const item of buttons){
   const b=document.createElement("button");b.className="row";
   const when=item.submitted||item.started;
-  b.innerHTML='<span class="id">'+safe(item.source_id)+'</span><span>'+(item.purpose==="followup"?"Follow-up":item.purpose?"First pass":"—")+'</span><span class="verdict '+status(item)+'">'+safe(title(item))+'</span><span class="numeric">'+(item.visits||"—")+'</span><span class="numeric">'+(item.period?item.period.toFixed(4)+" d":"—")+'</span><time>'+(when?date(when).slice(5,16):"—")+'</time>';
+  const byline=item.submitted&&item.credit?'<small>by '+safe(item.credit)+'</small>':"";
+  b.innerHTML='<span class="id">'+safe(item.source_id)+byline+'</span><span>'+(item.purpose==="followup"?"Follow-up":item.purpose?"First pass":"—")+'</span><span class="verdict '+status(item)+'">'+safe(title(item))+'</span><span class="numeric">'+(item.visits||"—")+'</span><span class="numeric">'+(item.period?item.period.toFixed(4)+" d":"—")+'</span><time>'+(when?date(when).slice(5,16):"—")+'</time>';
   b.onclick=()=>{if(item.submitted){history.replaceState(null,"",link(item.id));receipt(item.id)}else inspect(item.source_id)};
   $("table").append(b);
  }
