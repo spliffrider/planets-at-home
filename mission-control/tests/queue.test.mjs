@@ -87,17 +87,41 @@ test("racing volunteers get distinct sources and a retry observes the winning cl
   assert.equal(overview.available, ids.length - 3);
 });
 
+test("one installation can finish five sequential searches in a rolling five minutes", async () => {
+  const {post, advance, store} = fixture();
+  const agent = randomUUID();
+  let first, receipt;
+  for (let i=0; i<5; i++) {
+    const request = claim(agent);
+    const slot = await post(request);
+    assert.deepEqual(await post(request), slot);
+    await assert.rejects(post(claim(agent)), status(409));
+    const done = await post(submit(request.key, report(slot)));
+    if (!i) { first = request; receipt = done; }
+    if (i<4) advance(minute);
+  }
+  const next = claim(agent);
+  advance(minute-1);
+  await assert.rejects(post(next), err => status(429)(err) && err.retryAfter === 300);
+  assert.deepEqual(await post(first), receipt);
+  assert.equal(store.rows.length, 5);
+  advance(1);
+  assert.equal((await post(next)).state, "assigned");
+  await post(release(next.key));
+  await assert.rejects(post(claim(agent)), status(429));
+});
+
 test("limit bursts across volunteers without blocking receipts or claim recovery", async () => {
   const {post, advance} = fixture();
   const agent = randomUUID();
-  for(let i=0;i<2;i++) {
+  for(let i=0;i<5;i++) {
     const req = claim(agent);
     await post(req);
     await post(release(req.key));
   }
   await assert.rejects(post(claim(agent)), status(429));
   const pending = claim(), slot = await post(pending);
-  for(let i=0;i<7;i++) await post(claim());
+  for(let i=0;i<4;i++) await post(claim());
   await assert.rejects(post(claim()), status(429));
   assert.deepEqual(await post(pending), slot);
   assert.equal((await post(submit(pending.key, report(slot)))).state, "submitted");

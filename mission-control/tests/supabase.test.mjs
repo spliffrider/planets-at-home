@@ -3,12 +3,39 @@ import { randomBytes, randomUUID } from "node:crypto";
 import test from "node:test";
 import { dispatch } from "../lib/queue.mjs";
 import { supabaseStore } from "../lib/supabase.mjs";
+import mission from "../api/mission.js";
 
 const origin = "https://mock-project.supabase.co";
 const secret = {
   publishableKey: "sb_publishable_" + randomBytes(20).toString("base64url"),
   token: randomBytes(32).toString("hex"),
 };
+
+test("the public claim endpoint gives a five-minute retry delay only for queue throttling", async t => {
+  const env = {
+    MISSION_SUPABASE_URL: origin,
+    MISSION_SUPABASE_PUBLISHABLE_KEY: secret.publishableKey,
+    MISSION_DB_TOKEN: secret.token,
+  };
+  for (const [k,v] of Object.entries(env)) {
+    const saved=process.env[k];
+    t.after(()=>{ if(saved===undefined)delete process.env[k]; else process.env[k]=saved; });
+    process.env[k]=v;
+  }
+  let code;
+  t.mock.method(globalThis,"fetch",async()=>Response.json({error:code}));
+  const req={method:"POST",headers:{"content-type":"application/json"},
+    body:{action:"claim",agent:randomUUID(),key:randomUUID()}};
+  for (code of [429,409]) {
+    const headers=new Headers();
+    const res={setHeader:(k,v)=>headers.set(k,v),status(s){this.code=s;return this;},
+      end(json){this.body=JSON.parse(json);}};
+    await mission(req,res);
+    assert.equal(res.code,code);
+    assert.equal(headers.get("Retry-After"),code===429?"300":null);
+    assert.deepEqual(Object.keys(res.body),["error"]);
+  }
+});
 
 function fakeProject(t) {
   let version = 0, rows = [];

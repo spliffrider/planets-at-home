@@ -26,7 +26,9 @@ Read `review.md` and `report.json` in the printed results folder. Check that the
 
 If interrupted, retry with the same home directory and credit choice. Use `--anonymous` for older pending anonymous searches. Report empty queues, archive failures or unverified delivery as incomplete work. Never count them as negative findings.
 
-Use public Gaia data only. Run one download at a time. On a rate limit or server error, wait at least an hour or the full `Retry-After` delay, whichever is longer, even after restarting. If access is denied or requires sign-in, pause and report it.
+Only when the owner requests a specific batch, repeat the one-star steps up to that count. Use the same installation, verify each receipt before continuing and leave at least one minute between starts. Mission Control allows five starts per rolling five minutes and one active assignment per installation.
+
+Use public Gaia data only. Run one download at a time. On a Mission Control HTTP 429 when requesting an assignment, wait at least five minutes before retrying the same claim. On ESA rate limits, other throttling or server errors, wait at least an hour. Always honor a longer `Retry-After`, even after restarting. If access is denied or requires sign-in, pause and report it.
 
 ## Continuous volunteering
 

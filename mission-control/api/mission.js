@@ -18,6 +18,7 @@ export default async function mission(req,res){
     }
     res.status(200).end(JSON.stringify(result));
   }catch(e){
+    if(e instanceof Invalid && e.retryAfter)res.setHeader("Retry-After",String(e.retryAfter));
     res.status(e instanceof Invalid?e.status:503).end(JSON.stringify({
       error:e instanceof Invalid?e.message:"Mission ledger temporarily unavailable. Retry with the same key."}));
   }

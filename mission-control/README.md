@@ -61,7 +61,11 @@ Once all regions have been queried, imports wait until fewer than 2,048 first re
 
 ### Sharing archive capacity
 
-Each volunteer requests the observations for one assigned source. To spread those requests out, the queue allows at most 10 new assignments per minute and 30 per five minutes across the project. Each installation can start at most two in five minutes. These limits apply to fresh claims. A contributor can still recover an existing assignment or deliver a result. Independent downloads outside Mission Control are beyond these limits. Please use one worker per computer and avoid parallel downloads.
+Each volunteer requests the observations for one assigned source. The queue allows at most 10 new assignments per minute and 30 per five minutes across the project. Each installation can start up to five assignments in any rolling five minutes, with one active assignment at a time. Starts count even if released. Recovery with the same key, submission and receipt lookup do not use another start. The continuous worker still defaults to one search every five minutes.
+
+For an explicitly requested batch, verify each receipt and leave at least one minute between starts. On a Mission Control claim refusal (HTTP 429), wait at least five minutes and honor a longer `Retry-After` before retrying with the same key. ESA throttling and server errors still require at least one hour. Use one worker per computer and avoid parallel downloads.
+
+On an existing v2 installation, apply the updated `public.pah_survey_write_v2(jsonb)` definition in [survey.sql](survey.sql) before deploying the new guide. No change to existing reservations or reports is needed.
 
 ## How a report gets here
 

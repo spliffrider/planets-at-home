@@ -325,6 +325,25 @@ test("embedded PostgreSQL preserves v1 work and supports a growing all-sky campa
   const addedRegion=after.coverage.cells.some(c=>c[0]===0 && c[3]>0)?0:1;
   assert.equal((await get()).coverage.sampled,after.coverage.sampled+addedRegion);
 
+  // The SQL path counts starts, including releases, but never claim retries.
+  await db.exec("update planets_at_home.missions set started=1 where started>1");
+  const batchAgent=randomUUID();
+  for (let i=0;i<5;i++) {
+    const request=claim(batchAgent), mySlot=await post(request);
+    assert.deepEqual(await post(request),mySlot);
+    await assert.rejects(post(claim(batchAgent)),refused(409));
+    if(i===4) await post(submit(request,mySlot));
+    else await post({action:"release",key:request.key});
+  }
+  const sixth=claim(batchAgent);
+  await assert.rejects(post(sixth),err=>refused(429)(err) && err.retryAfter===300);
+  const batchPeer=claim();
+  assert.equal((await post(batchPeer)).state,"assigned");
+  await post({action:"release",key:batchPeer.key});
+  await db.exec("update planets_at_home.missions set started=started-300000 where started>1");
+  assert.equal((await post(sixth)).state,"assigned");
+  await post({action:"release",key:sixth.key});
+
   // New assignments are rate limited even when several computers join.
   // Recovery and delivery of a previous assignment stay available.
   await db.exec("update planets_at_home.missions set started=1 where started>1");

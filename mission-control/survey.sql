@@ -115,7 +115,7 @@ begin
       if (select count(*) from planets_at_home.missions where submitted is null and released is null and expires>ms)>=150
         or (select count(*) from planets_at_home.missions where started>ms-60000)>=10
         or (select count(*) from planets_at_home.missions where started>ms-300000)>=30
-        or (select count(*) from planets_at_home.missions where client=device and started>ms-300000)>=2 then
+        or (select count(*) from planets_at_home.missions where client=device and started>ms-300000)>=5 then
         return '{"error":429}';
       end if;
       -- A deliberate replay is only offered to a different installation.

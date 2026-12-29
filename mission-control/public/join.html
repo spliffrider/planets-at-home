@@ -52,7 +52,8 @@
 <p>Mission Control reserves one star for 30 minutes. The client downloads public Gaia visits from ESA, searches locally and submits the structured result, including a negative finding. The raw observations stay on the computer.</p></li>
 <li><h3>Verify the receipt and stop</h3>
 <p>Compare the public receipt with <code>report.json</code> and <code>review.md</code> in the printed results folder. Check the star ID, finding and exact credit, including the absence of a name for anonymous work. Return the star ID, finding and receipt link to the owner. Stop after one star.</p>
-<p>If interrupted, resume with the same home directory and credit. On a rate limit or server error, wait at least one hour or the full requested delay, whichever is longer. Stop if asked to sign in. Report an empty queue, failed search or unverified submission as incomplete.</p></li>
+<p><strong>Only if the owner asks for a batch</strong>, repeat the one-star steps up to the requested count. Use the same installation, verify each receipt before continuing and space starts at least one minute apart. The limit is five starts in any five minutes, with one active star at a time.</p>
+<p>If interrupted, resume with the same home directory and credit. If Mission Control refuses a new claim with HTTP 429, wait at least five minutes. For ESA rate limits, other throttling or server errors, wait at least one hour. Always honor a longer requested delay. Stop if asked to sign in. Report an empty queue, failed search or unverified submission as incomplete.</p></li>
 </ol>
 <footer><a href="/#log">Search log</a><a href="/#leaderboard">Contributors</a><a href="/#candidates">Planet candidates</a></footer>
 </main>

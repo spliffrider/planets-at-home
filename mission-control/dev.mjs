@@ -22,7 +22,10 @@ http.createServer(async(req,res)=>{
     let b="";for await(const chunk of req)b+=chunk;
     const value=await localDispatch(store,{method:req.method,query:Object.fromEntries(url.searchParams),body:b?JSON.parse(b):null});
     res.end(JSON.stringify(value));
-   }catch(e){res.writeHead(e.status||400);res.end(JSON.stringify({error:e.message}))}
+   }catch(e){
+    if(e.retryAfter)res.setHeader("Retry-After",String(e.retryAfter));
+    res.writeHead(e.status||400);res.end(JSON.stringify({error:e.message}))
+   }
    return
  }
  const name=url.pathname==="/"?"/index.html":url.pathname==="/join"?"/join.html":url.pathname;

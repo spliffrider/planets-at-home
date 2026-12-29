@@ -12,7 +12,12 @@ const uuid = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-)4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-
 const iso = t => new Date(t).toISOString();
 const hash = (scope,key) => createHash("sha256").update(scope+":"+key).digest("hex");
 export class Invalid extends Error {
-  constructor(status,reason){super(reason);this.status=status}
+  constructor(status,reason){
+    super(reason);
+    this.status=status;
+    // Let both rolling start windows clear before retrying a refused claim.
+    if(status===429)this.retryAfter=5*minute/1000;
+  }
 }
 function requireThat(ok, code=400, reason="Invalid mission fields"){
   if (!ok) throw new Invalid(code,reason);
@@ -231,7 +236,7 @@ function transition(log,input,now){
       requireThat(!current.some(t=>t.client===client),409,"This installation has an active claim");
       requireThat(current.length<150 && log.filter(t=>t.started>now-minute).length<10 &&
         log.filter(t=>t.started>now-5*minute).length<30 &&
-        log.filter(t=>t.client===client && t.started>now-5*minute).length<2,429,"Queue busy. Try again later.");
+        log.filter(t=>t.client===client && t.started>now-5*minute).length<5,429,"Queue busy. Try again later.");
       const reserved=new Set(current.map(t=>t.source));
       const first=new Set(),second=new Set();
       for(const row of log)if(row.submitted)(row.purpose==="first"?first:second).add(row.source);
