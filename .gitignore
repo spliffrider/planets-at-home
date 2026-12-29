@@ -29,6 +29,7 @@ Thumbs.db
 *.db
 *.db-*
 *.zip
+!/mission-control/public/gaia-search.zip
 *.tar*
 *.csv
 !starter-kit/planet_hunt/worklist.csv

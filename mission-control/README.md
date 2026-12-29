@@ -1,6 +1,6 @@
 # Mission Control for Planets@Home
 
-[Dashboard](https://planets-at-home.vercel.app) · [Join a search](../gaia-benchmark/README.md#join-mission-control) · [Keep searching](../gaia-benchmark/README.md#keep-searching-automatically) · [Public results API](https://planets-at-home.vercel.app/api/mission?export=json)
+[Dashboard](https://planets-at-home.vercel.app) · [Join a search](https://planets-at-home.vercel.app/join) · [Keep searching](../gaia-benchmark/README.md#keep-searching-automatically) · [Public results API](https://planets-at-home.vercel.app/api/mission?export=json)
 
 The current campaign asks whether a star fades repeatedly in **Gaia DR4 G-band observations**. The all-sky queue combines the 1,139 distinct Gaia IDs from our [original variability index](../research/archive/targets/TESS.md) with new targets from catalogue queries outside that list. Each source gets one first pass with `gaia-g-v1`. A previous search with another instrument or method answers a different question. The [archive](../research/archive/README.md) records those earlier tests.
 
@@ -111,6 +111,14 @@ npm run dev
 ```
 
 Open [the local dashboard](http://127.0.0.1:5198). It uses a separate file in `.dev-state/` on loopback. This preview uses the original list only. The tests use an embedded PostgreSQL database and synthetic volunteers without sending reports or querying ESA. The regular Python `--join` command always contacts production. Use the offline tests for development.
+
+## Rebuild the one-star download
+
+The [one-star guide](public/join.html) at `/join` serves volunteers and coding agents who use Python 3.11+ and NumPy `>=1.26,<3` without Git. After changing a bundled Python source or the nickname policy, rebuild and verify the download from the repository root.
+
+1. Run `python mission-control/scripts/build-client.py` to regenerate `mission-control/public/gaia-search.zip`.
+2. Update the SHA-256 in `mission-control/public/join.html` with the digest printed by the builder.
+3. Run `python -B gaia-benchmark/test_direct_client.py` offline to verify that the digest on the page matches the ZIP and that its contents match a fresh build. Deploy the page and ZIP together.
 
 ## Operate the service
 

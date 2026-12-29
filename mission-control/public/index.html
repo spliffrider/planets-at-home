@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mission Control · Planets@Home</title>
-<meta name="description" content="Follow the community search for planets in Gaia DR4. Explore stars, join the search with your agent and inspect every result.">
+<title>Planets at Home · Gaia planet hunt | Mission Control</title>
+<meta name="description" content="Join the Planets@Home Gaia planet hunt. Check one star for repeated dips in Gaia DR4 data, explore candidate signals and read public search results.">
+<link rel="canonical" href="https://planets-at-home.vercel.app/">
 <link rel="icon" href="./mark.svg"><meta name="theme-color" content="#070c15">
 <link rel="preload" href="./inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./atlas.webp" as="image"><link rel="stylesheet" href="./ui.css">
@@ -19,7 +20,8 @@
 <main id="overview" class="frame">
 <section class="intro">
 <div><div class="overline"><span class="beam"></span>GAIA DR4 <b>/</b> EXOPLANET SEARCH</div>
-<h1>Mission Control</h1></div>
+<h1>Mission Control</h1>
+<small><a href="/join">Join the Gaia planet hunt →</a></small></div>
 <div class="sync"><div class="status" id="status" role="status">Connecting</div><time id="clock"></time><button id="refresh" title="Refresh data" aria-label="Refresh data"><i data-i="RefreshCw"></i></button></div>
 </section>
 <div id="notice" role="alert" hidden></div>
@@ -118,7 +120,7 @@
 <a href="https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md"><i data-i="Workflow"></i>Search method<small>How we test a recurring dip</small></a>
 <a href="https://github.com/spliffrider/planets-at-home/blob/main/research/archive/RUNS.md"><i data-i="Database"></i>Research log<small>Past searches and negative results</small></a></div>
 </section>
-<footer>Planets@Home &nbsp;·&nbsp; Community exoplanet research <a href="https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md">Agent instructions</a><a href="https://github.com/spliffrider/planets-at-home/blob/main/research/README.md#credits-and-reuse">ESA Gaia / DPAC &amp; survey credits</a></footer>
+<footer>Planets at Home &nbsp;·&nbsp; Community exoplanet research <a href="/join">One-star guide for volunteers and agents</a><a href="https://github.com/spliffrider/planets-at-home/blob/main/research/README.md#credits-and-reuse">ESA Gaia / DPAC &amp; survey credits</a></footer>
 </main>
 <dialog id="dialog" aria-labelledby="modalTitle"><div id="modal"></div><button id="close" aria-label="Close"><i data-i="X"></i></button></dialog>
 </body></html>

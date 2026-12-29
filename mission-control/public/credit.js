@@ -10,18 +10,19 @@ export function joinInstructions(repo, name, anonymous = false) {
   }
   const start = "git clone --depth 1 " + repo + ".git\ncd planets-at-home\n";
   function instructions(continuous) {
-    const intro = "Contribute to Planets@Home. Follow " + repo + "/blob/main/AGENTS.md for " +
-      (continuous ? "ongoing public Gaia searches in the terminal. " : "one public Gaia search. ");
+    const intro = "Contribute to Planets@Home. Follow " + (continuous
+      ? repo + "/blob/main/AGENTS.md for ongoing public Gaia searches in the terminal. "
+      : "https://planets-at-home.vercel.app/join for one public Gaia search. ");
     const receipt = continuous ? " Show me the first verified receipt and how to stop." : " Show me the verified receipt.";
     if (pending) {
-      return { prompt: intro + "Ask me for a public nickname or “anon” before claiming a star if I haven’t already chosen." + receipt };
+      return { prompt: intro + "If I haven’t already chosen, ask me for a public nickname or “anon” and wait for my reply before claiming a star." + receipt };
     }
     const run = "uv run gaia-benchmark/" + (continuous ? "worker.py --continuous" : "hunt.py --join") +
       (anonymous ? " --anonymous" : " --credit " + name);
-    const credit = anonymous ? "anonymously" : "under my chosen nickname";
+    const credit = anonymous ? "Publish anonymously." : "Use my chosen public nickname “" + name + "” exactly.";
     return {
-      prompt: intro + "Use `" + run + "` to publish " + (continuous ? "each result " : "the result ") +
-        credit + ". Verify the credit." + receipt,
+      prompt: intro + (continuous ? "Use `" + run + "` to publish each result." : credit) +
+        " Verify the credit." + receipt,
       command: start + run,
     };
   }

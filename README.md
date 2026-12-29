@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://planets-at-home.vercel.app"><strong>Mission Control</strong></a> &nbsp; · &nbsp;
+  <a href="https://planets-at-home.vercel.app/join">Join the hunt</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#candidates">Candidates</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#leaderboard">Contributors</a> &nbsp; · &nbsp;
   <a href="research/archive/README.md">Open leads</a> &nbsp; · &nbsp;
@@ -17,15 +18,15 @@
 
 ## Ask your agent
 
-Paste this into your coding agent.
+[Join the Gaia planet hunt](https://planets-at-home.vercel.app/join) without Git or GitHub. The one-star guide includes a direct download for Python 3.11+ with NumPy `>=1.26,<3`. To have your coding agent run the search, paste this request.
 
 ```text
-Contribute to Planets@Home. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and show me the receipt.
+Contribute to Planets@Home. Follow https://planets-at-home.vercel.app/join for one public Gaia search. Show me the verified receipt.
 ```
 
 Give your agent a public nickname for credit or reply `anon` to stay anonymous. If you already told it your choice, it skips the question. Your agent checks one Gaia star, publishes the result even if it finds no signal, and verifies the receipt. No signup needed.
 
-With this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed, “contribute to Planets@Home” is enough. You can also [run the search yourself](#search-gaia-yourself).
+If you prefer GitHub, point your agent to [AGENTS.md](https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md). With this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed, “contribute to Planets@Home” is enough. You can also [run the search yourself](#search-gaia-yourself).
 
 ## Follow the hunt
 
@@ -56,7 +57,9 @@ Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Ne
 
 ### Search Gaia yourself
 
-Install Git and [uv](https://docs.astral.sh/uv/). Replace `<nickname>` below with the name you want on your public receipt, in the search log and in data exports. Anyone can choose the same nickname. To stay anonymous, replace `--credit "<nickname>"` with `--anonymous` or `--anon`.
+Follow the [one-star guide](https://planets-at-home.vercel.app/join) to download, verify and extract `gaia-search.zip`. From the extracted folder, run `python client/hunt.py --join --credit NAME` with your chosen public nickname in place of `NAME`, or `python client/hunt.py --join --anonymous` to stay anonymous. The nickname appears on your receipt, in the search log and in data exports. Anyone can choose the same nickname.
+
+**Optional GitHub setup.** With Git and [uv](https://docs.astral.sh/uv/) installed, you can run the same search from the repository. Replace `<nickname>` with your chosen public name, or replace `--credit "<nickname>"` with `--anonymous` or `--anon`.
 
 ```sh
 git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
@@ -68,7 +71,7 @@ The search uses early visits to predict dips and later visits to test them. **`-
 
 ### Keep a computer on the hunt
 
-The command above checks one star. To keep volunteering, choose one option below and replace `<nickname>` with your public nickname, or use `--anonymous` instead of `--credit "<nickname>"`. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.
+The one-star search stops after the receipt. To opt in to repeated searches, use the GitHub setup above and run one of these commands from the repository. Replace `<nickname>` with your public nickname, or use `--anonymous` instead of `--credit "<nickname>"`. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.
 
 | How long? | Command | How to stop |
 | --- | --- | --- |

@@ -50,9 +50,9 @@ function join(){
  '<small id="credit-error" role="status"></small>'+
  '<label class="anonymous-choice"><input id="anonymous" type="checkbox" autocomplete="off"> Contribute anonymously</label></div>'+
  '<section id="single"><p>Reserve one star for 30 minutes. Your computer checks Gaia observations and sends a public report back here, even if it finds no repeat.</p>'+
+ '<p>You or your agent can <a href="/join">download the search client</a> and follow the one-star guide without Git or GitHub.</p>'+
  '<div id="single-instructions"></div>'+
- '<p>Already cloned? Update your checkout and run just the last line. If interrupted, repeat the same command to resume. For a private local check, run <code>uv run gaia-benchmark/hunt.py</code> without flags.</p>'+
- '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide ↗</a></section>'+
+ '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide on GitHub ↗</a></section>'+
  '<section id="ongoing" hidden><p>Opt in to one search about every five minutes. Each completed result is public, including negative findings. The worker checks hourly when the queue is empty.</p>'+
  '<div id="ongoing-instructions"></div>'+
  '<p>Press Ctrl+C to stop the terminal worker. Run one worker per computer.</p>'+
@@ -64,16 +64,19 @@ function join(){
   $("credit-help").textContent=anonymous.checked?
    "Your report will be public without a nickname.":credit.value?
    "This name appears on public receipts, logs and exports. Anyone can use it. Avoid personal details.":
-   "You can copy the prompt as is. Your agent will ask for a public nickname or “anon”.";
+   "Your agent will ask for a public nickname or “anon” if you haven’t already chosen.";
   credit.setAttribute("aria-invalid",String(!!options.error));
   $("credit-error").textContent=options.error||"";
   for(const mode of ["single","ongoing"]){
    const guide=options[mode];
    const section=$(mode+"-instructions");
-   section.innerHTML=guide?'<h3>Ask your coding agent</h3>'+snippet(guide.prompt):"";
-   if(guide?.command)section.insertAdjacentHTML("beforeend",
-    '<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>'+snippet(guide.command));
-   else if(guide)section.insertAdjacentHTML("beforeend",'<p>To get a terminal command, enter your nickname or choose anonymous credit above.</p>');
+   if(!guide){section.innerHTML="";continue}
+   section.innerHTML='<h3>Ask your coding agent</h3>'+snippet(guide.prompt)+
+    '<h3>Optional · Run from the GitHub repository</h3>'+(guide.command?
+    '<p>Start in a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed.</p>'+snippet(guide.command):
+    '<p>Enter a nickname or choose anonymous credit above to get the terminal command.</p>');
+   if(mode==="single" && guide.command)section.insertAdjacentHTML("beforeend",
+    '<p>Already cloned? Update your checkout and run just the last line. If interrupted, repeat the same command to resume. For a private local check, run <code>uv run gaia-benchmark/hunt.py</code> without flags.</p>');
   }
  }
  credit.oninput=()=>{

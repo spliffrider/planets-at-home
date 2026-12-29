@@ -1,7 +1,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import {localDispatch} from "./lib/local-views.mjs";
-const types={html:"text/html",js:"text/javascript",svg:"image/svg+xml",css:"text/css",json:"application/json",woff2:"font/woff2",webp:"image/webp"};
+const types={html:"text/html",js:"text/javascript",svg:"image/svg+xml",css:"text/css",json:"application/json",woff2:"font/woff2",webp:"image/webp",zip:"application/zip",xml:"application/xml"};
 const file=".dev-state/ledger.json";
 fs.mkdirSync(".dev-state",{recursive:true,mode:0o700});
 let data=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,"utf8")):[],rev=0;
@@ -25,7 +25,7 @@ http.createServer(async(req,res)=>{
    }catch(e){res.writeHead(e.status||400);res.end(JSON.stringify({error:e.message}))}
    return
  }
- const name=url.pathname==="/"?"/index.html":url.pathname;
+ const name=url.pathname==="/"?"/index.html":url.pathname==="/join"?"/join.html":url.pathname;
  if(!/^\/[a-zA-Z0-9._-]+$/.test(name) || !fs.existsSync("public"+name)){res.writeHead(404);res.end();return}
  res.setHeader("content-type",types[name.split(".").pop()]||"text/plain");
  res.end(fs.readFileSync("public"+name));

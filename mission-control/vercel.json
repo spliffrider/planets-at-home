@@ -2,11 +2,18 @@
   "framework": null,
   "regions": ["dub1"],
   "outputDirectory": "public",
+  "rewrites": [{"source":"/join","destination":"/join.html"}],
   "functions": {
     "api/mission.js":{"includeFiles":"public/sky.json","maxDuration":30},
     "api/refill.js":{"maxDuration":75}
   },
-  "headers":[{"source":"/(.*)","headers":[
+  "headers":[
+  {"source":"/gaia-search.zip","headers":[
+    {"key":"Content-Type","value":"application/zip"},
+    {"key":"Content-Disposition","value":"attachment; filename=gaia-search.zip"},
+    {"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}
+  ]},
+  {"source":"/(.*)","headers":[
     {"key":"X-Content-Type-Options","value":"nosniff"},
     {"key":"Referrer-Policy","value":"no-referrer"},
     {"key":"Content-Security-Policy","value":"default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"}
