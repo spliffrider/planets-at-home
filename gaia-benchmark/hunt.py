@@ -150,8 +150,10 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, default=Path("results"))
     mission.add_credit_argument(parser)
     args = parser.parse_args(argv)
-    if args.credit is not None and not args.join:
-        parser.error("--credit requires --join")
+    if args.join:
+        mission.require_credit_choice(parser, args)
+    elif args.credit is not None or args.anonymous:
+        parser.error("--credit and --anonymous require --join")
     if args.after is not None and not args.field:
         parser.error("--after requires --field")
     try:

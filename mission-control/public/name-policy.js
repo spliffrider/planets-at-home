@@ -9,7 +9,7 @@ export function creditError(name) {
   if (typeof name !== "string" || !/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(name)) {
     return "Use 1–32 letters (A–Z), digits, underscores or hyphens. Start with a letter or digit.";
   }
-  if (name.toLowerCase() === "anonymous") return "Leave the field blank for anonymous credit, or choose another name.";
+  if (name.toLowerCase() === "anonymous") return "Select “Contribute anonymously” or choose another nickname.";
   const parts = name.toLowerCase().split(/[_-]+/);
   const compact = parts.join("");
   const folded = fold(compact);

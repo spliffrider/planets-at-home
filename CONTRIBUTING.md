@@ -4,13 +4,13 @@ You can start by asking a question about a Gaia source, testing a possible signa
 
 ## Contribute one Gaia search
 
-From the repository root, run `uv run gaia-benchmark/hunt.py --join`. [Mission Control](https://planets-at-home.vercel.app) reserves a star for 30 minutes. Your computer checks the Gaia brightness measurements and automatically publishes the result, including negative findings. Save the verified receipt link. No account or GitHub issue is needed.
+Choose a public nickname without personal details. Replace `<nickname>` in `uv run gaia-benchmark/hunt.py --join --credit "<nickname>"` and run it from the repository root. To stay anonymous, replace `--credit "<nickname>"` with `--anonymous`.
 
-You can also [ask an agent to join](README.md#ask-your-agent). Omit `--join` for a local result. See the [Gaia guide](gaia-benchmark/README.md#join-mission-control) for privacy, retries and what goes into each receipt.
+[Mission Control](https://planets-at-home.vercel.app) reserves a star for 30 minutes. Your computer checks the Gaia brightness measurements and automatically publishes the result, including negative findings. Save the verified receipt link. No account or GitHub issue is needed.
+
+You can also [ask an agent to join](README.md#ask-your-agent). For a local result run `uv run gaia-benchmark/hunt.py` without flags. See the [Gaia guide](gaia-benchmark/README.md#join-mission-control) for privacy, retries and what goes into each receipt.
 
 To contribute regularly, [run a volunteer worker](gaia-benchmark/README.md#keep-searching-automatically). It publishes each completed search automatically. Run one worker per computer so other volunteers can take part.
-
-For public credit, add `--credit SkyWatcher` to the search or terminal worker command. The nickname is public, self-chosen and saved with each completed report. Omit it for anonymous participation. Never put sensitive information in a nickname.
 
 ## Work on a star together
 

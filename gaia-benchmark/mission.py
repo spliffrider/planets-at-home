@@ -16,7 +16,10 @@ from uuid import UUID, uuid4
 
 
 ORIGIN = "https://planets-at-home.vercel.app"
-NAME_POLICY = Path(__file__).resolve().parents[1] / "mission-control" / "public" / "name-policy.json"
+CLIENT_DIR = Path(__file__).resolve().parent
+# The installed Mac client carries a private copy alongside the scripts.
+NAME_POLICY = (CLIENT_DIR / "name-policy.json" if CLIENT_DIR.name == "client" else
+               CLIENT_DIR.parent / "mission-control" / "public" / "name-policy.json")
 VERDICTS = {"No convincing signal", "Insufficient coverage", "No reliable repeat",
             "Repeat for review"}
 
@@ -34,12 +37,17 @@ class CreditMismatch(ValueError):
     """A pending mission must resume with the original opt-in."""
 
 
+def valid_credit_shape(value):
+    """Stable syntax for recognizing an installed job even if moderation rules change."""
+    return (isinstance(value, str) and
+            re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", value) is not None and
+            value.lower() != "anonymous")
+
+
 def check_credit(credit):
     if credit is None:
         return
-    if (not isinstance(credit, str) or
-            not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", credit) or
-            credit.lower() == "anonymous"):
+    if not valid_credit_shape(credit):
         raise ValueError("Use 1 to 32 ASCII letters, digits, underscores or hyphens for --credit. "
                          "Start with a letter or digit. Anonymous is reserved.")
     # Check the same rules as Mission Control before claiming or downloading a star.
@@ -58,7 +66,7 @@ def check_credit(credit):
         token = part.translate(leet).strip("0123456789")
         tokens.update((part.strip("0123456789"), token, re.sub(r"(.)\1+", r"\1", token)))
     if tokens.intersection(words) or any(fragment in form for fragment in fragments for form in forms):
-        raise ValueError("Choose another nickname or omit --credit for an anonymous search.")
+        raise ValueError("Choose another nickname or use --anonymous for an anonymous search.")
 
 
 def add_credit_argument(parser):
@@ -68,8 +76,16 @@ def add_credit_argument(parser):
         except ValueError as exc:
             parser.error(str(exc))
         return name
-    parser.add_argument("--credit", metavar="NAME", type=parse,
-                        help="Include this public display name on each receipt (default anonymous)")
+    choice = parser.add_mutually_exclusive_group()
+    choice.add_argument("--credit", metavar="NAME", type=parse,
+                        help="Credit your chosen public nickname on each report")
+    choice.add_argument("--anonymous", action="store_true",
+                        help="Publish without a contributor name")
+
+
+def require_credit_choice(parser, args):
+    if args.credit is None and not args.anonymous:
+        parser.error("Choose --credit NAME for a public nickname or --anonymous to publish without one.")
 
 
 def _uuid(value, private=False):
@@ -260,7 +276,7 @@ def join(base, measure, *, credit=None):
         # A retry cannot name an anonymous claim, drop its name or switch names.
         # Older pending claims have no credit field and stay anonymous.
         if "key" in state and state.get("credit") != credit:
-            raise CreditMismatch("Pending search. Rerun with the original --credit setting.")
+            raise CreditMismatch("Pending search. Use the original --credit NAME or --anonymous choice.")
         if "report" in state and state["report"].get("credit") != credit:
             raise CreditMismatch("Saved report differs from the original --credit setting.")
         if credit is not None:
@@ -301,7 +317,7 @@ def join(base, measure, *, credit=None):
                 reply = _request({"action": "submit", "key": key, "report": state["report"]})
         except _Expired:
             _finish(state, save)
-            raise ValueError("Assignment expired. Run --join for a new one.") from None
+            raise ValueError("Assignment expired. Repeat the command to request a new one.") from None
         if "report" not in state:
             raise ValueError("Missing local report. Cannot verify this mission.")
         _verify(reply, state)

@@ -41,31 +41,43 @@ dialog.addEventListener("click",ev=>{if(ev.target===dialog){
 }});
 function join(){
  show("Join the hunt",'<div class="modes" role="group" aria-label="Search frequency"><button aria-pressed="true" aria-controls="single">One star</button><button aria-pressed="false" aria-controls="ongoing">Keep searching</button></div>'+
- '<div class="credit-field"><label for="credit">Public name <span>(optional)</span></label>'+
- '<input id="credit" type="text" placeholder="Anonymous" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="credit-help credit-error">'+
- '<small id="credit-help">Leave blank to stay anonymous. Choose a nickname without personal details. Names appear on public reports and are unverified.</small>'+
- '<small id="credit-error" role="status"></small></div>'+
+ '<div class="credit-field"><label for="credit">Public nickname</label>'+
+ '<input id="credit" type="text" placeholder="Choose a nickname" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="credit-help credit-error">'+
+ '<small id="credit-help">Your nickname appears on receipts, in the search log and in exports. Anyone can use it. Avoid personal details.</small>'+
+ '<small id="credit-error" role="status"></small>'+
+ '<label class="anonymous-choice"><input id="anonymous" type="checkbox" autocomplete="off"> Contribute anonymously</label></div>'+
  '<section id="single"><p>Reserve one star for 30 minutes. Your computer checks Gaia observations and sends a public report back here, even if it finds no repeat.</p>'+
  '<div id="single-instructions"></div>'+
  '<p>Already cloned? Update your checkout and run just the last line. If interrupted, repeat the same command to resume. For a private local check, run <code>uv run gaia-benchmark/hunt.py</code> without flags.</p>'+
  '<a href="'+repo+'/tree/main/gaia-benchmark" target="_blank" rel="noopener">Read the field guide ↗</a></section>'+
  '<section id="ongoing" hidden><p>Opt in to one search about every five minutes. Each completed result is public, including negative findings. The worker checks hourly when the queue is empty.</p>'+
  '<div id="ongoing-instructions"></div>'+
- '<p>Press Ctrl+C to stop the terminal worker. Run one worker per computer. For named credit on a Mac, use the terminal worker.</p>'+
+ '<p>Press Ctrl+C to stop the terminal worker. Run one worker per computer.</p>'+
  '<a href="'+repo+'/blob/main/gaia-benchmark/README.md#keep-searching-automatically" target="_blank" rel="noopener">Worker setup and controls ↗</a></section>'+
  '<p>Public receipts include the Gaia ID, method, visit counts, input hash, result and timing. A random installation ID helps prevent duplicate claims. No account or raw observations are requested.</p>');
- const credit=$("credit");
+ const credit=$("credit"),anonymous=$("anonymous");
  function updateInstructions(){
-  const options=joinInstructions(repo,credit.value);
+  const options=joinInstructions(repo,credit.value,anonymous.checked);
   credit.setAttribute("aria-invalid",String(!!options.error));
   $("credit-error").textContent=options.error||"";
   for(const mode of ["single","ongoing"]){
    const guide=options[mode];
-   $(mode+"-instructions").innerHTML=guide?'<h3>Ask your coding agent</h3>'+snippet(guide.prompt)+
-    '<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>'+snippet(guide.command):"";
+   const section=$(mode+"-instructions");
+   section.innerHTML=guide?'<h3>Ask your coding agent</h3>'+snippet(guide.prompt):"";
+   if(guide?.command)section.insertAdjacentHTML("beforeend",
+    '<h3>Or run it yourself</h3><p>From a new folder with Git and <a href="https://docs.astral.sh/uv/">uv</a> installed</p>'+snippet(guide.command));
+   else if(guide)section.insertAdjacentHTML("beforeend",'<p>To get a terminal command, enter your nickname or choose anonymous credit above.</p>');
   }
  }
  credit.oninput=updateInstructions;
+ anonymous.onchange=()=>{
+  credit.value="";
+  credit.disabled=anonymous.checked;
+  credit.placeholder=anonymous.checked?"Anonymous":"Choose a nickname";
+  $("credit-help").hidden=anonymous.checked;
+  updateInstructions();
+  if(!anonymous.checked)credit.focus();
+ };
  updateInstructions();
  const modes=modal.querySelectorAll(".modes button");
  for(const button of modes)button.onclick=()=>{

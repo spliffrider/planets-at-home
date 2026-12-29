@@ -4,16 +4,26 @@ import { joinInstructions } from "../public/credit.js";
 
 const repo = "https://github.com/spliffrider/planets-at-home";
 
-test("the initial and cleared public name both give anonymous commands", () => {
-  const anonymous = joinInstructions(repo, "");
-  assert.ok(anonymous.single.command.endsWith("hunt.py --join"));
-  assert.ok(anonymous.ongoing.command.endsWith("worker.py --continuous"));
+test("the initial and cleared field both ask for a nickname before a claim", () => {
+  const pending = joinInstructions(repo, "");
+  for (const mode of Object.values(pending)) {
+    assert.match(mode.prompt, /Ask me .*public nickname/);
+    assert.doesNotMatch(mode.prompt, /--anonymous|--credit|publish .*anonymously/i);
+    assert.equal(mode.command, undefined);
+  }
+  joinInstructions(repo, "SkyWatcher");
+  assert.deepEqual(joinInstructions(repo, ""), pending);
+});
+
+test("the explicit anonymous choice never includes a previous name", () => {
+  const anonymous = joinInstructions(repo, "SkyWatcher", true);
+  assert.ok(anonymous.single.command.endsWith("hunt.py --join --anonymous"));
+  assert.ok(anonymous.ongoing.command.endsWith("worker.py --continuous --anonymous"));
   for (const mode of Object.values(anonymous)) {
     assert.match(mode.prompt, /anonymous/);
-    assert.doesNotMatch(mode.command + mode.prompt, /--credit/);
+    assert.doesNotMatch(mode.command + mode.prompt, /--credit|SkyWatcher/);
   }
-  joinInstructions(repo, "skywalker42");
-  assert.deepEqual(joinInstructions(repo, ""), anonymous);
+  assert.deepEqual(joinInstructions(repo, "", true), anonymous);
 });
 
 test("each named prompt copies the exact terminal command for that mode", () => {
@@ -30,6 +40,7 @@ test("each named prompt copies the exact terminal command for that mode", () => 
 });
 
 test("invalid names never produce a command or a prompt", () => {
+  assert.match(joinInstructions(repo, "Anonymous").error, /Contribute anonymously/);
   for (const name of ["ANONYMOUS", "Anonymous", "anonymous", "a".repeat(33), "-x", "_", " bob", "bob ",
     "x\ny", "a\n", "a;cmd", "<x>", "a&b", "a|b", "$(pwd)", "a/../b", "ø", undefined]) {
     const options = joinInstructions(repo, name);

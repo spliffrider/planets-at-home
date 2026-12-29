@@ -8,10 +8,12 @@ This tool looks for repeating dips in individual brightness measurements from [E
 
 Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/) sets up Python and NumPy. If you have Python 3.11 or later with NumPy 1.26 or later installed, replace `uv run` with `python3`.
 
+Replace `<nickname>` with your chosen public nickname. To contribute without a name, choose the anonymous command.
+
 | Goal | Command |
 | --- | --- |
-| Claim one star and publish the result automatically | `uv run gaia-benchmark/hunt.py --join` |
-| Publish one search under a public display name | `uv run gaia-benchmark/hunt.py --join --credit StarWatch` |
+| Publish one search under your nickname | `uv run gaia-benchmark/hunt.py --join --credit "<nickname>"` |
+| Publish one search anonymously | `uv run gaia-benchmark/hunt.py --join --anonymous` |
 | Pick a star and keep the result local | `uv run gaia-benchmark/hunt.py` |
 | Check a particular Gaia DR4 source | `uv run gaia-benchmark/hunt.py --source 5400854751187824896` |
 | Explore a patch of sky | `uv run gaia-benchmark/hunt.py --field 120 -20` |
@@ -25,11 +27,11 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 2. Your computer downloads visits from ESA, searches locally and automatically submits a structured report for any completed search, including negatives. Allow several minutes. No account is needed.
 3. The tool retrieves the public receipt and compares it with your report. It prints a shareable link and saves `review.md` and `report.json` in `results/mission/<receipt-ID>/`. The receipt verifies delivery. The science still needs review.
 
-**Optional public credit.** Searches are anonymous by default. Add `--credit StarWatch` to `hunt.py --join` or `worker.py --continuous` to put your chosen name on every report from that command, including negative results. Replace `StarWatch` with 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. The word `Anonymous` in any case is reserved. Names are self-reported, public on receipts and in downloads, and can link your searches together. They are case-sensitive and do not verify identity. The next command defaults to anonymous again.
+**Public credit.** Each new public search, terminal worker or Mac installation requires `--credit "<nickname>"` or `--anonymous`. Use 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. The word `Anonymous` in any case is reserved. Your nickname appears on receipts, in the log and in data exports. It can link your reports together. Nicknames are case-sensitive, unverified and available to anyone.
 
 **Privacy.** The public log shows the Gaia ID, assignment ID, task type and times. The receipt adds the release, method, input hash, first visit time, counts, verdict and any trial measurements. The client sends a random installation ID and a fresh claim key to Mission Control, which stores hashes of them privately. Keep `~/.planets-at-home/` private. It holds the installation ID and any pending work. The client sends no raw observations, file paths or logs in the report. As with other web requests, servers can see connection details such as IP addresses.
 
-**If interrupted**, rerun the same command from the same user account. Keep the exact original `--credit` setting, including its absence for an anonymous search. A different setting stops the client before it contacts Mission Control. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
+**If interrupted**, rerun the command from the same user account with the exact original nickname or `--anonymous`. Use `--anonymous` for pending anonymous searches from older clients too. A different choice stops the client before it contacts Mission Control. A failed archive read triggers a release attempt. Abandoned claims expire. Once a receipt is verified and saved, another run requests a new star. An empty queue or failed download provides no evidence against a planet.
 
 ## Keep searching automatically
 
@@ -39,10 +41,12 @@ Run one command from the top of the repository. [uv](https://docs.astral.sh/uv/)
 
 Choose one mode per computer. The worker and manual `--join` share the private installation ID and pending work in `~/.planets-at-home/`. Let the worker finish before starting a manual claim. Run the commands below from the repository root with [uv](https://docs.astral.sh/uv/) installed.
 
+Replace `<nickname>` with the public name for every report from this worker, or replace `--credit "<nickname>"` with `--anonymous`. If you maintain a script that previously ran anonymously, add `--anonymous` when you update the client.
+
 ### Run in a terminal
 
 ```sh
-uv run gaia-benchmark/worker.py --continuous
+uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"
 ```
 
 Keep the terminal open. Press **Ctrl+C** to stop. Run the command again to resume. Find the verified receipts and reports under `results/mission/`.
@@ -50,18 +54,18 @@ Keep the terminal open. Press **Ctrl+C** to stop. Run the command again to resum
 ### Run in the background on macOS
 
 ```sh
-uv run gaia-benchmark/macos.py install
+uv run gaia-benchmark/macos.py install --credit "<nickname>"
 ```
 
 This installs and starts a macOS LaunchAgent for your user account. It runs while you’re logged in and the Mac is awake. You can close the terminal. The worker starts again at login and leaves sleep settings unchanged. It uses a local copy of the client that stays at the installed version. To update it, pause the worker, let the current search finish, then uninstall and install again from the updated checkout.
 
-The LaunchAgent checks a local timestamp every minute. It contacts Mission Control only when another search or retry is due. Missed intervals never generate a burst of claims. For other errors it waits 5, 10, 20, 40 and then 60 minutes between attempts. The status command shows the last attempt and most recent verified receipt.
+Pausing and resuming preserve your credit choice. Existing anonymous workers stay anonymous. The LaunchAgent checks a local timestamp every minute. It contacts Mission Control only when another search or retry is due. Missed intervals never generate a burst of claims. For other errors it waits 5, 10, 20, 40 and then 60 minutes between attempts. The status command shows the last attempt and most recent verified receipt.
 
 | Command | Effect |
 | --- | --- |
 | `uv run gaia-benchmark/macos.py status` | Check the worker’s current state. |
 | `uv run gaia-benchmark/macos.py pause` | Finish the current search and stop claiming stars. |
-| `uv run gaia-benchmark/macos.py resume` | Start claiming stars again. |
+| `uv run gaia-benchmark/macos.py resume` | Check the credit shown by `status` first. Resuming publishes under that same choice. |
 | `uv run gaia-benchmark/macos.py uninstall` | Remove the background job and keep local files and results. |
 
 In Finder, press **Shift+Command+G** and enter `~/Library/Application Support/PlanetsAtHome/results/mission/`. Open a receipt folder’s `review.md` for its public link and `report.json` for the measurements. Compare the receipt with the [live log](https://planets-at-home.vercel.app/#log). A receipt confirms that the group received your report. A possible signal still needs review.

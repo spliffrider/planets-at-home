@@ -154,8 +154,10 @@ dialog h3{font-size:1rem;margin-top:22px}
 .modes [aria-pressed="true"]{background:#16322f;border-color:#326258;color:var(--mint)}
 .modes button:hover{color:white;background:#202e40}
 .credit-field{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:6px 12px;margin:17px 0;font-size:.93rem;font-weight:550}
-.credit-field label span,.credit-field small{color:var(--mist);font-size:.84rem;font-weight:400}
-.credit-field small{grid-column:1/-1}
+.credit-field small,.anonymous-choice{grid-column:1/-1;color:var(--mist);font-size:.86rem;font-weight:400}
+.anonymous-choice{display:flex;align-items:center;gap:8px;cursor:pointer;padding:5px 0;color:inherit}
+#anonymous{accent-color:var(--mint);width:17px;height:17px;margin:0}
+#credit:disabled{opacity:.68}
 #credit{min-width:0;background:#080f1c;border:1px solid #36465d;border-radius:8px;padding:8px 10px;font:400 1rem var(--mono)}
 #credit::placeholder{color:var(--mist)}
 #credit[aria-invalid=true]{border-color:var(--gold)}

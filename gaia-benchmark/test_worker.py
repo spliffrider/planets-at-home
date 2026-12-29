@@ -35,6 +35,22 @@ class WorkerTests(unittest.TestCase):
             self.assertEqual(halted.exception.code, 2)
         self.job.assert_not_called()
 
+    def test_continuous_mode_requires_one_public_credit_choice(self):
+        with patch.object(worker, "tick", side_effect=KeyboardInterrupt) as tick:
+            for flags in ([], ["--credit", "Sky", "--anonymous"]):
+                errors = io.StringIO()
+                with redirect_stderr(errors), self.assertRaises(SystemExit) as halted:
+                    worker.main(["--continuous", *flags])
+                self.assertEqual(halted.exception.code, 2)
+                self.assertIn("--credit", errors.getvalue())
+                self.assertIn("--anonymous", errors.getvalue())
+            tick.assert_not_called()
+
+    def test_legacy_background_tick_remains_anonymous(self):
+        with patch.object(worker, "tick", return_value=300) as tick:
+            self.assertEqual(worker.main(["--tick"]), 0)
+        tick.assert_called_once_with(Path("results"), credit=None)
+
     def test_one_run_per_interval_with_a_restart(self):
         first, second = submitted(), submitted()
         self.job.side_effect = [first, second]
@@ -137,7 +153,7 @@ class WorkerTests(unittest.TestCase):
     def test_ctrl_c_exits_the_foreground_loop(self):
         with patch.object(worker, "tick", return_value=300) as tick, \
                 patch.object(worker.time, "sleep", side_effect=KeyboardInterrupt) as sleep:
-            self.assertEqual(worker.main(["--continuous"]), 0)
+            self.assertEqual(worker.main(["--continuous", "--anonymous"]), 0)
         tick.assert_called_once_with(Path("results"), credit=None)
         sleep.assert_called_once_with(300)
 

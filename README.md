@@ -40,7 +40,9 @@ Sensi started the hunt with a known planet, Gaia-4 b, then searched the Heart Ne
 
 ### Ask your agent
 
-> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and join one Gaia search. You may send the anonymous result to Mission Control. Show me the receipt.
+> Help Sensi find some planets on PlanetsAtHome. Follow https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md and join one public Gaia search. Show me the receipt.
+
+Tell your agent your public nickname, or say “Keep me anonymous.” If you haven’t chosen yet, the agent will ask once. No signup is needed.
 
 In this checkout or with the [agent skill](skills/planets-at-home/SKILL.md) installed, just say **“Help Sensi find some planets on PlanetsAtHome. Join the public search.”**
 
@@ -53,26 +55,24 @@ If your assistant supports agent skills, add the [planets-at-home folder](skills
 
 ### Search Gaia yourself
 
-With Git and [uv](https://docs.astral.sh/uv/) installed, run
+Install Git and [uv](https://docs.astral.sh/uv/). Replace `<nickname>` below with the name you want on your public receipt, in the search log and in data exports. Anyone can choose the same nickname. To stay anonymous, replace `--credit "<nickname>"` with `--anonymous`.
 
 ```sh
 git clone --depth 1 https://github.com/spliffrider/planets-at-home.git
 cd planets-at-home
-uv run gaia-benchmark/hunt.py --join
+uv run gaia-benchmark/hunt.py --join --credit "<nickname>"
 ```
 
-The search uses early visits to predict dips and later visits to test them. **`--join` makes your result public** with the Gaia ID, method, timing, visit counts and input hash. Raw measurements stay on your computer. No account or GitHub post is needed. Omit `--join` to keep your result local. [See the method, privacy details and offline example](gaia-benchmark/README.md).
-
-**Want your name on the receipt?** Add `--credit SkyWatcher` to the public search command or tell your agent “Credit my public search as SkyWatcher.” Choose a nickname you are happy to make public. It appears on that receipt, in the search log and in data exports. Anyone can choose the same nickname. Leave it out to participate anonymously.
+The search uses early visits to predict dips and later visits to test them. **`--join` makes your result public** with the Gaia ID, method, timing, visit counts and input hash. Raw measurements stay on your computer. No account or GitHub post is needed. Run `uv run gaia-benchmark/hunt.py` without flags to keep your result local. [See the method, privacy details and offline example](gaia-benchmark/README.md).
 
 ### Keep a computer on the hunt
 
-The command above checks one star. To keep volunteering, choose one of these options from the repository root. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.
+The command above checks one star. To keep volunteering, choose one option below and replace `<nickname>` with your public nickname, or use `--anonymous` instead of `--credit "<nickname>"`. **Both automatically publish every completed search**, including negative results, and verify the receipt. Each computer checks one star at a time, about every five minutes.
 
 | How long? | Command | How to stop |
 | --- | --- | --- |
-| While the terminal is open | `uv run gaia-benchmark/worker.py --continuous` | Press Ctrl+C |
-| In the background on a Mac, including after login | `uv run gaia-benchmark/macos.py install` | Run `uv run gaia-benchmark/macos.py pause` |
+| While the terminal is open | `uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"` | Press Ctrl+C |
+| In the background on a Mac, including after login | `uv run gaia-benchmark/macos.py install --credit "<nickname>"` | Run `uv run gaia-benchmark/macos.py pause` |
 
 You can also ask an agent in this checkout, **“Keep this Mac on the Planets@Home hunt in the background. Publish each Gaia result to Mission Control. Show me the first receipt and how to pause.”**
 

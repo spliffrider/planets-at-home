@@ -66,11 +66,13 @@ Use the download button in the search log to save a snapshot. Preserve Gaia IDs 
 
 The database keeps hashed claim keys and installation IDs. Expired and released work can be removed on a later write once a day has passed since expiry. Public reports include the Gaia ID, method, input digest, timings and measurements. Connection details may be visible to the hosting providers. Keep raw observations, personal details, client state and credentials out of reports.
 
-### Optional public credit
+### Public credit
 
-The form, Python client and API check [one list](public/name-policy.json) for Nazi references, hate slogans and common disguised spellings. Use whole-word checks for short terms to limit false positives. A blocked name stops submission. The owner can choose a different nickname or explicitly leave the name blank. If abusive credit gets through, add a narrowly scoped rule and a regression test. The public API also applies current rules to existing receipts, log entries and exports without altering stored research.
+The form offers public credit first. Volunteers choose a nickname or select anonymous participation. The one-off search, terminal worker and Mac installer require either `--credit "<nickname>"` with the volunteer’s chosen name in place of `<nickname>`, or `--anonymous`. No signup is needed.
 
-A volunteer can explicitly add `--credit SkyWatcher` to a one-off public search or terminal worker. The API accepts an optional `report.credit` on submission only. It must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. The label “Anonymous” is reserved in every capitalisation. Omit the field for anonymous searches. A label is self-chosen, has no sign-in and may be shared by multiple people.
+The API still accepts an optional `report.credit` on submission only. Older clients that omit the field stay anonymous. A nickname must start with an ASCII letter or digit and use 1–32 ASCII letters, digits, hyphens or underscores. “Anonymous” is reserved in every capitalisation. Nicknames are unverified and may be shared.
+
+The form, Python client and API check [one list](public/name-policy.json) for Nazi references, hate slogans and common disguised spellings. Use whole-word checks for short terms to limit false positives. A blocked name stops submission. The owner can choose a different nickname or explicitly select anonymous participation. If abusive credit gets through, add a narrowly scoped rule and a regression test. The public API also applies current rules to existing receipts, log entries and exports without altering stored research.
 
 Credit is frozen with the report. The receipt and JSON export include it, and submitted log entries expose it as `credit`. An installation can subsequently submit anonymously without revealing a link to earlier reports. Existing anonymous reports stay anonymous. The scientific method, input digest, counts and review rules are unchanged.
 

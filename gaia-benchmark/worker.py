@@ -154,6 +154,9 @@ def main(argv=None):
     mode.add_argument("--tick", action="store_true", help=argparse.SUPPRESS)
     mission.add_credit_argument(parser)
     args = parser.parse_args(argv)
+    # Existing anonymous LaunchAgents invoke the private --tick mode without flags.
+    if args.continuous:
+        mission.require_credit_choice(parser, args)
     base = Path("results")
     try:
         while True:

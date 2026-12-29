@@ -11,26 +11,31 @@ When someone asks to join the hunt or says “Help Sensi find some planets on Pl
 
 Use [spliffrider/planets-at-home](https://github.com/spliffrider/planets-at-home). If needed, use `git clone --depth 1 https://github.com/spliffrider/planets-at-home.git` in a fresh directory. Work from the checkout root.
 
-When someone wants to join the public search, explain that [Mission Control](https://planets-at-home.vercel.app) publishes the Gaia ID, timing and structured result automatically, including negative findings. Run the following command for that contribution. If sharing is unclear, use the local option below.
+When someone joins the public search, explain that [Mission Control](https://planets-at-home.vercel.app) publishes the Gaia ID, timing and structured result automatically, including negative findings. No account is needed. If sharing is unclear, use the local option below.
+
+Use the volunteer’s chosen public nickname or explicit anonymous preference without asking again. If neither is known, ask once before claiming a star, “What public nickname should appear on your reports, or would you prefer to stay anonymous?” Wait for their choice. Never infer a name from a device, profile or account.
+
+Replace `<nickname>` below with the exact chosen nickname. For anonymous work, replace the entire `--credit "<nickname>"` option with `--anonymous`. Use the same choice for every search in the requested run.
 
 ```sh
-uv run gaia-benchmark/hunt.py --join
+uv run gaia-benchmark/hunt.py --join --credit "<nickname>"
 ```
 
 This reserves one source for 30 minutes, reads Gaia visits from ESA, searches locally and checks the public receipt against the submitted report. The service can assign a deliberate second check of an interesting signal. Keep the installation ID, claim key and `~/.planets-at-home/` private. The public receipt link is safe to share.
 
 Read `review.md` and `report.json` in the printed results folder. Give the contributor the verified receipt link. If interrupted, rerun the same command with the same home directory to resume pending work. If the queue is empty, the archive fails or delivery is unverified, explain what happened. Never count an incomplete search as a negative result. Stop after the requested work.
 
-## Optional public credit
+## Verify public credit
 
-Only when the volunteer explicitly chooses a public nickname, append `--credit NAME` to `hunt.py --join` or the terminal worker and use the same name on retries. Never infer a name from a device, profile or account. It appears on the public receipt, log and export. Use 1–32 ASCII letters, digits, underscores or hyphens, beginning with a letter or digit. “Anonymous” is reserved. Nicknames are unverified and can be shared. Check the returned credit before reporting success. Leave it off for anonymous work. The macOS background installer supports anonymous work only.
+Nicknames appear on public receipts, logs and exports. They are unverified and may be shared. Use 1–32 ASCII letters, digits, underscores or hyphens, starting with a letter or digit. “Anonymous” is reserved. If a name is rejected, ask for a different choice. Never silently change it or drop credit. Check the receipt against the chosen name or anonymous preference. Keep the original choice on retries, using `--anonymous` for pending anonymous searches from older clients.
 
 ## Continuous volunteering
 
 Default to one search. Only start a [continuous worker](https://github.com/spliffrider/planets-at-home/blob/main/gaia-benchmark/README.md#keep-searching-automatically) when the contributor explicitly asks for repeated public searches. Explain that it automatically publishes each completed result, including negatives, about every five minutes. It waits an hour when the queue is empty and backs off after errors. Run one worker per computer. It shares private state with manual `--join` runs.
 
-- For a terminal session, run `uv run gaia-benchmark/worker.py --continuous`. Stop with Ctrl+C.
-- Only for a request to keep a Mac searching in the background, check `uv run gaia-benchmark/macos.py status` first. Use `uv run gaia-benchmark/macos.py install` for a new worker or `uv run gaia-benchmark/macos.py resume` for a paused one. The user LaunchAgent runs while the Mac is awake and logged in and starts again at login.
+- For a terminal session, run `uv run gaia-benchmark/worker.py --continuous --credit "<nickname>"` with the chosen credit option above. Stop with Ctrl+C.
+- Only for an explicit request to keep a Mac searching in the background, check `uv run gaia-benchmark/macos.py status` first. For a new worker use `uv run gaia-benchmark/macos.py install --credit "<nickname>"` or `uv run gaia-benchmark/macos.py install --anonymous` according to the volunteer’s choice. The LaunchAgent runs while the Mac is awake and logged in and starts again at login.
+- A paused Mac worker retains its original credit. Only run `uv run gaia-benchmark/macos.py resume` if the credit shown by status matches the requested nickname or anonymous choice. If it differs or is unclear, leave the job paused and explain. Never silently replace a worker or change a byline.
 
 After setup, check status and share the first verified receipt if available. Explain how to pause with `uv run gaia-benchmark/macos.py pause` or remove the background job with `uv run gaia-benchmark/macos.py uninstall`. Pausing lets the current search finish. Uninstalling preserves the results.
 

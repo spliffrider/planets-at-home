@@ -6,6 +6,7 @@ import io
 import json
 import os
 from pathlib import Path
+import runpy
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -74,7 +75,7 @@ class MissionTests(unittest.TestCase):
     def invoke(self, expected=0, *flags):
         log = io.StringIO()
         with redirect_stdout(log), redirect_stderr(log):
-            status = hunt.main(["--join", "--out", str(self.out), *flags])
+            status = hunt.main(["--join", "--out", str(self.out), *(flags or ("--anonymous",))])
         self.assertEqual(status, expected, log.getvalue())
         self.network.assert_not_called()
         return log.getvalue()
@@ -91,17 +92,30 @@ class MissionTests(unittest.TestCase):
         self.assertEqual(json.loads((self.dest / "report.json").read_bytes()), submission["report"])
         self.assertIn("Sky_Observer-3", (self.dest / "review.md").read_text())
         self.assertIn("Sky_Observer-3", log)
-        # A new command with no --credit must be anonymous on this installation.
+        # Explicit anonymous mode must never inherit the previous nickname.
         self.assignment["id"] = str(uuid4())
         self.saved = None
         self.invoke()
         self.assertNotIn("credit", self.saved["report"])
 
+    def test_join_requires_a_choice_before_any_public_work(self):
+        errors = io.StringIO()
+        with redirect_stderr(errors), self.assertRaises(SystemExit) as halted:
+            hunt.main(["--join", "--out", str(self.out)])
+        self.assertEqual(halted.exception.code, 2)
+        message = errors.getvalue().splitlines()[-1]
+        self.assertLess(message.index("--credit NAME"), message.index("--anonymous"))
+        self.assertFalse(self.private.exists())
+        self.open.assert_not_called()
+        self.archive.assert_not_called()
+
     def test_invalid_or_local_credit_stops_before_claim(self):
         invalid = ["", " Anonymous", "aNonYmouS", "X" * 33, "_name", "-name", "a\n",
                    "two words", "a.b", "a@b", "é", "x<y"]
         for args in [*(["--join", "--credit=" + name] for name in invalid),
-                     ["--credit", "A"], ["--source", SOURCE, "--credit", "B"]]:
+                     ["--credit", "A"], ["--source", SOURCE, "--credit", "B"],
+                     ["--anonymous"], ["--example", "--anonymous"],
+                     ["--join", "--anonymous", "--credit", "Sky"]]:
             with self.subTest(args=args), redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
                 hunt.main(args)
         self.assertFalse(self.private.exists())
@@ -137,13 +151,26 @@ class MissionTests(unittest.TestCase):
             with self.subTest(name=name):
                 mission.check_credit(name)
 
+    def test_installed_client_uses_bundled_policy(self):
+        client = self.home / "client"
+        client.mkdir()
+        script = client / "mission.py"
+        script.write_bytes(Path(mission.__file__).read_bytes())
+        policy = client / "name-policy.json"
+        policy.write_bytes(mission.NAME_POLICY.read_bytes())
+        installed = runpy.run_path(str(script))
+        self.assertEqual(installed["NAME_POLICY"], policy.resolve())
+        installed["check_credit"]("SkyWatcher")
+        with self.assertRaises(ValueError):
+            installed["check_credit"]("N_4-Z-1")
+
     def test_worker_blocks_on_credit_mismatch_then_resumes_named(self):
         self.open.side_effect = TimeoutError()
         self.invoke(2, "--credit", "StarWatch")
         self.open.reset_mock()
         self.open.side_effect = self.respond
         with chdir(self.home), redirect_stdout(io.StringIO()):
-            self.assertEqual(worker.main(["--continuous"]), 2)
+            self.assertEqual(worker.main(["--continuous", "--anonymous"]), 2)
             self.open.assert_not_called()
             self.assertEqual(worker.read_status(self.out)["state"], "blocked")
             self.assertEqual(worker.main(["--tick", "--credit", "StarWatch"]), 0)
