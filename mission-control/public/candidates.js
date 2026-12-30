@@ -1,6 +1,7 @@
 import shortlist from "./shortlist.json" with { type: "json" };
 import {creditError} from "./name-policy.js";
 import {archiveCredit} from "./archive-credit.js";
+import {attachRounds} from "./peer-board.js";
 
 const author=archiveCredit.nickname;
 export const project=shortlist.filter(c=>c.origin==="Project search").sort((a,b)=>a.rank-b.rank);
@@ -115,7 +116,9 @@ export function candidateBoard({request,fetchResearch,show,safe,int,date,icon,re
       safe(q.refined_depth_pct)+'% fitted depth · '+safe(q.refined_duration_hours)+' hours</p>'+
       (q.classification==="Known candidate"?'<p>The <a href="'+nasa+'" target="_blank" rel="noopener">NASA Exoplanet Archive ↗</a> already lists this candidate at '+
         safe(q.catalog_period_days)+' days. Credit here is for recovering the signal.</p>':'')+
-      '<p><b>Still open</b> '+safe(q.caveat)+'</p><div class="candidate-links">'+receipt({id:r.receipt},"Original Gaia")+
+      '<p><b>Still open</b> '+safe(q.caveat)+'</p>'+
+      '<div class="peer-status" data-round="'+safe(id)+'" aria-live="polite"></div>'+
+      '<div class="candidate-links">'+receipt({id:r.receipt},"Original Gaia")+
       '<a href="./api/research?id='+encodeURIComponent(id)+'" target="_blank" rel="noopener">TESS receipt &amp; measurements</a>'+
       action(c)+'</div>';
   }
@@ -157,6 +160,7 @@ export function candidateBoard({request,fetchResearch,show,safe,int,date,icon,re
     else if(tess&&!data.length)message="No TESS follow-ups have passed review yet.";
     list.innerHTML=shown.length?shown.map(c=>row(c,open.has(c.source)||c.source===selected)).join(""):
       '<div class="empty">'+message+'</div>';
+    if(tess)attachRounds(list);
     if(!tess && search.value.trim() && !shown.length && findCandidates(groups.tess,search.value).length){
       const jump=document.createElement("button");
       jump.textContent="See matching TESS follow-ups";

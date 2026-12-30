@@ -31,6 +31,11 @@ nav a.current:after{content:"";position:absolute;inset:auto 0 -1px;height:2px;ba
 .primary:hover:not(:disabled){background:#91f5dd}
 .intro,.head,.starhead,#paging,footer{justify-content:space-between}
 .intro{padding:34px 0 25px;align-items:flex-end}
+.participate{display:flex;flex-wrap:wrap;gap:2px 16px}
+.peer-status{margin:12px 0 6px;border-left:2px solid var(--mint);padding:3px 12px}
+.peer-status small{display:block;color:var(--mist)}
+.peer-status a{display:inline-block;margin-top:3px}
+.peer-status ul{padding-left:18px;margin:6px 0}
 .overline{gap:10px;font:400 .78rem var(--mono);letter-spacing:.115em;color:var(--mint);margin-bottom:10px}
 .overline b{color:#587487;font-weight:400}.beam{width:20px;height:2px;background:currentColor}
 .sync{gap:15px;margin-bottom:4px;color:#a6b6cb;font:400 .84rem var(--mono)}

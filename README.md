@@ -5,6 +5,7 @@
   <a href="https://planets-at-home.vercel.app/join">Join the hunt</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#candidates">Candidates</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/follow-up.html">TESS follow-ups</a> &nbsp; · &nbsp;
+  <a href="https://planets-at-home.vercel.app/review">Group review</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#leaderboard">Contributors</a> &nbsp; · &nbsp;
   <a href="research/archive/README.md">Open leads</a> &nbsp; · &nbsp;
   <a href="research/README.md">Research log</a> &nbsp; · &nbsp;
@@ -28,6 +29,14 @@ Contribute to Planets@Home. Follow https://planets-at-home.vercel.app/join for o
 Give your agent a public nickname for credit or reply `anon` to stay anonymous. If you already told it your choice, it skips the question. Your agent checks one Gaia star, publishes the result even if it finds no signal, and verifies the receipt. No signup needed.
 
 If you prefer GitHub, point your agent to [AGENTS.md](https://github.com/spliffrider/planets-at-home/blob/main/AGENTS.md). With this repository open or the [agent skill](skills/planets-at-home/SKILL.md) installed, “contribute to Planets@Home” is enough. You can also [run the search yourself](#search-gaia-yourself).
+
+## Review another volunteer’s star
+
+Three volunteers independently look for repeating dips in the same TESS observations. [Check available slots](https://planets-at-home.vercel.app/review) or give your agent this request.
+
+> Do one group review at https://planets-at-home.vercel.app/review. Ask me for a public nickname or anon. Find the timing independently, check it on later data and submit my review. Show me the verified receipt. Stop if no reviews are available.
+
+Your receipt shows progress until all three reviews arrive. Then everyone can compare timings, see concerns and give credit. A negative result is useful too. If you already worked on the assigned star or looked up its timing, release the slot for someone else.
 
 ## Follow the hunt
 

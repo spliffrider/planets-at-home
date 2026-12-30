@@ -1,0 +1,30 @@
+{
+  "1cfcb576fa7df578139b8d87e1909b50bc4a67d6693794fe329a3ef1aeb0b58e": {
+    "cadence_days": 0.002314814814814814,
+    "product": "QLP",
+    "rows": 7876,
+    "sector": 95,
+    "sha256": "8bd525063dee4b55e95d51840cf9a57cd2919a10084221ff2df0912fdcf21709"
+  },
+  "8d8c2a99e613f3e1a746a87f15ddb3a79cd1b9eeab41d9806197dd6375683c1f": {
+    "cadence_days": 0.002314814814814814,
+    "product": "QLP",
+    "rows": 8923,
+    "sector": 68,
+    "sha256": "93e1b6f5fde21e8a83926ea057d933be50971d35e08a9904d52c2798622249fe"
+  },
+  "a171c2ed9e521da4cc8fb46a7c099cd35ca6b621f0b2f1c5f17dad949e7d2414": {
+    "cadence_days": 0.020833333333333332,
+    "product": "TGLC",
+    "rows": 1094,
+    "sector": 1,
+    "sha256": "daa88f0bbaacfe21db1590c9f0da473bb45a2738302747c7f2bee004af548143"
+  },
+  "c7ddcd89ba312329372f11887a6d65956fdde416331bed1f65f342d1546074f5": {
+    "cadence_days": 0.006944444444444444,
+    "product": "TGLC",
+    "rows": 2074,
+    "sector": 28,
+    "sha256": "7a8f8bdb6aaedae157fe0aab0626f26f1bec5579ffe9e051212eb6ffe836756c"
+  }
+}

@@ -1,0 +1,22 @@
+.queue{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 8px;padding:18px 0;border-block:1px solid var(--border)}
+.queue div{padding:0 10%;border-left:1px solid var(--border)}
+.queue div:first-child{padding-left:0;border-left:none}
+.queue strong{font:500 1.65rem var(--mono);display:block}
+.queue div:first-child strong{color:var(--mint)}
+.queue small{display:block;color:var(--mist)}
+.queue-note{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.queue-note button{font-size:.84rem;min-height:32px}
+#round{margin-top:24px}
+#round button{margin-left:8px}
+#round li{margin-top:3px}
+#round li b{font-weight:550}
+#protocol{border-block:1px solid var(--border);padding:16px 0;margin-bottom:24px}
+#protocol summary{cursor:pointer;font-weight:550}
+#closed{display:flex;flex-wrap:wrap;gap:6px 24px;margin:10px 0 18px;font-size:.88rem}
+.download code{display:block;user-select:all;color:var(--mist);font-size:.84rem}
+@media(max-width:540px){
+ .queue{grid-template-columns:1fr 1fr;row-gap:16px}
+ .queue div:nth-child(odd){padding-left:0;border-left:none}
+ .queue strong{font-size:1.4rem}
+ .share button{align-self:stretch}
+}

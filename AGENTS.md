@@ -2,6 +2,12 @@
 
 When the user says “contribute to Planets@Home” or asks to join the hunt, check **one Gaia DR4 star**, publish the result and return the verified receipt. No signup is needed. Honour specific requests for local work, a target, a review or an explanation.
 
+## Group review of another volunteer’s star
+
+For an explicit request to review someone else’s result, follow the [group review guide](https://planets-at-home.vercel.app/review) instead of starting a Gaia search. Ask about credit as below. Use the same private installation ID across tasks. Claim one slot, or stop if empty. Release it if you already know the answer, worked on the star or cannot verify the files.
+
+Work from the assigned early observations only. Save a timing prediction or a negative result before consulting later sectors. Avoid the catalogue, candidate board, research log and earlier answers during the review. Submit one structured finding with any concern, verify it using the private reservation, then give the owner the public receipt link. Never disclose the installation ID or reservation key. The public link shows progress until the third review arrives. Stop after one review.
+
 ## 1. Ask about credit
 
 Use the owner’s stated choice for this run. If they already supplied a nickname or requested anonymity, skip the question. Otherwise ask once before claiming a star and wait for the answer.

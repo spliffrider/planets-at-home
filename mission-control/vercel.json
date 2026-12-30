@@ -2,13 +2,22 @@
   "framework": null,
   "regions": ["dub1"],
   "outputDirectory": "public",
-  "rewrites": [{"source":"/join","destination":"/join.html"}],
+  "rewrites": [{"source":"/join","destination":"/join.html"},{"source":"/review","destination":"/review.html"}],
   "functions": {
     "api/mission.js":{"includeFiles":"public/sky.json","maxDuration":30},
     "api/research.js":{"includeFiles":"research/*.json","maxDuration":30},
+    "api/reviews.js":{"includeFiles":"public/peer-data/*","maxDuration":30},
     "api/refill.js":{"maxDuration":75}
   },
   "headers":[
+  {"source":"/peer_measure.py","headers":[
+    {"key":"Content-Type","value":"text/plain; charset=utf-8"},
+    {"key":"Content-Disposition","value":"attachment; filename=peer_measure.py"}
+  ]},
+  {"source":"/peer_review.py","headers":[
+    {"key":"Content-Type","value":"text/plain; charset=utf-8"},
+    {"key":"Content-Disposition","value":"attachment; filename=peer_review.py"}
+  ]},
   {"source":"/tess_windows.py","headers":[
     {"key":"Content-Type","value":"text/plain; charset=utf-8"},
     {"key":"Content-Disposition","value":"attachment; filename=tess_windows.py"}

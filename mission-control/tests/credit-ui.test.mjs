@@ -6,7 +6,7 @@ import { joinInstructions } from "../public/credit.js";
 const repo = "https://github.com/spliffrider/planets-at-home";
 const site = "https://planets-at-home.vercel.app";
 
-test("the homepage and sitemap lead directly to the one-star guide without JavaScript", () => {
+test("the homepage and sitemap link to both volunteer guides without JavaScript", () => {
   const asset = name => readFileSync(new URL("../public/" + name, import.meta.url), "utf8");
   const home = asset("index.html");
   assert.match(home, /<title>[^<]*Planets at Home[^<]*<\/title>/);
@@ -19,7 +19,8 @@ test("the homepage and sitemap lead directly to the one-star guide without JavaS
   assert.match(robots, /User-agent: \*\s+Allow: \//);
   assert.ok(robots.includes("Sitemap: " + site + "/sitemap.xml"));
   const locations = [...asset("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)];
-  assert.deepEqual(locations.map(match => match[1]), [site + "/", site + "/join"]);
+  assert.match(home, /<main[^>]*>.*?<a href="\/review">[^<]*Review a star/s);
+  assert.deepEqual(locations.map(match => match[1]), [site + "/", site + "/join", site + "/review"]);
 });
 
 test("only continuous agent prompts require GitHub, regardless of the credit choice", () => {

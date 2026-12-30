@@ -32,6 +32,7 @@ Thumbs.db
 !/mission-control/public/gaia-search.zip
 *.tar*
 *.csv
+!mission-control/public/peer-data/*.csv
 !starter-kit/planet_hunt/worklist.csv
 !research/archive/provenance.csv
 !research/measurements/*.csv
