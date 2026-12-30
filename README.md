@@ -4,6 +4,7 @@
   <a href="https://planets-at-home.vercel.app"><strong>Mission Control</strong></a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/join">Join the hunt</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#candidates">Candidates</a> &nbsp; · &nbsp;
+  <a href="https://planets-at-home.vercel.app/follow-up.html">TESS follow-ups</a> &nbsp; · &nbsp;
   <a href="https://planets-at-home.vercel.app/#leaderboard">Contributors</a> &nbsp; · &nbsp;
   <a href="research/archive/README.md">Open leads</a> &nbsp; · &nbsp;
   <a href="research/README.md">Research log</a> &nbsp; · &nbsp;

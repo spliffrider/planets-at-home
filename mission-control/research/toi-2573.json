@@ -1,0 +1,63 @@
+{
+  "report": {
+    "receipt": "36494230-1c8f-4f07-9cc8-15f2dad4cdb6",
+    "source_id": "6593678533494466944",
+    "tic": "160037058",
+    "method": "tess-window-v1",
+    "period_days": 4.581426042323348,
+    "epoch_btjd": 1329.5130891015303,
+    "duration_days": 0.11916666666666667,
+    "training": [
+      {
+        "sector": 1,
+        "sha256": "a171c2ed9e521da4cc8fb46a7c099cd35ca6b621f0b2f1c5f17dad949e7d2414"
+      },
+      {
+        "sector": 28,
+        "sha256": "c7ddcd89ba312329372f11887a6d65956fdde416331bed1f65f342d1546074f5"
+      }
+    ],
+    "checks": [
+      {
+        "sector": 68,
+        "sha256": "8d8c2a99e613f3e1a746a87f15ddb3a79cd1b9eeab41d9806197dd6375683c1f",
+        "covered": 3,
+        "dips": 3,
+        "median_ppt": 10.966874
+      },
+      {
+        "sector": 95,
+        "sha256": "1cfcb576fa7df578139b8d87e1909b50bc4a67d6693794fe329a3ef1aeb0b58e",
+        "covered": 3,
+        "dips": 3,
+        "median_ppt": 7.625924
+      }
+    ],
+    "credit": "sensiburner"
+  },
+  "review": {
+    "target": "TOI 2573.01",
+    "classification": "Known candidate",
+    "catalog_period_days": 4.5815438,
+    "refined_period_days": 4.58153464,
+    "refined_depth_pct": 1.956,
+    "refined_duration_hours": 3.52,
+    "events": [
+      {"sector": 68, "cycle": 399, "btjd": 3157.502079988546, "depth_ppt": 10.966874},
+      {"sector": 68, "cycle": 402, "btjd": 3171.246358115516, "depth_ppt": 10.673071},
+      {"sector": 68, "cycle": 403, "btjd": 3175.8277841578392, "depth_ppt": 14.147761},
+      {"sector": 95, "cycle": 558, "btjd": 3885.9488207179584, "depth_ppt": 7.625924},
+      {"sector": 95, "cycle": 559, "btjd": 3890.5302467602814, "depth_ppt": 11.408401},
+      {"sector": 95, "cycle": 562, "btjd": 3904.2745248872516, "depth_ppt": 7.527390}
+    ],
+    "training_uris": [
+      "mast:HLSP/tglc/s0001/cam1-ccd2/0065/9367/8533/4944/hlsp_tglc_tess_ffi_gaiaid-6593678533494466944-s0001-cam1-ccd2_tess_v1_llc.fits",
+      "mast:HLSP/tglc/s0028/cam1-ccd2/0065/9367/8533/4944/hlsp_tglc_tess_ffi_gaiaid-6593678533494466944-s0028-cam1-ccd2_tess_v1_llc.fits"
+    ],
+    "check_uris": [
+      "mast:HLSP/qlp/s0068/0000/0001/6003/7058/hlsp_qlp_tess_ffi_s0068-0000000160037058_tess_v01_llc.fits",
+      "mast:HLSP/qlp/s0095/0000/0001/6003/7058/hlsp_qlp_tess_ffi_s0095-0000000160037058_tess_v01_llc.fits"
+    ],
+    "caveat": "Only 2 of 75 Gaia visits fell inside the predicted dips. The TESS predictions drifted by up to 75 minutes, so some windows missed part of the dip. A brown dwarf or an unresolved stellar binary remains possible."
+  }
+}

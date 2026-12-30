@@ -46,6 +46,8 @@ export function supabaseStore(url, secret) {
   return {
     readSurvey: opts => rpc("pah_survey_read_v2", {opts}),
     writeSurvey: payload => rpc("pah_survey_write_v2", {payload}),
+    readResearch: ids => rpc("pah_research_read_v1", {ids}),
+    writeResearch: payload => rpc("pah_research_write_v1", {payload}),
     ingest: (op,nonce,items=null) => rpc("pah_survey_import_v2", {op,nonce,items}),
     async read() {
       const data = await rpc("pah_mission_read_v1", {});

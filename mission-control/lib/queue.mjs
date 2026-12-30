@@ -3,6 +3,8 @@ import { isDeepStrictEqual } from "node:util";
 import { readFileSync } from "node:fs";
 import { creditError } from "../public/name-policy.js";
 import { archiveCredit } from "../public/archive-credit.js";
+import { Invalid } from "./invalid.mjs";
+export { Invalid };
 
 const catalog = JSON.parse(readFileSync(new URL("../public/sky.json",import.meta.url)));
 export const ids = catalog.map(([id])=>id);
@@ -11,14 +13,6 @@ const method = "gaia-g-v1", release = "Gaia DR4";
 const uuid = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-)4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const iso = t => new Date(t).toISOString();
 const hash = (scope,key) => createHash("sha256").update(scope+":"+key).digest("hex");
-export class Invalid extends Error {
-  constructor(status,reason){
-    super(reason);
-    this.status=status;
-    // Let both rolling start windows clear before retrying a refused claim.
-    if(status===429)this.retryAfter=5*minute/1000;
-  }
-}
 function requireThat(ok, code=400, reason="Invalid mission fields"){
   if (!ok) throw new Invalid(code,reason);
 }

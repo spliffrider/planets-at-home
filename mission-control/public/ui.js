@@ -207,6 +207,11 @@ async function request(path){
  if(!r.ok)throw Error("Unavailable");
  return r.json();
 }
+async function fetchResearch(){
+ const response=await fetch("./api/research",{headers:{Accept:"application/json"}});
+ if(!response.ok)throw Error("Research unavailable");
+ return response.json();
+}
 async function receipt(id){
  if(!/^[a-f0-9-]{36}$/.test(id))return show("Invalid receipt","<p>Check the receipt ID and try again.</p>");
  show("Search receipt","<p>Retrieving report…</p>");
@@ -218,17 +223,29 @@ async function receipt(id){
   if(v.period_days!==null)info.push(["Trial period",v.period_days.toFixed(8)+" days"],["Faint cycles",v.early_cycles+" early · "+v.late_cycles+" later"],["Later cycles covered",v.late_covered_cycles]);
   info.push(["Input SHA-256",r.input_sha256],["Receipt ID",id]);
   show("Search receipt",'<span class="verdict '+status({state:"submitted",verdict:v.verdict})+'">'+safe(v.verdict)+'</span>'+dl(info)+
+  '<p id="receipt-research"><a href="./follow-up.html?receipt='+id+'">Test this star with TESS ↗</a></p>'+
   (r.credit?'<p>The contributor chose this public name. Anyone can use the same name. <a id="rank-link" href="./#leaderboard/'+encodeURIComponent(r.credit)+'">View contributor rank</a></p>':'')+
   '<p>This record confirms delivery of an agent report. The scientific interpretation needs independent review.</p>'+
   '<h3>Reproduce locally</h3>'+snippet("uv run gaia-benchmark/hunt.py --source "+r.source_id)+
   '<a href="./api/mission?receipt='+id+'" target="_blank" rel="noopener">View JSON</a>');
-  if($("rank-link"))$("rank-link").onclick=event=>{
+  const navigateFromReceipt=event=>{
    if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
    event.preventDefault();
    history.replaceState(null,"",event.currentTarget.href);
    dialog.close();
    go();
   };
+  if($("rank-link"))$("rank-link").onclick=navigateFromReceipt;
+  const panel=$("receipt-research");
+  fetchResearch().then(data=>{
+    const extra=data.rows.find(row=>row.status==="reviewed" && row.report.receipt===id);
+    if(!extra || !panel.isConnected)return;
+    const jump=document.createElement("a");
+    jump.href="./#candidates/tess/"+encodeURIComponent(r.source_id);
+    jump.textContent="View TESS follow-up · "+extra.review.target;
+    jump.onclick=navigateFromReceipt;
+    panel.replaceChildren(jump);
+  }).catch(()=>{}); // The original receipt remains useful while the other ledger is offline.
  }catch{if(dialog.open && new URLSearchParams(location.search).get("receipt")===id)show("Receipt unavailable","<p>Check the link or retry in a moment.</p>")}
 }
 function renderRows(buttons,start,count){
@@ -302,7 +319,7 @@ $("download").onclick=async()=>{
  finally{button.disabled=false;button.title="Download public reports (JSON)"}
 };
 const leaders=leaderboard({request,show,receipt,safe,int,date,repo});
-const candidates=candidateBoard({request,show,safe,int,date,icon,repo});
+const candidates=candidateBoard({request,fetchResearch,show,safe,int,date,icon,repo});
 async function sync(){
  if($("refresh").disabled)return;
  $("refresh").disabled=true;
